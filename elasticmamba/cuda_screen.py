@@ -11,6 +11,7 @@ import torch
 from mamba_ssm.models.mixer_seq_simple import MambaLMHeadModel
 from mamba_ssm.utils.generation import InferenceParams
 from torch import nn
+from torch.nn import functional as F
 
 from .checkpoint_gate import fp32_distance, from_checkpoint, passes
 from .inherited.scan_precision import enable
@@ -27,7 +28,29 @@ def shape_and_order(layers, args, vocab):
     return source, orders, tokens
 
 
-def build_native(base, source, target, orders):
+class AlignedProjection(nn.Linear):
+    """Keep the logical projection width, and pad only its output storage stride."""
+
+    def forward(self, x):
+        value = F.linear(x, self.weight, self.bias)
+        width = value.size(-1)
+        return F.pad(value, (0, -width % 8))[..., :width]
+
+
+class PaddedWeightProjection(nn.Linear):
+    """Reserve alignment rows in the weight and return a view of valid outputs."""
+
+    def __init__(self, inputs, outputs, weight):
+        padding = -outputs % 8
+        super().__init__(inputs, outputs + padding, bias=False, device="meta")
+        self.logical_outputs = outputs
+        self.weight = nn.Parameter(F.pad(weight, (0, 0, 0, padding)))
+
+    def forward(self, x):
+        return super().forward(x)[..., :self.logical_outputs]
+
+
+def build_native(base, source, target, orders, *, aligned_weights=False):
     model = copy.deepcopy(base)
     shapes = [target] * len(model.backbone.layers) if isinstance(target, Layout) else target
     if len(shapes) != len(model.backbone.layers):
@@ -39,8 +62,14 @@ def build_native(base, source, target, orders):
         w, n = source.width, source.state_dim
         rows = torch.cat((channel, w + channel, 2*w + coord, 2*w + n + coord, 2*w + 2*n + head))
         conv = torch.cat((channel, w + coord, w + n + coord))
-        m.in_proj.weight = nn.Parameter(m.in_proj.weight[rows].contiguous())
-        m.in_proj.out_features = len(rows)
+        in_weight = nn.Parameter(m.in_proj.weight[rows].contiguous())
+        if len(rows) % 8 and aligned_weights:
+            m.in_proj = PaddedWeightProjection(m.in_proj.in_features, len(rows), in_weight)
+        else:
+            if len(rows) % 8:
+                m.in_proj = AlignedProjection(m.in_proj.in_features, len(rows), bias=False, device="meta")
+            m.in_proj.weight = in_weight
+            m.in_proj.out_features = len(rows)
         m.conv1d.weight = nn.Parameter(m.conv1d.weight[conv].contiguous())
         m.conv1d.bias = nn.Parameter(m.conv1d.bias[conv].contiguous())
         m.conv1d.in_channels = m.conv1d.out_channels = m.conv1d.groups = len(conv)
@@ -205,6 +234,9 @@ def main():
     ap.add_argument("--decode", type=int, default=128)
     ap.add_argument("--reps", type=int, default=9)
     ap.add_argument("--only", nargs="+")
+    ap.add_argument("--native-gate-only", action="store_true")
+    ap.add_argument("--shared", action="store_true")
+    ap.add_argument("--aligned-weights", action="store_true")
     ap.add_argument("--seed", type=int, default=20261208)
     ap.add_argument("--output", type=Path, required=True)
     args = ap.parse_args()
@@ -221,6 +253,13 @@ def main():
     print("Checking native short request", flush=True)
     native = request(base, gate_ids.cuda(), 8)
     rows = []
+    shared_full = None
+    resident = []
+    if args.shared and args.aligned_weights:
+        ap.error("shared segments and padded weight are independent execution paths")
+    if args.shared:
+        from .cuda_shared import build_shared, unique_weight_bytes
+        shared_full = build_native(base, source, source, orders)
     candidates = (("Native", source.heads, 128), ("ReorderedFull", source.heads, 128),
                   ("Compute90", round(source.heads*.9), 128), ("Compute83", round(source.heads*.83), 128),
                   ("Compute75", round(source.heads*.75), 128), ("Memory87", source.heads, 112),
@@ -228,7 +267,7 @@ def main():
     args.output.mkdir(parents=True, exist_ok=False)
     import mamba_ssm, triton, causal_conv1d
     metadata = {"model": args.model.name, "batch": args.batch, "prefill": args.prefill, "decode": args.decode,
-                "seed": args.seed, "repetitions": args.reps, "torch": str(torch.__version__), "cuda": torch.version.cuda,
+                "seed": args.seed, "repetitions": args.reps, "aligned_weights": args.aligned_weights, "torch": str(torch.__version__), "cuda": torch.version.cuda,
                 "mamba_ssm": mamba_ssm.__version__, "triton": triton.__version__,
                 "causal_conv1d": causal_conv1d.__version__, "gpu": torch.cuda.get_device_name(),
                 "weights_sha256": hash_file(args.model / "pytorch_model.bin")}
@@ -241,7 +280,19 @@ def main():
         model = None
         try:
             shape = Layout(heads, source.head_dim, 1, dim)
-            model = base if name == "Native" else build_native(base, source, shape, orders)
+            if name == "Native":
+                model = base
+            elif shared_full is None or name == "ReorderedFull":
+                model = build_native(base, source, shape, orders, aligned_weights=args.aligned_weights)
+            else:
+                model = build_shared(shared_full, source, shape)
+                result["engine"] = "shared_prefix"
+                standalone = build_native(base, source, shape, orders)
+                result["unique_weight_bytes_native_plus_hot"] = unique_weight_bytes(base, standalone)
+                result["unique_weight_bytes_full_plus_shared"] = unique_weight_bytes(shared_full, model)
+                result["unique_weight_bytes_all_shared"] = unique_weight_bytes(shared_full, *resident, model)
+                resident.append(model)
+                del standalone
             if name == "Native":
                 canonical = [Order((tuple(range(source.heads)),), (tuple(range(source.state_dim)),))
                              for _ in orders]
@@ -256,7 +307,7 @@ def main():
                 observed = request(model, gate_ids.cuda(), 8)
             result["gate"] = compare_values(observed, expected)
             del expected, observed
-            if result["gate"]["pass"]:
+            if result["gate"]["pass"] and not args.native_gate_only:
                 result["benchmark"] = benchmark(model, ids_cuda, args.prefill, args.reps)
         except (RuntimeError, ValueError, AssertionError) as exc:
             result["error"] = {"type": type(exc).__name__, "message": str(exc).splitlines()[0]}

@@ -1,6 +1,6 @@
 # 资源与 Pareto
 
-Phase 1 CUDA 资源矩阵 **BLOCKED**。TTFT、TPOT、真实吞吐、端到端、Graph 池、冷/热切换和 GPU 峰值均待测。当前能核对的是物理切片分配的数组字节，以及旧项目独立封存的边界。
+Phase 1 已开始 A100 静态筛查，原始 GPU 结果及 CPU 物理字节均可核验。独立进程 GPU 峰值、多档常驻、共享布局、冷/热档位切换和真实并发尚缺新证据。
 
 |历史独立证据|数值|边界|
 |---|---|---|
@@ -25,3 +25,53 @@ FP32 MiB，权重含一次 tied 词表/读出。缓存为单请求（batch 2 实
 |Balanced|462.580|15.035|1290.326|39.586|
 
 在较接近的 130M 缓存大小，Compute75 为 14.016 MiB，Memory75 为 14.133 MiB，权重分别 410.422、487.527 MiB。正式同预算质量仍需用对应的已校准模型测量。 [130M](results/mamba2-130m-cpu-fp32.json) · [370M](results/mamba2-370m-cpu-fp32.json)
+
+## 首次 CUDA 筛查
+
+A100、130M、FP32、batch1、128 Prefill ＋ 128 Decode、九次热重复。Native Full、Reordered Full、Memory87、Memory75 的短请求数值和首轮 Graph 末步/缓存对比通过。所列候选和 Native 使用同一代码路径上的适用 Graph 优化。本表端到端仅包含 GPU 上固定 Token 的请求，不含网络、采样或排队。
+
+|物理档位|Graph TTFT ms|Graph TPOT ms|完整请求 ms|相对 Native 完整请求改善|
+|---|---:|---:|---:|---:|
+|Native Full|31.799|1.019|162.192|0%|
+|Reordered Full|31.876|1.021|162.614|−0.26%|
+|Memory87|32.001|1.054|167.066|−3.01%|
+|Memory75|31.895|1.009|161.075|+0.69%|
+
+Memory75 的真实 Conv+SSM 缓存比 Full 小约 24.25%，首轮延迟差未过 5% pilot 门槛，尚无质量匹配或真实并发结论。四个 Head 缩减档因 CUDA 因果卷积 stride 约束失败，保留于 [原始记录](results/cuda-130m-b1-v1/)。首轮过程内峰值混有对照模型和 Graph 池，按原口径封存。
+
+## 130M 对齐修复后的 batch 16
+
+A100、FP32、128/128、九次重复，所有设置通过短请求 logits/Conv/SSM 门禁以及 128 步 Graph/Eager Decode 数值对比。下表以同轮最快 Graph Full 为参照。区间是同次进程内的非配对重复重采样，描述当前噪声范围。
+
+|档位|Graph TTFT ms|Graph TPOT ms|请求 ms|改善与 95% 重复区间 %|
+|---|---:|---:|---:|---:|
+|Native|55.24|1.981|308.86|−1.40 [−9.3,+8.5]|
+|ReorderedFull|55.30|1.948|304.59|0|
+|Compute90|54.17|2.018|312.42|−2.57 [−10.3,+5.4]|
+|Compute83|48.93|1.980|302.52|+0.68 [−11.9,+9.5]|
+|Compute75|45.12|1.966|296.78|+2.57 [−4.7,+14.4]|
+|Memory87|55.07|1.940|303.38|+0.40 [−5.9,+10.5]|
+|Memory75|53.22|1.870|292.61|+3.93 [−5.9,+12.6]|
+|Balanced|53.78|1.979|307.16|−0.84 [−7.8,+8.3]|
+
+没有候选达到 5% 筛查参考线。Compute90/83 在相同优化的 Eager 整请求也慢约 6–7%。本轮用同一随机排序比较物理形状。发现验证选择的校准顺序须独立记录。 [逐次结果](results/cuda-130m-b16-v4/)
+
+130M 修复版 batch1，最快 Full 为 162.43 ms，Compute90 为 173.66 ms，Compute75 为 172.96 ms，Memory75 为 160.17 ms。Compute83 的缓存数值拒绝保留，时延为空。 [batch 1 修复版](results/cuda-130m-b1-v4/)
+
+370M batch1 下，最快 Full 为 353.17 ms。Compute90 375.47 ms，Compute83 366.91 ms，Compute75 330.25 ms，Memory75 351.20 ms，Balanced 380.46 ms。Compute75 改善 6.49%，同进程重复区间 [2.36%,15.01%]，是具有复验价值的静态图路径。速度用固定随机重排形状测量，后续校准档的质量须与其自身性能记录绑定。 [370M 原始数据](results/cuda-370m-b1-v4/)
+
+隔离环境尚缺 Quamba CUDA 后端。官方列出 130M/370M 的低比特系列，130M W8A8 检查点页面已核查。无新的量化 Full 实跑证据。旧 INT8 checkpoint codec 的作用范围保留在继承文档中。 [官方代码与构建说明](https://github.com/enyac-group/Quamba#model-zoo) · [130M W8A8](https://huggingface.co/ut-enyac/quamba2-130m-w8a8)
+
+## 两档共驻与请求切换
+
+A100、130M、Compute90/83，batch 2，128-token Prefill。共享档位的矩阵为同一全宽物理重排权重的分段视图，小型深度 Conv 参数按档位打包。按 underlying storage 指针去重，仅权重分配如下。
+
+|驻留方式|实际权重 MiB|
+|---|---:|
+|两份独立窄档|902.478|
+|Native Full 加两份独立热档|1394.535|
+|一份重排 Full 加两个共享档|493.521|
+
+两个热档的短 Prefill 输出与独立实现通过原门槛，relative L2 为 1.48e−7 和 4.17e−7。共享两档比两份独立档少 45.31% 权重，包含常驻 Full 及小型 Conv 副本。该比值仅针对所列权重，不含 Graph、活跃状态和过程工作区。
+
+冷切换定义为 Full 已在 GPU 常驻时临时构建档位。三次中位构建 30.15/29.68 ms，到首 logits 共 66.79/66.88 ms。热切换对照每种方式 18 个新请求，独立档固定/交替 33.18/33.21 ms，共享固定/交替 36.02/36.06 ms。每次重置为空状态，无历史 replay，无 Adapter。本表不覆盖磁盘冷加载与完整网络服务。 [切换原始数据](results/switch-130m-v10/)

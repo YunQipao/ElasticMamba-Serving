@@ -1,0 +1,15 @@
+{
+  "model": "mamba2-370m",
+  "batch": 1,
+  "prefill": 128,
+  "decode": 128,
+  "seed": 20261208,
+  "repetitions": 9,
+  "torch": "2.7.0a0+7c8ec84dab.nv25.03",
+  "cuda": "12.8",
+  "mamba_ssm": "2.3.2.post1",
+  "triton": "3.3.1",
+  "causal_conv1d": "1.6.0",
+  "gpu": "NVIDIA A100-SXM4-40GB",
+  "weights_sha256": "a8b7f4790e02abc88301118b8559014a2d47222582289c93eeeab034ee8ca15d"
+}

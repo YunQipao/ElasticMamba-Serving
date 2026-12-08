@@ -1,0 +1,9 @@
+{
+  "tier": "Balanced",
+  "heads": 22,
+  "state_dim": 112,
+  "error": {
+    "type": "RuntimeError",
+    "message": "causal_conv1d with channel last layout requires strides (x.stride(0) and x.stride(2)) to be multiples of 8"
+  }
+}

@@ -22,3 +22,9 @@ CUDA Native、FP32 Graph、BF16、Mamba1 实物、Gradient/Joint/SparseSSM 校�
 全部 allclose 成立，relative L2 上限 2e−5。130M 的 Memory87 Decode 最大绝对误差 .002884，仍满足包含相对容差的逐元素 allclose。两个权重 SHA-256 都与发布方 LFS 摘要一致。 [130M 全数据](results/mamba2-130m-cpu-fp32.json) · [370M 全数据](results/mamba2-370m-cpu-fp32.json)
 
 单独的随机双基合成测试以非正交 write/read dual basis 检查完整变换等价性及统一子空间前缀。rank 7→4 时 Conv 缓存形状不变，SSM 缓存实际缩小。该测试尚未对 BASS 校准、模型质量或 GPU 速度给出结论。
+
+## A100 原生 CUDA
+
+130M batch 16 计时所用模型均通过短请求门禁。该门禁以两条短请求做数值配对，128-token Graph Decode 对比使用真实 batch 16。130M batch 1 的 Compute83 短请求，第 24 层 Prefill SSM 相对误差 2.39278e−5，超过既有阈值。Prefill 与 Decode logits 的 Top1 均一致，缓存门禁仍然拒绝，该设置未计时。其余 batch1 档位通过。 [batch 1](results/cuda-130m-b1-v4/) · [batch 16](results/cuda-130m-b16-v4/)
+
+370M batch 1 的八个测试配置全部通过短请求与 Graph 门禁。该批次短门禁实际使用一条请求。130M 与 370M 的秩与头数分别遵守实际模型配置。源码冻结版本从 SOURCE_LOCK 对照，每次结果的运行设备及权重 SHA-256 见本轮元数据。 [370M batch 1](results/cuda-370m-b1-v4/)

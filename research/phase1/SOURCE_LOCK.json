@@ -1,0 +1,20 @@
+{
+  "scope": "SHA-256 of frozen code archives and public inputs",
+  "cuda_runs": {
+    "cuda-130m-b1-v1": "464925f1975c28ba500052f07172a63a8a966364a6ae64ac6af614b1c571a0b8",
+    "quality-130m-v1": "71faba970b706645006a275fcfda8485152910c58298643b98bb66189c161d0a",
+    "cuda-v4": "d554d43c7e6c222ae97488741bdf14992fbdc6d263199c733d5a9e0439c9307a",
+    "quality-and-lambada-v5": "a56f2db3adf1ff9002428eb57a85713deec6a8e563c169e93cc3a8a90c50c596",
+    "shared-v6": "53694e00684e7434ddc9234c7b874eb82adc9fbdd8bfbec33ddb95dd88279fd4",
+    "state-and-batch32-v7": "6eb8d344378eff67f4b5c80439fe46f628a4a4f37c9882a88ce0667b6f162e51",
+    "padded-weight-v8": "64687322707444fc279a5568507891f5c8a8e8aaed53181fac8e8d9911259c0c",
+    "matmamba-v9": "0a5bf4c50132459730b4ef4f09c4d500c80a1434def22c6a4f4bc06eb55a61d6",
+    "switch-v10": "cf81fdc6f19c5e92277d0e3f5a2627a68fc3e98efbbe0cdf4788a2c5450812b1",
+    "370m-discovery-v11": "a0b230412dfa1bed2cb8d549186bda2c6f1f14a74660816ce0e192c4800d418e",
+    "quality-continuation-v12": "dbc13b82d1a476998eb986686f4c82a9f01a40356492a14f2b32d32c9fe2d73e"
+  },
+  "book_archive": "1464f25976cd2862860d82469c511c9551e9145979f3480c3660eab711bc1547",
+  "public_130m_weight": "f786aff903d8b6f2cef67ff2b1db06a9f44e7780340e6ea6d3dead16b52fc501",
+  "public_370m_weight": "a8b7f4790e02abc88301118b8559014a2d47222582289c93eeeab034ee8ca15d",
+  "neox_tokenizer": "c24618a1b3e6a38167beff1c72cffd126c3a66254347304b50547d12c5f25624"
+}

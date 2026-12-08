@@ -1,0 +1,429 @@
+{
+  "model": "mamba2-130m",
+  "weights_sha256": "f786aff903d8b6f2cef67ff2b1db06a9f44e7780340e6ea6d3dead16b52fc501",
+  "gates": {
+    "Compute90": {
+      "max_abs": 6.866455078125e-05,
+      "relative_l2": 1.480572867640404e-07,
+      "allclose": true,
+      "kl_reference_to_candidate": 4.820630928017842e-11,
+      "top1_agreement": 1.0
+    },
+    "Compute83": {
+      "max_abs": 8.392333984375e-05,
+      "relative_l2": 4.1704616493123385e-07,
+      "allclose": true,
+      "kl_reference_to_candidate": 3.4982760834497964e-11,
+      "top1_agreement": 1.0
+    }
+  },
+  "batch": 2,
+  "prefill": 128,
+  "independent_two_weights_bytes": 946317120,
+  "native_plus_two_weights_bytes": 1462275648,
+  "one_full_plus_shared_tiers_bytes": 517494528,
+  "cold": {
+    "Compute90": [
+      {
+        "materialize_ms": 30.54253850132227,
+        "materialize_to_first_logits_ms": 201.9590400159359
+      },
+      {
+        "materialize_ms": 30.145700089633465,
+        "materialize_to_first_logits_ms": 66.78488105535507
+      },
+      {
+        "materialize_ms": 29.779350385069847,
+        "materialize_to_first_logits_ms": 66.10557064414024
+      }
+    ],
+    "Compute83": [
+      {
+        "materialize_ms": 29.344312846660614,
+        "materialize_to_first_logits_ms": 145.23220527917147
+      },
+      {
+        "materialize_ms": 30.268135480582714,
+        "materialize_to_first_logits_ms": 66.87453296035528
+      },
+      {
+        "materialize_ms": 29.683317989110947,
+        "materialize_to_first_logits_ms": 65.76143391430378
+      }
+    ]
+  },
+  "hot": {
+    "independent": {
+      "same": [
+        {
+          "tier": "Compute90",
+          "host_selection_us": 6.627291440963745,
+          "request_to_first_logits_ms": 33.26487448066473
+        },
+        {
+          "tier": "Compute90",
+          "host_selection_us": 0.3632158041000366,
+          "request_to_first_logits_ms": 33.30346755683422
+        },
+        {
+          "tier": "Compute90",
+          "host_selection_us": 0.30640512704849243,
+          "request_to_first_logits_ms": 33.122568391263485
+        },
+        {
+          "tier": "Compute90",
+          "host_selection_us": 0.26728957891464233,
+          "request_to_first_logits_ms": 33.19749981164932
+        },
+        {
+          "tier": "Compute90",
+          "host_selection_us": 0.2998858690261841,
+          "request_to_first_logits_ms": 33.38072821497917
+        },
+        {
+          "tier": "Compute90",
+          "host_selection_us": 0.2896413207054138,
+          "request_to_first_logits_ms": 33.161818981170654
+        },
+        {
+          "tier": "Compute90",
+          "host_selection_us": 0.3213062882423401,
+          "request_to_first_logits_ms": 33.23251660913229
+        },
+        {
+          "tier": "Compute90",
+          "host_selection_us": 0.2468004822731018,
+          "request_to_first_logits_ms": 33.15265383571386
+        },
+        {
+          "tier": "Compute90",
+          "host_selection_us": 0.31478703022003174,
+          "request_to_first_logits_ms": 33.1090884283185
+        },
+        {
+          "tier": "Compute90",
+          "host_selection_us": 0.24121254682540894,
+          "request_to_first_logits_ms": 33.67310296744108
+        },
+        {
+          "tier": "Compute90",
+          "host_selection_us": 0.24773180484771729,
+          "request_to_first_logits_ms": 33.12830254435539
+        },
+        {
+          "tier": "Compute90",
+          "host_selection_us": 0.30081719160079956,
+          "request_to_first_logits_ms": 33.074744045734406
+        },
+        {
+          "tier": "Compute90",
+          "host_selection_us": 0.260770320892334,
+          "request_to_first_logits_ms": 45.51179427653551
+        },
+        {
+          "tier": "Compute90",
+          "host_selection_us": 0.325031578540802,
+          "request_to_first_logits_ms": 33.32094848155975
+        },
+        {
+          "tier": "Compute90",
+          "host_selection_us": 0.2430751919746399,
+          "request_to_first_logits_ms": 32.94143546372652
+        },
+        {
+          "tier": "Compute90",
+          "host_selection_us": 0.2644956111907959,
+          "request_to_first_logits_ms": 33.24009105563164
+        },
+        {
+          "tier": "Compute90",
+          "host_selection_us": 0.2738088369369507,
+          "request_to_first_logits_ms": 33.09730160981417
+        },
+        {
+          "tier": "Compute90",
+          "host_selection_us": 0.2644956111907959,
+          "request_to_first_logits_ms": 32.96997211873531
+        }
+      ],
+      "alternating": [
+        {
+          "tier": "Compute90",
+          "host_selection_us": 1.3979151844978333,
+          "request_to_first_logits_ms": 33.40817894786596
+        },
+        {
+          "tier": "Compute83",
+          "host_selection_us": 0.32316893339157104,
+          "request_to_first_logits_ms": 33.258953131735325
+        },
+        {
+          "tier": "Compute90",
+          "host_selection_us": 0.2905726432800293,
+          "request_to_first_logits_ms": 33.209362998604774
+        },
+        {
+          "tier": "Compute83",
+          "host_selection_us": 0.2812594175338745,
+          "request_to_first_logits_ms": 33.418924547731876
+        },
+        {
+          "tier": "Compute90",
+          "host_selection_us": 0.24586915969848633,
+          "request_to_first_logits_ms": 33.18075276911259
+        },
+        {
+          "tier": "Compute83",
+          "host_selection_us": 0.2905726432800293,
+          "request_to_first_logits_ms": 33.17119460552931
+        },
+        {
+          "tier": "Compute90",
+          "host_selection_us": 0.2942979335784912,
+          "request_to_first_logits_ms": 33.14029797911644
+        },
+        {
+          "tier": "Compute83",
+          "host_selection_us": 0.2980232238769531,
+          "request_to_first_logits_ms": 33.27635396271944
+        },
+        {
+          "tier": "Compute90",
+          "host_selection_us": 0.29243528842926025,
+          "request_to_first_logits_ms": 33.17615203559399
+        },
+        {
+          "tier": "Compute83",
+          "host_selection_us": 0.27474015951156616,
+          "request_to_first_logits_ms": 33.03616214543581
+        },
+        {
+          "tier": "Compute90",
+          "host_selection_us": 0.3213062882423401,
+          "request_to_first_logits_ms": 36.70484106987715
+        },
+        {
+          "tier": "Compute83",
+          "host_selection_us": 0.29616057872772217,
+          "request_to_first_logits_ms": 33.71176775544882
+        },
+        {
+          "tier": "Compute90",
+          "host_selection_us": 0.27008354663848877,
+          "request_to_first_logits_ms": 33.5345109924674
+        },
+        {
+          "tier": "Compute83",
+          "host_selection_us": 0.26170164346694946,
+          "request_to_first_logits_ms": 33.21890905499458
+        },
+        {
+          "tier": "Compute90",
+          "host_selection_us": 0.2849847078323364,
+          "request_to_first_logits_ms": 32.96033479273319
+        },
+        {
+          "tier": "Compute83",
+          "host_selection_us": 0.24959444999694824,
+          "request_to_first_logits_ms": 33.45454949885607
+        },
+        {
+          "tier": "Compute90",
+          "host_selection_us": 0.2915039658546448,
+          "request_to_first_logits_ms": 32.9382149502635
+        },
+        {
+          "tier": "Compute83",
+          "host_selection_us": 0.2635642886161804,
+          "request_to_first_logits_ms": 32.92201552540064
+        }
+      ]
+    },
+    "shared": {
+      "same": [
+        {
+          "tier": "Compute90",
+          "host_selection_us": 0.5513429641723633,
+          "request_to_first_logits_ms": 35.640920512378216
+        },
+        {
+          "tier": "Compute90",
+          "host_selection_us": 0.3809109330177307,
+          "request_to_first_logits_ms": 36.08242142945528
+        },
+        {
+          "tier": "Compute90",
+          "host_selection_us": 0.38370490074157715,
+          "request_to_first_logits_ms": 35.94838082790375
+        },
+        {
+          "tier": "Compute90",
+          "host_selection_us": 0.29709190130233765,
+          "request_to_first_logits_ms": 35.896388813853264
+        },
+        {
+          "tier": "Compute90",
+          "host_selection_us": 0.3110617399215698,
+          "request_to_first_logits_ms": 35.79269163310528
+        },
+        {
+          "tier": "Compute90",
+          "host_selection_us": 0.3976747393608093,
+          "request_to_first_logits_ms": 36.36233136057854
+        },
+        {
+          "tier": "Compute90",
+          "host_selection_us": 0.5085021257400513,
+          "request_to_first_logits_ms": 36.18555422872305
+        },
+        {
+          "tier": "Compute90",
+          "host_selection_us": 0.38277357816696167,
+          "request_to_first_logits_ms": 36.214279010891914
+        },
+        {
+          "tier": "Compute90",
+          "host_selection_us": 0.4516914486885071,
+          "request_to_first_logits_ms": 36.33004520088434
+        },
+        {
+          "tier": "Compute90",
+          "host_selection_us": 0.2905726432800293,
+          "request_to_first_logits_ms": 35.87229549884796
+        },
+        {
+          "tier": "Compute90",
+          "host_selection_us": 0.2253800630569458,
+          "request_to_first_logits_ms": 35.616133362054825
+        },
+        {
+          "tier": "Compute90",
+          "host_selection_us": 0.2468004822731018,
+          "request_to_first_logits_ms": 36.24964319169521
+        },
+        {
+          "tier": "Compute90",
+          "host_selection_us": 0.4246830940246582,
+          "request_to_first_logits_ms": 36.25588119029999
+        },
+        {
+          "tier": "Compute90",
+          "host_selection_us": 0.41443854570388794,
+          "request_to_first_logits_ms": 35.88245902210474
+        },
+        {
+          "tier": "Compute90",
+          "host_selection_us": 0.3902241587638855,
+          "request_to_first_logits_ms": 35.85056494921446
+        },
+        {
+          "tier": "Compute90",
+          "host_selection_us": 0.48801302909851074,
+          "request_to_first_logits_ms": 36.15496773272753
+        },
+        {
+          "tier": "Compute90",
+          "host_selection_us": 0.47031790018081665,
+          "request_to_first_logits_ms": 36.11305169761181
+        },
+        {
+          "tier": "Compute90",
+          "host_selection_us": 0.43958425521850586,
+          "request_to_first_logits_ms": 35.82321014255285
+        }
+      ],
+      "alternating": [
+        {
+          "tier": "Compute90",
+          "host_selection_us": 0.3129243850708008,
+          "request_to_first_logits_ms": 35.93924455344677
+        },
+        {
+          "tier": "Compute83",
+          "host_selection_us": 0.43958425521850586,
+          "request_to_first_logits_ms": 36.00887581706047
+        },
+        {
+          "tier": "Compute90",
+          "host_selection_us": 0.2775341272354126,
+          "request_to_first_logits_ms": 35.625020042061806
+        },
+        {
+          "tier": "Compute83",
+          "host_selection_us": 0.34924596548080444,
+          "request_to_first_logits_ms": 35.89321952313185
+        },
+        {
+          "tier": "Compute90",
+          "host_selection_us": 0.41350722312927246,
+          "request_to_first_logits_ms": 36.185286939144135
+        },
+        {
+          "tier": "Compute83",
+          "host_selection_us": 0.3995373845100403,
+          "request_to_first_logits_ms": 36.27121448516846
+        },
+        {
+          "tier": "Compute90",
+          "host_selection_us": 0.3939494490623474,
+          "request_to_first_logits_ms": 36.260610446333885
+        },
+        {
+          "tier": "Compute83",
+          "host_selection_us": 0.455416738986969,
+          "request_to_first_logits_ms": 36.15709487348795
+        },
+        {
+          "tier": "Compute90",
+          "host_selection_us": 0.4172325134277344,
+          "request_to_first_logits_ms": 36.03226598352194
+        },
+        {
+          "tier": "Compute83",
+          "host_selection_us": 0.26263296604156494,
+          "request_to_first_logits_ms": 35.95681767910719
+        },
+        {
+          "tier": "Compute90",
+          "host_selection_us": 0.34552067518234253,
+          "request_to_first_logits_ms": 36.70005965977907
+        },
+        {
+          "tier": "Compute83",
+          "host_selection_us": 0.4284083843231201,
+          "request_to_first_logits_ms": 36.28505300730467
+        },
+        {
+          "tier": "Compute90",
+          "host_selection_us": 0.31944364309310913,
+          "request_to_first_logits_ms": 36.090039648115635
+        },
+        {
+          "tier": "Compute83",
+          "host_selection_us": 0.3781169652938843,
+          "request_to_first_logits_ms": 35.94799153506756
+        },
+        {
+          "tier": "Compute90",
+          "host_selection_us": 0.41816383600234985,
+          "request_to_first_logits_ms": 36.37187089771032
+        },
+        {
+          "tier": "Compute83",
+          "host_selection_us": 0.4414469003677368,
+          "request_to_first_logits_ms": 36.36034857481718
+        },
+        {
+          "tier": "Compute90",
+          "host_selection_us": 0.34458935260772705,
+          "request_to_first_logits_ms": 35.94273328781128
+        },
+        {
+          "tier": "Compute83",
+          "host_selection_us": 0.2775341272354126,
+          "request_to_first_logits_ms": 35.93094181269407
+        }
+      ]
+    }
+  }
+}
