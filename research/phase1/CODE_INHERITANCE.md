@@ -39,3 +39,7 @@ elasticMamba 公共 HEAD 为 3f155f04a589db9466796167e7bbc5785f6477b6。State De
 |State Debt docs/Mamba-LICENSE|licenses/Mamba-LICENSE|逐字节保留 SHA-256 760939b000194d04548ede6a857bbe735d1695d8422ec85955c8e2bd7f4b95c5|
 
 Packed 对照按文件直接调用旧运行实现。服务器四个执行依赖的 SHA-256 与 Mac 旧项目只读副本一致。新 cuda_packed.py 使用固定请求入口和独立的 cache 初始化，保留旧模型内部实现和原属历史。 [Packed 代码摘要](results/packed-370m-b1-v13/metadata.json)
+
+## 收尾复查发现的旧项目更新
+
+最后一次只读核查的 State Debt 本机 HEAD 为 872ad8a479a76928f0d0af728a49711f6a33b822。新增 research/evidence-driven-redesign 在 Phase 3I 后延伸了固定子空间 bucket/Graph、暂停分支共享 B 因子、历史学习曲线复核及存储控制。固定 SPAR112 bucket 门禁通过，Graph 有局部改进，和同优化 StateFull 的热请求对照仍较慢。短分支因子有缓存容量与物化时延取舍，长分支收益减小，且有 Native 精度拒绝。CPU offload/INT8 控制因资源争用无新实测。历史曲线复核指出 Joint 初始质量差异可解释部分恢复速度差，本项也必须报告初始质量。该更新未新增适配训练或独立确认。当前项目实验原输入与旧代码继承锁保持原有来源，更新只纳入结论与复用线索。
