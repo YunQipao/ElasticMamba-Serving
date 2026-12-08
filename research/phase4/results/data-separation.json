@@ -1,0 +1,12 @@
+{
+  "confirmation_documents": 64,
+  "literal_token_length": 32,
+  "phase1_book_roles": {
+    "calibration": {},
+    "discovery": {},
+    "train": {}
+  },
+  "phase2_confirmed_windows": {},
+  "phase4_calibration_discovery_books": {},
+  "within_confirmation": []
+}

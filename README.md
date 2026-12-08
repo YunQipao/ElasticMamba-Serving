@@ -6,6 +6,8 @@
 
 [Phase 2 研究目录](research/phase2/)包含 State112 独立非劣性确认、370M Head 结构与恢复实验、紧凑状态执行及资源容量对照。BASS112 和 SPAR112 在 130M 上通过语言和三类记忆的主确认。GHOST2-112 的语言合格，记忆未达预设门槛。BASS112 和 SPAR112 在 256 MiB recurrent 缓存预算下实际运行 15 个会话，Full 为 13 个。两个紧凑档的正式延迟高于同形状的最快 Full。最终适用范围见 [Phase 2 决策](research/phase2/NEXT_RESEARCH_PLAN.md)，实验顺序与修复见 [项目实验日志](LOG.md)。
 
+[Phase 4 研究目录](research/phase4/)验证了共享分组状态基、固定秩未来读出校准和完整秩 Residual 变换。原生低维 B/C 学习保留为最接近实际资源门槛的候选。研究结论及覆盖范围见 [Phase 4 决策](research/phase4/NEXT_RESEARCH_PLAN.md)。
+
 ## 复现
 
 Python 3.9、NumPy 2.0.2。加载公开权重额外使用 PyTorch 2.8.0。
@@ -48,3 +50,14 @@ Python 3.9、NumPy 2.0.2。加载公开权重额外使用 PyTorch 2.8.0。
     python -m elasticmamba.phase3_summary research/phase3/results/serving
 
 同一请求固定模型配置。获得更多驻留槽位与获得更高的 SLO Goodput 分别验收。 [阶段判断](research/phase3/NEXT_RESEARCH_PLAN.md)
+
+
+## Phase 4 复验
+
+读取 [冻结协议](research/phase4/PROTOCOL.md) 和 [实验锁定清单](research/phase4/EXPERIMENT_LOCK.json)。`phase4_screen` 分开运行 State 与 Residual，`phase4_fused_screen` 对照同一分组基的执行实现，`phase4_followup` 读取独立书目与固定基，`phase4_native_learning` 运行状态学生。公开结果包括配对质量分数、数值门禁和 CUDA 资源账本。模型权重与书籍正文留在私有实验目录。
+
+    python -m elasticmamba.phase4_algebra
+    python -m elasticmamba.phase4_stats --help
+    python -m elasticmamba.phase4_screen --help
+    python -m elasticmamba.phase4_native_learning --help
+    python -m elasticmamba.phase4_width_timing --help

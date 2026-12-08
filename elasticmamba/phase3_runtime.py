@@ -8,6 +8,13 @@ from .phase2_compact import CompactSubspace, build_compact
 
 
 class JointProjection(CompactSubspace):
+    def project_pairs(self, values):
+        return values.contiguous().view(-1, values.shape[-1] // 2) @ self.basis
+
+    def project_bc(self, values, shape):
+        pairs = self.project_pairs(values)
+        return tuple(part.contiguous() for part in pairs.view(*shape, 2, self.rank).split(1, dim=-2))
+
     def forward(self, x, inference_params=None, **kwargs):
         if inference_params is None:
             return super().forward(x, **kwargs)
@@ -29,8 +36,7 @@ class JointProjection(CompactSubspace):
             conv.copy_(history[..., -m.d_conv:])
         stream = values[..., :w].reshape(*x.shape[:2], m.nheads, m.headdim).contiguous()
         # B and C share the same Q. Their rows may be batched only after SiLU.
-        pairs = values[..., w:].contiguous().view(-1, n) @ self.basis
-        b, c = (part.contiguous() for part in pairs.view(*x.shape[:2], 2, self.rank).split(1, dim=-2))
+        b, c = self.project_bc(values[..., w:], x.shape[:2])
         A = self.fixed_decay
         if step:
             y = selective_state_update(

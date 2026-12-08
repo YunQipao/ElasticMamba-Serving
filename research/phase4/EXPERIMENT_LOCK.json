@@ -1,0 +1,74 @@
+{
+  "baseline": "1b6c0768ac4401d5c6752fbb74ab164c1dae3e87",
+  "hardware": {
+    "gpu": "NVIDIA A100-SXM4-40GB",
+    "cuda": "12.8",
+    "torch": "2.7.0a0+7c8ec84dab.nv25.03",
+    "triton": "3.3.1",
+    "mamba_ssm": "2.3.2.post1",
+    "causal_conv1d": "1.6.0"
+  },
+  "frozen_runs": [
+    {
+      "scope": "initial-data-loader-failure",
+      "inputs_sha256": {
+        "source.tar.gz": "84e591e37f3c0c3a5f204cca553e1894ec96811861a1ed2bc2b799aab472188c",
+        "runner": "e8ff1adc209eca3b1d54ef11e83d26c5e51c9cac7eb9a7cba10977da592825c9"
+      }
+    },
+    {
+      "scope": "state-residual-learning-discovery",
+      "inputs_sha256": {
+        "source.tar.gz": "c7d031fe713cdbe0b6e293a350135a3c86289ed2446af4a681245cfd8eb91b76",
+        "runner": "18f03227b69b394b5882fbdf85301e3aebf9818f956d66b777ed4e9f2a1f6dcc"
+      }
+    },
+    {
+      "scope": "controls-and-independent-state",
+      "inputs_sha256": {
+        "source.tar.gz": "7f8e052a8cfee4198b589f770e1edddb9e21088153e19427869c8fd5e6546ccd",
+        "runner": "21923ea3e8162e3bd4b6ac84e71649d7b4049cfd958e06b00986cbb6321ad29f",
+        "books.tar.gz": "8d7a5d69b155b60d355094cea3894f448ef2a658a409d1316bc0c6dbfe7a6d42"
+      }
+    },
+    {
+      "scope": "native-independent-and-width-controls",
+      "inputs_sha256": {
+        "source.tar.gz": "1dbc6659b356d7474631a88862c505b78e33dd9c8bb05ffcc9a82d15b39fadf3",
+        "runner": "5dd188206a78be83826fe07f6aac4d5a141ef9677548a59f35387dcf8856f283"
+      }
+    },
+    {
+      "scope": "shared-native-prefix-and-conditional-budget",
+      "inputs_sha256": {
+        "source.tar.gz": "de7e7429392bddb0d25482172d8b7df7428537b9fe7f0948f6fe08dac9a668f7",
+        "runner": "8099cc5fbeca5427a2e978aef9fd3260de53b3a99fc7340775ce4b17e4388fad"
+      }
+    },
+    {
+      "scope": "full-rank-graph-and-eager-controls",
+      "inputs_sha256": {
+        "source.tar.gz": "4b61016c673b3aed8f353681ebaec6edb133dcd41bbcf2e4431eca703a6abb13",
+        "runner": "46e37032a6e9b3a52902ab12e2304ed32c1103e2e4d85180611f5e9ea2c457c0"
+      }
+    },
+    {
+      "scope": "matched-packed-residual-and-head-width-screen",
+      "inputs_sha256": {
+        "source.tar.gz": "3e443cfbf721ac7aebff46d36443c5f53102004489f503ba50ba9e980684be8e",
+        "runner": "922c8a79d93e1d0f1d21f1fea8310ea70337d666625648614584c95a37dc7431"
+      }
+    },
+    {
+      "scope": "preplanned-conditional-independent-million-endpoint",
+      "inputs_sha256": {
+        "source.tar.gz": "2b0a4b65b420b0aff2ee05d3fc904984022d52b4639f3c3601471822ec2a2b4c",
+        "runner": "43929c94f86540c586f2db55935a5113b6f56b1b925348b71139f5abad2217a2",
+        "books.tar.gz": "3566750fd950635f2a58d9721e9de13043dcffccaf0bbccf753074c463f3e97c",
+        "bank.json": "1775edc457427662a6856505bd63d958b96900ff6e7edb323d41b3eedfae6c63",
+        "previous-bank.json": "83f0c37e435c2729c0c58d7cfcc8ddfbdd6ff52a4277915ef5f4fb1fd4b061cf",
+        "phase2.json": "7ed4f029e0c29d8d27ea1c311f076689bae5a7ef4a4bbf2f636c6f6a32635a6d"
+      }
+    }
+  ]
+}

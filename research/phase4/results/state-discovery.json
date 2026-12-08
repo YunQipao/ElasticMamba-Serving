@@ -1,0 +1,1082 @@
+{
+  "BASS112Joint": {
+    "quality": {
+      "full_nll": 3.292553172392003,
+      "delta_nll": 0.004527272741778998,
+      "docs": 12,
+      "memory": {
+        "color-near": {
+          "n": 40,
+          "full": 0.675,
+          "candidate": 0.55,
+          "delta": -0.125
+        },
+        "color-far": {
+          "n": 40,
+          "full": 0.65,
+          "candidate": 0.625,
+          "delta": -0.025
+        },
+        "number-near": {
+          "n": 40,
+          "full": 0.5,
+          "candidate": 0.5,
+          "delta": 0.0
+        },
+        "number-far": {
+          "n": 40,
+          "full": 0.475,
+          "candidate": 0.475,
+          "delta": 0.0
+        },
+        "relationship-near": {
+          "n": 40,
+          "full": 0.75,
+          "candidate": 0.675,
+          "delta": -0.075
+        },
+        "relationship-far": {
+          "n": 40,
+          "full": 0.625,
+          "candidate": 0.6,
+          "delta": -0.025
+        }
+      },
+      "screen_pass": false
+    },
+    "gate": true,
+    "full_rotation_gate": null,
+    "weight_and_buffer_bytes": 517337088,
+    "timing": {
+      "ttft_ms": 35.593727603554726,
+      "tpot_ms": 1.0964036555378698,
+      "request_ms": 175.93339551240206,
+      "weight_bytes": 515958528,
+      "cache_bytes": 17203200,
+      "peak_allocated_bytes": 578231296,
+      "prefill_event_ms": 35.025962829589844,
+      "prefill_launches": 266,
+      "prefill_matmul_us": 2563.7799999999747,
+      "decode_event_ms": 17.608739852905273,
+      "decode_launches": 98,
+      "decode_matmul_us": 694.4950000000035
+    }
+  },
+  "BASS64": {
+    "quality": {
+      "full_nll": 3.292553172392003,
+      "delta_nll": 0.04077948277292683,
+      "docs": 12,
+      "memory": {
+        "color-near": {
+          "n": 40,
+          "full": 0.675,
+          "candidate": 0.4,
+          "delta": -0.275
+        },
+        "color-far": {
+          "n": 40,
+          "full": 0.65,
+          "candidate": 0.425,
+          "delta": -0.225
+        },
+        "number-near": {
+          "n": 40,
+          "full": 0.5,
+          "candidate": 0.45,
+          "delta": -0.05
+        },
+        "number-far": {
+          "n": 40,
+          "full": 0.475,
+          "candidate": 0.35,
+          "delta": -0.125
+        },
+        "relationship-near": {
+          "n": 40,
+          "full": 0.75,
+          "candidate": 0.675,
+          "delta": -0.075
+        },
+        "relationship-far": {
+          "n": 40,
+          "full": 0.625,
+          "candidate": 0.65,
+          "delta": 0.025
+        }
+      },
+      "screen_pass": false
+    },
+    "gate": true,
+    "full_rotation_gate": null,
+    "weight_and_buffer_bytes": 516747264,
+    "timing": null
+  },
+  "BASS96": {
+    "quality": {
+      "full_nll": 3.292553172392003,
+      "delta_nll": 0.012806312710631077,
+      "docs": 12,
+      "memory": {
+        "color-near": {
+          "n": 40,
+          "full": 0.675,
+          "candidate": 0.525,
+          "delta": -0.15
+        },
+        "color-far": {
+          "n": 40,
+          "full": 0.65,
+          "candidate": 0.6,
+          "delta": -0.05
+        },
+        "number-near": {
+          "n": 40,
+          "full": 0.5,
+          "candidate": 0.5,
+          "delta": 0.0
+        },
+        "number-far": {
+          "n": 40,
+          "full": 0.475,
+          "candidate": 0.45,
+          "delta": -0.025
+        },
+        "relationship-near": {
+          "n": 40,
+          "full": 0.75,
+          "candidate": 0.625,
+          "delta": -0.125
+        },
+        "relationship-far": {
+          "n": 40,
+          "full": 0.625,
+          "candidate": 0.6,
+          "delta": -0.025
+        }
+      },
+      "screen_pass": false
+    },
+    "gate": true,
+    "full_rotation_gate": null,
+    "weight_and_buffer_bytes": 517140480,
+    "timing": null
+  },
+  "Block16Future64": {
+    "quality": {
+      "full_nll": 3.292553172392003,
+      "delta_nll": 0.03613554511974056,
+      "docs": 12,
+      "memory": {
+        "color-near": {
+          "n": 40,
+          "full": 0.675,
+          "candidate": 0.4,
+          "delta": -0.275
+        },
+        "color-far": {
+          "n": 40,
+          "full": 0.65,
+          "candidate": 0.475,
+          "delta": -0.175
+        },
+        "number-near": {
+          "n": 40,
+          "full": 0.5,
+          "candidate": 0.4,
+          "delta": -0.1
+        },
+        "number-far": {
+          "n": 40,
+          "full": 0.475,
+          "candidate": 0.3,
+          "delta": -0.175
+        },
+        "relationship-near": {
+          "n": 40,
+          "full": 0.75,
+          "candidate": 0.575,
+          "delta": -0.175
+        },
+        "relationship-far": {
+          "n": 40,
+          "full": 0.625,
+          "candidate": 0.55,
+          "delta": -0.075
+        }
+      },
+      "screen_pass": false
+    },
+    "gate": true,
+    "full_rotation_gate": null,
+    "weight_and_buffer_bytes": 516157440,
+    "timing": {
+      "ttft_ms": 36.38374153524637,
+      "tpot_ms": 1.1056237999582663,
+      "request_ms": 177.6772541925311,
+      "weight_bytes": 515958528,
+      "cache_bytes": 10125312,
+      "peak_allocated_bytes": 655272960,
+      "prefill_event_ms": 35.88294982910156,
+      "prefill_launches": 290,
+      "prefill_matmul_us": 2518.8269999999766,
+      "decode_event_ms": 18.344600677490234,
+      "decode_launches": 122,
+      "decode_matmul_us": 593.3119999999881
+    }
+  },
+  "Block16Future96": {
+    "quality": {
+      "full_nll": 3.292553172392003,
+      "delta_nll": 0.007189143561070255,
+      "docs": 12,
+      "memory": {
+        "color-near": {
+          "n": 40,
+          "full": 0.675,
+          "candidate": 0.55,
+          "delta": -0.125
+        },
+        "color-far": {
+          "n": 40,
+          "full": 0.65,
+          "candidate": 0.6,
+          "delta": -0.05
+        },
+        "number-near": {
+          "n": 40,
+          "full": 0.5,
+          "candidate": 0.525,
+          "delta": 0.025
+        },
+        "number-far": {
+          "n": 40,
+          "full": 0.475,
+          "candidate": 0.425,
+          "delta": -0.05
+        },
+        "relationship-near": {
+          "n": 40,
+          "full": 0.75,
+          "candidate": 0.775,
+          "delta": 0.025
+        },
+        "relationship-far": {
+          "n": 40,
+          "full": 0.625,
+          "candidate": 0.625,
+          "delta": 0.0
+        }
+      },
+      "screen_pass": false
+    },
+    "gate": true,
+    "full_rotation_gate": null,
+    "weight_and_buffer_bytes": 516157440,
+    "timing": {
+      "ttft_ms": 36.87209635972977,
+      "tpot_ms": 1.118804248108063,
+      "request_ms": 179.93905674666166,
+      "weight_bytes": 515958528,
+      "cache_bytes": 14843904,
+      "peak_allocated_bytes": 660646912
+    }
+  },
+  "Block16LM112": {
+    "quality": {
+      "full_nll": 3.292553172392003,
+      "delta_nll": 0.0005459056181065977,
+      "docs": 12,
+      "memory": {
+        "color-near": {
+          "n": 40,
+          "full": 0.675,
+          "candidate": 0.575,
+          "delta": -0.1
+        },
+        "color-far": {
+          "n": 40,
+          "full": 0.65,
+          "candidate": 0.6,
+          "delta": -0.05
+        },
+        "number-near": {
+          "n": 40,
+          "full": 0.5,
+          "candidate": 0.525,
+          "delta": 0.025
+        },
+        "number-far": {
+          "n": 40,
+          "full": 0.475,
+          "candidate": 0.45,
+          "delta": -0.025
+        },
+        "relationship-near": {
+          "n": 40,
+          "full": 0.75,
+          "candidate": 0.8,
+          "delta": 0.05
+        },
+        "relationship-far": {
+          "n": 40,
+          "full": 0.625,
+          "candidate": 0.625,
+          "delta": 0.0
+        }
+      },
+      "screen_pass": true
+    },
+    "gate": true,
+    "full_rotation_gate": null,
+    "weight_and_buffer_bytes": 516157440,
+    "timing": {
+      "ttft_ms": 36.216684617102146,
+      "tpot_ms": 1.1095585650764406,
+      "request_ms": 178.24018094688654,
+      "weight_bytes": 515958528,
+      "cache_bytes": 17203200,
+      "peak_allocated_bytes": 663333888,
+      "prefill_event_ms": 35.62441635131836,
+      "prefill_launches": 290,
+      "prefill_matmul_us": 2528.4540000000025,
+      "decode_event_ms": 18.411176681518555,
+      "decode_launches": 122,
+      "decode_matmul_us": 607.0719999999928
+    }
+  },
+  "Block16LM128": {
+    "quality": {
+      "full_nll": 3.292553172392003,
+      "delta_nll": 6.183300141904269e-07,
+      "docs": 12,
+      "memory": {
+        "color-near": {
+          "n": 40,
+          "full": 0.675,
+          "candidate": 0.675,
+          "delta": 0.0
+        },
+        "color-far": {
+          "n": 40,
+          "full": 0.65,
+          "candidate": 0.65,
+          "delta": 0.0
+        },
+        "number-near": {
+          "n": 40,
+          "full": 0.5,
+          "candidate": 0.5,
+          "delta": 0.0
+        },
+        "number-far": {
+          "n": 40,
+          "full": 0.475,
+          "candidate": 0.475,
+          "delta": 0.0
+        },
+        "relationship-near": {
+          "n": 40,
+          "full": 0.75,
+          "candidate": 0.75,
+          "delta": 0.0
+        },
+        "relationship-far": {
+          "n": 40,
+          "full": 0.625,
+          "candidate": 0.625,
+          "delta": 0.0
+        }
+      },
+      "screen_pass": true
+    },
+    "gate": true,
+    "full_rotation_gate": true,
+    "weight_and_buffer_bytes": 516157440,
+    "timing": null
+  },
+  "Block16LM64": {
+    "quality": {
+      "full_nll": 3.292553172392003,
+      "delta_nll": 0.03255010866651346,
+      "docs": 12,
+      "memory": {
+        "color-near": {
+          "n": 40,
+          "full": 0.675,
+          "candidate": 0.35,
+          "delta": -0.325
+        },
+        "color-far": {
+          "n": 40,
+          "full": 0.65,
+          "candidate": 0.425,
+          "delta": -0.225
+        },
+        "number-near": {
+          "n": 40,
+          "full": 0.5,
+          "candidate": 0.4,
+          "delta": -0.1
+        },
+        "number-far": {
+          "n": 40,
+          "full": 0.475,
+          "candidate": 0.3,
+          "delta": -0.175
+        },
+        "relationship-near": {
+          "n": 40,
+          "full": 0.75,
+          "candidate": 0.45,
+          "delta": -0.3
+        },
+        "relationship-far": {
+          "n": 40,
+          "full": 0.625,
+          "candidate": 0.525,
+          "delta": -0.1
+        }
+      },
+      "screen_pass": false
+    },
+    "gate": true,
+    "full_rotation_gate": null,
+    "weight_and_buffer_bytes": 516157440,
+    "timing": null
+  },
+  "Block16LM96": {
+    "quality": {
+      "full_nll": 3.292553172392003,
+      "delta_nll": 0.008061686995761744,
+      "docs": 12,
+      "memory": {
+        "color-near": {
+          "n": 40,
+          "full": 0.675,
+          "candidate": 0.5,
+          "delta": -0.175
+        },
+        "color-far": {
+          "n": 40,
+          "full": 0.65,
+          "candidate": 0.625,
+          "delta": -0.025
+        },
+        "number-near": {
+          "n": 40,
+          "full": 0.5,
+          "candidate": 0.475,
+          "delta": -0.025
+        },
+        "number-far": {
+          "n": 40,
+          "full": 0.475,
+          "candidate": 0.4,
+          "delta": -0.075
+        },
+        "relationship-near": {
+          "n": 40,
+          "full": 0.75,
+          "candidate": 0.8,
+          "delta": 0.05
+        },
+        "relationship-far": {
+          "n": 40,
+          "full": 0.625,
+          "candidate": 0.625,
+          "delta": 0.0
+        }
+      },
+      "screen_pass": false
+    },
+    "gate": true,
+    "full_rotation_gate": null,
+    "weight_and_buffer_bytes": 516157440,
+    "timing": null
+  },
+  "Block32Future96": {
+    "quality": {
+      "full_nll": 3.292553172392003,
+      "delta_nll": 0.006569058287377416,
+      "docs": 12,
+      "memory": {
+        "color-near": {
+          "n": 40,
+          "full": 0.675,
+          "candidate": 0.575,
+          "delta": -0.1
+        },
+        "color-far": {
+          "n": 40,
+          "full": 0.65,
+          "candidate": 0.575,
+          "delta": -0.075
+        },
+        "number-near": {
+          "n": 40,
+          "full": 0.5,
+          "candidate": 0.475,
+          "delta": -0.025
+        },
+        "number-far": {
+          "n": 40,
+          "full": 0.475,
+          "candidate": 0.375,
+          "delta": -0.1
+        },
+        "relationship-near": {
+          "n": 40,
+          "full": 0.75,
+          "candidate": 0.675,
+          "delta": -0.075
+        },
+        "relationship-far": {
+          "n": 40,
+          "full": 0.625,
+          "candidate": 0.6,
+          "delta": -0.025
+        }
+      },
+      "screen_pass": true
+    },
+    "gate": true,
+    "full_rotation_gate": null,
+    "weight_and_buffer_bytes": 516354048,
+    "timing": null
+  },
+  "Block32LM96": {
+    "quality": {
+      "full_nll": 3.292553172392003,
+      "delta_nll": 0.00688955269607842,
+      "docs": 12,
+      "memory": {
+        "color-near": {
+          "n": 40,
+          "full": 0.675,
+          "candidate": 0.525,
+          "delta": -0.15
+        },
+        "color-far": {
+          "n": 40,
+          "full": 0.65,
+          "candidate": 0.55,
+          "delta": -0.1
+        },
+        "number-near": {
+          "n": 40,
+          "full": 0.5,
+          "candidate": 0.45,
+          "delta": -0.05
+        },
+        "number-far": {
+          "n": 40,
+          "full": 0.475,
+          "candidate": 0.375,
+          "delta": -0.1
+        },
+        "relationship-near": {
+          "n": 40,
+          "full": 0.75,
+          "candidate": 0.55,
+          "delta": -0.2
+        },
+        "relationship-far": {
+          "n": 40,
+          "full": 0.625,
+          "candidate": 0.575,
+          "delta": -0.05
+        }
+      },
+      "screen_pass": false
+    },
+    "gate": true,
+    "full_rotation_gate": null,
+    "weight_and_buffer_bytes": 516354048,
+    "timing": null
+  },
+  "Block64LM96": {
+    "quality": {
+      "full_nll": 3.292553172392003,
+      "delta_nll": 0.0061750823376225394,
+      "docs": 12,
+      "memory": {
+        "color-near": {
+          "n": 40,
+          "full": 0.675,
+          "candidate": 0.45,
+          "delta": -0.225
+        },
+        "color-far": {
+          "n": 40,
+          "full": 0.65,
+          "candidate": 0.6,
+          "delta": -0.05
+        },
+        "number-near": {
+          "n": 40,
+          "full": 0.5,
+          "candidate": 0.475,
+          "delta": -0.025
+        },
+        "number-far": {
+          "n": 40,
+          "full": 0.475,
+          "candidate": 0.425,
+          "delta": -0.05
+        },
+        "relationship-near": {
+          "n": 40,
+          "full": 0.75,
+          "candidate": 0.575,
+          "delta": -0.175
+        },
+        "relationship-far": {
+          "n": 40,
+          "full": 0.625,
+          "candidate": 0.625,
+          "delta": 0.0
+        }
+      },
+      "screen_pass": false
+    },
+    "gate": true,
+    "full_rotation_gate": null,
+    "weight_and_buffer_bytes": 516747264,
+    "timing": null
+  },
+  "Block8LM96": {
+    "quality": {
+      "full_nll": 3.292553172392003,
+      "delta_nll": 0.010132813297845064,
+      "docs": 12,
+      "memory": {
+        "color-near": {
+          "n": 40,
+          "full": 0.675,
+          "candidate": 0.45,
+          "delta": -0.225
+        },
+        "color-far": {
+          "n": 40,
+          "full": 0.65,
+          "candidate": 0.425,
+          "delta": -0.225
+        },
+        "number-near": {
+          "n": 40,
+          "full": 0.5,
+          "candidate": 0.475,
+          "delta": -0.025
+        },
+        "number-far": {
+          "n": 40,
+          "full": 0.475,
+          "candidate": 0.425,
+          "delta": -0.05
+        },
+        "relationship-near": {
+          "n": 40,
+          "full": 0.75,
+          "candidate": 0.55,
+          "delta": -0.2
+        },
+        "relationship-far": {
+          "n": 40,
+          "full": 0.625,
+          "candidate": 0.575,
+          "delta": -0.05
+        }
+      },
+      "screen_pass": false
+    },
+    "gate": true,
+    "full_rotation_gate": null,
+    "weight_and_buffer_bytes": 516059136,
+    "timing": null
+  },
+  "DenseFuture96": {
+    "quality": {
+      "full_nll": 3.292553172392003,
+      "delta_nll": 0.004886861564287119,
+      "docs": 12,
+      "memory": {
+        "color-near": {
+          "n": 40,
+          "full": 0.675,
+          "candidate": 0.525,
+          "delta": -0.15
+        },
+        "color-far": {
+          "n": 40,
+          "full": 0.65,
+          "candidate": 0.55,
+          "delta": -0.1
+        },
+        "number-near": {
+          "n": 40,
+          "full": 0.5,
+          "candidate": 0.45,
+          "delta": -0.05
+        },
+        "number-far": {
+          "n": 40,
+          "full": 0.475,
+          "candidate": 0.425,
+          "delta": -0.05
+        },
+        "relationship-near": {
+          "n": 40,
+          "full": 0.75,
+          "candidate": 0.625,
+          "delta": -0.125
+        },
+        "relationship-far": {
+          "n": 40,
+          "full": 0.625,
+          "candidate": 0.625,
+          "delta": 0.0
+        }
+      },
+      "screen_pass": false
+    },
+    "gate": true,
+    "full_rotation_gate": null,
+    "weight_and_buffer_bytes": 517533696,
+    "timing": null
+  },
+  "DenseLM96": {
+    "quality": {
+      "full_nll": 3.292553172392003,
+      "delta_nll": 0.0046274422040951295,
+      "docs": 12,
+      "memory": {
+        "color-near": {
+          "n": 40,
+          "full": 0.675,
+          "candidate": 0.45,
+          "delta": -0.225
+        },
+        "color-far": {
+          "n": 40,
+          "full": 0.65,
+          "candidate": 0.525,
+          "delta": -0.125
+        },
+        "number-near": {
+          "n": 40,
+          "full": 0.5,
+          "candidate": 0.425,
+          "delta": -0.075
+        },
+        "number-far": {
+          "n": 40,
+          "full": 0.475,
+          "candidate": 0.4,
+          "delta": -0.075
+        },
+        "relationship-near": {
+          "n": 40,
+          "full": 0.75,
+          "candidate": 0.6,
+          "delta": -0.15
+        },
+        "relationship-far": {
+          "n": 40,
+          "full": 0.625,
+          "candidate": 0.6,
+          "delta": -0.025
+        }
+      },
+      "screen_pass": false
+    },
+    "gate": true,
+    "full_rotation_gate": null,
+    "weight_and_buffer_bytes": 517533696,
+    "timing": null
+  },
+  "Full": {
+    "quality": {
+      "full_nll": 3.292553172392003,
+      "delta_nll": 0.0,
+      "docs": 12,
+      "memory": {
+        "color-near": {
+          "n": 40,
+          "full": 0.675,
+          "candidate": 0.675,
+          "delta": 0.0
+        },
+        "color-far": {
+          "n": 40,
+          "full": 0.65,
+          "candidate": 0.65,
+          "delta": 0.0
+        },
+        "number-near": {
+          "n": 40,
+          "full": 0.5,
+          "candidate": 0.5,
+          "delta": 0.0
+        },
+        "number-far": {
+          "n": 40,
+          "full": 0.475,
+          "candidate": 0.475,
+          "delta": 0.0
+        },
+        "relationship-near": {
+          "n": 40,
+          "full": 0.75,
+          "candidate": 0.75,
+          "delta": 0.0
+        },
+        "relationship-far": {
+          "n": 40,
+          "full": 0.625,
+          "candidate": 0.625,
+          "delta": 0.0
+        }
+      },
+      "screen_pass": true
+    },
+    "gate": null,
+    "full_rotation_gate": null,
+    "weight_and_buffer_bytes": 515958528,
+    "timing": null
+  },
+  "Ghost112": {
+    "quality": {
+      "full_nll": 3.292553172392003,
+      "delta_nll": 0.00329922944112541,
+      "docs": 12,
+      "memory": {
+        "color-near": {
+          "n": 40,
+          "full": 0.675,
+          "candidate": 0.55,
+          "delta": -0.125
+        },
+        "color-far": {
+          "n": 40,
+          "full": 0.65,
+          "candidate": 0.6,
+          "delta": -0.05
+        },
+        "number-near": {
+          "n": 40,
+          "full": 0.5,
+          "candidate": 0.475,
+          "delta": -0.025
+        },
+        "number-far": {
+          "n": 40,
+          "full": 0.475,
+          "candidate": 0.45,
+          "delta": -0.025
+        },
+        "relationship-near": {
+          "n": 40,
+          "full": 0.75,
+          "candidate": 0.825,
+          "delta": 0.075
+        },
+        "relationship-far": {
+          "n": 40,
+          "full": 0.625,
+          "candidate": 0.625,
+          "delta": 0.0
+        }
+      },
+      "screen_pass": false
+    },
+    "gate": true,
+    "full_rotation_gate": null,
+    "weight_and_buffer_bytes": 513583872,
+    "timing": {
+      "ttft_ms": 33.83855242282152,
+      "tpot_ms": 1.0655827281880192,
+      "request_ms": 170.23314163088799,
+      "weight_bytes": 513583872,
+      "cache_bytes": 17190912,
+      "peak_allocated_bytes": 1132545024
+    }
+  },
+  "Ghost64": {
+    "quality": {
+      "full_nll": 3.292553172392003,
+      "delta_nll": 0.05821702745225695,
+      "docs": 12,
+      "memory": {
+        "color-near": {
+          "n": 40,
+          "full": 0.675,
+          "candidate": 0.4,
+          "delta": -0.275
+        },
+        "color-far": {
+          "n": 40,
+          "full": 0.65,
+          "candidate": 0.4,
+          "delta": -0.25
+        },
+        "number-near": {
+          "n": 40,
+          "full": 0.5,
+          "candidate": 0.475,
+          "delta": -0.025
+        },
+        "number-far": {
+          "n": 40,
+          "full": 0.475,
+          "candidate": 0.45,
+          "delta": -0.025
+        },
+        "relationship-near": {
+          "n": 40,
+          "full": 0.75,
+          "candidate": 0.55,
+          "delta": -0.2
+        },
+        "relationship-far": {
+          "n": 40,
+          "full": 0.625,
+          "candidate": 0.525,
+          "delta": -0.1
+        }
+      },
+      "screen_pass": false
+    },
+    "gate": true,
+    "full_rotation_gate": null,
+    "weight_and_buffer_bytes": 506459904,
+    "timing": null
+  },
+  "Ghost96": {
+    "quality": {
+      "full_nll": 3.292553172392003,
+      "delta_nll": 0.012547870710784262,
+      "docs": 12,
+      "memory": {
+        "color-near": {
+          "n": 40,
+          "full": 0.675,
+          "candidate": 0.575,
+          "delta": -0.1
+        },
+        "color-far": {
+          "n": 40,
+          "full": 0.65,
+          "candidate": 0.6,
+          "delta": -0.05
+        },
+        "number-near": {
+          "n": 40,
+          "full": 0.5,
+          "candidate": 0.525,
+          "delta": 0.025
+        },
+        "number-far": {
+          "n": 40,
+          "full": 0.475,
+          "candidate": 0.475,
+          "delta": 0.0
+        },
+        "relationship-near": {
+          "n": 40,
+          "full": 0.75,
+          "candidate": 0.7,
+          "delta": -0.05
+        },
+        "relationship-far": {
+          "n": 40,
+          "full": 0.625,
+          "candidate": 0.6,
+          "delta": -0.025
+        }
+      },
+      "screen_pass": true
+    },
+    "gate": true,
+    "full_rotation_gate": null,
+    "weight_and_buffer_bytes": 511209216,
+    "timing": null
+  },
+  "PackedFull": {
+    "quality": null,
+    "gate": true,
+    "full_rotation_gate": null,
+    "weight_and_buffer_bytes": 516307200,
+    "timing": {
+      "ttft_ms": 31.611230224370956,
+      "tpot_ms": 0.9565733707859181,
+      "request_ms": 153.91165297478437,
+      "weight_bytes": 154561536,
+      "cache_bytes": 19562496,
+      "peak_allocated_bytes": 1097037824,
+      "prefill_event_ms": 30.917888641357422,
+      "prefill_launches": 242,
+      "prefill_matmul_us": 2366.7889999999525,
+      "decode_event_ms": 15.494452476501465,
+      "decode_launches": 74,
+      "decode_matmul_us": 558.948000000004
+    }
+  },
+  "SPAR112Native128": {
+    "quality": {
+      "full_nll": 3.292553172392003,
+      "delta_nll": 0.004746600381689096,
+      "docs": 12,
+      "memory": {
+        "color-near": {
+          "n": 40,
+          "full": 0.675,
+          "candidate": 0.65,
+          "delta": -0.025
+        },
+        "color-far": {
+          "n": 40,
+          "full": 0.65,
+          "candidate": 0.65,
+          "delta": 0.0
+        },
+        "number-near": {
+          "n": 40,
+          "full": 0.5,
+          "candidate": 0.55,
+          "delta": 0.05
+        },
+        "number-far": {
+          "n": 40,
+          "full": 0.475,
+          "candidate": 0.475,
+          "delta": 0.0
+        },
+        "relationship-near": {
+          "n": 40,
+          "full": 0.75,
+          "candidate": 0.7,
+          "delta": -0.05
+        },
+        "relationship-far": {
+          "n": 40,
+          "full": 0.625,
+          "candidate": 0.625,
+          "delta": 0.0
+        }
+      },
+      "screen_pass": true
+    },
+    "gate": true,
+    "full_rotation_gate": null,
+    "weight_and_buffer_bytes": 516672736,
+    "timing": {
+      "ttft_ms": 37.26752754300833,
+      "tpot_ms": 1.0216138543910347,
+      "request_ms": 166.07282683253288,
+      "weight_bytes": 320201824,
+      "cache_bytes": 17203200,
+      "peak_allocated_bytes": 814245376
+    }
+  }
+}

@@ -1,0 +1,332 @@
+{
+  "bc-kd": {
+    "0": {
+      "delta_nll": 0.0032992294411254086,
+      "memory": {
+        "color-near": -0.125,
+        "number-near": -0.025,
+        "relationship-near": 0.075,
+        "color-far": -0.05,
+        "number-far": -0.025,
+        "relationship-far": 0.0
+      },
+      "worst_memory": -0.125
+    },
+    "65536": {
+      "delta_nll": -0.009372905656403186,
+      "memory": {
+        "color-near": -0.125,
+        "number-near": 0.0,
+        "relationship-near": 0.075,
+        "color-far": 0.0,
+        "number-far": -0.025,
+        "relationship-far": -0.025
+      },
+      "worst_memory": -0.125
+    },
+    "131072": {
+      "delta_nll": -0.013227794372957517,
+      "memory": {
+        "color-near": -0.1,
+        "number-near": 0.025,
+        "relationship-near": 0.075,
+        "color-far": 0.025,
+        "number-far": -0.025,
+        "relationship-far": -0.025
+      },
+      "worst_memory": -0.1
+    },
+    "196608": {
+      "delta_nll": -0.016214647480085786,
+      "memory": {
+        "color-near": -0.125,
+        "number-near": 0.025,
+        "relationship-near": 0.075,
+        "color-far": 0.05,
+        "number-far": -0.025,
+        "relationship-far": 0.0
+      },
+      "worst_memory": -0.125
+    },
+    "262144": {
+      "delta_nll": -0.019897301368464054,
+      "memory": {
+        "color-near": -0.075,
+        "number-near": 0.025,
+        "relationship-near": 0.1,
+        "color-far": 0.025,
+        "number-far": -0.05,
+        "relationship-far": -0.025
+      },
+      "worst_memory": -0.075
+    }
+  },
+  "native96": {
+    "0": {
+      "delta_nll": 0.012547711141748366,
+      "memory": {
+        "color-near": -0.1,
+        "number-near": 0.025,
+        "relationship-near": -0.05,
+        "color-far": -0.05,
+        "number-far": 0.0,
+        "relationship-far": -0.025
+      },
+      "worst_memory": -0.1
+    },
+    "65536": {
+      "delta_nll": -0.0014347250944648693,
+      "memory": {
+        "color-near": -0.125,
+        "number-near": 0.0,
+        "relationship-near": -0.025,
+        "color-far": -0.075,
+        "number-far": -0.025,
+        "relationship-far": -0.025
+      },
+      "worst_memory": -0.125
+    },
+    "131072": {
+      "delta_nll": -0.006308761297487745,
+      "memory": {
+        "color-near": -0.1,
+        "number-near": 0.0,
+        "relationship-near": -0.025,
+        "color-far": -0.025,
+        "number-far": -0.025,
+        "relationship-far": -0.025
+      },
+      "worst_memory": -0.1
+    },
+    "196608": {
+      "delta_nll": -0.009194627150990604,
+      "memory": {
+        "color-near": -0.1,
+        "number-near": 0.0,
+        "relationship-near": -0.025,
+        "color-far": -0.025,
+        "number-far": -0.025,
+        "relationship-far": -0.05
+      },
+      "worst_memory": -0.1
+    },
+    "262144": {
+      "delta_nll": -0.013105145622702206,
+      "memory": {
+        "color-near": -0.05,
+        "number-near": 0.0,
+        "relationship-near": -0.1,
+        "color-far": 0.025,
+        "number-far": 0.0,
+        "relationship-far": -0.05
+      },
+      "worst_memory": -0.1
+    }
+  },
+  "million": {
+    "0": {
+      "delta_nll": 0.0032992294411254086,
+      "memory": {
+        "color-near": -0.125,
+        "number-near": -0.025,
+        "relationship-near": 0.075,
+        "color-far": -0.05,
+        "number-far": -0.025,
+        "relationship-far": 0.0
+      },
+      "worst_memory": -0.125
+    },
+    "65536": {
+      "delta_nll": -0.009372626410590277,
+      "memory": {
+        "color-near": -0.125,
+        "number-near": 0.0,
+        "relationship-near": 0.075,
+        "color-far": 0.0,
+        "number-far": -0.025,
+        "relationship-far": -0.025
+      },
+      "worst_memory": -0.125
+    },
+    "131072": {
+      "delta_nll": -0.013227315665849674,
+      "memory": {
+        "color-near": -0.1,
+        "number-near": 0.025,
+        "relationship-near": 0.075,
+        "color-far": 0.025,
+        "number-far": -0.025,
+        "relationship-far": -0.025
+      },
+      "worst_memory": -0.1
+    },
+    "196608": {
+      "delta_nll": -0.016214826995251227,
+      "memory": {
+        "color-near": -0.125,
+        "number-near": 0.025,
+        "relationship-near": 0.075,
+        "color-far": 0.05,
+        "number-far": -0.025,
+        "relationship-far": 0.0
+      },
+      "worst_memory": -0.125
+    },
+    "262144": {
+      "delta_nll": -0.019897121853298613,
+      "memory": {
+        "color-near": -0.075,
+        "number-near": 0.025,
+        "relationship-near": 0.1,
+        "color-far": 0.025,
+        "number-far": -0.05,
+        "relationship-far": -0.025
+      },
+      "worst_memory": -0.075
+    },
+    "327680": {
+      "delta_nll": -0.019904621597988153,
+      "memory": {
+        "color-near": -0.05,
+        "number-near": 0.025,
+        "relationship-near": 0.1,
+        "color-far": 0.05,
+        "number-far": -0.05,
+        "relationship-far": 0.0
+      },
+      "worst_memory": -0.05
+    },
+    "393216": {
+      "delta_nll": -0.01960702534594567,
+      "memory": {
+        "color-near": -0.05,
+        "number-near": 0.025,
+        "relationship-near": 0.1,
+        "color-far": 0.075,
+        "number-far": -0.075,
+        "relationship-far": 0.0
+      },
+      "worst_memory": -0.075
+    },
+    "458752": {
+      "delta_nll": -0.020992882423151553,
+      "memory": {
+        "color-near": -0.025,
+        "number-near": 0.025,
+        "relationship-near": 0.1,
+        "color-far": 0.05,
+        "number-far": -0.025,
+        "relationship-far": 0.0
+      },
+      "worst_memory": -0.025
+    },
+    "524288": {
+      "delta_nll": -0.02075017791947508,
+      "memory": {
+        "color-near": 0.0,
+        "number-near": 0.025,
+        "relationship-near": 0.1,
+        "color-far": 0.025,
+        "number-far": -0.025,
+        "relationship-far": 0.0
+      },
+      "worst_memory": -0.025
+    },
+    "589824": {
+      "delta_nll": -0.021826311497906453,
+      "memory": {
+        "color-near": 0.0,
+        "number-near": 0.025,
+        "relationship-near": 0.1,
+        "color-far": 0.025,
+        "number-far": 0.0,
+        "relationship-far": -0.025
+      },
+      "worst_memory": -0.025
+    },
+    "655360": {
+      "delta_nll": -0.02098330828099469,
+      "memory": {
+        "color-near": 0.025,
+        "number-near": 0.05,
+        "relationship-near": 0.075,
+        "color-far": 0.025,
+        "number-far": 0.0,
+        "relationship-far": -0.025
+      },
+      "worst_memory": -0.025
+    },
+    "720896": {
+      "delta_nll": -0.021517685036254085,
+      "memory": {
+        "color-near": -0.025,
+        "number-near": 0.025,
+        "relationship-near": 0.1,
+        "color-far": 0.025,
+        "number-far": -0.025,
+        "relationship-far": -0.025
+      },
+      "worst_memory": -0.025
+    },
+    "786432": {
+      "delta_nll": -0.021790947010314542,
+      "memory": {
+        "color-near": 0.0,
+        "number-near": 0.05,
+        "relationship-near": 0.1,
+        "color-far": 0.025,
+        "number-far": -0.05,
+        "relationship-far": -0.025
+      },
+      "worst_memory": -0.05
+    },
+    "851968": {
+      "delta_nll": -0.02237423167509191,
+      "memory": {
+        "color-near": -0.025,
+        "number-near": 0.05,
+        "relationship-near": 0.1,
+        "color-far": 0.025,
+        "number-far": -0.025,
+        "relationship-far": -0.025
+      },
+      "worst_memory": -0.025
+    },
+    "917504": {
+      "delta_nll": -0.022942177766288808,
+      "memory": {
+        "color-near": 0.0,
+        "number-near": 0.05,
+        "relationship-near": 0.1,
+        "color-far": 0.025,
+        "number-far": -0.025,
+        "relationship-far": -0.025
+      },
+      "worst_memory": -0.025
+    },
+    "983040": {
+      "delta_nll": -0.023035386029411766,
+      "memory": {
+        "color-near": 0.05,
+        "number-near": 0.025,
+        "relationship-near": 0.1,
+        "color-far": 0.025,
+        "number-far": 0.0,
+        "relationship-far": -0.025
+      },
+      "worst_memory": -0.025
+    },
+    "1048576": {
+      "delta_nll": -0.02289364883323121,
+      "memory": {
+        "color-near": 0.05,
+        "number-near": 0.05,
+        "relationship-near": 0.1,
+        "color-far": 0.075,
+        "number-far": -0.025,
+        "relationship-far": -0.025
+      },
+      "worst_memory": -0.025
+    }
+  }
+}

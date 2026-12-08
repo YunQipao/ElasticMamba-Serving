@@ -1,0 +1,65 @@
+{
+  "Trained": {
+    "quality": {
+      "full_nll": 3.4578735388961492,
+      "delta_nll": -0.019287311329561137,
+      "docs": 64,
+      "memory": {
+        "color-near": {
+          "n": 512,
+          "full": 0.685546875,
+          "candidate": 0.7109375,
+          "delta": 0.025390625,
+          "lower": 0.001953125,
+          "full_lower": 0.63671875
+        },
+        "color-far": {
+          "n": 512,
+          "full": 0.677734375,
+          "candidate": 0.71484375,
+          "delta": 0.037109375,
+          "lower": 0.01171875,
+          "full_lower": 0.62890625
+        },
+        "number-near": {
+          "n": 512,
+          "full": 0.576171875,
+          "candidate": 0.568359375,
+          "delta": -0.0078125,
+          "lower": -0.0234375,
+          "full_lower": 0.5234375
+        },
+        "number-far": {
+          "n": 512,
+          "full": 0.5390625,
+          "candidate": 0.548828125,
+          "delta": 0.009765625,
+          "lower": -0.001953125,
+          "full_lower": 0.486328125
+        },
+        "relationship-near": {
+          "n": 512,
+          "full": 0.76171875,
+          "candidate": 0.767578125,
+          "delta": 0.005859375,
+          "lower": -0.013671875,
+          "full_lower": 0.716796875
+        },
+        "relationship-far": {
+          "n": 512,
+          "full": 0.736328125,
+          "candidate": 0.728515625,
+          "delta": -0.0078125,
+          "lower": -0.025390625,
+          "full_lower": 0.689453125
+        }
+      },
+      "upper": -0.014175968570869526,
+      "pass": true
+    },
+    "gate": null,
+    "full_rotation_gate": null,
+    "weight_and_buffer_bytes": 513583872,
+    "timing": null
+  }
+}

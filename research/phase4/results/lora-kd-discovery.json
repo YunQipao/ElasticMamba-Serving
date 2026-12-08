@@ -1,0 +1,252 @@
+{
+  "initial": {
+    "quality": {
+      "full_nll": 3.292553172392003,
+      "delta_nll": 0.0032990299798304847,
+      "docs": 12,
+      "memory": {
+        "color-near": {
+          "n": 40,
+          "full": 0.675,
+          "candidate": 0.55,
+          "delta": -0.125
+        },
+        "color-far": {
+          "n": 40,
+          "full": 0.65,
+          "candidate": 0.6,
+          "delta": -0.05
+        },
+        "number-near": {
+          "n": 40,
+          "full": 0.5,
+          "candidate": 0.475,
+          "delta": -0.025
+        },
+        "number-far": {
+          "n": 40,
+          "full": 0.475,
+          "candidate": 0.45,
+          "delta": -0.025
+        },
+        "relationship-near": {
+          "n": 40,
+          "full": 0.75,
+          "candidate": 0.825,
+          "delta": 0.075
+        },
+        "relationship-far": {
+          "n": 40,
+          "full": 0.625,
+          "candidate": 0.625,
+          "delta": 0.0
+        }
+      },
+      "screen_pass": false
+    },
+    "gate": null,
+    "full_rotation_gate": null,
+    "weight_and_buffer_bytes": 513583872,
+    "timing": null
+  },
+  "at-131072": {
+    "quality": {
+      "full_nll": 3.292553172392003,
+      "delta_nll": -0.03790360993030032,
+      "docs": 12,
+      "memory": {
+        "color-near": {
+          "n": 40,
+          "full": 0.675,
+          "candidate": 0.575,
+          "delta": -0.1
+        },
+        "color-far": {
+          "n": 40,
+          "full": 0.65,
+          "candidate": 0.575,
+          "delta": -0.075
+        },
+        "number-near": {
+          "n": 40,
+          "full": 0.5,
+          "candidate": 0.475,
+          "delta": -0.025
+        },
+        "number-far": {
+          "n": 40,
+          "full": 0.475,
+          "candidate": 0.4,
+          "delta": -0.075
+        },
+        "relationship-near": {
+          "n": 40,
+          "full": 0.75,
+          "candidate": 0.7,
+          "delta": -0.05
+        },
+        "relationship-far": {
+          "n": 40,
+          "full": 0.625,
+          "candidate": 0.625,
+          "delta": 0.0
+        }
+      },
+      "screen_pass": true
+    },
+    "gate": null,
+    "full_rotation_gate": null,
+    "weight_and_buffer_bytes": 518492928,
+    "timing": null
+  },
+  "at-196608": {
+    "quality": {
+      "full_nll": 3.292553172392003,
+      "delta_nll": -0.03795698577282477,
+      "docs": 12,
+      "memory": {
+        "color-near": {
+          "n": 40,
+          "full": 0.675,
+          "candidate": 0.6,
+          "delta": -0.075
+        },
+        "color-far": {
+          "n": 40,
+          "full": 0.65,
+          "candidate": 0.6,
+          "delta": -0.05
+        },
+        "number-near": {
+          "n": 40,
+          "full": 0.5,
+          "candidate": 0.45,
+          "delta": -0.05
+        },
+        "number-far": {
+          "n": 40,
+          "full": 0.475,
+          "candidate": 0.4,
+          "delta": -0.075
+        },
+        "relationship-near": {
+          "n": 40,
+          "full": 0.75,
+          "candidate": 0.7,
+          "delta": -0.05
+        },
+        "relationship-far": {
+          "n": 40,
+          "full": 0.625,
+          "candidate": 0.625,
+          "delta": 0.0
+        }
+      },
+      "screen_pass": true
+    },
+    "gate": null,
+    "full_rotation_gate": null,
+    "weight_and_buffer_bytes": 518492928,
+    "timing": null
+  },
+  "at-262144": {
+    "quality": {
+      "full_nll": 3.292553172392003,
+      "delta_nll": -0.03922176984400531,
+      "docs": 12,
+      "memory": {
+        "color-near": {
+          "n": 40,
+          "full": 0.675,
+          "candidate": 0.6,
+          "delta": -0.075
+        },
+        "color-far": {
+          "n": 40,
+          "full": 0.65,
+          "candidate": 0.625,
+          "delta": -0.025
+        },
+        "number-near": {
+          "n": 40,
+          "full": 0.5,
+          "candidate": 0.45,
+          "delta": -0.05
+        },
+        "number-far": {
+          "n": 40,
+          "full": 0.475,
+          "candidate": 0.4,
+          "delta": -0.075
+        },
+        "relationship-near": {
+          "n": 40,
+          "full": 0.75,
+          "candidate": 0.65,
+          "delta": -0.1
+        },
+        "relationship-far": {
+          "n": 40,
+          "full": 0.625,
+          "candidate": 0.6,
+          "delta": -0.025
+        }
+      },
+      "screen_pass": true
+    },
+    "gate": null,
+    "full_rotation_gate": null,
+    "weight_and_buffer_bytes": 518492928,
+    "timing": null
+  },
+  "at-65536": {
+    "quality": {
+      "full_nll": 3.292553172392003,
+      "delta_nll": -0.030361858692044514,
+      "docs": 12,
+      "memory": {
+        "color-near": {
+          "n": 40,
+          "full": 0.675,
+          "candidate": 0.575,
+          "delta": -0.1
+        },
+        "color-far": {
+          "n": 40,
+          "full": 0.65,
+          "candidate": 0.55,
+          "delta": -0.1
+        },
+        "number-near": {
+          "n": 40,
+          "full": 0.5,
+          "candidate": 0.5,
+          "delta": 0.0
+        },
+        "number-far": {
+          "n": 40,
+          "full": 0.475,
+          "candidate": 0.4,
+          "delta": -0.075
+        },
+        "relationship-near": {
+          "n": 40,
+          "full": 0.75,
+          "candidate": 0.725,
+          "delta": -0.025
+        },
+        "relationship-far": {
+          "n": 40,
+          "full": 0.625,
+          "candidate": 0.625,
+          "delta": 0.0
+        }
+      },
+      "screen_pass": true
+    },
+    "gate": null,
+    "full_rotation_gate": null,
+    "weight_and_buffer_bytes": 518492928,
+    "timing": null
+  }
+}

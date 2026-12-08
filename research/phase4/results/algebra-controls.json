@@ -1,0 +1,14 @@
+{
+  "dimension": 16,
+  "full_tied_dense_max_abs": 4.085620730620576e-14,
+  "full_untied_max_abs": 2.3092638912203256e-14,
+  "diagonal_approximation_max_abs": 9.767903083026392,
+  "post_vs_pre_silu_rmse": 0.4377932755860672,
+  "null_projection_norm": 6.73202221479859e-16,
+  "known_read_difference": 2.7755575615628914e-17,
+  "future_read_differences_1_16_64": [
+    0.9699999999999996,
+    0.6142536534626853,
+    0.14236098788485146
+  ]
+}

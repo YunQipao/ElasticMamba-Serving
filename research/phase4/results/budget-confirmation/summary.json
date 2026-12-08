@@ -1,0 +1,173 @@
+{
+  "trained_vs_full": {
+    "full_nll": 3.489953134574142,
+    "delta_nll": -0.016821079628140376,
+    "docs": 32,
+    "memory": {
+      "color-near": {
+        "n": 512,
+        "full": 0.70703125,
+        "candidate": 0.673828125,
+        "delta": -0.033203125,
+        "lower": -0.05859375,
+        "full_lower": 0.658203125
+      },
+      "color-far": {
+        "n": 512,
+        "full": 0.673828125,
+        "candidate": 0.634765625,
+        "delta": -0.0390625,
+        "lower": -0.072265625,
+        "full_lower": 0.623046875
+      },
+      "number-near": {
+        "n": 512,
+        "full": 0.66015625,
+        "candidate": 0.638671875,
+        "delta": -0.021484375,
+        "lower": -0.05078125,
+        "full_lower": 0.609375
+      },
+      "number-far": {
+        "n": 512,
+        "full": 0.6875,
+        "candidate": 0.685546875,
+        "delta": -0.001953125,
+        "lower": -0.033203125,
+        "full_lower": 0.638671875
+      },
+      "relationship-near": {
+        "n": 512,
+        "full": 0.541015625,
+        "candidate": 0.5546875,
+        "delta": 0.013671875,
+        "lower": -0.015625,
+        "full_lower": 0.48828125
+      },
+      "relationship-far": {
+        "n": 512,
+        "full": 0.609375,
+        "candidate": 0.578125,
+        "delta": -0.03125,
+        "lower": -0.064453125,
+        "full_lower": 0.55859375
+      }
+    },
+    "upper": -0.007121863699092948,
+    "pass": false
+  },
+  "untrained_vs_full": {
+    "full_nll": 3.489953134574142,
+    "delta_nll": 0.006485778210209819,
+    "docs": 32,
+    "memory": {
+      "color-near": {
+        "n": 512,
+        "full": 0.70703125,
+        "candidate": 0.658203125,
+        "delta": -0.048828125,
+        "lower": -0.07421875,
+        "full_lower": 0.658203125
+      },
+      "color-far": {
+        "n": 512,
+        "full": 0.673828125,
+        "candidate": 0.65234375,
+        "delta": -0.021484375,
+        "lower": -0.052734375,
+        "full_lower": 0.623046875
+      },
+      "number-near": {
+        "n": 512,
+        "full": 0.66015625,
+        "candidate": 0.630859375,
+        "delta": -0.029296875,
+        "lower": -0.056640625,
+        "full_lower": 0.609375
+      },
+      "number-far": {
+        "n": 512,
+        "full": 0.6875,
+        "candidate": 0.662109375,
+        "delta": -0.025390625,
+        "lower": -0.052734375,
+        "full_lower": 0.638671875
+      },
+      "relationship-near": {
+        "n": 512,
+        "full": 0.541015625,
+        "candidate": 0.5234375,
+        "delta": -0.017578125,
+        "lower": -0.041015625,
+        "full_lower": 0.48828125
+      },
+      "relationship-far": {
+        "n": 512,
+        "full": 0.609375,
+        "candidate": 0.61328125,
+        "delta": 0.00390625,
+        "lower": -0.021484375,
+        "full_lower": 0.55859375
+      }
+    },
+    "upper": 0.009647552319267496,
+    "pass": false
+  },
+  "trained_vs_untrained": {
+    "full_nll": 3.496438912784352,
+    "delta_nll": -0.023306857838350195,
+    "docs": 32,
+    "memory": {
+      "color-near": {
+        "n": 512,
+        "full": 0.658203125,
+        "candidate": 0.673828125,
+        "delta": 0.015625,
+        "lower": -0.001953125,
+        "full_lower": 0.607421875
+      },
+      "color-far": {
+        "n": 512,
+        "full": 0.65234375,
+        "candidate": 0.634765625,
+        "delta": -0.017578125,
+        "lower": -0.044921875,
+        "full_lower": 0.6015625
+      },
+      "number-near": {
+        "n": 512,
+        "full": 0.630859375,
+        "candidate": 0.638671875,
+        "delta": 0.0078125,
+        "lower": -0.015625,
+        "full_lower": 0.578125
+      },
+      "number-far": {
+        "n": 512,
+        "full": 0.662109375,
+        "candidate": 0.685546875,
+        "delta": 0.0234375,
+        "lower": -0.001953125,
+        "full_lower": 0.611328125
+      },
+      "relationship-near": {
+        "n": 512,
+        "full": 0.5234375,
+        "candidate": 0.5546875,
+        "delta": 0.03125,
+        "lower": 0.00390625,
+        "full_lower": 0.470703125
+      },
+      "relationship-far": {
+        "n": 512,
+        "full": 0.61328125,
+        "candidate": 0.578125,
+        "delta": -0.03515625,
+        "lower": -0.06640625,
+        "full_lower": 0.5625
+      }
+    },
+    "upper": -0.01406700689919522,
+    "pass": false
+  }
+}

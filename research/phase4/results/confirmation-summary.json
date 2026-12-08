@@ -1,0 +1,317 @@
+{
+  "BASS112": {
+    "quality": {
+      "full_nll": 3.455339027853573,
+      "delta_nll": 0.005500180113549358,
+      "docs": 64,
+      "memory": {
+        "color-near": {
+          "n": 512,
+          "full": 0.736328125,
+          "candidate": 0.7265625,
+          "delta": -0.009765625,
+          "lower": -0.041015625,
+          "full_lower": 0.689453125
+        },
+        "color-far": {
+          "n": 512,
+          "full": 0.6953125,
+          "candidate": 0.673828125,
+          "delta": -0.021484375,
+          "lower": -0.048828125,
+          "full_lower": 0.646484375
+        },
+        "number-near": {
+          "n": 512,
+          "full": 0.60546875,
+          "candidate": 0.5703125,
+          "delta": -0.03515625,
+          "lower": -0.06640625,
+          "full_lower": 0.552734375
+        },
+        "number-far": {
+          "n": 512,
+          "full": 0.537109375,
+          "candidate": 0.521484375,
+          "delta": -0.015625,
+          "lower": -0.048828125,
+          "full_lower": 0.484375
+        },
+        "relationship-near": {
+          "n": 512,
+          "full": 0.763671875,
+          "candidate": 0.669921875,
+          "delta": -0.09375,
+          "lower": -0.134765625,
+          "full_lower": 0.71875
+        },
+        "relationship-far": {
+          "n": 512,
+          "full": 0.7265625,
+          "candidate": 0.63671875,
+          "delta": -0.08984375,
+          "lower": -0.130859375,
+          "full_lower": 0.677734375
+        }
+      },
+      "upper": 0.008087000213751328,
+      "pass": false
+    },
+    "gate": null,
+    "full_rotation_gate": null,
+    "weight_and_buffer_bytes": 517337088,
+    "timing": null
+  },
+  "Block16LM112": {
+    "quality": {
+      "full_nll": 3.455339027853573,
+      "delta_nll": 0.0027293635349647932,
+      "docs": 64,
+      "memory": {
+        "color-near": {
+          "n": 512,
+          "full": 0.736328125,
+          "candidate": 0.73046875,
+          "delta": -0.005859375,
+          "lower": -0.03515625,
+          "full_lower": 0.689453125
+        },
+        "color-far": {
+          "n": 512,
+          "full": 0.6953125,
+          "candidate": 0.693359375,
+          "delta": -0.001953125,
+          "lower": -0.03125,
+          "full_lower": 0.646484375
+        },
+        "number-near": {
+          "n": 512,
+          "full": 0.60546875,
+          "candidate": 0.564453125,
+          "delta": -0.041015625,
+          "lower": -0.072265625,
+          "full_lower": 0.552734375
+        },
+        "number-far": {
+          "n": 512,
+          "full": 0.537109375,
+          "candidate": 0.50390625,
+          "delta": -0.033203125,
+          "lower": -0.068359375,
+          "full_lower": 0.484375
+        },
+        "relationship-near": {
+          "n": 512,
+          "full": 0.763671875,
+          "candidate": 0.69140625,
+          "delta": -0.072265625,
+          "lower": -0.11328125,
+          "full_lower": 0.71875
+        },
+        "relationship-far": {
+          "n": 512,
+          "full": 0.7265625,
+          "candidate": 0.623046875,
+          "delta": -0.103515625,
+          "lower": -0.146484375,
+          "full_lower": 0.677734375
+        }
+      },
+      "upper": 0.005589097917914828,
+      "pass": false
+    },
+    "gate": null,
+    "full_rotation_gate": null,
+    "weight_and_buffer_bytes": 516157440,
+    "timing": null
+  },
+  "BASS96": {
+    "quality": {
+      "full_nll": 3.455339027853573,
+      "delta_nll": 0.01119790918686809,
+      "docs": 64,
+      "memory": {
+        "color-near": {
+          "n": 512,
+          "full": 0.736328125,
+          "candidate": 0.681640625,
+          "delta": -0.0546875,
+          "lower": -0.09375,
+          "full_lower": 0.689453125
+        },
+        "color-far": {
+          "n": 512,
+          "full": 0.6953125,
+          "candidate": 0.646484375,
+          "delta": -0.048828125,
+          "lower": -0.091796875,
+          "full_lower": 0.646484375
+        },
+        "number-near": {
+          "n": 512,
+          "full": 0.60546875,
+          "candidate": 0.5390625,
+          "delta": -0.06640625,
+          "lower": -0.10546875,
+          "full_lower": 0.552734375
+        },
+        "number-far": {
+          "n": 512,
+          "full": 0.537109375,
+          "candidate": 0.4765625,
+          "delta": -0.060546875,
+          "lower": -0.1015625,
+          "full_lower": 0.484375
+        },
+        "relationship-near": {
+          "n": 512,
+          "full": 0.763671875,
+          "candidate": 0.5859375,
+          "delta": -0.177734375,
+          "lower": -0.23046875,
+          "full_lower": 0.71875
+        },
+        "relationship-far": {
+          "n": 512,
+          "full": 0.7265625,
+          "candidate": 0.564453125,
+          "delta": -0.162109375,
+          "lower": -0.212890625,
+          "full_lower": 0.677734375
+        }
+      },
+      "upper": 0.01581973435965573,
+      "pass": false
+    },
+    "gate": null,
+    "full_rotation_gate": null,
+    "weight_and_buffer_bytes": 517140480,
+    "timing": null
+  },
+  "Block32LM96": {
+    "quality": {
+      "full_nll": 3.455339027853573,
+      "delta_nll": 0.006127327563715916,
+      "docs": 64,
+      "memory": {
+        "color-near": {
+          "n": 512,
+          "full": 0.736328125,
+          "candidate": 0.642578125,
+          "delta": -0.09375,
+          "lower": -0.138671875,
+          "full_lower": 0.689453125
+        },
+        "color-far": {
+          "n": 512,
+          "full": 0.6953125,
+          "candidate": 0.625,
+          "delta": -0.0703125,
+          "lower": -0.109375,
+          "full_lower": 0.646484375
+        },
+        "number-near": {
+          "n": 512,
+          "full": 0.60546875,
+          "candidate": 0.486328125,
+          "delta": -0.119140625,
+          "lower": -0.1640625,
+          "full_lower": 0.552734375
+        },
+        "number-far": {
+          "n": 512,
+          "full": 0.537109375,
+          "candidate": 0.443359375,
+          "delta": -0.09375,
+          "lower": -0.13671875,
+          "full_lower": 0.484375
+        },
+        "relationship-near": {
+          "n": 512,
+          "full": 0.763671875,
+          "candidate": 0.533203125,
+          "delta": -0.23046875,
+          "lower": -0.287109375,
+          "full_lower": 0.71875
+        },
+        "relationship-far": {
+          "n": 512,
+          "full": 0.7265625,
+          "candidate": 0.482421875,
+          "delta": -0.244140625,
+          "lower": -0.302734375,
+          "full_lower": 0.677734375
+        }
+      },
+      "upper": 0.011075597736347968,
+      "pass": false
+    },
+    "gate": null,
+    "full_rotation_gate": null,
+    "weight_and_buffer_bytes": 516354048,
+    "timing": null
+  },
+  "Block32Future96": {
+    "quality": {
+      "full_nll": 3.455339027853573,
+      "delta_nll": 0.0076347126680262264,
+      "docs": 64,
+      "memory": {
+        "color-near": {
+          "n": 512,
+          "full": 0.736328125,
+          "candidate": 0.69140625,
+          "delta": -0.044921875,
+          "lower": -0.080078125,
+          "full_lower": 0.689453125
+        },
+        "color-far": {
+          "n": 512,
+          "full": 0.6953125,
+          "candidate": 0.646484375,
+          "delta": -0.048828125,
+          "lower": -0.0859375,
+          "full_lower": 0.646484375
+        },
+        "number-near": {
+          "n": 512,
+          "full": 0.60546875,
+          "candidate": 0.525390625,
+          "delta": -0.080078125,
+          "lower": -0.123046875,
+          "full_lower": 0.552734375
+        },
+        "number-far": {
+          "n": 512,
+          "full": 0.537109375,
+          "candidate": 0.435546875,
+          "delta": -0.1015625,
+          "lower": -0.14453125,
+          "full_lower": 0.484375
+        },
+        "relationship-near": {
+          "n": 512,
+          "full": 0.763671875,
+          "candidate": 0.583984375,
+          "delta": -0.1796875,
+          "lower": -0.232421875,
+          "full_lower": 0.71875
+        },
+        "relationship-far": {
+          "n": 512,
+          "full": 0.7265625,
+          "candidate": 0.53125,
+          "delta": -0.1953125,
+          "lower": -0.25,
+          "full_lower": 0.677734375
+        }
+      },
+      "upper": 0.012560542274923914,
+      "pass": false
+    },
+    "gate": null,
+    "full_rotation_gate": null,
+    "weight_and_buffer_bytes": 516354048,
+    "timing": null
+  }
+}

@@ -1,0 +1,218 @@
+{
+  "Block16Future64-control": {
+    "pass": true,
+    "cases": {
+      "1": {
+        "graph": true,
+        "ttft_ms": 37.79254201799631,
+        "tpot_ms": 1.0650154581526294,
+        "request_ms": 173.4324600547552,
+        "cache_bytes": 10125312,
+        "peak_bytes": 559911936,
+        "parameter_bytes": 515958528,
+        "model_and_basis_bytes": 516157440,
+        "launches": 122,
+        "grouped_projection_us": 62.62400000000525
+      },
+      "16": {
+        "graph": true,
+        "ttft_ms": 48.13272412866354,
+        "tpot_ms": 2.298040133609902,
+        "request_ms": 342.38331764936447,
+        "cache_bytes": 162004992,
+        "peak_bytes": 839921152,
+        "parameter_bytes": 515958528,
+        "model_and_basis_bytes": 516157440
+      }
+    }
+  },
+  "Block16Future64-fused": {
+    "pass": true,
+    "cases": {
+      "1": {
+        "graph": true,
+        "ttft_ms": 34.91062391549349,
+        "tpot_ms": 0.9945734127541073,
+        "request_ms": 162.21602074801922,
+        "cache_bytes": 10125312,
+        "peak_bytes": 559924224,
+        "parameter_bytes": 515958528,
+        "model_and_basis_bytes": 516157440,
+        "launches": 74,
+        "grouped_projection_us": 43.83799999999064
+      },
+      "16": {
+        "graph": true,
+        "ttft_ms": 47.379931434988976,
+        "tpot_ms": 1.8921460505225696,
+        "request_ms": 289.5746259018779,
+        "cache_bytes": 162004992,
+        "peak_bytes": 839933440,
+        "parameter_bytes": 515958528,
+        "model_and_basis_bytes": 516157440
+      }
+    }
+  },
+  "Block16LM112-control": {
+    "pass": true,
+    "cases": {
+      "1": {
+        "graph": true,
+        "ttft_ms": 37.28716168552637,
+        "tpot_ms": 1.0649998075678013,
+        "request_ms": 173.42083901166916,
+        "cache_bytes": 17203200,
+        "peak_bytes": 567333888,
+        "parameter_bytes": 515958528,
+        "model_and_basis_bytes": 516157440,
+        "launches": 122,
+        "grouped_projection_us": 62.52699999999277
+      },
+      "16": {
+        "graph": true,
+        "ttft_ms": 57.700177654623985,
+        "tpot_ms": 2.3682447063038126,
+        "request_ms": 360.835500061512,
+        "cache_bytes": 275251200,
+        "peak_bytes": 958672384,
+        "parameter_bytes": 515958528,
+        "model_and_basis_bytes": 516157440
+      }
+    }
+  },
+  "Block16LM112-fused": {
+    "pass": true,
+    "cases": {
+      "1": {
+        "graph": true,
+        "ttft_ms": 35.034140571951866,
+        "tpot_ms": 1.013057801174,
+        "request_ms": 164.13068119436502,
+        "cache_bytes": 17203200,
+        "peak_bytes": 567346176,
+        "parameter_bytes": 515958528,
+        "model_and_basis_bytes": 516157440,
+        "launches": 74,
+        "grouped_projection_us": 54.43299999999908
+      },
+      "16": {
+        "graph": true,
+        "ttft_ms": 57.462794706225395,
+        "tpot_ms": 2.1272993690217845,
+        "request_ms": 329.7571139410138,
+        "cache_bytes": 275251200,
+        "peak_bytes": 958684672,
+        "parameter_bytes": 515958528,
+        "model_and_basis_bytes": 516157440
+      }
+    }
+  },
+  "Block32Future96-control": {
+    "pass": true,
+    "cases": {
+      "1": {
+        "graph": true,
+        "ttft_ms": 36.25294100493193,
+        "tpot_ms": 1.1080747281084768,
+        "request_ms": 178.08650620281696,
+        "cache_bytes": 14843904,
+        "peak_bytes": 564859904,
+        "parameter_bytes": 515958528,
+        "model_and_basis_bytes": 516354048,
+        "launches": 122,
+        "grouped_projection_us": 59.422999999998865
+      },
+      "16": {
+        "graph": true,
+        "ttft_ms": 55.84930349141359,
+        "tpot_ms": 2.413650247035548,
+        "request_ms": 364.79653511196375,
+        "cache_bytes": 237502464,
+        "peak_bytes": 919088640,
+        "parameter_bytes": 515958528,
+        "model_and_basis_bytes": 516354048
+      }
+    }
+  },
+  "Block32Future96-fused": {
+    "pass": true,
+    "cases": {
+      "1": {
+        "graph": true,
+        "ttft_ms": 34.93864554911852,
+        "tpot_ms": 1.0562728275544941,
+        "request_ms": 170.09807284921408,
+        "cache_bytes": 14843904,
+        "peak_bytes": 564872192,
+        "parameter_bytes": 515958528,
+        "model_and_basis_bytes": 516354048,
+        "launches": 74,
+        "grouped_projection_us": 61.85900000000947
+      },
+      "16": {
+        "graph": true,
+        "ttft_ms": 55.441491305828094,
+        "tpot_ms": 2.062081424810458,
+        "request_ms": 319.3879136815667,
+        "cache_bytes": 237502464,
+        "peak_bytes": 919100928,
+        "parameter_bytes": 515958528,
+        "model_and_basis_bytes": 516354048
+      }
+    }
+  },
+  "PackedFull-control": {
+    "pass": true,
+    "cases": {
+      "1": {
+        "graph": true,
+        "ttft_ms": 31.63321688771248,
+        "tpot_ms": 0.940192119742278,
+        "request_ms": 152.0254658535123,
+        "cache_bytes": 19562496,
+        "peak_bytes": 1089060864,
+        "parameter_bytes": 154561536,
+        "model_and_basis_bytes": 516307200,
+        "launches": 74,
+        "grouped_projection_us": 0
+      },
+      "16": {
+        "graph": true,
+        "ttft_ms": 58.58055409044027,
+        "tpot_ms": 1.9035192744922824,
+        "request_ms": 302.2310212254524,
+        "cache_bytes": 312999936,
+        "peak_bytes": 1516833280,
+        "parameter_bytes": 154561536,
+        "model_and_basis_bytes": 516307200
+      }
+    }
+  },
+  "SPAR112Native128-control": {
+    "pass": true,
+    "cases": {
+      "1": {
+        "graph": true,
+        "ttft_ms": 35.64533032476902,
+        "tpot_ms": 1.049140417308081,
+        "request_ms": 169.93530374020338,
+        "cache_bytes": 17203200,
+        "peak_bytes": 763924992,
+        "parameter_bytes": 320201824,
+        "model_and_basis_bytes": 516672736,
+        "launches": 85,
+        "grouped_projection_us": 0
+      },
+      "16": {
+        "graph": true,
+        "ttft_ms": 57.68689885735512,
+        "tpot_ms": 2.148023158952128,
+        "request_ms": 332.69011601805687,
+        "cache_bytes": 275251200,
+        "peak_bytes": 1159063552,
+        "parameter_bytes": 320201824,
+        "model_and_basis_bytes": 516672736
+      }
+    }
+  }
+}
