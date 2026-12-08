@@ -1,0 +1,234 @@
+{
+  "full": {
+    "nll": 3.4166194810642034,
+    "memory": {
+      "color": 0.5,
+      "number": 0.53125,
+      "relationship": 0.3125
+    }
+  },
+  "candidates": {
+    "Gradient-24": {
+      "delta_nll": 0.7107270834014168,
+      "memory": {
+        "color": 0.25,
+        "number": 0.3125,
+        "relationship": 0.125
+      },
+      "timing": {
+        "1": {
+          "full_ms": 319.7669256478548,
+          "narrow_ms": 285.0454980507493,
+          "request_reduction": 0.10830258426025623,
+          "screen_pass": true
+        },
+        "16": {
+          "full_ms": 709.7783433273435,
+          "narrow_ms": 590.9072598442435,
+          "request_reduction": 0.167395937367462,
+          "screen_pass": true
+        }
+      },
+      "accepted_screen": true,
+      "packed_gate": true
+    },
+    "Gradient-27": {
+      "delta_nll": 0.3267748750100923,
+      "memory": {
+        "color": 0.40625,
+        "number": 0.3125,
+        "relationship": 0.34375
+      },
+      "timing": {
+        "1": {
+          "full_ms": 319.9497824534774,
+          "narrow_ms": 305.10353576391935,
+          "request_reduction": 0.046711353109248066,
+          "screen_pass": true
+        },
+        "16": {
+          "full_ms": 710.3870622813702,
+          "narrow_ms": 657.3176300153136,
+          "request_reduction": 0.07468821946187343,
+          "screen_pass": true
+        }
+      },
+      "accepted_screen": true,
+      "packed_gate": true
+    },
+    "Gradient-29": {
+      "delta_nll": 0.1446677906306708,
+      "memory": {
+        "color": 0.5,
+        "number": 0.40625,
+        "relationship": 0.3125
+      },
+      "timing": {
+        "1": {
+          "full_ms": 320.83534728735685,
+          "narrow_ms": 315.66406693309546,
+          "request_reduction": 0.016250245549877557,
+          "screen_pass": false
+        },
+        "16": {
+          "full_ms": 709.6787625923753,
+          "narrow_ms": 689.0262626111507,
+          "request_reduction": 0.02943958281562485,
+          "screen_pass": false
+        }
+      },
+      "accepted_screen": false,
+      "packed_gate": true
+    },
+    "GradientAnchor-24": {
+      "delta_nll": 0.5732642646849624,
+      "memory": {
+        "color": 0.40625,
+        "number": 0.25,
+        "relationship": 0.09375
+      },
+      "timing": {
+        "1": {
+          "full_ms": 319.78873535990715,
+          "narrow_ms": 304.8460818827152,
+          "request_reduction": 0.04672664113817103,
+          "screen_pass": true
+        },
+        "16": {
+          "full_ms": 710.3961054235697,
+          "narrow_ms": 603.255970403552,
+          "request_reduction": 0.15081745831944832,
+          "screen_pass": true
+        }
+      },
+      "accepted_screen": true,
+      "packed_gate": true
+    },
+    "GradientAnchor-27": {
+      "delta_nll": 0.266310819490688,
+      "memory": {
+        "color": 0.25,
+        "number": 0.34375,
+        "relationship": 0.21875
+      },
+      "timing": {
+        "1": {
+          "full_ms": 319.53443493694067,
+          "narrow_ms": 308.6852617561817,
+          "request_reduction": 0.03395306419134454,
+          "screen_pass": true
+        },
+        "16": {
+          "full_ms": 710.3647673502564,
+          "narrow_ms": 647.8311819955707,
+          "request_reduction": 0.08803024619019797,
+          "screen_pass": true
+        }
+      },
+      "accepted_screen": true,
+      "packed_gate": true
+    },
+    "GradientAnchor-29": {
+      "delta_nll": 0.11960372774619721,
+      "memory": {
+        "color": 0.28125,
+        "number": 0.4375,
+        "relationship": 0.375
+      },
+      "timing": {
+        "1": {
+          "full_ms": 319.68012917786837,
+          "narrow_ms": 313.55440709739923,
+          "request_reduction": 0.019918534070659206,
+          "screen_pass": false
+        },
+        "16": {
+          "full_ms": 710.2488353848457,
+          "narrow_ms": 676.2294284999371,
+          "request_reduction": 0.047980100148247135,
+          "screen_pass": true
+        }
+      },
+      "accepted_screen": true,
+      "packed_gate": true
+    },
+    "JointAnchor-24": {
+      "delta_nll": 0.7437672652597502,
+      "memory": {
+        "color": 0.3125,
+        "number": 0.3125,
+        "relationship": 0.375
+      },
+      "timing": {
+        "1": {
+          "full_ms": 320.7770250737667,
+          "narrow_ms": 302.94498335570097,
+          "request_reduction": 0.05482902288426941,
+          "screen_pass": true
+        },
+        "16": {
+          "full_ms": 710.278152488172,
+          "narrow_ms": 604.3788176029921,
+          "request_reduction": 0.14891770292275686,
+          "screen_pass": true
+        }
+      },
+      "accepted_screen": true,
+      "packed_gate": true
+    },
+    "JointAnchor-27": {
+      "delta_nll": 0.3120240339144007,
+      "memory": {
+        "color": 0.4375,
+        "number": 0.34375,
+        "relationship": 0.375
+      },
+      "timing": {
+        "1": {
+          "full_ms": 319.25641000270844,
+          "narrow_ms": 305.9634156525135,
+          "request_reduction": 0.041637360860137966,
+          "screen_pass": true
+        },
+        "16": {
+          "full_ms": 709.7953157499433,
+          "narrow_ms": 651.924422942102,
+          "request_reduction": 0.08163209532499084,
+          "screen_pass": true
+        }
+      },
+      "accepted_screen": true,
+      "packed_gate": true
+    },
+    "JointAnchor-29": {
+      "delta_nll": 0.1160420395257904,
+      "memory": {
+        "color": 0.53125,
+        "number": 0.3125,
+        "relationship": 0.40625
+      },
+      "timing": {
+        "1": {
+          "full_ms": 320.59682440012693,
+          "narrow_ms": 313.8694865629077,
+          "request_reduction": 0.020226188312961534,
+          "screen_pass": false
+        },
+        "16": {
+          "full_ms": 709.6706833690405,
+          "narrow_ms": 678.9335319772363,
+          "request_reduction": 0.043389630583373424,
+          "screen_pass": true
+        }
+      },
+      "accepted_screen": true,
+      "packed_gate": true
+    }
+  },
+  "nested": [
+    "Gradient",
+    "GradientAnchor",
+    "JointAnchor"
+  ],
+  "selected": "JointAnchor-29"
+}

@@ -2,7 +2,9 @@
 
 探索从预训练 Mamba 构建请求级固定配置的弹性子模型。Head 控制内部计算宽度，State Dimension 控制递归状态容量。每个请求在 Prefill 前固定配置，Decode 沿用同一配置。多轮会话沿用原模型与状态布局，改变配置则从空状态重算历史并计费。
 
-[Phase 1 研究目录](research/phase1/)包含协议、结果、来源映射和阶段判断。当前覆盖 Mamba2 FP32 CPU 参考、A100 原生 CUDA 数值门禁、静态性能与两档共享切换试点。正式质量确认和混合服务负载另行验收。
+[Phase 1 研究目录](research/phase1/)包含协议、结果、来源映射和阶段判断。当前覆盖 Mamba2 FP32 CPU 参考、A100 原生 CUDA 数值门禁、静态性能与两档共享切换试点。其中性能数字属于 Phase 1 的试点。
+
+[Phase 2 研究目录](research/phase2/)包含 State112 独立非劣性确认、370M Head 结构与恢复实验、紧凑状态执行及资源容量对照。BASS112 和 SPAR112 在 130M 上通过语言和三类记忆的主确认。GHOST2-112 的语言合格，记忆未达预设门槛。BASS112 和 SPAR112 在 256 MiB recurrent 缓存预算下实际运行 15 个会话，Full 为 13 个。两个紧凑档的正式延迟高于同形状的最快 Full。最终适用范围见 [Phase 2 决策](research/phase2/NEXT_RESEARCH_PLAN.md)，实验顺序与修复见 [项目实验日志](LOG.md)。
 
 ## 复现
 
@@ -24,3 +26,14 @@ Python 3.9、NumPy 2.0.2。加载公开权重额外使用 PyTorch 2.8.0。
     python -m elasticmamba.summarize timing /path/to/new-run
 
 源代码版本及权重哈希见 [来源清单](research/phase1/SOURCE_LOCK.json)。其他试点入口包括 cuda_quality、cuda_lambada、cuda_state_quality。数据划分、资源比较规则与已知失败分别见 [协议](research/phase1/PROTOCOL.md) 和 [实验日志](research/phase1/LOG.md)。
+
+## Phase 2 复验
+
+读取 [协议](research/phase2/PROTOCOL.md) 和 [State 质量确认](research/phase2/STATE_QUALITY_CONFIRMATION.md)。确认语料按 [冻结书目顺序](research/phase2/gutenberg-index.txt) 从 Project Gutenberg 公开文本准备为 `BOOK_ID.txt`。预训练权重、分词器、固定 GHOST2 坐标、BASS 子空间和 SPAR 保护层按结果元数据中的 SHA256 校验，运行路径由本地环境指定。
+
+    python -m elasticmamba.phase2_state --help
+    python -m elasticmamba.phase2_stats research/phase2/results/confirmation
+    python -m elasticmamba.phase2_head_select research/phase2/results/head-screen research/phase2/results/head-shapes
+    python -m elasticmamba.phase2_benchmark --help
+
+补充入口包括 `phase2_anchor`、`phase2_supplement` 和 `phase2_precision`。公开结果包含样本 ID、计数、数值门禁、计时和来源哈希。所有模型按单请求的固定宽度和固定状态布局运行。

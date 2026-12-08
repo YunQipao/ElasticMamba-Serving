@@ -1,0 +1,179 @@
+{
+  "confidence": "one-sided Bonferroni 95% over 12 primary comparisons",
+  "full_nll": 3.380392223888181,
+  "competence": {
+    "color": {
+      "mean": 0.80078125,
+      "lower": 0.7703125,
+      "above_chance": true
+    },
+    "number": {
+      "mean": 0.68828125,
+      "lower": 0.65,
+      "above_chance": true
+    },
+    "relationship": {
+      "mean": 0.86328125,
+      "lower": 0.8375,
+      "above_chance": true
+    }
+  },
+  "tiers": {
+    "Ghost96": {
+      "language_delta_nll": {
+        "mean": 0.01906089260153568,
+        "upper": 0.023280296726935924
+      },
+      "memory": {
+        "color": {
+          "candidate": 0.71328125,
+          "mean": -0.0875,
+          "lower": -0.11328125,
+          "short_delta": -0.09375,
+          "long_delta": -0.08125,
+          "short_full": 0.790625,
+          "long_full": 0.8109375
+        },
+        "number": {
+          "candidate": 0.5859375,
+          "mean": -0.10234375,
+          "lower": -0.13046875,
+          "short_delta": -0.1046875,
+          "long_delta": -0.1,
+          "short_full": 0.7109375,
+          "long_full": 0.665625
+        },
+        "relationship": {
+          "candidate": 0.7796875,
+          "mean": -0.08359375,
+          "lower": -0.1125,
+          "short_delta": -0.0875,
+          "long_delta": -0.0796875,
+          "short_full": 0.8671875,
+          "long_full": 0.859375
+        }
+      },
+      "role": "screen with nominal primary threshold",
+      "cache_and_decode_gate": true,
+      "rotation_gate": null,
+      "quality_pass": false
+    },
+    "BASS96": {
+      "language_delta_nll": {
+        "mean": 0.014314132660569023,
+        "upper": 0.018118876004950015
+      },
+      "memory": {
+        "color": {
+          "candidate": 0.7140625,
+          "mean": -0.08671875,
+          "lower": -0.1140625,
+          "short_delta": -0.0796875,
+          "long_delta": -0.09375,
+          "short_full": 0.790625,
+          "long_full": 0.8109375
+        },
+        "number": {
+          "candidate": 0.65234375,
+          "mean": -0.0359375,
+          "lower": -0.05390625,
+          "short_delta": -0.025,
+          "long_delta": -0.046875,
+          "short_full": 0.7109375,
+          "long_full": 0.665625
+        },
+        "relationship": {
+          "candidate": 0.8421875,
+          "mean": -0.02109375,
+          "lower": -0.05078125,
+          "short_delta": -0.0328125,
+          "long_delta": -0.009375,
+          "short_full": 0.8671875,
+          "long_full": 0.859375
+        }
+      },
+      "role": "screen with nominal primary threshold",
+      "cache_and_decode_gate": null,
+      "rotation_gate": true,
+      "quality_pass": false
+    },
+    "Ghost64": {
+      "language_delta_nll": {
+        "mean": 0.06656340656915051,
+        "upper": 0.0771656722394143
+      },
+      "memory": {
+        "color": {
+          "candidate": 0.56171875,
+          "mean": -0.2390625,
+          "lower": -0.2796875,
+          "short_delta": -0.2421875,
+          "long_delta": -0.2359375,
+          "short_full": 0.790625,
+          "long_full": 0.8109375
+        },
+        "number": {
+          "candidate": 0.44765625,
+          "mean": -0.240625,
+          "lower": -0.284375,
+          "short_delta": -0.2578125,
+          "long_delta": -0.2234375,
+          "short_full": 0.7109375,
+          "long_full": 0.665625
+        },
+        "relationship": {
+          "candidate": 0.58671875,
+          "mean": -0.2765625,
+          "lower": -0.31796875,
+          "short_delta": -0.2734375,
+          "long_delta": -0.2796875,
+          "short_full": 0.8671875,
+          "long_full": 0.859375
+        }
+      },
+      "role": "screen with nominal primary threshold",
+      "cache_and_decode_gate": true,
+      "rotation_gate": null,
+      "quality_pass": false
+    },
+    "BASS64": {
+      "language_delta_nll": {
+        "mean": 0.04627325950070132,
+        "upper": 0.057477537448780994
+      },
+      "memory": {
+        "color": {
+          "candidate": 0.62109375,
+          "mean": -0.1796875,
+          "lower": -0.21796875,
+          "short_delta": -0.1609375,
+          "long_delta": -0.1984375,
+          "short_full": 0.790625,
+          "long_full": 0.8109375
+        },
+        "number": {
+          "candidate": 0.603125,
+          "mean": -0.08515625,
+          "lower": -0.11640625,
+          "short_delta": -0.0765625,
+          "long_delta": -0.09375,
+          "short_full": 0.7109375,
+          "long_full": 0.665625
+        },
+        "relationship": {
+          "candidate": 0.72421875,
+          "mean": -0.1390625,
+          "lower": -0.1765625,
+          "short_delta": -0.1609375,
+          "long_delta": -0.1171875,
+          "short_full": 0.8671875,
+          "long_full": 0.859375
+        }
+      },
+      "role": "screen with nominal primary threshold",
+      "cache_and_decode_gate": null,
+      "rotation_gate": true,
+      "quality_pass": false
+    }
+  }
+}

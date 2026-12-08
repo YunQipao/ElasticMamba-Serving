@@ -1,0 +1,12 @@
+{
+  "model": "MatMamba-LM-130M-FineWeb",
+  "official_code_sha256": "bf5434cd42dcc97334f8fa4ed7cb8b268b1035c2707476d20f6bca5210d242c5",
+  "tokenizer_sha256": "8414cab924d8b9b33013f0d221c5862f365ee9be39c5c2bfae8a5a9e970478a6",
+  "book_sha256": {
+    "98": "d54c2b80d40a40b982cd88852c6180bb944d95acdb028af3d0e01a1750681784",
+    "345": "96cd16eacdbfebae8fdda5591f66e0cc8ee76be18e0cd1aca02bc00615782d28",
+    "408": "87f8e832484792b761a510b953d67e3835fa46a9f4231a508bfeb914a98559ca",
+    "1260": "13414dee2951c3ee731d76d2ffd822016b2479c892162760c5d0eb2aa5fa7631"
+  },
+  "scope": "distinct pretraining/tokenizer; timing is same sequence length"
+}

@@ -1,0 +1,140 @@
+{
+  "confidence": "one-sided Bonferroni 95% over 12 primary comparisons",
+  "full_nll": 3.1161919498630235,
+  "competence": {
+    "color": {
+      "mean": 0.9328125,
+      "lower": 0.91328125,
+      "above_chance": true
+    },
+    "number": {
+      "mean": 0.9609375,
+      "lower": 0.9453125,
+      "above_chance": true
+    },
+    "relationship": {
+      "mean": 0.90078125,
+      "lower": 0.87578125,
+      "above_chance": true
+    }
+  },
+  "tiers": {
+    "lm": {
+      "language_delta_nll": {
+        "mean": 0.13685597832188912,
+        "upper": 0.1653665749449708
+      },
+      "memory": {
+        "color": {
+          "candidate": 0.66875,
+          "mean": -0.2640625,
+          "lower": -0.30546875,
+          "short_delta": -0.303125,
+          "long_delta": -0.225,
+          "short_full": 0.9171875,
+          "long_full": 0.9484375
+        },
+        "number": {
+          "candidate": 0.63046875,
+          "mean": -0.33046875,
+          "lower": -0.37578125,
+          "short_delta": -0.4046875,
+          "long_delta": -0.25625,
+          "short_full": 0.965625,
+          "long_full": 0.95625
+        },
+        "relationship": {
+          "candidate": 0.634375,
+          "mean": -0.26640625,
+          "lower": -0.303125,
+          "short_delta": -0.3796875,
+          "long_delta": -0.153125,
+          "short_full": 0.890625,
+          "long_full": 0.9109375
+        }
+      },
+      "role": "screen with nominal primary threshold",
+      "cache_and_decode_gate": null,
+      "rotation_gate": null,
+      "quality_pass": false
+    },
+    "kd": {
+      "language_delta_nll": {
+        "mean": 0.09507417398889474,
+        "upper": 0.11983953469420133
+      },
+      "memory": {
+        "color": {
+          "candidate": 0.715625,
+          "mean": -0.2171875,
+          "lower": -0.2578125,
+          "short_delta": -0.2109375,
+          "long_delta": -0.2234375,
+          "short_full": 0.9171875,
+          "long_full": 0.9484375
+        },
+        "number": {
+          "candidate": 0.65078125,
+          "mean": -0.31015625,
+          "lower": -0.3546875,
+          "short_delta": -0.38125,
+          "long_delta": -0.2390625,
+          "short_full": 0.965625,
+          "long_full": 0.95625
+        },
+        "relationship": {
+          "candidate": 0.634375,
+          "mean": -0.26640625,
+          "lower": -0.30390625,
+          "short_delta": -0.3796875,
+          "long_delta": -0.153125,
+          "short_full": 0.890625,
+          "long_full": 0.9109375
+        }
+      },
+      "role": "screen with nominal primary threshold",
+      "cache_and_decode_gate": null,
+      "rotation_gate": null,
+      "quality_pass": false
+    },
+    "staged": {
+      "language_delta_nll": {
+        "mean": 0.09540204385955271,
+        "upper": 0.1208778053658194
+      },
+      "memory": {
+        "color": {
+          "candidate": 0.871875,
+          "mean": -0.0609375,
+          "lower": -0.0859375,
+          "short_delta": 0.01875,
+          "long_delta": -0.140625,
+          "short_full": 0.9171875,
+          "long_full": 0.9484375
+        },
+        "number": {
+          "candidate": 0.740625,
+          "mean": -0.2203125,
+          "lower": -0.26328125,
+          "short_delta": -0.165625,
+          "long_delta": -0.275,
+          "short_full": 0.965625,
+          "long_full": 0.95625
+        },
+        "relationship": {
+          "candidate": 0.5859375,
+          "mean": -0.31484375,
+          "lower": -0.35703125,
+          "short_delta": -0.234375,
+          "long_delta": -0.3953125,
+          "short_full": 0.890625,
+          "long_full": 0.9109375
+        }
+      },
+      "role": "screen with nominal primary threshold",
+      "cache_and_decode_gate": null,
+      "rotation_gate": null,
+      "quality_pass": false
+    }
+  }
+}

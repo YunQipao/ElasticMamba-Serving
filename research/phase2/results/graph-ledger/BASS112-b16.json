@@ -1,0 +1,1 @@
+{"batch":16,"prefill":256,"decode":64,"segment_count":2,"graph_pool_reserved_bytes":23068672,"graph_pool_live_allocated_bytes":3218432}

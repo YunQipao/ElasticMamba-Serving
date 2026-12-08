@@ -184,10 +184,12 @@ def benchmark(model, all_ids, split, repetitions):
     static = decode_ids[0].clone()
     cache.seqlen_offset = split
     graph = torch.cuda.CUDAGraph()
+    graph_before = {k: v for k, v in torch.cuda.memory_stats().items() if k.endswith("bytes.all.current")}
     t0 = synchronize()
     with torch.cuda.graph(graph):
         static_out = step(static)
     capture_ms = (synchronize() - t0) * 1000
+    graph_delta = {k: v - graph_before[k] for k, v in torch.cuda.memory_stats().items() if k in graph_before}
 
     def replay(ids):
         static.copy_(ids)
@@ -220,6 +222,7 @@ def benchmark(model, all_ids, split, repetitions):
     sizes = {p.untyped_storage().data_ptr(): p.untyped_storage().nbytes() for p in model.parameters()}
     cache_size = sum(t.nbytes for pair in cache.key_value_memory_dict.values() for t in pair)
     return {"cold_request_ms": cold_ms, "capture_ms": capture_ms, "graph_gate": gate,
+            "graph_capture_allocator_delta_bytes": graph_delta,
             "graph_pass": passed, "timing": measurements, "weight_bytes": sum(sizes.values()),
             "cache_bytes": cache_size, "peak_allocated_mixed_process": torch.cuda.max_memory_allocated(),
             "peak_reserved_mixed_process": torch.cuda.max_memory_reserved()}

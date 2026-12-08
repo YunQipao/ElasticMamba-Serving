@@ -1,0 +1,260 @@
+{
+  "Ghost112": {
+    "color/distance:long": {
+      "n_queries": 640,
+      "delta_accuracy": -0.034375
+    },
+    "color/distance:short": {
+      "n_queries": 640,
+      "delta_accuracy": -0.0484375
+    },
+    "color/facts:5": {
+      "n_queries": 640,
+      "delta_accuracy": -0.0515625
+    },
+    "color/facts:9": {
+      "n_queries": 640,
+      "delta_accuracy": -0.03125
+    },
+    "color/template:0": {
+      "n_queries": 432,
+      "delta_accuracy": -0.03009259259259259
+    },
+    "color/template:1": {
+      "n_queries": 432,
+      "delta_accuracy": -0.011574074074074073
+    },
+    "color/template:2": {
+      "n_queries": 416,
+      "delta_accuracy": -0.08413461538461539
+    },
+    "number/distance:long": {
+      "n_queries": 640,
+      "delta_accuracy": -0.040625
+    },
+    "number/distance:short": {
+      "n_queries": 640,
+      "delta_accuracy": -0.0390625
+    },
+    "number/facts:5": {
+      "n_queries": 640,
+      "delta_accuracy": -0.0421875
+    },
+    "number/facts:9": {
+      "n_queries": 640,
+      "delta_accuracy": -0.0375
+    },
+    "number/template:0": {
+      "n_queries": 432,
+      "delta_accuracy": -0.06018518518518518
+    },
+    "number/template:1": {
+      "n_queries": 432,
+      "delta_accuracy": 0.027777777777777776
+    },
+    "number/template:2": {
+      "n_queries": 416,
+      "delta_accuracy": -0.0889423076923077
+    },
+    "relationship/distance:long": {
+      "n_queries": 640,
+      "delta_accuracy": -0.06875
+    },
+    "relationship/distance:short": {
+      "n_queries": 640,
+      "delta_accuracy": -0.05625
+    },
+    "relationship/facts:5": {
+      "n_queries": 640,
+      "delta_accuracy": -0.0640625
+    },
+    "relationship/facts:9": {
+      "n_queries": 640,
+      "delta_accuracy": -0.0609375
+    },
+    "relationship/template:0": {
+      "n_queries": 432,
+      "delta_accuracy": -0.046296296296296294
+    },
+    "relationship/template:1": {
+      "n_queries": 432,
+      "delta_accuracy": -0.023148148148148147
+    },
+    "relationship/template:2": {
+      "n_queries": 416,
+      "delta_accuracy": -0.1201923076923077
+    }
+  },
+  "BASS112": {
+    "color/distance:long": {
+      "n_queries": 640,
+      "delta_accuracy": 0.0140625
+    },
+    "color/distance:short": {
+      "n_queries": 640,
+      "delta_accuracy": -0.00625
+    },
+    "color/facts:5": {
+      "n_queries": 640,
+      "delta_accuracy": 0.009375
+    },
+    "color/facts:9": {
+      "n_queries": 640,
+      "delta_accuracy": -0.0015625
+    },
+    "color/template:0": {
+      "n_queries": 432,
+      "delta_accuracy": 0.0
+    },
+    "color/template:1": {
+      "n_queries": 432,
+      "delta_accuracy": 0.03935185185185185
+    },
+    "color/template:2": {
+      "n_queries": 416,
+      "delta_accuracy": -0.028846153846153848
+    },
+    "number/distance:long": {
+      "n_queries": 640,
+      "delta_accuracy": -0.021875
+    },
+    "number/distance:short": {
+      "n_queries": 640,
+      "delta_accuracy": -0.0171875
+    },
+    "number/facts:5": {
+      "n_queries": 640,
+      "delta_accuracy": -0.0234375
+    },
+    "number/facts:9": {
+      "n_queries": 640,
+      "delta_accuracy": -0.015625
+    },
+    "number/template:0": {
+      "n_queries": 432,
+      "delta_accuracy": -0.03935185185185185
+    },
+    "number/template:1": {
+      "n_queries": 432,
+      "delta_accuracy": 0.0023148148148148147
+    },
+    "number/template:2": {
+      "n_queries": 416,
+      "delta_accuracy": -0.021634615384615384
+    },
+    "relationship/distance:long": {
+      "n_queries": 640,
+      "delta_accuracy": 0.0109375
+    },
+    "relationship/distance:short": {
+      "n_queries": 640,
+      "delta_accuracy": -0.0109375
+    },
+    "relationship/facts:5": {
+      "n_queries": 640,
+      "delta_accuracy": -0.01875
+    },
+    "relationship/facts:9": {
+      "n_queries": 640,
+      "delta_accuracy": 0.01875
+    },
+    "relationship/template:0": {
+      "n_queries": 432,
+      "delta_accuracy": 0.023148148148148147
+    },
+    "relationship/template:1": {
+      "n_queries": 432,
+      "delta_accuracy": 0.032407407407407406
+    },
+    "relationship/template:2": {
+      "n_queries": 416,
+      "delta_accuracy": -0.057692307692307696
+    }
+  },
+  "SPAR112": {
+    "color/distance:long": {
+      "n_queries": 640,
+      "delta_accuracy": 0.0171875
+    },
+    "color/distance:short": {
+      "n_queries": 640,
+      "delta_accuracy": 0.015625
+    },
+    "color/facts:5": {
+      "n_queries": 640,
+      "delta_accuracy": 0.015625
+    },
+    "color/facts:9": {
+      "n_queries": 640,
+      "delta_accuracy": 0.0171875
+    },
+    "color/template:0": {
+      "n_queries": 432,
+      "delta_accuracy": 0.02546296296296296
+    },
+    "color/template:1": {
+      "n_queries": 432,
+      "delta_accuracy": 0.009259259259259259
+    },
+    "color/template:2": {
+      "n_queries": 416,
+      "delta_accuracy": 0.014423076923076924
+    },
+    "number/distance:long": {
+      "n_queries": 640,
+      "delta_accuracy": 0.00625
+    },
+    "number/distance:short": {
+      "n_queries": 640,
+      "delta_accuracy": 0.0
+    },
+    "number/facts:5": {
+      "n_queries": 640,
+      "delta_accuracy": 0.0015625
+    },
+    "number/facts:9": {
+      "n_queries": 640,
+      "delta_accuracy": 0.0046875
+    },
+    "number/template:0": {
+      "n_queries": 432,
+      "delta_accuracy": 0.0023148148148148147
+    },
+    "number/template:1": {
+      "n_queries": 432,
+      "delta_accuracy": 0.0
+    },
+    "number/template:2": {
+      "n_queries": 416,
+      "delta_accuracy": 0.007211538461538462
+    },
+    "relationship/distance:long": {
+      "n_queries": 640,
+      "delta_accuracy": 0.0078125
+    },
+    "relationship/distance:short": {
+      "n_queries": 640,
+      "delta_accuracy": 0.00625
+    },
+    "relationship/facts:5": {
+      "n_queries": 640,
+      "delta_accuracy": 0.0046875
+    },
+    "relationship/facts:9": {
+      "n_queries": 640,
+      "delta_accuracy": 0.009375
+    },
+    "relationship/template:0": {
+      "n_queries": 432,
+      "delta_accuracy": 0.0023148148148148147
+    },
+    "relationship/template:1": {
+      "n_queries": 432,
+      "delta_accuracy": 0.020833333333333332
+    },
+    "relationship/template:2": {
+      "n_queries": 416,
+      "delta_accuracy": -0.002403846153846154
+    }
+  }
+}

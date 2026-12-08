@@ -1,0 +1,17 @@
+{
+  "model": "mamba2-130m",
+  "batch": 1,
+  "prefill": 128,
+  "decode": 128,
+  "seed": 20261208,
+  "repetitions": 9,
+  "aligned_weights": true,
+  "torch": "2.7.0a0+7c8ec84dab.nv25.03",
+  "cuda": "12.8",
+  "mamba_ssm": "2.3.2.post1",
+  "triton": "3.3.1",
+  "causal_conv1d": "1.6.0",
+  "gpu": "NVIDIA A100-SXM4-40GB",
+  "weights_sha256": "f786aff903d8b6f2cef67ff2b1db06a9f44e7780340e6ea6d3dead16b52fc501",
+  "ghost_mappings_sha256": null
+}

@@ -1,0 +1,89 @@
+{
+  "phase1": "8da6b5837c69c972f14399e9a6eb55306747acb5",
+  "frozen_runs": [
+    {
+      "scope": "state112_head_calibration",
+      "inputs_sha256": {
+        "source.tar.gz": "5263648fe636036c37c80a05871c26d1acc3ceee652ddbf0629646f2d8818c59",
+        "data.tar.gz": "d4cb49c25a9c72c93f956c69d0ffb3ad630a7849982a20a5ff8e46343a2fadc7",
+        "runner": "3f53502659e39a0fe0c52c17642f4d108d210ea63b86bf7292aaa9cab76cc09e"
+      }
+    },
+    {
+      "scope": "shape_and_state_screen",
+      "inputs_sha256": {
+        "source.tar.gz": "68294b38c270938304fc24c3643da02eabc8e0810e26655ca5edf5881a973a0d",
+        "runner": "0cb6c7f108b5a60565e00657f3c21b52df0b20efc99edf11f57c54a6a4f5ceca",
+        "summary.json": "8db70e0c344fe081cbf3e39eef624626a35660135a5a7baa2397094a21a6bb5c"
+      }
+    },
+    {
+      "scope": "compact_confirmation_recovery_formal",
+      "inputs_sha256": {
+        "source.tar.gz": "bc9576beeb9b0de9311222a9f20ab6925ced26f1ec73feaba7022c4b001ef4a8",
+        "runner": "e4a0093dae9ea9ef92a6ad965703956816d625e4561d7aa64904d9116b4c433d",
+        "piqa.zip": "54d32a04f59a7e354396f321723c8d7ec35cc6b08506563d8d1ffcc15ce98ddd"
+      }
+    },
+    {
+      "scope": "head_and_shared_verification",
+      "inputs_sha256": {
+        "source.tar.gz": "dc7dabb7b29558aa6f0a960b2b3c3b0760b6fe4b1fa6e6989b976222a8990b10",
+        "runner": "6138a9b0c4395c651434beacd4841e674802d905939ac1afd5c05cb8e94b2b01"
+      }
+    },
+    {
+      "scope": "first_round_capacity_repair",
+      "inputs_sha256": {
+        "source.tar.gz": "dae834827e4d23d59549d97bcc47985f24ee82fb19117dcffddf22ed278a52bc",
+        "runner": "8d38e865b1cbc71a4d579d61210f6c1a87c0f83255deaa1d47bc97d2e04f0526"
+      }
+    },
+    {
+      "scope": "exact_untrained_head_holdout",
+      "inputs_sha256": {
+        "source.tar.gz": "ccbc9b60700c17e672bc36040818951b1e3dbfcb42af9ef3adf028e9bcd0d02e",
+        "runner": "63cce337a746004a2690a4b82db17cff5444ad7f753efd93c1c037f127c895cc"
+      }
+    },
+    {
+      "scope": "graph_allocator_pool_ledger",
+      "inputs_sha256": {
+        "source.tar.gz": "2bebaf0258c46f5081fe01734dbdcbb3b1082749e46f333c5ccf66fb42904b0a",
+        "runner": "fb69bc3562bcaf176bbb9c962d8019fe972480b545c1644f126c323b3fa312e9"
+      }
+    }
+  ],
+  "packed_dependency_sha256": {
+    "phase3b0r_packed.py": "f9d051941f8f03f08c7e03580eca83a8b7c555e17feaf795ea315339182b6b8a",
+    "phase3b0_block.py": "c8c121b197cc02cdf77fb56ae5c0d4581d6f1cac7aa9519e1fb23ba298b939a1",
+    "phase3a_dynamic.py": "e0767d2e293585357747a4db7020f83fc595aa09ad1a704b1a996a0098309bee",
+    "mamba2_permutation_utils.py": "52d7634db80e06add1d6591b59a10a7ccbdb75ba644faa190ecb890b4434ef75"
+  },
+  "tested_runtime": {
+    "gpu": "NVIDIA A100-SXM4-40GB",
+    "precision": "FP32",
+    "cuda": "12.8",
+    "torch": "2.7.0a0+7c8ec84dab.nv25.03",
+    "mamba_ssm": "2.3.2.post1",
+    "triton": "3.3.1",
+    "causal_conv1d": "1.6.0"
+  },
+  "quamba2": {
+    "source_commit": "c474646a922d176f0c6bca0d54cf0fcda8cf9c65",
+    "checkpoint_commit": "43014bbd1373746755a24975ade7957f29db7f79",
+    "checkpoint_sha256": "0af09cbe1017ee30f9740bedc6bc49be7599e9e51e69e483123470644f438590",
+    "cublas_redist_sha256": "d634d545a670a43337741e1672b63ef9b989aaba15823f27ee4b4c7f43d790bb",
+    "static_libs_sha256": {
+      "libcublasLt_static.a": "1547ccbd3f2bfc21220f23e8e8dca77bc8cf7e7a1b5c55005db6439829c0e81c",
+      "libcublas_static.a": "417829bb677c084225ba71b7a051961786bb8b5eae80a8ce03988be85e519af0"
+    },
+    "runtime": {
+      "torch": "2.4.0+cu121",
+      "numpy": "1.26.4",
+      "pyarrow": "16.1.0",
+      "python": "3.12",
+      "sm": 80
+    }
+  }
+}

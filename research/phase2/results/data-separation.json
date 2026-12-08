@@ -1,0 +1,10 @@
+{
+  "confirm_documents": 64,
+  "literal_token_window": 32,
+  "against_entire_phase1_books": {
+    "calibration": {},
+    "discovery": {},
+    "train": {}
+  },
+  "among_confirmation_documents": []
+}

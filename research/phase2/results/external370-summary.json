@@ -1,0 +1,101 @@
+{
+  "confidence": "one-sided Bonferroni 95% over 12 primary comparisons",
+  "full_nll": 3.0694151073985836,
+  "competence": {
+    "color": {
+      "mean": 0.93828125,
+      "lower": 0.91875,
+      "above_chance": true
+    },
+    "number": {
+      "mean": 0.94375,
+      "lower": 0.92578125,
+      "above_chance": true
+    },
+    "relationship": {
+      "mean": 0.746875,
+      "lower": 0.71328125,
+      "above_chance": true
+    }
+  },
+  "tiers": {
+    "BASS112": {
+      "language_delta_nll": {
+        "mean": 0.0067982253729713775,
+        "upper": 0.009043015177080366
+      },
+      "memory": {
+        "color": {
+          "candidate": 0.91796875,
+          "mean": -0.0203125,
+          "lower": -0.03359375,
+          "short_delta": -0.0296875,
+          "long_delta": -0.0109375,
+          "short_full": 0.9359375,
+          "long_full": 0.940625
+        },
+        "number": {
+          "candidate": 0.94296875,
+          "mean": -0.00078125,
+          "lower": -0.0109375,
+          "short_delta": -0.0046875,
+          "long_delta": 0.003125,
+          "short_full": 0.93125,
+          "long_full": 0.95625
+        },
+        "relationship": {
+          "candidate": 0.7265625,
+          "mean": -0.0203125,
+          "lower": -0.03671875,
+          "short_delta": 0.0140625,
+          "long_delta": -0.0546875,
+          "short_full": 0.6875,
+          "long_full": 0.80625
+        }
+      },
+      "role": "confirmation",
+      "cache_and_decode_gate": null,
+      "rotation_gate": null,
+      "quality_pass": true
+    },
+    "BASS96": {
+      "language_delta_nll": {
+        "mean": 0.014712255295008834,
+        "upper": 0.01894158657594046
+      },
+      "memory": {
+        "color": {
+          "candidate": 0.88828125,
+          "mean": -0.05,
+          "lower": -0.07109375,
+          "short_delta": -0.0625,
+          "long_delta": -0.0375,
+          "short_full": 0.9359375,
+          "long_full": 0.940625
+        },
+        "number": {
+          "candidate": 0.90078125,
+          "mean": -0.04296875,
+          "lower": -0.06171875,
+          "short_delta": -0.059375,
+          "long_delta": -0.0265625,
+          "short_full": 0.93125,
+          "long_full": 0.95625
+        },
+        "relationship": {
+          "candidate": 0.66953125,
+          "mean": -0.07734375,
+          "lower": -0.10390625,
+          "short_delta": -0.0734375,
+          "long_delta": -0.08125,
+          "short_full": 0.6875,
+          "long_full": 0.80625
+        }
+      },
+      "role": "screen with nominal primary threshold",
+      "cache_and_decode_gate": null,
+      "rotation_gate": null,
+      "quality_pass": false
+    }
+  }
+}
