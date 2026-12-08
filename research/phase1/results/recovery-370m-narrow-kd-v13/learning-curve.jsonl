@@ -1,0 +1,17 @@
+{"predicted_tokens": 512, "loss": 3.4824445247650146, "grad_norm": 0.3966691195964813, "training_seconds": 23.468907893635333}
+{"predicted_tokens": 16384, "loss": 3.393109083175659, "grad_norm": 0.568554162979126, "training_seconds": 34.6221704557538}
+{"predicted_tokens": 32768, "loss": 3.361299991607666, "grad_norm": 0.5389290452003479, "training_seconds": 46.08958796039224}
+{"predicted_tokens": 49152, "loss": 3.338068962097168, "grad_norm": 0.7841136455535889, "training_seconds": 57.58007339667529}
+{"predicted_tokens": 65536, "loss": 2.9000391960144043, "grad_norm": 0.7438795566558838, "training_seconds": 69.01252820622176}
+{"predicted_tokens": 81920, "loss": 2.85959529876709, "grad_norm": 0.7293186783790588, "training_seconds": 80.42375725042075}
+{"predicted_tokens": 98304, "loss": 2.9645798206329346, "grad_norm": 0.7195079326629639, "training_seconds": 91.85132546816021}
+{"predicted_tokens": 114688, "loss": 2.8764519691467285, "grad_norm": 0.7952574491500854, "training_seconds": 103.35204997379333}
+{"predicted_tokens": 131072, "loss": 2.606584072113037, "grad_norm": 0.7812265157699585, "training_seconds": 114.70770283043385}
+{"predicted_tokens": 147456, "loss": 3.047647476196289, "grad_norm": 0.8764241933822632, "training_seconds": 126.06128081865609}
+{"predicted_tokens": 163840, "loss": 2.767545700073242, "grad_norm": 1.0708039999008179, "training_seconds": 137.37912298552692}
+{"predicted_tokens": 180224, "loss": 2.72719669342041, "grad_norm": 0.976554274559021, "training_seconds": 148.79060881678015}
+{"predicted_tokens": 196608, "loss": 2.832271099090576, "grad_norm": 0.9926312565803528, "training_seconds": 160.2410020204261}
+{"predicted_tokens": 212992, "loss": 2.8448188304901123, "grad_norm": 0.9655457139015198, "training_seconds": 171.71520075201988}
+{"predicted_tokens": 229376, "loss": 2.765284538269043, "grad_norm": 0.956171452999115, "training_seconds": 183.15150527190417}
+{"predicted_tokens": 245760, "loss": 2.7151145935058594, "grad_norm": 0.8783944845199585, "training_seconds": 194.73327734414488}
+{"predicted_tokens": 262144, "loss": 2.755197048187256, "grad_norm": 1.0057861804962158, "training_seconds": 206.1787996534258}

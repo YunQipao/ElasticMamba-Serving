@@ -1,0 +1,46 @@
+{
+  "Random0": {
+    "layers_checked": 24,
+    "budget_20": 480,
+    "budget_22": 528,
+    "anchors": []
+  },
+  "Random1": {
+    "layers_checked": 24,
+    "budget_20": 480,
+    "budget_22": 528,
+    "anchors": []
+  },
+  "Random2": {
+    "layers_checked": 24,
+    "budget_20": 480,
+    "budget_22": 528,
+    "anchors": []
+  },
+  "Gradient": {
+    "layers_checked": 24,
+    "budget_20": 480,
+    "budget_22": 528,
+    "anchors": []
+  },
+  "GradientAnchor": {
+    "layers_checked": 24,
+    "budget_20": 480,
+    "budget_22": 528,
+    "anchors": [
+      23,
+      0,
+      22
+    ]
+  },
+  "JointAnchor": {
+    "layers_checked": 24,
+    "budget_20": 480,
+    "budget_22": 528,
+    "anchors": [
+      23,
+      0,
+      22
+    ]
+  }
+}

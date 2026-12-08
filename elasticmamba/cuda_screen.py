@@ -237,6 +237,7 @@ def main():
     ap.add_argument("--native-gate-only", action="store_true")
     ap.add_argument("--shared", action="store_true")
     ap.add_argument("--aligned-weights", action="store_true")
+    ap.add_argument("--ghost-mappings", type=Path)
     ap.add_argument("--seed", type=int, default=20261208)
     ap.add_argument("--output", type=Path, required=True)
     args = ap.parse_args()
@@ -248,6 +249,12 @@ def main():
     checkpoint = from_checkpoint(args.model / "pytorch_model.bin", cfg)
     base = MambaLMHeadModel.from_pretrained(str(args.model), device="cuda", dtype=torch.float32).eval()
     source, orders, ids = shape_and_order(base.backbone.layers, args, cfg["vocab_size"])
+    if args.ghost_mappings:
+        from .cuda_state_quality import ordered_coordinates
+        ghost = ordered_coordinates(json.loads(args.ghost_mappings.read_text()), source.state_dim)
+        if len(ghost) != len(orders):
+            raise ValueError("GHOST2 mappings do not cover every layer of the checkpoint")
+        orders = [Order((tuple(range(source.heads)),), (coordinates,)) for coordinates in ghost]
     ids_cuda = ids.cuda()
     gate_ids = ids[:2, :13].contiguous()
     print("Checking native short request", flush=True)
@@ -270,7 +277,8 @@ def main():
                 "seed": args.seed, "repetitions": args.reps, "aligned_weights": args.aligned_weights, "torch": str(torch.__version__), "cuda": torch.version.cuda,
                 "mamba_ssm": mamba_ssm.__version__, "triton": triton.__version__,
                 "causal_conv1d": causal_conv1d.__version__, "gpu": torch.cuda.get_device_name(),
-                "weights_sha256": hash_file(args.model / "pytorch_model.bin")}
+                "weights_sha256": hash_file(args.model / "pytorch_model.bin"),
+                "ghost_mappings_sha256": hash_file(args.ghost_mappings) if args.ghost_mappings else None}
     (args.output / "metadata.json").write_text(json.dumps(metadata, indent=2))
     for name, heads, dim in candidates:
         if args.only and name not in args.only:

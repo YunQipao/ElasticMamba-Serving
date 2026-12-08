@@ -1,0 +1,16 @@
+{"step": 1, "language": 512, "memory": 0, "processed": 512, "loss": 4.41303825378418, "training_seconds": 24.128791813738644}
+{"step": 32, "language": 13312, "memory": 3494, "processed": 17076, "loss": 3.926705837249756, "training_seconds": 42.28201327845454}
+{"step": 64, "language": 26624, "memory": 6948, "processed": 34156, "loss": 4.053857326507568, "training_seconds": 51.75452050939202}
+{"step": 96, "language": 39424, "memory": 10906, "processed": 51256, "loss": 3.636756658554077, "training_seconds": 61.24621182400733}
+{"step": 128, "language": 52736, "memory": 14381, "processed": 68332, "loss": 4.4223151206970215, "training_seconds": 70.74787754099816}
+{"step": 160, "language": 65536, "memory": 18411, "processed": 85432, "loss": 1.2976154088974, "training_seconds": 80.32182744145393}
+{"step": 192, "language": 78848, "memory": 21794, "processed": 102416, "loss": 4.133659839630127, "training_seconds": 89.9403368178755}
+{"step": 224, "language": 92160, "memory": 25294, "processed": 119496, "loss": 3.465161085128784, "training_seconds": 99.31793912127614}
+{"step": 256, "language": 104960, "memory": 29327, "processed": 136688, "loss": 3.3715457916259766, "training_seconds": 108.76096693985164}
+{"step": 288, "language": 118272, "memory": 32781, "processed": 153672, "loss": 3.6641159057617188, "training_seconds": 118.2083752816543}
+{"step": 320, "language": 131072, "memory": 36960, "processed": 170868, "loss": 0.7680193185806274, "training_seconds": 127.63045812305063}
+{"step": 352, "language": 144384, "memory": 40483, "processed": 187948, "loss": 3.7650952339172363, "training_seconds": 137.04667441081256}
+{"step": 384, "language": 157696, "memory": 44009, "processed": 205028, "loss": 3.8846259117126465, "training_seconds": 146.5075212661177}
+{"step": 416, "language": 170496, "memory": 48087, "processed": 222224, "loss": 3.7937824726104736, "training_seconds": 155.91035788692534}
+{"step": 448, "language": 183808, "memory": 51612, "processed": 239304, "loss": 4.149658203125, "training_seconds": 165.35291844513267}
+{"step": 480, "language": 196608, "memory": 55717, "processed": 256500, "loss": 0.7101262211799622, "training_seconds": 174.8099018977955}

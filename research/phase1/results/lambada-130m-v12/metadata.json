@@ -1,0 +1,9 @@
+{
+  "arrow_sha256": "048a8a2bfcc3360404fb8f0f351c0c92c64200df9a894fd65cbf99bd25469ab0",
+  "tokenizer_sha256": "c24618a1b3e6a38167beff1c72cffd126c3a66254347304b50547d12c5f25624",
+  "weight_sha256": "f786aff903d8b6f2cef67ff2b1db06a9f44e7780340e6ea6d3dead16b52fc501",
+  "seed": 33543,
+  "count": 64,
+  "legacy_files_checked": 11,
+  "role": "discovery"
+}

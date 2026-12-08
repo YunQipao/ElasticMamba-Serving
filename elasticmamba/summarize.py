@@ -55,7 +55,7 @@ def one_timing(path):
                         hot_times[tier][mode], hot_times["Native"][mode])
     best_full = {}
     for mode in ("graph", "eager"):
-        controls = [(rows[tier][mode]["request_ms"], tier) for tier in ("Native", "ReorderedFull")
+        controls = [(rows[tier][mode]["request_ms"], tier) for tier in ("Native", "ReorderedFull", "PackedFull")
                     if tier in rows and mode in rows[tier]]
         if not controls:
             continue

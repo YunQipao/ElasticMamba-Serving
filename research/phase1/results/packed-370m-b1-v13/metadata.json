@@ -1,0 +1,14 @@
+{
+  "model": "mamba2-370m",
+  "batch": 1,
+  "prefill": 128,
+  "decode": 128,
+  "seed": 20261208,
+  "source_sha256": {
+    "phase3b0r_packed.py": "f9d051941f8f03f08c7e03580eca83a8b7c555e17feaf795ea315339182b6b8a",
+    "phase3b0_block.py": "c8c121b197cc02cdf77fb56ae5c0d4581d6f1cac7aa9519e1fb23ba298b939a1",
+    "phase3a_dynamic.py": "e0767d2e293585357747a4db7020f83fc595aa09ad1a704b1a996a0098309bee",
+    "mamba2_permutation_utils.py": "52d7634db80e06add1d6591b59a10a7ccbdb75ba644faa190ecb890b4434ef75"
+  },
+  "weights_sha256": "a8b7f4790e02abc88301118b8559014a2d47222582289c93eeeab034ee8ca15d"
+}

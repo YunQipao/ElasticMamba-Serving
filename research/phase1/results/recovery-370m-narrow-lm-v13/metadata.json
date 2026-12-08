@@ -1,0 +1,30 @@
+{
+  "model": "mamba2-370m",
+  "mode": "lm",
+  "seed": 90113,
+  "rank": 8,
+  "alpha": 16,
+  "optimizer": "AdamW",
+  "learning_rate": 0.0001,
+  "batch": 4,
+  "sequence": 128,
+  "tokens_per_update": 512,
+  "validation_role": "discovery",
+  "train_book_sha256": {
+    "1661": "922e2a12ccb43a4c9544c260b2166c6ad2097aeb5957faeee113f173bb857cd0",
+    "2701": "b5e88b71a1cda068e9ab1d94344c9d932338ba6da1a66def97a1aecd9cfcc87d",
+    "46": "8c36b93723d454982df045ec0efdf2664e5a48e6b5e2f670e883575f75ad0cc8",
+    "1342": "3f6bb9d6f78e0293b56acd4714dd68cb7d6d1d293402031ce9d5a216bcaf9d75",
+    "219": "1bcdf0a1ac611dd6b70a20d100a07085754da4e90a949d6031717b86cd6d020a"
+  },
+  "discovery_book_sha256": {
+    "98": "d54c2b80d40a40b982cd88852c6180bb944d95acdb028af3d0e01a1750681784",
+    "345": "96cd16eacdbfebae8fdda5591f66e0cc8ee76be18e0cd1aca02bc00615782d28",
+    "408": "87f8e832484792b761a510b953d67e3835fa46a9f4231a508bfeb914a98559ca",
+    "1260": "13414dee2951c3ee731d76d2ffd822016b2479c892162760c5d0eb2aa5fa7631"
+  },
+  "tokenizer_sha256": "c24618a1b3e6a38167beff1c72cffd126c3a66254347304b50547d12c5f25624",
+  "basis_strategy_sha256": "924d3c02038914cfdd2f910ce4ff08d17e56445187503f453fcebe8e9136bc4f",
+  "weights_sha256": "a8b7f4790e02abc88301118b8559014a2d47222582289c93eeeab034ee8ca15d",
+  "adapter_bytes": 10653696
+}

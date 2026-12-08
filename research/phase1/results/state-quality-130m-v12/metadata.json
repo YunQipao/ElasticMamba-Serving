@@ -1,0 +1,22 @@
+{
+  "book_sha256": {
+    "98": "d54c2b80d40a40b982cd88852c6180bb944d95acdb028af3d0e01a1750681784",
+    "345": "96cd16eacdbfebae8fdda5591f66e0cc8ee76be18e0cd1aca02bc00615782d28",
+    "408": "87f8e832484792b761a510b953d67e3835fa46a9f4231a508bfeb914a98559ca",
+    "1260": "13414dee2951c3ee731d76d2ffd822016b2479c892162760c5d0eb2aa5fa7631"
+  },
+  "weights_sha256": "f786aff903d8b6f2cef67ff2b1db06a9f44e7780340e6ea6d3dead16b52fc501",
+  "ghost_sha256": "25ea462d4ee046465e6d233e8851f1d16e98fad60e5a10b6401fe9778a92bbda",
+  "basis_sha256": "90d0226f419cc42672dd2a880cf7931f191a7d7c34086f6f0fa787575e44cf3e",
+  "protection_sha256": "0546a1489843c7bdb244052f34bf33ac9d9d29addd79bdff3f5ed43756f46aa3",
+  "compute_plan_sha256": "591c4be37f4f32cf290c25b8e7ef734e339cb812a94f365ddb1eba648ac25fee",
+  "protected_layers": [
+    20,
+    19,
+    17,
+    12,
+    4,
+    5
+  ],
+  "scope": "empty-state FP32 prefill quality discovery"
+}

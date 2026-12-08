@@ -1,0 +1,7 @@
+{
+  "max_abs": 0.000152587890625,
+  "relative_l2": 6.823126925483222e-07,
+  "allclose": true,
+  "kl_reference_to_candidate": 1.704634687103882e-11,
+  "top1_agreement": 1.0
+}

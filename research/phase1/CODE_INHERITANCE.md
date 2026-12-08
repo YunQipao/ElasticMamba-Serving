@@ -37,3 +37,5 @@ elasticMamba 公共 HEAD 为 3f155f04a589db9466796167e7bbc5785f6477b6。State De
 |State Debt src/ssd_precision_cuda.py|elasticmamba/inherited/ssd_precision_cuda.py|逐字节保留，原 SHA-256 909ae12d64cc4e23a0da8fd2d68a6ef7bbf325393f0cea669fd600f0ddc1a15e。上游 Mamba a14b1dff0454a3bc27d9eb31355dc01e4b2490ec，Apache-2.0|
 |State Debt src/scan_precision.py|elasticmamba/inherited/scan_precision.py|原 SHA-256 0b9ba7c476538508f1b4d63268d1b6826a7a36b4f02732af55028858cb3af59d。仅改项目内 import，补丁仅影响本进程|
 |State Debt docs/Mamba-LICENSE|licenses/Mamba-LICENSE|逐字节保留 SHA-256 760939b000194d04548ede6a857bbe735d1695d8422ec85955c8e2bd7f4b95c5|
+
+Packed 对照按文件直接调用旧运行实现。服务器四个执行依赖的 SHA-256 与 Mac 旧项目只读副本一致。新 cuda_packed.py 使用固定请求入口和独立的 cache 初始化，保留旧模型内部实现和原属历史。 [Packed 代码摘要](results/packed-370m-b1-v13/metadata.json)
