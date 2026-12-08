@@ -37,3 +37,14 @@ Python 3.9、NumPy 2.0.2。加载公开权重额外使用 PyTorch 2.8.0。
     python -m elasticmamba.phase2_benchmark --help
 
 补充入口包括 `phase2_anchor`、`phase2_supplement` 和 `phase2_precision`。公开结果包含样本 ID、计数、数值门禁、计时和来源哈希。所有模型按单请求的固定宽度和固定状态布局运行。
+
+## Phase 3 状态执行和服务容量
+
+[Phase 3 研究目录](research/phase3/)记录 A100 执行分解、同缓存容量吞吐、固定 SLO 真实 GPU 到达回放、独立长距确认和量化对照。主要入口如下，输入文件按 [冻结协议](research/phase3/PROTOCOL.md) 准备。
+
+    python -m elasticmamba.phase3_profile --help
+    python -m elasticmamba.phase3_serving --help
+    python -m elasticmamba.phase3_long --help
+    python -m elasticmamba.phase3_summary research/phase3/results/serving
+
+同一请求固定模型配置。获得更多驻留槽位与获得更高的 SLO Goodput 分别验收。 [阶段判断](research/phase3/NEXT_RESEARCH_PLAN.md)

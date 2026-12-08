@@ -1,0 +1,1 @@
+{"model":"mamba2-370m","model_sha256":"a8b7f4790e02abc88301118b8559014a2d47222582289c93eeeab034ee8ca15d","basis_sha256":"daa824dd854b8be251b66a2376544a02010b17db0013abace6f04c3853edad39","plans_sha256":"cd3a035bb4ef2af0ee0339c712e6d120e3d588442a7f1bbcfd183caa5e2dbc0e","gpu":"NVIDIA A100-SXM4-40GB","torch":"2.7.0a0+7c8ec84dab.nv25.03"}

@@ -1,0 +1,53 @@
+{
+  "starting_commit": "a2bdfd6ef283ad89ca6169fb20e9e69d135f44a6",
+  "state_debt_readonly": "ce955a31139f94e6f69337ca4408b96d0a599bf7",
+  "frozen_runs_sha256": {
+    "profile": {
+      "source.tar.gz": "87860ff4b142209b3fabd3ff2c11adf27b6d98047051098240e2e2e227687db7",
+      "runner": "dc18cbc8c29f51461c251f337eb4f207148388ec6835083643472ffd27b06933"
+    },
+    "serving": {
+      "source.tar.gz": "332ed3fb2b7e43d2c9de426ad78bda3ba76354c28f84f297682e5436fd321bc9",
+      "runner": "18b78f1a3a8b61defb082453f2646a3fabe8c0c25940a908feab8b59e95daec9"
+    },
+    "hardware": {
+      "source.tar.gz": "52a0a96f0d12baa5ccda4233c3c046c790cbaf4dcfa394acb87f5a9e9d66d42b",
+      "quant.tar.gz": "eb128e1b65baeee1d6962151ad7667eb6b2b6c68f3a0ea915a7461e2364acf6f",
+      "runner": "4cd9e18928ef7d32de3e9582a6033597e0ac407eeccdf140b4da644322761513"
+    },
+    "follow": {
+      "source.tar.gz": "2fea2a6ed820efff1672b9675bb0cda2637c75688381c6e2bbb5f07a53fa7f06",
+      "runner": "9f1d296e1fd42124624aa16e3237d6292a1281ebd2b24819809820cd465cc46e"
+    },
+    "pause": {
+      "source.tar.gz": "bbf69c0fe67d6ca8a7cff37f501ee640863582e478db43f1732673142634dbcc",
+      "runner": "d482fe8c478f7919f48635a21463b4667886985f34e0638a88c34c02a93d8fc2"
+    },
+    "native128": {
+      "source.tar.gz": "1c22e7e5af878e7957913d07b3fde766337b79bd160f90607cb43f840efbc46e",
+      "runner": "54dfc3f1f95923174307f84cd592cac60efd796e0491af8b59135ffcc27cfcb8"
+    },
+    "qledger": {
+      "source.tar.gz": "06304dc7b57e82a475d3cf8447dee828556fc619ec3489214c753872345869b8",
+      "runner": "4227afc5125781cd57b96e8e2040287e44c8cb14ade8e2d8a917932623b1d944"
+    },
+    "longretry": {
+      "source.tar.gz": "5e5e8fe56930103fbd65127cb874e01865cfbb3df000d4c5d71d31f03e019d34",
+      "runner": "3383867bc129b7275265d3b1c725be943720aa38e21f872a9fe580301e337fa5"
+    },
+    "counterprobe": {
+      "source.tar.gz": "aa7ed1901b79a707d11b349f32b1a0bb091eb0f058081e16dd7fb99f17edd008",
+      "runner": "7af30b980731419fb94392b867ede36ce5c0ec5e0e1b578579eab673b3460a5d"
+    }
+  },
+  "quamba2": {
+    "w8a8": {
+      "revision": "f8d6c61359dce673926b10f552f8c9fac4cd305f",
+      "checkpoint_sha256": "054d750ece684dc9929a4d27da88231a3a03d572091ad95075debd4dcf3bc04b"
+    },
+    "w4a8": {
+      "revision": "bde5eac25aee14167ad3aed7058fe10fbc66b101",
+      "checkpoint_sha256": "733d81be1e1485e9ccf05b1b39534671d2cfc9b45eb9b6de4d9aee2a9ea036a7"
+    }
+  }
+}

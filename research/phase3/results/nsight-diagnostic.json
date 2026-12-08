@@ -1,0 +1,16 @@
+{
+  "device": "A100-SXM4-40GB",
+  "scope": "Nsight Compute counter collection",
+  "application_first_seconds": 448,
+  "application_kernel_counters_available": false,
+  "application_exit_status": [
+    143,
+    143,
+    143,
+    143
+  ],
+  "minimal_timeout_seconds": 90,
+  "minimal_exit_status": 124,
+  "minimal_kernel_counters_available": false,
+  "decision": "BLOCKED"
+}

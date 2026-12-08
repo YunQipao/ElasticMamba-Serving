@@ -1,0 +1,1 @@
+{"scope":"official W4A16 130M eager prefill/decode viability","weights":"054d750ece684dc9929a4d27da88231a3a03d572091ad95075debd4dcf3bc04b","model_bytes":168442536,"decode_tokens":8,"torch":"2.4.0+cu121","cuda_runtime":"12.1"}

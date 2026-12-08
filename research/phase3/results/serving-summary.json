@@ -1,0 +1,2284 @@
+[
+  {
+    "goodput": 0.9686646384794021,
+    "request_per_s": 23.24795132350565,
+    "decode_tokens_per_s": 1115.9016635282712,
+    "slo_completed": 2.0,
+    "elapsed_s": 2.0646982747130096,
+    "arena_cache_bytes": 258048000.0,
+    "graph_pool_bytes": 23068672.0,
+    "shared_resident_bytes": 517334784.0,
+    "peak_allocated_bytes": 835807744.0,
+    "peak_reserved_bytes": 1177550848.0,
+    "state_copy_device_ms": 19.98571190237999,
+    "host_offload_ms": 0.0,
+    "host_restore_ms": 0.0,
+    "peak_paused": 0.0,
+    "tier": "BASS112",
+    "mode": "continuous",
+    "recurrent_mib": 256,
+    "workload": "burst",
+    "pause": "none",
+    "fraction": 0,
+    "allocator_mib": null,
+    "percentiles_ms": {
+      "ttft": [
+        731.5371483564377,
+        1344.7661502053961,
+        1409.7080327337608
+      ],
+      "tpot": [
+        8.35243183610146,
+        13.253922393414541,
+        16.144506541313604
+      ],
+      "e2e": [
+        1126.4948057942092,
+        1543.8344573369247,
+        1564.6940162405372
+      ]
+    },
+    "p95_ms": {
+      "ttft": 1344.7661502053961,
+      "tpot": 13.253922393414541,
+      "e2e": 1543.8344573369247
+    },
+    "goodput_rounds": [
+      0.9689769061982252,
+      0.968352370760579
+    ],
+    "slots": [
+      15
+    ],
+    "sum_of_per_tier_peak_active": 15
+  },
+  {
+    "goodput": 9.445870941514428,
+    "request_per_s": 22.493973629150258,
+    "decode_tokens_per_s": 1079.7107341992123,
+    "slo_completed": 20.0,
+    "elapsed_s": 2.134973253123462,
+    "arena_cache_bytes": 258048000.0,
+    "graph_pool_bytes": 23068672.0,
+    "shared_resident_bytes": 517334784.0,
+    "peak_allocated_bytes": 835807744.0,
+    "peak_reserved_bytes": 1176502272.0,
+    "state_copy_device_ms": 20.623359993100166,
+    "host_offload_ms": 0.0,
+    "host_restore_ms": 0.0,
+    "peak_paused": 0.0,
+    "tier": "BASS112",
+    "mode": "continuous",
+    "recurrent_mib": 256,
+    "workload": "high",
+    "pause": "none",
+    "fraction": 0,
+    "allocator_mib": null,
+    "percentiles_ms": {
+      "ttft": [
+        326.93777017229183,
+        791.9017389621494,
+        817.4110203165396
+      ],
+      "tpot": [
+        8.780083793681115,
+        13.517681083249045,
+        14.921129528083842
+      ],
+      "e2e": [
+        843.9894205123245,
+        1182.0190911440545,
+        1223.201821435147
+      ]
+    },
+    "p95_ms": {
+      "ttft": 791.9017389621494,
+      "tpot": 13.517681083249045,
+      "e2e": 1182.0190911440545
+    },
+    "goodput_rounds": [
+      5.955837131924815,
+      12.93590475110404
+    ],
+    "slots": [
+      15
+    ],
+    "sum_of_per_tier_peak_active": 15
+  },
+  {
+    "goodput": 8.09054891036501,
+    "request_per_s": 8.09054891036501,
+    "decode_tokens_per_s": 388.34634769752046,
+    "slo_completed": 48.0,
+    "elapsed_s": 6.029685621615499,
+    "arena_cache_bytes": 258048000.0,
+    "graph_pool_bytes": 23068672.0,
+    "shared_resident_bytes": 517334784.0,
+    "peak_allocated_bytes": 835426816.0,
+    "peak_reserved_bytes": 1160773632.0,
+    "state_copy_device_ms": 20.232624024152756,
+    "host_offload_ms": 0.0,
+    "host_restore_ms": 0.0,
+    "peak_paused": 0.0,
+    "tier": "BASS112",
+    "mode": "continuous",
+    "recurrent_mib": 256,
+    "workload": "low",
+    "pause": "none",
+    "fraction": 0,
+    "allocator_mib": null,
+    "percentiles_ms": {
+      "ttft": [
+        51.41075204965556,
+        91.82150656993284,
+        108.91868331648246
+      ],
+      "tpot": [
+        3.2320986065315083,
+        7.193967529747168,
+        9.223058709321778
+      ],
+      "e2e": [
+        220.58859638947501,
+        421.11180118174457,
+        470.6690568644764
+      ]
+    },
+    "p95_ms": {
+      "ttft": 91.82150656993284,
+      "tpot": 7.193967529747168,
+      "e2e": 421.11180118174457
+    },
+    "goodput_rounds": [
+      9.115851034429799,
+      7.0652467863002215
+    ],
+    "slots": [
+      15
+    ],
+    "sum_of_per_tier_peak_active": 9
+  },
+  {
+    "goodput": 0.24755234618542174,
+    "request_per_s": 23.83484514960858,
+    "decode_tokens_per_s": 1144.0725671812118,
+    "slo_completed": 0.5,
+    "elapsed_s": 2.0138755501247942,
+    "arena_cache_bytes": 395673600.0,
+    "graph_pool_bytes": 23068672.0,
+    "shared_resident_bytes": 517334784.0,
+    "peak_allocated_bytes": 991823872.0,
+    "peak_reserved_bytes": 1491075072.0,
+    "state_copy_device_ms": 18.94687992334366,
+    "host_offload_ms": 0.0,
+    "host_restore_ms": 0.0,
+    "peak_paused": 0.0,
+    "tier": "BASS112",
+    "mode": "continuous",
+    "recurrent_mib": 384,
+    "workload": "burst",
+    "pause": "none",
+    "fraction": 0,
+    "allocator_mib": null,
+    "percentiles_ms": {
+      "ttft": [
+        687.6850954722613,
+        1271.600393485278,
+        1335.426301495172
+      ],
+      "tpot": [
+        11.386961403331952,
+        21.612391661983565,
+        25.546796796115814
+      ],
+      "e2e": [
+        1383.0533036962152,
+        1683.063299395144,
+        1683.063299395144
+      ]
+    },
+    "p95_ms": {
+      "ttft": 1271.600393485278,
+      "tpot": 21.612391661983565,
+      "e2e": 1683.063299395144
+    },
+    "goodput_rounds": [
+      0.4951046923708435,
+      0.0
+    ],
+    "slots": [
+      23
+    ],
+    "sum_of_per_tier_peak_active": 23
+  },
+  {
+    "goodput": 2.480441652987415,
+    "request_per_s": 23.692732739908312,
+    "decode_tokens_per_s": 1137.251171515599,
+    "slo_completed": 5.0,
+    "elapsed_s": 2.027227115817368,
+    "arena_cache_bytes": 395673600.0,
+    "graph_pool_bytes": 23068672.0,
+    "shared_resident_bytes": 517334784.0,
+    "peak_allocated_bytes": 988710912.0,
+    "peak_reserved_bytes": 1409286144.0,
+    "state_copy_device_ms": 19.475968047976494,
+    "host_offload_ms": 0.0,
+    "host_restore_ms": 0.0,
+    "peak_paused": 0.0,
+    "tier": "BASS112",
+    "mode": "continuous",
+    "recurrent_mib": 384,
+    "workload": "high",
+    "pause": "none",
+    "fraction": 0,
+    "allocator_mib": null,
+    "percentiles_ms": {
+      "ttft": [
+        287.45579363712056,
+        680.5558460135383,
+        701.4764474137426
+      ],
+      "tpot": [
+        12.830388735892484,
+        20.670110649007256,
+        23.955259681097232
+      ],
+      "e2e": [
+        895.1142123654943,
+        1322.7303281085542,
+        1352.444960866524
+      ]
+    },
+    "p95_ms": {
+      "ttft": 680.5558460135383,
+      "tpot": 20.670110649007256,
+      "e2e": 1322.7303281085542
+    },
+    "goodput_rounds": [
+      3.036283547970335,
+      1.9245997580044953
+    ],
+    "slots": [
+      23
+    ],
+    "sum_of_per_tier_peak_active": 23
+  },
+  {
+    "goodput": 1.5541882838869794,
+    "request_per_s": 11.503781590059674,
+    "decode_tokens_per_s": 552.1815163228644,
+    "slo_completed": 6.5,
+    "elapsed_s": 4.176342756021768,
+    "arena_cache_bytes": 17203200.0,
+    "graph_pool_bytes": 12582912.0,
+    "shared_resident_bytes": 517334784.0,
+    "peak_allocated_bytes": 589283328.0,
+    "peak_reserved_bytes": 790626304.0,
+    "state_copy_device_ms": 21.214783996343613,
+    "host_offload_ms": 0.0,
+    "host_restore_ms": 0.0,
+    "peak_paused": 0.0,
+    "tier": "BASS112",
+    "mode": "fcfs",
+    "recurrent_mib": 256,
+    "workload": "high",
+    "pause": "none",
+    "fraction": 0,
+    "allocator_mib": null,
+    "percentiles_ms": {
+      "ttft": [
+        1405.7662749470114,
+        2807.090608029162,
+        2925.7045946600665
+      ],
+      "tpot": [
+        1.044019649270922,
+        1.0503970785066485,
+        1.0572980331926374
+      ],
+      "e2e": [
+        1455.8779831782817,
+        2862.1723109842296,
+        2976.9692872189735
+      ]
+    },
+    "p95_ms": {
+      "ttft": 2807.090608029162,
+      "tpot": 1.0503970785066485,
+      "e2e": 2862.1723109842296
+    },
+    "goodput_rounds": [
+      1.4813583759606754,
+      1.6270181918132833
+    ],
+    "slots": [
+      1
+    ],
+    "sum_of_per_tier_peak_active": 1
+  },
+  {
+    "goodput": 3.1557460647583753,
+    "request_per_s": 21.639401586914573,
+    "decode_tokens_per_s": 1038.6912761718995,
+    "slo_completed": 7.0,
+    "elapsed_s": 2.2181770051829517,
+    "arena_cache_bytes": 258048000.0,
+    "graph_pool_bytes": 23068672.0,
+    "shared_resident_bytes": 517334784.0,
+    "peak_allocated_bytes": 835807744.0,
+    "peak_reserved_bytes": 1176502272.0,
+    "state_copy_device_ms": 19.843071922659874,
+    "host_offload_ms": 0.0,
+    "host_restore_ms": 0.0,
+    "peak_paused": 0.0,
+    "tier": "BASS112",
+    "mode": "fixed",
+    "recurrent_mib": 256,
+    "workload": "burst",
+    "pause": "none",
+    "fraction": 0,
+    "allocator_mib": null,
+    "percentiles_ms": {
+      "ttft": [
+        736.8363111745566,
+        1447.6446680491788,
+        1562.0510058896616
+      ],
+      "tpot": [
+        6.772804652428022,
+        15.913567104144018,
+        17.237575582548743
+      ],
+      "e2e": [
+        1069.4222305901349,
+        1695.8809299627317,
+        1721.22980594635
+      ]
+    },
+    "p95_ms": {
+      "ttft": 1447.6446680491788,
+      "tpot": 15.913567104144018,
+      "e2e": 1695.8809299627317
+    },
+    "goodput_rounds": [
+      3.153561313437691,
+      3.157930816079059
+    ],
+    "slots": [
+      15
+    ],
+    "sum_of_per_tier_peak_active": 15
+  },
+  {
+    "goodput": 7.6845724878944095,
+    "request_per_s": 21.689483833957073,
+    "decode_tokens_per_s": 1041.0952240299393,
+    "slo_completed": 17.0,
+    "elapsed_s": 2.2130640391260386,
+    "arena_cache_bytes": 258048000.0,
+    "graph_pool_bytes": 23068672.0,
+    "shared_resident_bytes": 517334784.0,
+    "peak_allocated_bytes": 835426816.0,
+    "peak_reserved_bytes": 1160773632.0,
+    "state_copy_device_ms": 19.70052807033062,
+    "host_offload_ms": 0.0,
+    "host_restore_ms": 0.0,
+    "peak_paused": 0.0,
+    "tier": "BASS112",
+    "mode": "fixed",
+    "recurrent_mib": 256,
+    "workload": "high",
+    "pause": "none",
+    "fraction": 0,
+    "allocator_mib": null,
+    "percentiles_ms": {
+      "ttft": [
+        405.61347611182316,
+        866.5980298141387,
+        910.9791024007022
+      ],
+      "tpot": [
+        6.64483408399974,
+        15.321543244499477,
+        17.01636861616862
+      ],
+      "e2e": [
+        758.5736849897767,
+        1161.2711170935777,
+        1232.4525796098435
+      ]
+    },
+    "p95_ms": {
+      "ttft": 866.5980298141387,
+      "tpot": 15.321543244499477,
+      "e2e": 1161.2711170935777
+    },
+    "goodput_rounds": [
+      6.31265806696484,
+      9.05648690882398
+    ],
+    "slots": [
+      15
+    ],
+    "sum_of_per_tier_peak_active": 15
+  },
+  {
+    "goodput": 0.9826951449066652,
+    "request_per_s": 23.584683477759967,
+    "decode_tokens_per_s": 1132.0648069324784,
+    "slo_completed": 2.0,
+    "elapsed_s": 2.0352510339580476,
+    "arena_cache_bytes": 258048000.0,
+    "graph_pool_bytes": 23068672.0,
+    "shared_resident_bytes": 517337088.0,
+    "peak_allocated_bytes": 836048896.0,
+    "peak_reserved_bytes": 1177550848.0,
+    "state_copy_device_ms": 18.401919931173325,
+    "host_offload_ms": 0.0,
+    "host_restore_ms": 0.0,
+    "peak_paused": 0.0,
+    "tier": "BASS112Joint",
+    "mode": "continuous",
+    "recurrent_mib": 256,
+    "workload": "burst",
+    "pause": "none",
+    "fraction": 0,
+    "allocator_mib": null,
+    "percentiles_ms": {
+      "ttft": [
+        712.1346681378782,
+        1313.551093242131,
+        1379.5412252051756
+      ],
+      "tpot": [
+        8.19829626561841,
+        13.009611497545848,
+        15.864635140605971
+      ],
+      "e2e": [
+        1104.428330436349,
+        1514.2476931912825,
+        1535.2474213577807
+      ]
+    },
+    "p95_ms": {
+      "ttft": 1313.551093242131,
+      "tpot": 13.009611497545848,
+      "e2e": 1514.2476931912825
+    },
+    "goodput_rounds": [
+      0.9788070207733657,
+      0.9865832690399647
+    ],
+    "slots": [
+      15
+    ],
+    "sum_of_per_tier_peak_active": 15
+  },
+  {
+    "goodput": 1.7989962026628392,
+    "request_per_s": 21.533210960671916,
+    "decode_tokens_per_s": 1033.5941261122518,
+    "slo_completed": 4.0,
+    "elapsed_s": 2.229172465391457,
+    "arena_cache_bytes": 258048000.0,
+    "graph_pool_bytes": 23068672.0,
+    "shared_resident_bytes": 517337088.0,
+    "peak_allocated_bytes": 836048896.0,
+    "peak_reserved_bytes": 1176502272.0,
+    "state_copy_device_ms": 18.95990400016308,
+    "host_offload_ms": 0.0,
+    "host_restore_ms": 0.0,
+    "peak_paused": 15.0,
+    "tier": "BASS112Joint",
+    "mode": "continuous",
+    "recurrent_mib": 256,
+    "workload": "burst",
+    "pause": "resident",
+    "fraction": 1.0,
+    "allocator_mib": 1536,
+    "percentiles_ms": {
+      "ttft": [
+        744.8840020224452,
+        1390.9361710073426,
+        1471.5037237433717
+      ],
+      "tpot": [
+        11.294263124000281,
+        15.769237326458095,
+        18.046075648016995
+      ],
+      "e2e": [
+        1320.0730259995908,
+        1699.576633167453,
+        1758.2740824623033
+      ]
+    },
+    "p95_ms": {
+      "ttft": 1390.9361710073426,
+      "tpot": 15.769237326458095,
+      "e2e": 1699.576633167453
+    },
+    "goodput_rounds": [
+      0.8926551674211499,
+      2.7053372379045286
+    ],
+    "slots": [
+      15
+    ],
+    "sum_of_per_tier_peak_active": 14
+  },
+  {
+    "goodput": 1.9201943184831523,
+    "request_per_s": 22.957872783530945,
+    "decode_tokens_per_s": 1101.9778936094854,
+    "slo_completed": 4.0,
+    "elapsed_s": 2.0908992369659245,
+    "arena_cache_bytes": 258048000.0,
+    "graph_pool_bytes": 23068672.0,
+    "shared_resident_bytes": 517337088.0,
+    "peak_allocated_bytes": 836048896.0,
+    "peak_reserved_bytes": 1176502272.0,
+    "state_copy_device_ms": 19.281823962926865,
+    "host_offload_ms": 0.0,
+    "host_restore_ms": 0.0,
+    "peak_paused": 8.0,
+    "tier": "BASS112Joint",
+    "mode": "continuous",
+    "recurrent_mib": 256,
+    "workload": "burst",
+    "pause": "resident",
+    "fraction": 0.5,
+    "allocator_mib": 1536,
+    "percentiles_ms": {
+      "ttft": [
+        732.7212700620294,
+        1370.8836170379072,
+        1433.929717936553
+      ],
+      "tpot": [
+        10.252205349388532,
+        16.614565302006667,
+        18.889490916917566
+      ],
+      "e2e": [
+        1296.9536751043051,
+        1585.1966057671234,
+        1624.5752321276814
+      ]
+    },
+    "p95_ms": {
+      "ttft": 1370.8836170379072,
+      "tpot": 16.614565302006667,
+      "e2e": 1585.1966057671234
+    },
+    "goodput_rounds": [
+      0.949539779458216,
+      2.8908488575080886
+    ],
+    "slots": [
+      15
+    ],
+    "sum_of_per_tier_peak_active": 14
+  },
+  {
+    "goodput": 9.923805645117804,
+    "request_per_s": 23.284376267866417,
+    "decode_tokens_per_s": 1117.650060857588,
+    "slo_completed": 20.5,
+    "elapsed_s": 2.0616510971449316,
+    "arena_cache_bytes": 258048000.0,
+    "graph_pool_bytes": 23068672.0,
+    "shared_resident_bytes": 517337088.0,
+    "peak_allocated_bytes": 836048896.0,
+    "peak_reserved_bytes": 1176502272.0,
+    "state_copy_device_ms": 18.526415914297104,
+    "host_offload_ms": 0.0,
+    "host_restore_ms": 0.0,
+    "peak_paused": 0.0,
+    "tier": "BASS112Joint",
+    "mode": "continuous",
+    "recurrent_mib": 256,
+    "workload": "high",
+    "pause": "none",
+    "fraction": 0,
+    "allocator_mib": null,
+    "percentiles_ms": {
+      "ttft": [
+        318.24667139843984,
+        725.3283706698475,
+        746.19960523898
+      ],
+      "tpot": [
+        8.675434553879313,
+        12.924770728568546,
+        14.669792088534454
+      ],
+      "e2e": [
+        795.3969446919248,
+        1111.9821599879956,
+        1153.375628726988
+      ]
+    },
+    "p95_ms": {
+      "ttft": 725.3283706698475,
+      "tpot": 12.924770728568546,
+      "e2e": 1111.9821599879956
+    },
+    "goodput_rounds": [
+      7.834573017111543,
+      12.013038273124065
+    ],
+    "slots": [
+      15
+    ],
+    "sum_of_per_tier_peak_active": 15
+  },
+  {
+    "goodput": 3.995551636201985,
+    "request_per_s": 21.309608726410588,
+    "decode_tokens_per_s": 1022.8612188677082,
+    "slo_completed": 9.0,
+    "elapsed_s": 2.25307096587494,
+    "arena_cache_bytes": 258048000.0,
+    "graph_pool_bytes": 23068672.0,
+    "shared_resident_bytes": 517337088.0,
+    "peak_allocated_bytes": 835667968.0,
+    "peak_reserved_bytes": 1160773632.0,
+    "state_copy_device_ms": 19.71200005710125,
+    "host_offload_ms": 0.0,
+    "host_restore_ms": 0.0,
+    "peak_paused": 12.5,
+    "tier": "BASS112Joint",
+    "mode": "continuous",
+    "recurrent_mib": 256,
+    "workload": "high",
+    "pause": "resident",
+    "fraction": 1.0,
+    "allocator_mib": 1536,
+    "percentiles_ms": {
+      "ttft": [
+        358.72876940228923,
+        808.3485662254468,
+        839.9619354451821
+      ],
+      "tpot": [
+        11.401972817111528,
+        16.002625934197567,
+        17.611853995913407
+      ],
+      "e2e": [
+        959.2703472098688,
+        1183.4375043831901,
+        1282.685165194928
+      ]
+    },
+    "p95_ms": {
+      "ttft": 808.3485662254468,
+      "tpot": 16.002625934197567,
+      "e2e": 1183.4375043831901
+    },
+    "goodput_rounds": [
+      4.0588785193376635,
+      3.9322247530663073
+    ],
+    "slots": [
+      15
+    ],
+    "sum_of_per_tier_peak_active": 14
+  },
+  {
+    "goodput": 5.9274940700988505,
+    "request_per_s": 22.746617980919396,
+    "decode_tokens_per_s": 1091.8376630841308,
+    "slo_completed": 12.5,
+    "elapsed_s": 2.1107743815518916,
+    "arena_cache_bytes": 258048000.0,
+    "graph_pool_bytes": 23068672.0,
+    "shared_resident_bytes": 517337088.0,
+    "peak_allocated_bytes": 835667968.0,
+    "peak_reserved_bytes": 1160773632.0,
+    "state_copy_device_ms": 19.05356802046299,
+    "host_offload_ms": 0.0,
+    "host_restore_ms": 0.0,
+    "peak_paused": 6.5,
+    "tier": "BASS112Joint",
+    "mode": "continuous",
+    "recurrent_mib": 256,
+    "workload": "high",
+    "pause": "resident",
+    "fraction": 0.5,
+    "allocator_mib": 1536,
+    "percentiles_ms": {
+      "ttft": [
+        343.6161693458347,
+        779.3728892079737,
+        798.6523500368746
+      ],
+      "tpot": [
+        10.518925606447738,
+        16.918250011076452,
+        18.18051912545343
+      ],
+      "e2e": [
+        918.1508642780723,
+        1118.4750525150744,
+        1190.1905026926524
+      ]
+    },
+    "p95_ms": {
+      "ttft": 779.3728892079737,
+      "tpot": 16.918250011076452,
+      "e2e": 1118.4750525150744
+    },
+    "goodput_rounds": [
+      6.261828946594045,
+      5.593159193603656
+    ],
+    "slots": [
+      15
+    ],
+    "sum_of_per_tier_peak_active": 14
+  },
+  {
+    "goodput": 8.080288408713633,
+    "request_per_s": 8.080288408713633,
+    "decode_tokens_per_s": 387.85384361825436,
+    "slo_completed": 48.0,
+    "elapsed_s": 6.036076717078686,
+    "arena_cache_bytes": 258048000.0,
+    "graph_pool_bytes": 23068672.0,
+    "shared_resident_bytes": 517337088.0,
+    "peak_allocated_bytes": 835667968.0,
+    "peak_reserved_bytes": 1160773632.0,
+    "state_copy_device_ms": 18.49086393415928,
+    "host_offload_ms": 0.0,
+    "host_restore_ms": 0.0,
+    "peak_paused": 0.0,
+    "tier": "BASS112Joint",
+    "mode": "continuous",
+    "recurrent_mib": 256,
+    "workload": "low",
+    "pause": "none",
+    "fraction": 0,
+    "allocator_mib": null,
+    "percentiles_ms": {
+      "ttft": [
+        49.97094319198714,
+        89.58538926376744,
+        103.79840069629088
+      ],
+      "tpot": [
+        3.2301325045409612,
+        6.637568926453239,
+        8.80206938731135
+      ],
+      "e2e": [
+        212.8672659488775,
+        399.3109161352618,
+        463.2496111914726
+      ]
+    },
+    "p95_ms": {
+      "ttft": 89.58538926376744,
+      "tpot": 6.637568926453239,
+      "e2e": 399.3109161352618
+    },
+    "goodput_rounds": [
+      9.097692353222122,
+      7.062884464205143
+    ],
+    "slots": [
+      15
+    ],
+    "sum_of_per_tier_peak_active": 9
+  },
+  {
+    "goodput": 0.0,
+    "request_per_s": 23.55173632525029,
+    "decode_tokens_per_s": 1130.4833436120139,
+    "slo_completed": 0.0,
+    "elapsed_s": 2.0380856804549694,
+    "arena_cache_bytes": 254312448.0,
+    "graph_pool_bytes": 23068672.0,
+    "shared_resident_bytes": 516307200.0,
+    "peak_allocated_bytes": 835544064.0,
+    "peak_reserved_bytes": 1172307968.0,
+    "state_copy_device_ms": 19.229887887835503,
+    "host_offload_ms": 50.80937361344695,
+    "host_restore_ms": 51.64215248078108,
+    "peak_paused": 48.0,
+    "tier": "PackedFull",
+    "mode": "continuous",
+    "recurrent_mib": 256,
+    "workload": "burst",
+    "pause": "host",
+    "fraction": 1.0,
+    "allocator_mib": 1536,
+    "percentiles_ms": {
+      "ttft": [
+        560.5910033918917,
+        1007.2441876167431,
+        1069.5167519384995
+      ],
+      "tpot": [
+        20.808564167964505,
+        45.98911403809325,
+        49.89958422258496
+      ],
+      "e2e": [
+        1546.8036010861397,
+        1728.796534705907,
+        1796.8036010861397
+      ]
+    },
+    "p95_ms": {
+      "ttft": 1007.2441876167431,
+      "tpot": 45.98911403809325,
+      "e2e": 1728.796534705907
+    },
+    "goodput_rounds": [
+      0.0,
+      0.0
+    ],
+    "slots": [
+      13
+    ],
+    "sum_of_per_tier_peak_active": 13
+  },
+  {
+    "goodput": 0.25734832896867244,
+    "request_per_s": 24.631657437863442,
+    "decode_tokens_per_s": 1182.3195570174453,
+    "slo_completed": 0.5,
+    "elapsed_s": 1.948729224037379,
+    "arena_cache_bytes": 254312448.0,
+    "graph_pool_bytes": 23068672.0,
+    "shared_resident_bytes": 516307200.0,
+    "peak_allocated_bytes": 835544064.0,
+    "peak_reserved_bytes": 1172307968.0,
+    "state_copy_device_ms": 18.728399977087975,
+    "host_offload_ms": 25.179102085530758,
+    "host_restore_ms": 24.394099600613117,
+    "peak_paused": 13.0,
+    "tier": "PackedFull",
+    "mode": "continuous",
+    "recurrent_mib": 256,
+    "workload": "burst",
+    "pause": "host",
+    "fraction": 0.5,
+    "allocator_mib": 1536,
+    "percentiles_ms": {
+      "ttft": [
+        573.9740130957216,
+        1194.7215603664517,
+        1255.9990173391998
+      ],
+      "tpot": [
+        10.848305264516966,
+        27.082828051788965,
+        30.924580237187914
+      ],
+      "e2e": [
+        1052.9144708998501,
+        1636.129735969007,
+        1641.0408148169518
+      ]
+    },
+    "p95_ms": {
+      "ttft": 1194.7215603664517,
+      "tpot": 27.082828051788965,
+      "e2e": 1636.129735969007
+    },
+    "goodput_rounds": [
+      0.5146966579373449,
+      0.0
+    ],
+    "slots": [
+      13
+    ],
+    "sum_of_per_tier_peak_active": 13
+  },
+  {
+    "goodput": 4.325451475159975,
+    "request_per_s": 24.421507778687975,
+    "decode_tokens_per_s": 1172.2323733770227,
+    "slo_completed": 8.5,
+    "elapsed_s": 1.965500510763377,
+    "arena_cache_bytes": 254312448.0,
+    "graph_pool_bytes": 23068672.0,
+    "shared_resident_bytes": 516307200.0,
+    "peak_allocated_bytes": 835544064.0,
+    "peak_reserved_bytes": 1173356544.0,
+    "state_copy_device_ms": 19.732127875089645,
+    "host_offload_ms": 0.0,
+    "host_restore_ms": 0.0,
+    "peak_paused": 0.0,
+    "tier": "PackedFull",
+    "mode": "continuous",
+    "recurrent_mib": 256,
+    "workload": "burst",
+    "pause": "none",
+    "fraction": 0,
+    "allocator_mib": null,
+    "percentiles_ms": {
+      "ttft": [
+        669.2766919732094,
+        1222.4881044356152,
+        1339.466052413918
+      ],
+      "tpot": [
+        6.849932367913425,
+        10.6419097410253,
+        13.086673952930145
+      ],
+      "e2e": [
+        971.2956263683736,
+        1446.1487414315343,
+        1539.1228329390287
+      ]
+    },
+    "p95_ms": {
+      "ttft": 1222.4881044356152,
+      "tpot": 10.6419097410253,
+      "e2e": 1446.1487414315343
+    },
+    "goodput_rounds": [
+      4.593603216815628,
+      4.057299733504322
+    ],
+    "slots": [
+      13
+    ],
+    "sum_of_per_tier_peak_active": 13
+  },
+  {
+    "goodput": 4.772516786555592,
+    "request_per_s": 22.90808057546684,
+    "decode_tokens_per_s": 1099.5878676224083,
+    "slo_completed": 10.0,
+    "elapsed_s": 2.095333204139024,
+    "arena_cache_bytes": 254312448.0,
+    "graph_pool_bytes": 23068672.0,
+    "shared_resident_bytes": 516307200.0,
+    "peak_allocated_bytes": 835544064.0,
+    "peak_reserved_bytes": 1172307968.0,
+    "state_copy_device_ms": 18.205856040120125,
+    "host_offload_ms": 0.0,
+    "host_restore_ms": 0.0,
+    "peak_paused": 13.0,
+    "tier": "PackedFull",
+    "mode": "continuous",
+    "recurrent_mib": 256,
+    "workload": "burst",
+    "pause": "resident",
+    "fraction": 1.0,
+    "allocator_mib": 1536,
+    "percentiles_ms": {
+      "ttft": [
+        656.677363673225,
+        1290.3839592589065,
+        1362.1403303788975
+      ],
+      "tpot": [
+        9.647789902373916,
+        11.871034430805594,
+        14.235296504339203
+      ],
+      "e2e": [
+        1141.614598222077,
+        1516.0766318207607,
+        1596.9201692473143
+      ]
+    },
+    "p95_ms": {
+      "ttft": 1290.3839592589065,
+      "tpot": 11.871034430805594,
+      "e2e": 1516.0766318207607
+    },
+    "goodput_rounds": [
+      4.777935256756444,
+      4.76709831635474
+    ],
+    "slots": [
+      13
+    ],
+    "sum_of_per_tier_peak_active": 11
+  },
+  {
+    "goodput": 3.9567380972478343,
+    "request_per_s": 23.740428583487006,
+    "decode_tokens_per_s": 1139.5405720073763,
+    "slo_completed": 8.0,
+    "elapsed_s": 2.021870192140341,
+    "arena_cache_bytes": 254312448.0,
+    "graph_pool_bytes": 23068672.0,
+    "shared_resident_bytes": 516307200.0,
+    "peak_allocated_bytes": 835544064.0,
+    "peak_reserved_bytes": 1172307968.0,
+    "state_copy_device_ms": 19.403279930353165,
+    "host_offload_ms": 0.0,
+    "host_restore_ms": 0.0,
+    "peak_paused": 7.0,
+    "tier": "PackedFull",
+    "mode": "continuous",
+    "recurrent_mib": 256,
+    "workload": "burst",
+    "pause": "resident",
+    "fraction": 0.5,
+    "allocator_mib": 1536,
+    "percentiles_ms": {
+      "ttft": [
+        674.9674493912607,
+        1306.2095920788124,
+        1382.799446019344
+      ],
+      "tpot": [
+        8.8365947449347,
+        13.887448918103473,
+        15.53820768647711
+      ],
+      "e2e": [
+        1137.2809684835374,
+        1501.9124764949083,
+        1514.5611025532708
+      ]
+    },
+    "p95_ms": {
+      "ttft": 1306.2095920788124,
+      "tpot": 13.887448918103473,
+      "e2e": 1501.9124764949083
+    },
+    "goodput_rounds": [
+      3.9521371838688424,
+      3.9613390106268263
+    ],
+    "slots": [
+      13
+    ],
+    "sum_of_per_tier_peak_active": 12
+  },
+  {
+    "goodput": 1.939391123913245,
+    "request_per_s": 19.54842325789596,
+    "decode_tokens_per_s": 938.3243163790061,
+    "slo_completed": 4.0,
+    "elapsed_s": 2.5479203485883772,
+    "arena_cache_bytes": 254312448.0,
+    "graph_pool_bytes": 23068672.0,
+    "shared_resident_bytes": 516307200.0,
+    "peak_allocated_bytes": 835544064.0,
+    "peak_reserved_bytes": 1194328064.0,
+    "state_copy_device_ms": 19.268848031759262,
+    "host_offload_ms": 525.4966248758137,
+    "host_restore_ms": 50.88152037933469,
+    "peak_paused": 39.5,
+    "tier": "PackedFull",
+    "mode": "continuous",
+    "recurrent_mib": 256,
+    "workload": "high",
+    "pause": "host",
+    "fraction": 1.0,
+    "allocator_mib": 1536,
+    "percentiles_ms": {
+      "ttft": [
+        349.0201292366622,
+        862.6335206662998,
+        891.1182927224904
+      ],
+      "tpot": [
+        26.37478163524065,
+        53.71087562452885,
+        58.78717623563717
+      ],
+      "e2e": [
+        1647.5169949841088,
+        2065.371002211047,
+        2182.31280280625
+      ]
+    },
+    "p95_ms": {
+      "ttft": 862.6335206662998,
+      "tpot": 53.71087562452885,
+      "e2e": 2065.371002211047
+    },
+    "goodput_rounds": [
+      0.0,
+      3.87878224782649
+    ],
+    "slots": [
+      13
+    ],
+    "sum_of_per_tier_peak_active": 13
+  },
+  {
+    "goodput": 4.570547820459831,
+    "request_per_s": 22.53826507246842,
+    "decode_tokens_per_s": 1081.8367234784841,
+    "slo_completed": 9.5,
+    "elapsed_s": 2.132473850157112,
+    "arena_cache_bytes": 254312448.0,
+    "graph_pool_bytes": 23068672.0,
+    "shared_resident_bytes": 516307200.0,
+    "peak_allocated_bytes": 835544064.0,
+    "peak_reserved_bytes": 1194328064.0,
+    "state_copy_device_ms": 18.790688008069992,
+    "host_offload_ms": 150.9782993234694,
+    "host_restore_ms": 24.50324362143874,
+    "peak_paused": 9.5,
+    "tier": "PackedFull",
+    "mode": "continuous",
+    "recurrent_mib": 256,
+    "workload": "high",
+    "pause": "host",
+    "fraction": 0.5,
+    "allocator_mib": 1536,
+    "percentiles_ms": {
+      "ttft": [
+        376.88505433433636,
+        798.5246761717797,
+        817.0672014814495
+      ],
+      "tpot": [
+        11.378592760593165,
+        26.238936344452664,
+        30.521704652928754
+      ],
+      "e2e": [
+        965.6570994791718,
+        1241.065151173289,
+        1274.9584467911432
+      ]
+    },
+    "p95_ms": {
+      "ttft": 798.5246761717797,
+      "tpot": 26.238936344452664,
+      "e2e": 1241.065151173289
+    },
+    "goodput_rounds": [
+      1.3579417863213739,
+      7.783153854598288
+    ],
+    "slots": [
+      13
+    ],
+    "sum_of_per_tier_peak_active": 13
+  },
+  {
+    "goodput": 12.252669169222598,
+    "request_per_s": 24.089843928696673,
+    "decode_tokens_per_s": 1156.3125085774404,
+    "slo_completed": 24.5,
+    "elapsed_s": 1.9930288419127464,
+    "arena_cache_bytes": 254312448.0,
+    "graph_pool_bytes": 23068672.0,
+    "shared_resident_bytes": 516307200.0,
+    "peak_allocated_bytes": 835544064.0,
+    "peak_reserved_bytes": 1172307968.0,
+    "state_copy_device_ms": 19.851263865828514,
+    "host_offload_ms": 0.0,
+    "host_restore_ms": 0.0,
+    "peak_paused": 0.0,
+    "tier": "PackedFull",
+    "mode": "continuous",
+    "recurrent_mib": 256,
+    "workload": "high",
+    "pause": "none",
+    "fraction": 0,
+    "allocator_mib": null,
+    "percentiles_ms": {
+      "ttft": [
+        289.0161638420908,
+        673.7135501128585,
+        719.110509435895
+      ],
+      "tpot": [
+        7.487265727831982,
+        10.772955674110563,
+        12.381805839540903
+      ],
+      "e2e": [
+        682.2756595935336,
+        981.9683865614963,
+        1075.329444091331
+      ]
+    },
+    "p95_ms": {
+      "ttft": 673.7135501128585,
+      "tpot": 10.772955674110563,
+      "e2e": 981.9683865614963
+    },
+    "goodput_rounds": [
+      9.684760443280666,
+      14.82057789516453
+    ],
+    "slots": [
+      13
+    ],
+    "sum_of_per_tier_peak_active": 13
+  },
+  {
+    "goodput": 10.562935868062347,
+    "request_per_s": 22.587431006801637,
+    "decode_tokens_per_s": 1084.1966883264784,
+    "slo_completed": 22.5,
+    "elapsed_s": 2.1255623726174235,
+    "arena_cache_bytes": 254312448.0,
+    "graph_pool_bytes": 23068672.0,
+    "shared_resident_bytes": 516307200.0,
+    "peak_allocated_bytes": 835544064.0,
+    "peak_reserved_bytes": 1194328064.0,
+    "state_copy_device_ms": 18.10825604200363,
+    "host_offload_ms": 0.0,
+    "host_restore_ms": 0.0,
+    "peak_paused": 11.5,
+    "tier": "PackedFull",
+    "mode": "continuous",
+    "recurrent_mib": 256,
+    "workload": "high",
+    "pause": "resident",
+    "fraction": 1.0,
+    "allocator_mib": 1536,
+    "percentiles_ms": {
+      "ttft": [
+        302.4860969086079,
+        715.9518356653878,
+        741.2388845474369
+      ],
+      "tpot": [
+        9.451245336094871,
+        12.351854451117106,
+        13.7321924486605
+      ],
+      "e2e": [
+        818.0215318244495,
+        1032.8563457785433,
+        1107.334530312948
+      ]
+    },
+    "p95_ms": {
+      "ttft": 715.9518356653878,
+      "tpot": 12.351854451117106,
+      "e2e": 1032.8563457785433
+    },
+    "goodput_rounds": [
+      9.076151224328258,
+      12.049720511796433
+    ],
+    "slots": [
+      13
+    ],
+    "sum_of_per_tier_peak_active": 11
+  },
+  {
+    "goodput": 9.022444022355003,
+    "request_per_s": 23.463095981355842,
+    "decode_tokens_per_s": 1126.2286071050808,
+    "slo_completed": 18.5,
+    "elapsed_s": 2.046063166577369,
+    "arena_cache_bytes": 254312448.0,
+    "graph_pool_bytes": 23068672.0,
+    "shared_resident_bytes": 516307200.0,
+    "peak_allocated_bytes": 835544064.0,
+    "peak_reserved_bytes": 1194328064.0,
+    "state_copy_device_ms": 19.348991960287094,
+    "host_offload_ms": 0.0,
+    "host_restore_ms": 0.0,
+    "peak_paused": 5.5,
+    "tier": "PackedFull",
+    "mode": "continuous",
+    "recurrent_mib": 256,
+    "workload": "high",
+    "pause": "resident",
+    "fraction": 0.5,
+    "allocator_mib": 1536,
+    "percentiles_ms": {
+      "ttft": [
+        311.65001884036644,
+        726.6882514483428,
+        756.6217568830498
+      ],
+      "tpot": [
+        8.716094915143913,
+        14.01577077122056,
+        14.988013215479441
+      ],
+      "e2e": [
+        796.4671422968445,
+        1005.1574631527197,
+        1047.902675937293
+      ]
+    },
+    "p95_ms": {
+      "ttft": 726.6882514483428,
+      "tpot": 14.01577077122056,
+      "e2e": 1005.1574631527197
+    },
+    "goodput_rounds": [
+      7.420607010427535,
+      10.624281034282474
+    ],
+    "slots": [
+      13
+    ],
+    "sum_of_per_tier_peak_active": 12
+  },
+  {
+    "goodput": 8.129438550906377,
+    "request_per_s": 8.129438550906377,
+    "decode_tokens_per_s": 390.21305044350606,
+    "slo_completed": 48.0,
+    "elapsed_s": 6.00216724537313,
+    "arena_cache_bytes": 254312448.0,
+    "graph_pool_bytes": 23068672.0,
+    "shared_resident_bytes": 516307200.0,
+    "peak_allocated_bytes": 835544064.0,
+    "peak_reserved_bytes": 1194328064.0,
+    "state_copy_device_ms": 20.553999960422516,
+    "host_offload_ms": 0.0,
+    "host_restore_ms": 0.0,
+    "peak_paused": 0.0,
+    "tier": "PackedFull",
+    "mode": "continuous",
+    "recurrent_mib": 256,
+    "workload": "low",
+    "pause": "none",
+    "fraction": 0,
+    "allocator_mib": null,
+    "percentiles_ms": {
+      "ttft": [
+        48.847762318304405,
+        92.90403732461004,
+        108.1659950566648
+      ],
+      "tpot": [
+        2.703606922295876,
+        5.783241696917685,
+        7.2155479789944375
+      ],
+      "e2e": [
+        178.34748482783027,
+        333.2201207660602,
+        395.5263004831362
+      ]
+    },
+    "p95_ms": {
+      "ttft": 92.90403732461004,
+      "tpot": 5.783241696917685,
+      "e2e": 333.2201207660602
+    },
+    "goodput_rounds": [
+      9.166620107328173,
+      7.092256994484582
+    ],
+    "slots": [
+      13
+    ],
+    "sum_of_per_tier_peak_active": 9
+  },
+  {
+    "goodput": 1.0737873758139684,
+    "request_per_s": 25.77089701953524,
+    "decode_tokens_per_s": 1237.0030569376916,
+    "slo_completed": 2.0,
+    "elapsed_s": 1.8625680687837303,
+    "arena_cache_bytes": 391249920.0,
+    "graph_pool_bytes": 23068672.0,
+    "shared_resident_bytes": 516307200.0,
+    "peak_allocated_bytes": 987717632.0,
+    "peak_reserved_bytes": 1468006400.0,
+    "state_copy_device_ms": 18.971312031149864,
+    "host_offload_ms": 0.0,
+    "host_restore_ms": 0.0,
+    "peak_paused": 0.0,
+    "tier": "PackedFull",
+    "mode": "continuous",
+    "recurrent_mib": 384,
+    "workload": "burst",
+    "pause": "none",
+    "fraction": 0,
+    "allocator_mib": null,
+    "percentiles_ms": {
+      "ttft": [
+        600.3165394067764,
+        1133.4360641427338,
+        1221.2900490080938
+      ],
+      "tpot": [
+        9.291754598962143,
+        16.663902130312636,
+        20.0685421009257
+      ],
+      "e2e": [
+        1090.4394150711596,
+        1384.795708116144,
+        1472.0705049671235
+      ]
+    },
+    "p95_ms": {
+      "ttft": 1133.4360641427338,
+      "tpot": 16.663902130312636,
+      "e2e": 1384.795708116144
+    },
+    "goodput_rounds": [
+      1.0748821261395418,
+      1.072692625488395
+    ],
+    "slots": [
+      20
+    ],
+    "sum_of_per_tier_peak_active": 20
+  },
+  {
+    "goodput": 10.961844972915298,
+    "request_per_s": 25.21431247966,
+    "decode_tokens_per_s": 1210.28699902368,
+    "slo_completed": 21.0,
+    "elapsed_s": 1.9042002749629319,
+    "arena_cache_bytes": 391249920.0,
+    "graph_pool_bytes": 23068672.0,
+    "shared_resident_bytes": 516307200.0,
+    "peak_allocated_bytes": 978055168.0,
+    "peak_reserved_bytes": 1523580928.0,
+    "state_copy_device_ms": 19.02028813958168,
+    "host_offload_ms": 0.0,
+    "host_restore_ms": 0.0,
+    "peak_paused": 0.0,
+    "tier": "PackedFull",
+    "mode": "continuous",
+    "recurrent_mib": 384,
+    "workload": "high",
+    "pause": "none",
+    "fraction": 0,
+    "allocator_mib": null,
+    "percentiles_ms": {
+      "ttft": [
+        242.39403258942943,
+        575.9382226519351,
+        612.2059602209739
+      ],
+      "tpot": [
+        9.189880187477684,
+        15.596432836537131,
+        17.508963998989202
+      ],
+      "e2e": [
+        744.8900884877037,
+        1046.6094207212213,
+        1085.5492366862659
+      ]
+    },
+    "p95_ms": {
+      "ttft": 575.9382226519351,
+      "tpot": 15.596432836537131,
+      "e2e": 1046.6094207212213
+    },
+    "goodput_rounds": [
+      6.9416784940955045,
+      14.98201145173509
+    ],
+    "slots": [
+      20
+    ],
+    "sum_of_per_tier_peak_active": 20
+  },
+  {
+    "goodput": 2.5826184299713812,
+    "request_per_s": 13.77054457539936,
+    "decode_tokens_per_s": 660.9861396191693,
+    "slo_completed": 9.0,
+    "elapsed_s": 3.4857183466665447,
+    "arena_cache_bytes": 19562496.0,
+    "graph_pool_bytes": 12582912.0,
+    "shared_resident_bytes": 516307200.0,
+    "peak_allocated_bytes": 591957504.0,
+    "peak_reserved_bytes": 821035008.0,
+    "state_copy_device_ms": 19.070912048220634,
+    "host_offload_ms": 0.0,
+    "host_restore_ms": 0.0,
+    "peak_paused": 0.0,
+    "tier": "PackedFull",
+    "mode": "fcfs",
+    "recurrent_mib": 256,
+    "workload": "high",
+    "pause": "none",
+    "fraction": 0,
+    "allocator_mib": null,
+    "percentiles_ms": {
+      "ttft": [
+        1084.878670451501,
+        2161.3319620708953,
+        2252.7146130013098
+      ],
+      "tpot": [
+        0.8348934716195799,
+        0.8362359149032272,
+        0.844638649650733
+      ],
+      "e2e": [
+        1124.947352036172,
+        2205.3793666870347,
+        2293.7162224114686
+      ]
+    },
+    "p95_ms": {
+      "ttft": 2161.3319620708953,
+      "tpot": 0.8362359149032272,
+      "e2e": 2205.3793666870347
+    },
+    "goodput_rounds": [
+      2.2899601858945506,
+      2.875276674048212
+    ],
+    "slots": [
+      1
+    ],
+    "sum_of_per_tier_peak_active": 1
+  },
+  {
+    "goodput": 4.816015717810034,
+    "request_per_s": 24.329512696800663,
+    "decode_tokens_per_s": 1167.8166094464318,
+    "slo_completed": 9.5,
+    "elapsed_s": 1.9729321543127298,
+    "arena_cache_bytes": 254312448.0,
+    "graph_pool_bytes": 23068672.0,
+    "shared_resident_bytes": 516307200.0,
+    "peak_allocated_bytes": 835544064.0,
+    "peak_reserved_bytes": 1172307968.0,
+    "state_copy_device_ms": 18.67097593843937,
+    "host_offload_ms": 0.0,
+    "host_restore_ms": 0.0,
+    "peak_paused": 0.0,
+    "tier": "PackedFull",
+    "mode": "fixed",
+    "recurrent_mib": 256,
+    "workload": "burst",
+    "pause": "none",
+    "fraction": 0,
+    "allocator_mib": null,
+    "percentiles_ms": {
+      "ttft": [
+        643.4620737563819,
+        1288.1394617026672,
+        1347.7396158780903
+      ],
+      "tpot": [
+        5.455260718008503,
+        12.367747811367733,
+        13.687155361403711
+      ],
+      "e2e": [
+        1008.9292381890118,
+        1472.9284518398345,
+        1472.9284518398345
+      ]
+    },
+    "p95_ms": {
+      "ttft": 1288.1394617026672,
+      "tpot": 12.367747811367733,
+      "e2e": 1472.9284518398345
+    },
+    "goodput_rounds": [
+      4.54738969242187,
+      5.0846417431981985
+    ],
+    "slots": [
+      13
+    ],
+    "sum_of_per_tier_peak_active": 13
+  },
+  {
+    "goodput": 12.310977316737628,
+    "request_per_s": 23.74331115147713,
+    "decode_tokens_per_s": 1139.6789352709025,
+    "slo_completed": 25.0,
+    "elapsed_s": 2.0232041510753334,
+    "arena_cache_bytes": 254312448.0,
+    "graph_pool_bytes": 23068672.0,
+    "shared_resident_bytes": 516307200.0,
+    "peak_allocated_bytes": 835544064.0,
+    "peak_reserved_bytes": 1194328064.0,
+    "state_copy_device_ms": 18.48635198175907,
+    "host_offload_ms": 0.0,
+    "host_restore_ms": 0.0,
+    "peak_paused": 0.0,
+    "tier": "PackedFull",
+    "mode": "fixed",
+    "recurrent_mib": 256,
+    "workload": "high",
+    "pause": "none",
+    "fraction": 0,
+    "allocator_mib": null,
+    "percentiles_ms": {
+      "ttft": [
+        296.8023875069706,
+        730.6230645574152,
+        750.7709939910726
+      ],
+      "tpot": [
+        5.070434734079754,
+        12.284424710378515,
+        13.405590093752835
+      ],
+      "e2e": [
+        569.0554896480329,
+        922.5815065550912,
+        980.211451124572
+      ]
+    },
+    "p95_ms": {
+      "ttft": 730.6230645574152,
+      "tpot": 12.284424710378515,
+      "e2e": 922.5815065550912
+    },
+    "goodput_rounds": [
+      10.678184145718973,
+      13.943770487756284
+    ],
+    "slots": [
+      13
+    ],
+    "sum_of_per_tier_peak_active": 13
+  },
+  {
+    "goodput": 0.9492802899718918,
+    "request_per_s": 22.782726959325405,
+    "decode_tokens_per_s": 1093.5708940476193,
+    "slo_completed": 2.0,
+    "elapsed_s": 2.106860470958054,
+    "arena_cache_bytes": 258048000.0,
+    "graph_pool_bytes": 23068672.0,
+    "shared_resident_bytes": 517334784.0,
+    "peak_allocated_bytes": 850016768.0,
+    "peak_reserved_bytes": 1195376640.0,
+    "state_copy_device_ms": 19.710895985364914,
+    "host_offload_ms": 0.0,
+    "host_restore_ms": 0.0,
+    "peak_paused": 0.0,
+    "tier": "SPAR112",
+    "mode": "continuous",
+    "recurrent_mib": 256,
+    "workload": "burst",
+    "pause": "none",
+    "fraction": 0,
+    "allocator_mib": null,
+    "percentiles_ms": {
+      "ttft": [
+        755.2271417807788,
+        1382.5483395252377,
+        1447.3515632376077
+      ],
+      "tpot": [
+        8.503767545334995,
+        13.59372597071342,
+        16.55378097042558
+      ],
+      "e2e": [
+        1157.1093695238233,
+        1583.5728312144056,
+        1606.856761034578
+      ]
+    },
+    "p95_ms": {
+      "ttft": 1382.5483395252377,
+      "tpot": 13.59372597071342,
+      "e2e": 1583.5728312144056
+    },
+    "goodput_rounds": [
+      0.9485702940720873,
+      0.9499902858716964
+    ],
+    "slots": [
+      15
+    ],
+    "sum_of_per_tier_peak_active": 15
+  },
+  {
+    "goodput": 7.723431993430047,
+    "request_per_s": 22.46964718229456,
+    "decode_tokens_per_s": 1078.543064750139,
+    "slo_completed": 16.5,
+    "elapsed_s": 2.136215324047953,
+    "arena_cache_bytes": 258048000.0,
+    "graph_pool_bytes": 23068672.0,
+    "shared_resident_bytes": 517334784.0,
+    "peak_allocated_bytes": 850016768.0,
+    "peak_reserved_bytes": 1195376640.0,
+    "state_copy_device_ms": 19.875839978456497,
+    "host_offload_ms": 0.0,
+    "host_restore_ms": 0.0,
+    "peak_paused": 0.0,
+    "tier": "SPAR112",
+    "mode": "continuous",
+    "recurrent_mib": 256,
+    "workload": "high",
+    "pause": "none",
+    "fraction": 0,
+    "allocator_mib": null,
+    "percentiles_ms": {
+      "ttft": [
+        349.8211700276373,
+        795.0471540186462,
+        817.349519345334
+      ],
+      "tpot": [
+        8.967534442490432,
+        13.346820410515647,
+        15.127387714892397
+      ],
+      "e2e": [
+        840.507828170337,
+        1179.4422202007568,
+        1221.2861891337325
+      ]
+    },
+    "p95_ms": {
+      "ttft": 795.0471540186462,
+      "tpot": 13.346820410515647,
+      "e2e": 1179.4422202007568
+    },
+    "goodput_rounds": [
+      6.087420854144267,
+      9.359443132715827
+    ],
+    "slots": [
+      15
+    ],
+    "sum_of_per_tier_peak_active": 15
+  },
+  {
+    "goodput": 8.070752386018345,
+    "request_per_s": 8.070752386018345,
+    "decode_tokens_per_s": 387.39611452888056,
+    "slo_completed": 48.0,
+    "elapsed_s": 6.043000156991184,
+    "arena_cache_bytes": 258048000.0,
+    "graph_pool_bytes": 23068672.0,
+    "shared_resident_bytes": 517334784.0,
+    "peak_allocated_bytes": 843225600.0,
+    "peak_reserved_bytes": 1217396736.0,
+    "state_copy_device_ms": 20.19526395201683,
+    "host_offload_ms": 0.0,
+    "host_restore_ms": 0.0,
+    "peak_paused": 0.0,
+    "tier": "SPAR112",
+    "mode": "continuous",
+    "recurrent_mib": 256,
+    "workload": "low",
+    "pause": "none",
+    "fraction": 0,
+    "allocator_mib": null,
+    "percentiles_ms": {
+      "ttft": [
+        52.68349423920588,
+        93.07175383864725,
+        110.5991911347194
+      ],
+      "tpot": [
+        3.3202424019691534,
+        6.877247004740638,
+        9.137317286513282
+      ],
+      "e2e": [
+        223.05967087286615,
+        432.38625303731465,
+        475.9129123138474
+      ]
+    },
+    "p95_ms": {
+      "ttft": 93.07175383864725,
+      "tpot": 6.877247004740638,
+      "e2e": 432.38625303731465
+    },
+    "goodput_rounds": [
+      9.085866766214771,
+      7.055638005821919
+    ],
+    "slots": [
+      15
+    ],
+    "sum_of_per_tier_peak_active": 9
+  },
+  {
+    "goodput": 0.9823877246356307,
+    "request_per_s": 23.577305391255138,
+    "decode_tokens_per_s": 1131.7106587802466,
+    "slo_completed": 2.0,
+    "elapsed_s": 2.0358579894527793,
+    "arena_cache_bytes": 258048000.0,
+    "graph_pool_bytes": 23068672.0,
+    "shared_resident_bytes": 517337088.0,
+    "peak_allocated_bytes": 850290688.0,
+    "peak_reserved_bytes": 1195376640.0,
+    "state_copy_device_ms": 18.4186879247427,
+    "host_offload_ms": 0.0,
+    "host_restore_ms": 0.0,
+    "peak_paused": 0.0,
+    "tier": "SPAR112Joint",
+    "mode": "continuous",
+    "recurrent_mib": 256,
+    "workload": "burst",
+    "pause": "none",
+    "fraction": 0,
+    "allocator_mib": null,
+    "percentiles_ms": {
+      "ttft": [
+        716.6107806842774,
+        1315.9689268795773,
+        1378.705782960169
+      ],
+      "tpot": [
+        8.212280674342765,
+        13.045034036622383,
+        15.944587663980203
+      ],
+      "e2e": [
+        1106.3273968175054,
+        1515.460223518312,
+        1535.8548075892031
+      ]
+    },
+    "p95_ms": {
+      "ttft": 1315.9689268795773,
+      "tpot": 13.045034036622383,
+      "e2e": 1515.460223518312
+    },
+    "goodput_rounds": [
+      0.9814307312454985,
+      0.983344718025763
+    ],
+    "slots": [
+      15
+    ],
+    "sum_of_per_tier_peak_active": 15
+  },
+  {
+    "goodput": 8.56876275878193,
+    "request_per_s": 22.847728337433452,
+    "decode_tokens_per_s": 1096.6909601968057,
+    "slo_completed": 18.0,
+    "elapsed_s": 2.100865507964045,
+    "arena_cache_bytes": 258048000.0,
+    "graph_pool_bytes": 23068672.0,
+    "shared_resident_bytes": 517337088.0,
+    "peak_allocated_bytes": 850290688.0,
+    "peak_reserved_bytes": 1195376640.0,
+    "state_copy_device_ms": 19.52532796561718,
+    "host_offload_ms": 0.0,
+    "host_restore_ms": 0.0,
+    "peak_paused": 0.0,
+    "tier": "SPAR112Joint",
+    "mode": "continuous",
+    "recurrent_mib": 256,
+    "workload": "high",
+    "pause": "none",
+    "fraction": 0,
+    "allocator_mib": null,
+    "percentiles_ms": {
+      "ttft": [
+        349.8012883861451,
+        762.1446168022138,
+        783.5146081423222
+      ],
+      "tpot": [
+        8.837164099531947,
+        13.341287156799808,
+        15.059224860451652
+      ],
+      "e2e": [
+        826.5154174971715,
+        1148.8722946690118,
+        1190.7484408900727
+      ]
+    },
+    "p95_ms": {
+      "ttft": 762.1446168022138,
+      "tpot": 13.341287156799808,
+      "e2e": 1148.8722946690118
+    },
+    "goodput_rounds": [
+      5.7102028198695916,
+      11.427322697694267
+    ],
+    "slots": [
+      15
+    ],
+    "sum_of_per_tier_peak_active": 15
+  },
+  {
+    "goodput": 8.081400550565093,
+    "request_per_s": 8.081400550565093,
+    "decode_tokens_per_s": 387.90722642712444,
+    "slo_completed": 48.0,
+    "elapsed_s": 6.036550977267325,
+    "arena_cache_bytes": 258048000.0,
+    "graph_pool_bytes": 23068672.0,
+    "shared_resident_bytes": 517337088.0,
+    "peak_allocated_bytes": 843499520.0,
+    "peak_reserved_bytes": 1217396736.0,
+    "state_copy_device_ms": 19.186511993408203,
+    "host_offload_ms": 0.0,
+    "host_restore_ms": 0.0,
+    "peak_paused": 0.0,
+    "tier": "SPAR112Joint",
+    "mode": "continuous",
+    "recurrent_mib": 256,
+    "workload": "low",
+    "pause": "none",
+    "fraction": 0,
+    "allocator_mib": null,
+    "percentiles_ms": {
+      "ttft": [
+        52.43447821277286,
+        96.00543837806393,
+        109.07034518178591
+      ],
+      "tpot": [
+        3.3031426755769644,
+        6.47132290105219,
+        8.235121055404308
+      ],
+      "e2e": [
+        225.76864364942708,
+        411.1289248651609,
+        473.24539716637
+      ]
+    },
+    "p95_ms": {
+      "ttft": 96.00543837806393,
+      "tpot": 6.47132290105219,
+      "e2e": 411.1289248651609
+    },
+    "goodput_rounds": [
+      9.105749059236587,
+      7.057052041893599
+    ],
+    "slots": [
+      15
+    ],
+    "sum_of_per_tier_peak_active": 9
+  },
+  {
+    "goodput": 3.064304338227867,
+    "request_per_s": 24.514434705822936,
+    "decode_tokens_per_s": 1176.692865879501,
+    "slo_completed": 6.0,
+    "elapsed_s": 1.958030213136226,
+    "arena_cache_bytes": 258048000.0,
+    "graph_pool_bytes": 23068672.0,
+    "shared_resident_bytes": 516672736.0,
+    "peak_allocated_bytes": 845791232.0,
+    "peak_reserved_bytes": 1241513984.0,
+    "state_copy_device_ms": 19.28964790701866,
+    "host_offload_ms": 0.0,
+    "host_restore_ms": 0.0,
+    "peak_paused": 0.0,
+    "tier": "SPAR112Native128",
+    "mode": "continuous",
+    "recurrent_mib": 256,
+    "workload": "burst",
+    "pause": "none",
+    "fraction": 0,
+    "allocator_mib": null,
+    "percentiles_ms": {
+      "ttft": [
+        684.6225629560649,
+        1255.0884821917862,
+        1316.5256979735568
+      ],
+      "tpot": [
+        7.87000659329351,
+        12.616495349357137,
+        15.499771411705298
+      ],
+      "e2e": [
+        1060.0033574737608,
+        1444.2360469140112,
+        1458.0262992531061
+      ]
+    },
+    "p95_ms": {
+      "ttft": 1255.0884821917862,
+      "tpot": 12.616495349357137,
+      "e2e": 1444.2360469140112
+    },
+    "goodput_rounds": [
+      3.065167883741937,
+      3.0634407927137968
+    ],
+    "slots": [
+      15
+    ],
+    "sum_of_per_tier_peak_active": 15
+  },
+  {
+    "goodput": 11.77544579151035,
+    "request_per_s": 24.119976751564394,
+    "decode_tokens_per_s": 1157.758884075091,
+    "slo_completed": 23.5,
+    "elapsed_s": 1.9904831522144377,
+    "arena_cache_bytes": 258048000.0,
+    "graph_pool_bytes": 23068672.0,
+    "shared_resident_bytes": 516672736.0,
+    "peak_allocated_bytes": 845848576.0,
+    "peak_reserved_bytes": 1241513984.0,
+    "state_copy_device_ms": 19.338239938020706,
+    "host_offload_ms": 0.0,
+    "host_restore_ms": 0.0,
+    "peak_paused": 0.0,
+    "tier": "SPAR112Native128",
+    "mode": "continuous",
+    "recurrent_mib": 256,
+    "workload": "high",
+    "pause": "none",
+    "fraction": 0,
+    "allocator_mib": null,
+    "percentiles_ms": {
+      "ttft": [
+        291.3682483409433,
+        663.0565872155038,
+        687.0656973052604
+      ],
+      "tpot": [
+        8.523885822796728,
+        12.610708600550424,
+        14.64015528719756
+      ],
+      "e2e": [
+        748.8726633157685,
+        1049.8573225250834,
+        1091.6749065815443
+      ]
+    },
+    "p95_ms": {
+      "ttft": 663.0565872155038,
+      "tpot": 12.610708600550424,
+      "e2e": 1049.8573225250834
+    },
+    "goodput_rounds": [
+      9.68806050914269,
+      13.862831073878008
+    ],
+    "slots": [
+      15
+    ],
+    "sum_of_per_tier_peak_active": 15
+  },
+  {
+    "goodput": 8.103970395375274,
+    "request_per_s": 8.103970395375274,
+    "decode_tokens_per_s": 388.99057897801316,
+    "slo_completed": 48.0,
+    "elapsed_s": 6.019525096286088,
+    "arena_cache_bytes": 258048000.0,
+    "graph_pool_bytes": 23068672.0,
+    "shared_resident_bytes": 516672736.0,
+    "peak_allocated_bytes": 845871104.0,
+    "peak_reserved_bytes": 1255145472.0,
+    "state_copy_device_ms": 19.9630239456892,
+    "host_offload_ms": 0.0,
+    "host_restore_ms": 0.0,
+    "peak_paused": 0.0,
+    "tier": "SPAR112Native128",
+    "mode": "continuous",
+    "recurrent_mib": 256,
+    "workload": "low",
+    "pause": "none",
+    "fraction": 0,
+    "allocator_mib": null,
+    "percentiles_ms": {
+      "ttft": [
+        51.212685634461685,
+        90.89234953966763,
+        107.15500083543705
+      ],
+      "tpot": [
+        2.9034122635493986,
+        6.857890888568361,
+        8.866134043346394
+      ],
+      "e2e": [
+        202.7966406784184,
+        372.48819891280266,
+        450.93615531271564
+      ]
+    },
+    "p95_ms": {
+      "ttft": 90.89234953966763,
+      "tpot": 6.857890888568361,
+      "e2e": 372.48819891280266
+    },
+    "goodput_rounds": [
+      9.130061564227672,
+      7.077879226522875
+    ],
+    "slots": [
+      15
+    ],
+    "sum_of_per_tier_peak_active": 9
+  },
+  {
+    "goodput": 3.408006638903693,
+    "request_per_s": 20.448039833422158,
+    "decode_tokens_per_s": 981.5059120042636,
+    "slo_completed": 8.0,
+    "elapsed_s": 2.347418420482427,
+    "arena_cache_bytes": 255000576.0,
+    "graph_pool_bytes": 46137344.0,
+    "shared_resident_bytes": 517334784.0,
+    "peak_allocated_bytes": 831334912.0,
+    "peak_reserved_bytes": 1140850688.0,
+    "state_copy_device_ms": 19.39868801832199,
+    "host_offload_ms": 0.0,
+    "host_restore_ms": 0.0,
+    "peak_paused": 0.0,
+    "tier": "mixed",
+    "mode": "continuous",
+    "recurrent_mib": 256,
+    "workload": "burst",
+    "pause": "none",
+    "fraction": 0,
+    "allocator_mib": null,
+    "percentiles_ms": {
+      "ttft": [
+        793.6665895394981,
+        1553.9549109525976,
+        1657.672622972168
+      ],
+      "tpot": [
+        8.191252145479666,
+        13.532097604183944,
+        14.50566519080894
+      ],
+      "e2e": [
+        1302.4494396522641,
+        1819.7785546071827,
+        1847.4152125418186
+      ]
+    },
+    "p95_ms": {
+      "ttft": 1553.9549109525976,
+      "tpot": 13.532097604183944,
+      "e2e": 1819.7785546071827
+    },
+    "goodput_rounds": [
+      3.4130559619402216,
+      3.4029573158671647
+    ],
+    "slots": [
+      6,
+      8
+    ],
+    "sum_of_per_tier_peak_active": 14
+  },
+  {
+    "goodput": 6.128055468343513,
+    "request_per_s": 20.27352236927527,
+    "decode_tokens_per_s": 973.129073725213,
+    "slo_completed": 14.5,
+    "elapsed_s": 2.367703642230481,
+    "arena_cache_bytes": 255000576.0,
+    "graph_pool_bytes": 46137344.0,
+    "shared_resident_bytes": 517334784.0,
+    "peak_allocated_bytes": 831859200.0,
+    "peak_reserved_bytes": 1119879168.0,
+    "state_copy_device_ms": 19.532815992832184,
+    "host_offload_ms": 0.0,
+    "host_restore_ms": 0.0,
+    "peak_paused": 0.0,
+    "tier": "mixed",
+    "mode": "continuous",
+    "recurrent_mib": 256,
+    "workload": "high",
+    "pause": "none",
+    "fraction": 0,
+    "allocator_mib": null,
+    "percentiles_ms": {
+      "ttft": [
+        449.9273865290819,
+        985.9340090502321,
+        1027.060879663276
+      ],
+      "tpot": [
+        9.317301573901204,
+        13.848951488762395,
+        14.60692454551463
+      ],
+      "e2e": [
+        897.2216788450496,
+        1352.1322024386086,
+        1410.5702292163453
+      ]
+    },
+    "p95_ms": {
+      "ttft": 985.9340090502321,
+      "tpot": 13.848951488762395,
+      "e2e": 1352.1322024386086
+    },
+    "goodput_rounds": [
+      5.458139452262551,
+      6.797971484424476
+    ],
+    "slots": [
+      6,
+      8
+    ],
+    "sum_of_per_tier_peak_active": 14
+  },
+  {
+    "goodput": 8.084564358320819,
+    "request_per_s": 8.084564358320819,
+    "decode_tokens_per_s": 388.0590891993993,
+    "slo_completed": 48.0,
+    "elapsed_s": 6.03106899606064,
+    "arena_cache_bytes": 255000576.0,
+    "graph_pool_bytes": 46137344.0,
+    "shared_resident_bytes": 517334784.0,
+    "peak_allocated_bytes": 831478272.0,
+    "peak_reserved_bytes": 1194328064.0,
+    "state_copy_device_ms": 19.79268790781498,
+    "host_offload_ms": 0.0,
+    "host_restore_ms": 0.0,
+    "peak_paused": 0.0,
+    "tier": "mixed",
+    "mode": "continuous",
+    "recurrent_mib": 256,
+    "workload": "low",
+    "pause": "none",
+    "fraction": 0,
+    "allocator_mib": null,
+    "percentiles_ms": {
+      "ttft": [
+        53.920106049782206,
+        93.30107949352862,
+        108.77044202961628
+      ],
+      "tpot": [
+        4.551668971544132,
+        8.56427086655458,
+        10.42211192805553
+      ],
+      "e2e": [
+        266.9644834734413,
+        567.4897044247217,
+        633.8842753721611
+      ]
+    },
+    "p95_ms": {
+      "ttft": 93.30107949352862,
+      "tpot": 8.56427086655458,
+      "e2e": 567.4897044247217
+    },
+    "goodput_rounds": [
+      9.092952410822765,
+      7.076176305818872
+    ],
+    "slots": [
+      6,
+      8
+    ],
+    "sum_of_per_tier_peak_active": 12
+  }
+]
