@@ -1,0 +1,650 @@
+[
+  {
+    "seed": 14,
+    "groups": 1,
+    "tier": "full",
+    "prefill_output": {
+      "max_abs": 1.6689300537109375e-06,
+      "relative_l2": 1.5506903348677235e-07,
+      "allclose": true
+    },
+    "decode_output": {
+      "max_abs": 1.9073486328125e-06,
+      "relative_l2": 1.4621163135800125e-07,
+      "allclose": true
+    },
+    "conv_state": {
+      "max_abs": 0.0,
+      "relative_l2": 0.0,
+      "allclose": true
+    },
+    "ssm_state": {
+      "max_abs": 0.0,
+      "relative_l2": 0.0,
+      "allclose": true
+    },
+    "cache_bytes": 4896,
+    "weights_bytes": 5392
+  },
+  {
+    "seed": 14,
+    "groups": 1,
+    "tier": "compute",
+    "prefill_output": {
+      "max_abs": 9.5367431640625e-07,
+      "relative_l2": 1.2322296117403984e-07,
+      "allclose": true
+    },
+    "decode_output": {
+      "max_abs": 9.5367431640625e-07,
+      "relative_l2": 1.2908021053456504e-07,
+      "allclose": true
+    },
+    "conv_state": {
+      "max_abs": 0.0,
+      "relative_l2": 0.0,
+      "allclose": true
+    },
+    "ssm_state": {
+      "max_abs": 0.0,
+      "relative_l2": 0.0,
+      "allclose": true
+    },
+    "cache_bytes": 3840,
+    "weights_bytes": 4240
+  },
+  {
+    "seed": 14,
+    "groups": 1,
+    "tier": "memory",
+    "prefill_output": {
+      "max_abs": 1.430511474609375e-06,
+      "relative_l2": 1.3891025684965006e-07,
+      "allclose": true
+    },
+    "decode_output": {
+      "max_abs": 1.430511474609375e-06,
+      "relative_l2": 1.2011451830617852e-07,
+      "allclose": true
+    },
+    "conv_state": {
+      "max_abs": 0.0,
+      "relative_l2": 0.0,
+      "allclose": true
+    },
+    "ssm_state": {
+      "max_abs": 0.0,
+      "relative_l2": 0.0,
+      "allclose": true
+    },
+    "cache_bytes": 3456,
+    "weights_bytes": 5056
+  },
+  {
+    "seed": 14,
+    "groups": 1,
+    "tier": "balanced",
+    "prefill_output": {
+      "max_abs": 4.76837158203125e-07,
+      "relative_l2": 9.386518136008528e-08,
+      "allclose": true
+    },
+    "decode_output": {
+      "max_abs": 4.76837158203125e-07,
+      "relative_l2": 8.896600624671543e-08,
+      "allclose": true
+    },
+    "conv_state": {
+      "max_abs": 0.0,
+      "relative_l2": 0.0,
+      "allclose": true
+    },
+    "ssm_state": {
+      "max_abs": 0.0,
+      "relative_l2": 0.0,
+      "allclose": true
+    },
+    "cache_bytes": 1920,
+    "weights_bytes": 2752
+  },
+  {
+    "seed": 14,
+    "groups": 2,
+    "tier": "full",
+    "prefill_output": {
+      "max_abs": 1.9073486328125e-06,
+      "relative_l2": 1.2004405594788853e-07,
+      "allclose": true
+    },
+    "decode_output": {
+      "max_abs": 1.430511474609375e-06,
+      "relative_l2": 1.2677888157093527e-07,
+      "allclose": true
+    },
+    "conv_state": {
+      "max_abs": 0.0,
+      "relative_l2": 0.0,
+      "allclose": true
+    },
+    "ssm_state": {
+      "max_abs": 0.0,
+      "relative_l2": 0.0,
+      "allclose": true
+    },
+    "cache_bytes": 5568,
+    "weights_bytes": 6176
+  },
+  {
+    "seed": 14,
+    "groups": 2,
+    "tier": "compute",
+    "prefill_output": {
+      "max_abs": 9.5367431640625e-07,
+      "relative_l2": 1.14899761405615e-07,
+      "allclose": true
+    },
+    "decode_output": {
+      "max_abs": 1.430511474609375e-06,
+      "relative_l2": 1.1858931180826423e-07,
+      "allclose": true
+    },
+    "conv_state": {
+      "max_abs": 0.0,
+      "relative_l2": 0.0,
+      "allclose": true
+    },
+    "ssm_state": {
+      "max_abs": 0.0,
+      "relative_l2": 0.0,
+      "allclose": true
+    },
+    "cache_bytes": 4512,
+    "weights_bytes": 5024
+  },
+  {
+    "seed": 14,
+    "groups": 2,
+    "tier": "memory",
+    "prefill_output": {
+      "max_abs": 1.430511474609375e-06,
+      "relative_l2": 1.1813991098615562e-07,
+      "allclose": true
+    },
+    "decode_output": {
+      "max_abs": 1.430511474609375e-06,
+      "relative_l2": 1.1624065995027218e-07,
+      "allclose": true
+    },
+    "conv_state": {
+      "max_abs": 0.0,
+      "relative_l2": 0.0,
+      "allclose": true
+    },
+    "ssm_state": {
+      "max_abs": 0.0,
+      "relative_l2": 0.0,
+      "allclose": true
+    },
+    "cache_bytes": 3840,
+    "weights_bytes": 5504
+  },
+  {
+    "seed": 14,
+    "groups": 2,
+    "tier": "balanced",
+    "prefill_output": {
+      "max_abs": 1.430511474609375e-06,
+      "relative_l2": 1.2132981824940352e-07,
+      "allclose": true
+    },
+    "decode_output": {
+      "max_abs": 7.152557373046875e-07,
+      "relative_l2": 9.484142890398019e-08,
+      "allclose": true
+    },
+    "conv_state": {
+      "max_abs": 0.0,
+      "relative_l2": 0.0,
+      "allclose": true
+    },
+    "ssm_state": {
+      "max_abs": 0.0,
+      "relative_l2": 0.0,
+      "allclose": true
+    },
+    "cache_bytes": 2304,
+    "weights_bytes": 3200
+  },
+  {
+    "seed": 31,
+    "groups": 1,
+    "tier": "full",
+    "prefill_output": {
+      "max_abs": 1.430511474609375e-06,
+      "relative_l2": 1.6997111675606267e-07,
+      "allclose": true
+    },
+    "decode_output": {
+      "max_abs": 7.152557373046875e-07,
+      "relative_l2": 1.734517098871076e-07,
+      "allclose": true
+    },
+    "conv_state": {
+      "max_abs": 0.0,
+      "relative_l2": 0.0,
+      "allclose": true
+    },
+    "ssm_state": {
+      "max_abs": 0.0,
+      "relative_l2": 0.0,
+      "allclose": true
+    },
+    "cache_bytes": 4896,
+    "weights_bytes": 5392
+  },
+  {
+    "seed": 31,
+    "groups": 1,
+    "tier": "compute",
+    "prefill_output": {
+      "max_abs": 9.5367431640625e-07,
+      "relative_l2": 1.298462289930104e-07,
+      "allclose": true
+    },
+    "decode_output": {
+      "max_abs": 7.152557373046875e-07,
+      "relative_l2": 1.6568970543744668e-07,
+      "allclose": true
+    },
+    "conv_state": {
+      "max_abs": 0.0,
+      "relative_l2": 0.0,
+      "allclose": true
+    },
+    "ssm_state": {
+      "max_abs": 0.0,
+      "relative_l2": 0.0,
+      "allclose": true
+    },
+    "cache_bytes": 3840,
+    "weights_bytes": 4240
+  },
+  {
+    "seed": 31,
+    "groups": 1,
+    "tier": "memory",
+    "prefill_output": {
+      "max_abs": 7.152557373046875e-07,
+      "relative_l2": 1.2739363103478216e-07,
+      "allclose": true
+    },
+    "decode_output": {
+      "max_abs": 4.76837158203125e-07,
+      "relative_l2": 1.5921948931335229e-07,
+      "allclose": true
+    },
+    "conv_state": {
+      "max_abs": 0.0,
+      "relative_l2": 0.0,
+      "allclose": true
+    },
+    "ssm_state": {
+      "max_abs": 0.0,
+      "relative_l2": 0.0,
+      "allclose": true
+    },
+    "cache_bytes": 3456,
+    "weights_bytes": 5056
+  },
+  {
+    "seed": 31,
+    "groups": 1,
+    "tier": "balanced",
+    "prefill_output": {
+      "max_abs": 5.960464477539062e-07,
+      "relative_l2": 9.629017131745742e-08,
+      "allclose": true
+    },
+    "decode_output": {
+      "max_abs": 3.5762786865234375e-07,
+      "relative_l2": 1.2590918492539795e-07,
+      "allclose": true
+    },
+    "conv_state": {
+      "max_abs": 0.0,
+      "relative_l2": 0.0,
+      "allclose": true
+    },
+    "ssm_state": {
+      "max_abs": 0.0,
+      "relative_l2": 0.0,
+      "allclose": true
+    },
+    "cache_bytes": 1920,
+    "weights_bytes": 2752
+  },
+  {
+    "seed": 31,
+    "groups": 2,
+    "tier": "full",
+    "prefill_output": {
+      "max_abs": 9.5367431640625e-07,
+      "relative_l2": 1.0817398683220077e-07,
+      "allclose": true
+    },
+    "decode_output": {
+      "max_abs": 4.76837158203125e-07,
+      "relative_l2": 1.2731391562723518e-07,
+      "allclose": true
+    },
+    "conv_state": {
+      "max_abs": 0.0,
+      "relative_l2": 0.0,
+      "allclose": true
+    },
+    "ssm_state": {
+      "max_abs": 0.0,
+      "relative_l2": 0.0,
+      "allclose": true
+    },
+    "cache_bytes": 5568,
+    "weights_bytes": 6176
+  },
+  {
+    "seed": 31,
+    "groups": 2,
+    "tier": "compute",
+    "prefill_output": {
+      "max_abs": 4.76837158203125e-07,
+      "relative_l2": 9.102874478863107e-08,
+      "allclose": true
+    },
+    "decode_output": {
+      "max_abs": 2.980232238769531e-07,
+      "relative_l2": 1.099783499296254e-07,
+      "allclose": true
+    },
+    "conv_state": {
+      "max_abs": 0.0,
+      "relative_l2": 0.0,
+      "allclose": true
+    },
+    "ssm_state": {
+      "max_abs": 0.0,
+      "relative_l2": 0.0,
+      "allclose": true
+    },
+    "cache_bytes": 4512,
+    "weights_bytes": 5024
+  },
+  {
+    "seed": 31,
+    "groups": 2,
+    "tier": "memory",
+    "prefill_output": {
+      "max_abs": 9.5367431640625e-07,
+      "relative_l2": 1.2354882746605698e-07,
+      "allclose": true
+    },
+    "decode_output": {
+      "max_abs": 4.76837158203125e-07,
+      "relative_l2": 1.1559168607794479e-07,
+      "allclose": true
+    },
+    "conv_state": {
+      "max_abs": 0.0,
+      "relative_l2": 0.0,
+      "allclose": true
+    },
+    "ssm_state": {
+      "max_abs": 0.0,
+      "relative_l2": 0.0,
+      "allclose": true
+    },
+    "cache_bytes": 3840,
+    "weights_bytes": 5504
+  },
+  {
+    "seed": 31,
+    "groups": 2,
+    "tier": "balanced",
+    "prefill_output": {
+      "max_abs": 2.384185791015625e-07,
+      "relative_l2": 9.012706215655932e-08,
+      "allclose": true
+    },
+    "decode_output": {
+      "max_abs": 2.384185791015625e-07,
+      "relative_l2": 8.680219512162686e-08,
+      "allclose": true
+    },
+    "conv_state": {
+      "max_abs": 0.0,
+      "relative_l2": 0.0,
+      "allclose": true
+    },
+    "ssm_state": {
+      "max_abs": 0.0,
+      "relative_l2": 0.0,
+      "allclose": true
+    },
+    "cache_bytes": 2304,
+    "weights_bytes": 3200
+  },
+  {
+    "seed": 188,
+    "groups": 1,
+    "tier": "full",
+    "prefill_output": {
+      "max_abs": 9.5367431640625e-07,
+      "relative_l2": 1.1791219872553017e-07,
+      "allclose": true
+    },
+    "decode_output": {
+      "max_abs": 1.430511474609375e-06,
+      "relative_l2": 1.291885215699595e-07,
+      "allclose": true
+    },
+    "conv_state": {
+      "max_abs": 0.0,
+      "relative_l2": 0.0,
+      "allclose": true
+    },
+    "ssm_state": {
+      "max_abs": 0.0,
+      "relative_l2": 0.0,
+      "allclose": true
+    },
+    "cache_bytes": 4896,
+    "weights_bytes": 5392
+  },
+  {
+    "seed": 188,
+    "groups": 1,
+    "tier": "compute",
+    "prefill_output": {
+      "max_abs": 1.430511474609375e-06,
+      "relative_l2": 1.1604579611131885e-07,
+      "allclose": true
+    },
+    "decode_output": {
+      "max_abs": 1.9073486328125e-06,
+      "relative_l2": 1.1905486990261115e-07,
+      "allclose": true
+    },
+    "conv_state": {
+      "max_abs": 0.0,
+      "relative_l2": 0.0,
+      "allclose": true
+    },
+    "ssm_state": {
+      "max_abs": 0.0,
+      "relative_l2": 0.0,
+      "allclose": true
+    },
+    "cache_bytes": 3840,
+    "weights_bytes": 4240
+  },
+  {
+    "seed": 188,
+    "groups": 1,
+    "tier": "memory",
+    "prefill_output": {
+      "max_abs": 1.9073486328125e-06,
+      "relative_l2": 1.2209373261953458e-07,
+      "allclose": true
+    },
+    "decode_output": {
+      "max_abs": 9.5367431640625e-07,
+      "relative_l2": 1.1253211530305224e-07,
+      "allclose": true
+    },
+    "conv_state": {
+      "max_abs": 0.0,
+      "relative_l2": 0.0,
+      "allclose": true
+    },
+    "ssm_state": {
+      "max_abs": 0.0,
+      "relative_l2": 0.0,
+      "allclose": true
+    },
+    "cache_bytes": 3456,
+    "weights_bytes": 5056
+  },
+  {
+    "seed": 188,
+    "groups": 1,
+    "tier": "balanced",
+    "prefill_output": {
+      "max_abs": 9.5367431640625e-07,
+      "relative_l2": 9.72423586913905e-08,
+      "allclose": true
+    },
+    "decode_output": {
+      "max_abs": 1.1920928955078125e-06,
+      "relative_l2": 1.0864549564223507e-07,
+      "allclose": true
+    },
+    "conv_state": {
+      "max_abs": 0.0,
+      "relative_l2": 0.0,
+      "allclose": true
+    },
+    "ssm_state": {
+      "max_abs": 0.0,
+      "relative_l2": 0.0,
+      "allclose": true
+    },
+    "cache_bytes": 1920,
+    "weights_bytes": 2752
+  },
+  {
+    "seed": 188,
+    "groups": 2,
+    "tier": "full",
+    "prefill_output": {
+      "max_abs": 1.6689300537109375e-06,
+      "relative_l2": 1.2128421424509417e-07,
+      "allclose": true
+    },
+    "decode_output": {
+      "max_abs": 1.430511474609375e-06,
+      "relative_l2": 1.2448786405253577e-07,
+      "allclose": true
+    },
+    "conv_state": {
+      "max_abs": 0.0,
+      "relative_l2": 0.0,
+      "allclose": true
+    },
+    "ssm_state": {
+      "max_abs": 0.0,
+      "relative_l2": 0.0,
+      "allclose": true
+    },
+    "cache_bytes": 5568,
+    "weights_bytes": 6176
+  },
+  {
+    "seed": 188,
+    "groups": 2,
+    "tier": "compute",
+    "prefill_output": {
+      "max_abs": 1.0728836059570312e-06,
+      "relative_l2": 1.251324856568477e-07,
+      "allclose": true
+    },
+    "decode_output": {
+      "max_abs": 9.5367431640625e-07,
+      "relative_l2": 1.2169031925896925e-07,
+      "allclose": true
+    },
+    "conv_state": {
+      "max_abs": 0.0,
+      "relative_l2": 0.0,
+      "allclose": true
+    },
+    "ssm_state": {
+      "max_abs": 0.0,
+      "relative_l2": 0.0,
+      "allclose": true
+    },
+    "cache_bytes": 4512,
+    "weights_bytes": 5024
+  },
+  {
+    "seed": 188,
+    "groups": 2,
+    "tier": "memory",
+    "prefill_output": {
+      "max_abs": 2.86102294921875e-06,
+      "relative_l2": 1.3398562101654025e-07,
+      "allclose": true
+    },
+    "decode_output": {
+      "max_abs": 1.430511474609375e-06,
+      "relative_l2": 1.242556865992344e-07,
+      "allclose": true
+    },
+    "conv_state": {
+      "max_abs": 0.0,
+      "relative_l2": 0.0,
+      "allclose": true
+    },
+    "ssm_state": {
+      "max_abs": 0.0,
+      "relative_l2": 0.0,
+      "allclose": true
+    },
+    "cache_bytes": 3840,
+    "weights_bytes": 5504
+  },
+  {
+    "seed": 188,
+    "groups": 2,
+    "tier": "balanced",
+    "prefill_output": {
+      "max_abs": 6.556510925292969e-07,
+      "relative_l2": 8.86852116521284e-08,
+      "allclose": true
+    },
+    "decode_output": {
+      "max_abs": 4.76837158203125e-07,
+      "relative_l2": 9.216028655493418e-08,
+      "allclose": true
+    },
+    "conv_state": {
+      "max_abs": 0.0,
+      "relative_l2": 0.0,
+      "allclose": true
+    },
+    "ssm_state": {
+      "max_abs": 0.0,
+      "relative_l2": 0.0,
+      "allclose": true
+    },
+    "cache_bytes": 2304,
+    "weights_bytes": 3200
+  }
+]
