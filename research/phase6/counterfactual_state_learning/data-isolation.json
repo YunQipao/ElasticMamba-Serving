@@ -1,0 +1,27 @@
+{
+  "new_docs": 7,
+  "token_window": 32,
+  "checks": {
+    "calibration": {
+      "docs": 4,
+      "same_ids": [],
+      "exact_window_matches": {}
+    },
+    "discovery": {
+      "docs": 6,
+      "same_ids": [],
+      "exact_window_matches": {}
+    },
+    "confirmation": {
+      "docs": 24,
+      "same_ids": [],
+      "exact_window_matches": {}
+    },
+    "train": {
+      "docs": 5,
+      "same_ids": [],
+      "exact_window_matches": {}
+    }
+  },
+  "fixture_one_token_edit_pass": true
+}

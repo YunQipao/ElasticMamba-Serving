@@ -71,3 +71,7 @@ Phase 5 分别测试原生 B/C 状态学习与未来功能压缩。阅读 [协�
     python -m elasticmamba.phase5_future --help
     python -m elasticmamba.phase5_confirmation --help
     python -m elasticmamba.phase5_report --help
+
+## Phase 6 反事实记忆与未知查询
+
+[Phase 6](research/phase6/) 独立检验同数据反事实 KD、同一缓存上的未来查询功能方向与连续查询控制。运行入口为 `elasticmamba.phase6_counterfactual`、`elasticmamba.phase6_functional`、`elasticmamba.phase6_sequential` 和 `elasticmamba.phase6_cuda_gate`。 [冻结协议](research/phase6/PROTOCOL.md) · [决策](research/phase6/NEXT_RESEARCH_PLAN.md)

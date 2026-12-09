@@ -1,0 +1,51 @@
+{
+  "baseline": "f5017f4fa4bcab3572dda1cb59e2056d80641046",
+  "release_branch": "research/phase6",
+  "model": "state-spaces/mamba2-130m",
+  "gpu": "A100-SXM4-40GB",
+  "reference": "phase5_reference with phase6 cache branch",
+  "torch_cuda": "2.7.0a0+7c8ec84dab.nv25.03",
+  "mamba_ssm": "2.3.2.post1",
+  "mac_original_run": "partial two-seed run, exact inputs preserved in private archive",
+  "phase5_server_delivery": "checkout, bundle and private archive SHA256 verified",
+  "runs": {
+    "native": {
+      "source.tar.gz": "4931d8d70b942afa6638865f18b72d2a94f3e0d46bb7e312c870faa0e6e06be1"
+    },
+    "functional": {
+      "source.tar.gz": "59de7268057a13eaf07431f6886dc96234390d49a4b8e62c1e783122eb5628a7"
+    },
+    "sequence": {
+      "source.tar.gz": "b4fe623ebd50e437c10ceb7bee7a10bcc5fe4f32b5b2f7d0947dbbb656c38abf"
+    },
+    "server": {
+      "source.tar.gz": "e92fc1b0f215ceef02113a8cff7e9d5e273395b35b7e39ba38ba33448ce49ce1",
+      "runner": "f143bfd94e603db75df7d653003f980fc50ba37e5f38b99f0ffe4b9597d93628",
+      "mixed.pt": "1d353de10faab4fb71208fb5f30ed59ee135651c47416697bfb6739be5af56c3",
+      "future.pt": "1bd7e2c184987cd874983dfe946cff2ffe5334a214a2435e570c41fce93683cb"
+    },
+    "paired": {
+      "books.tar.gz": "fee82e24218146c92a1a9acbebbdf95eab9aa9f71eb27f448fd263cd65ee3a8c",
+      "runner": "f97cabb3764e00e993e3d5cb5c569607fb243e623fcb04fab532192cf219e0ce",
+      "prior-qa.json": "6cba758c4ec78e42f9d492229f96996e08474395e35382848f6cb3ac7f7a7847"
+    },
+    "capable": {
+      "source.tar.gz": "90eacd7f6900c0df2b92b44a0c6eb06f1bc71e88fd03f6c20b873f39ecb3d233",
+      "runner": "229d2170e619a93c3c4386524895e1ce66916d63f4c108ec0faab97c2b75a6aa"
+    },
+    "multiread": {
+      "source.tar.gz": "74cfe3c50664375876b059f249bca65c074d3631cd1284d32d376b7fc1a424e0",
+      "runner": "28d081e064b66c7a6a9f27cd7855825211f3b0c86cdc1f28824ec808792f1306"
+    },
+    "multiread-no-overlap": {
+      "source.tar.gz": "c13140f4952ead9bacdabe0467c2900c8f4fe10ee1c00ccdd20a7a5a8a51953d",
+      "runner": "28d081e064b66c7a6a9f27cd7855825211f3b0c86cdc1f28824ec808792f1306"
+    }
+  },
+  "book_plan_sha256": "f4dbe46a32bf2bbdd3c198e9b85f20b45fcccd154828eb0eb345b4f3a566ee83",
+  "reproducibility_notes": {
+    "multiread_initial": "private failed-control run, omitted from scientific scores",
+    "cuda_wall_seconds_excluding_queue": 286,
+    "raw_sha256": "bidirectional receipts retained in private evidence"
+  }
+}
