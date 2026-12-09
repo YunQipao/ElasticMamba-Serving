@@ -1,0 +1,82 @@
+{
+  "baseline": "e36413245cb914cb9b726e7e513eea3f538f41dc",
+  "environment": {
+    "architecture": "arm64",
+    "macOS": "26.4",
+    "python": "3.9.6",
+    "torch": "2.8.0",
+    "tokenizers": "0.21.4",
+    "numpy": "1.26.4",
+    "pyarrow": "19.0.1",
+    "backend": "PyTorch Metal/MPS and CPU FP32"
+  },
+  "inputs": {
+    "Mamba2-130m": "f786aff903d8b6f2cef67ff2b1db06a9f44e7780340e6ea6d3dead16b52fc501",
+    "GPT-NeoX tokenizer": "c24618a1b3e6a38167beff1c72cffd126c3a66254347304b50547d12c5f25624",
+    "GHOST2 mapping": "25ea462d4ee046465e6d233e8851f1d16e98fad60e5a10b6401fe9778a92bbda",
+    "BASS basis": "90d0226f419cc42672dd2a880cf7931f191a7d7c34086f6f0fa787575e44cf3e",
+    "SQuAD dev v1.1": "95aa6a52d5d6a735563366753ca50492a658031da74f301ac5238b03966972c9"
+  },
+  "runs": {
+    "ability-control": {
+      "source_sha256": "4a92028c8fa981bb91b13668bd907346c61cc1a83b92d874ffbc7995ce536f9e",
+      "PROTOCOL_sha256": "31da441fa1cff74cfcfa0b0132c0e305a7780850702022a41ebf843012ac1268",
+      "book-plan_sha256": "14e5fc871f2d4d9500e5bf417eea159cae8b2cd712c8ccc2c37675a67d54976b"
+    },
+    "future-discovery": {
+      "source_sha256": "d2539a35cbb4224b4fd06b4247d44ebdf2963844266989a6c745d47d5674bee9",
+      "PROTOCOL_sha256": "4b9486273279168504e8b71c5a992d891ffad30cfc2b9e80cc7f10bff9bc0a0f",
+      "book-plan_sha256": "14e5fc871f2d4d9500e5bf417eea159cae8b2cd712c8ccc2c37675a67d54976b"
+    },
+    "future-goal": {
+      "source_sha256": "dd1345c3743f1b0569bfb46badd01f76fa9797b7bdce6141016934455cef2d76",
+      "PROTOCOL_sha256": "56571b5669c07b7c7dce02bd32276533b442f35a7c9840d39a75438e14819aec",
+      "book-plan_sha256": "14e5fc871f2d4d9500e5bf417eea159cae8b2cd712c8ccc2c37675a67d54976b"
+    },
+    "future-language-control": {
+      "source_sha256": "6189376ed3dad5d6d558009666f514845f08cd1e02fa247a5fba731aee467967",
+      "PROTOCOL_sha256": "4604b79e4e6431758bd3c95939f97c0dffa1185fc7adf19505a09f6c74773577",
+      "book-plan_sha256": "14e5fc871f2d4d9500e5bf417eea159cae8b2cd712c8ccc2c37675a67d54976b"
+    },
+    "future-matched": {
+      "source_sha256": "91f9f7c61e66d4e12d546b13fe4bca46c3af878a3101001bd18e34ea44b03c53",
+      "PROTOCOL_sha256": "4604b79e4e6431758bd3c95939f97c0dffa1185fc7adf19505a09f6c74773577",
+      "book-plan_sha256": "14e5fc871f2d4d9500e5bf417eea159cae8b2cd712c8ccc2c37675a67d54976b"
+    },
+    "future-transfer": {
+      "source_sha256": "bae7cb8ec8edce97558b42c4f40a6e20435696e5b78477c3b71c93bd7896dcbc",
+      "PROTOCOL_sha256": "cdbc2890d374e8192185d9e0236a7262f5b65a3afc3c72ade6ddd086658a7721",
+      "book-plan_sha256": "14e5fc871f2d4d9500e5bf417eea159cae8b2cd712c8ccc2c37675a67d54976b"
+    },
+    "lora-discovery": {
+      "source_sha256": "53ea3fd5bb1b0ed4d20d7e5de9408e4a358969089c0b288f44a0397854939b9e",
+      "PROTOCOL_sha256": "4604b79e4e6431758bd3c95939f97c0dffa1185fc7adf19505a09f6c74773577",
+      "book-plan_sha256": "14e5fc871f2d4d9500e5bf417eea159cae8b2cd712c8ccc2c37675a67d54976b"
+    },
+    "native-confirmation-fixed": {
+      "source_sha256": "71d37a4ceaf43b5592eba9afa3f6ed1e11dd27976242d2601d399d3b7f5748e5",
+      "PROTOCOL_sha256": "56571b5669c07b7c7dce02bd32276533b442f35a7c9840d39a75438e14819aec",
+      "book-plan_sha256": "14e5fc871f2d4d9500e5bf417eea159cae8b2cd712c8ccc2c37675a67d54976b"
+    },
+    "native-discovery": {
+      "source_sha256": "fa664aff7ca9c2dc60a7c3e27215a64676b4ab9142bf170b034cb4528c241e8d",
+      "PROTOCOL_sha256": "4b9486273279168504e8b71c5a992d891ffad30cfc2b9e80cc7f10bff9bc0a0f",
+      "book-plan_sha256": "14e5fc871f2d4d9500e5bf417eea159cae8b2cd712c8ccc2c37675a67d54976b"
+    },
+    "native-fixed-batches": {
+      "source_sha256": "873a44e6c797b9000790f40f3cd3001333693d0a89192f35a319b6d79a4ff7ef",
+      "PROTOCOL_sha256": "4604b79e4e6431758bd3c95939f97c0dffa1185fc7adf19505a09f6c74773577",
+      "book-plan_sha256": "14e5fc871f2d4d9500e5bf417eea159cae8b2cd712c8ccc2c37675a67d54976b"
+    },
+    "native": {
+      "source_sha256": "78c23af3bf50238d3248812b2234bad7b595947cb838017bf969d60a78c311f0",
+      "PROTOCOL_sha256": "4b9486273279168504e8b71c5a992d891ffad30cfc2b9e80cc7f10bff9bc0a0f",
+      "book-plan_sha256": "0c511ca2dcc01dae0f4758501d38a4c8a485eef15b4e953b3ae647445985410a"
+    },
+    "native-transfer": {
+      "source_sha256": "81063882e0121a9c38ead2f76df7da05c50fe2afe0e0c21029987b473762ff0b",
+      "PROTOCOL_sha256": "ea50b53af067f22e6b46a734cddc6bf7c5b79fbe4156d5da3d9e9487c654cf61",
+      "book-plan_sha256": "14e5fc871f2d4d9500e5bf417eea159cae8b2cd712c8ccc2c37675a67d54976b"
+    }
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "scope": "historical parity probe, not CUDA cache or Graph gate",
+  "rows": [
+    {
+      "id": "color:0:near",
+      "cuda_nll": 0.6603245735168457,
+      "metal_nll": 0.6603279113769531,
+      "cpu_nll": 0.6603279113769531,
+      "cuda_correct": true,
+      "metal_correct": true,
+      "cpu_correct": true
+    },
+    {
+      "id": "color:119:far",
+      "cuda_nll": 0.3232259452342987,
+      "metal_nll": 0.3232269287109375,
+      "cpu_nll": 0.3232269287109375,
+      "cuda_correct": true,
+      "metal_correct": true,
+      "cpu_correct": true
+    },
+    {
+      "id": "color:239:near",
+      "cuda_nll": 0.9056591391563416,
+      "metal_nll": 0.9056510925292969,
+      "cpu_nll": 0.9056625366210938,
+      "cuda_correct": true,
+      "metal_correct": true,
+      "cpu_correct": true
+    },
+    {
+      "id": "color:358:far",
+      "cuda_nll": 0.9697073698043823,
+      "metal_nll": 0.9697113037109375,
+      "cpu_nll": 0.9697189331054688,
+      "cuda_correct": false,
+      "metal_correct": false,
+      "cpu_correct": false
+    },
+    {
+      "id": "color:478:near",
+      "cuda_nll": 0.8629989624023438,
+      "metal_nll": 0.8629970550537109,
+      "cpu_nll": 0.8629970550537109,
+      "cuda_correct": true,
+      "metal_correct": true,
+      "cpu_correct": true
+    },
+    {
+      "id": "number:85:far",
+      "cuda_nll": 0.1483502984046936,
+      "metal_nll": 0.14835357666015625,
+      "cpu_nll": 0.14835357666015625,
+      "cuda_correct": true,
+      "metal_correct": true,
+      "cpu_correct": true
+    },
+    {
+      "id": "number:205:near",
+      "cuda_nll": 1.034891963005066,
+      "metal_nll": 1.0348858833312988,
+      "cpu_nll": 1.034888744354248,
+      "cuda_correct": true,
+      "metal_correct": true,
+      "cpu_correct": true
+    },
+    {
+      "id": "number:324:far",
+      "cuda_nll": 0.20465318858623505,
+      "metal_nll": 0.20465087890625,
+      "cpu_nll": 0.20465087890625,
+      "cuda_correct": true,
+      "metal_correct": true,
+      "cpu_correct": true
+    },
+    {
+      "id": "number:444:near",
+      "cuda_nll": 1.7994637489318848,
+      "metal_nll": 1.799466609954834,
+      "cpu_nll": 1.799468994140625,
+      "cuda_correct": false,
+      "metal_correct": false,
+      "cpu_correct": false
+    },
+    {
+      "id": "relationship:51:far",
+      "cuda_nll": 0.939883291721344,
+      "metal_nll": 0.9398880004882812,
+      "cpu_nll": 0.93988037109375,
+      "cuda_correct": true,
+      "metal_correct": true,
+      "cpu_correct": true
+    },
+    {
+      "id": "relationship:171:near",
+      "cuda_nll": 1.7852866649627686,
+      "metal_nll": 1.7852792739868164,
+      "cpu_nll": 1.785262107849121,
+      "cuda_correct": false,
+      "metal_correct": false,
+      "cpu_correct": false
+    },
+    {
+      "id": "relationship:290:far",
+      "cuda_nll": 0.37317121028900146,
+      "metal_nll": 0.3731689453125,
+      "cpu_nll": 0.37317657470703125,
+      "cuda_correct": true,
+      "metal_correct": true,
+      "cpu_correct": true
+    },
+    {
+      "id": "relationship:410:near",
+      "cuda_nll": 1.4512910842895508,
+      "metal_nll": 1.451314926147461,
+      "cpu_nll": 1.4513092041015625,
+      "cuda_correct": false,
+      "metal_correct": false,
+      "cpu_correct": false
+    }
+  ],
+  "metal_max_abs_nll": 2.384185791015625e-05,
+  "cpu_max_abs_nll": 2.4557113647460938e-05
+}

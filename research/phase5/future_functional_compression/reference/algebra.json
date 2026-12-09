@@ -1,0 +1,6 @@
+{
+  "chunk_output_max_abs": 4.440892098500626e-15,
+  "chunk_end_max_abs": 8.881784197001252e-16,
+  "erasure_equation_max_abs": 3.552713678800501e-15,
+  "prefix_invariance_max_abs": 0.0
+}

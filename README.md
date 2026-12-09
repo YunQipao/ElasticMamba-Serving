@@ -61,3 +61,13 @@ Python 3.9、NumPy 2.0.2。加载公开权重额外使用 PyTorch 2.8.0。
     python -m elasticmamba.phase4_screen --help
     python -m elasticmamba.phase4_native_learning --help
     python -m elasticmamba.phase4_width_timing --help
+
+## Phase 5 独立机制研究
+
+Phase 5 分别测试原生 B/C 状态学习与未来功能压缩。阅读 [协议](research/phase5/PROTOCOL.md)、[论文分流](research/phase5/PAPER_BRANCH_DECISION.md) 和 [研究决策](research/phase5/NEXT_RESEARCH_PLAN.md)。参考实验使用隔离的 Python 3.9、PyTorch 2.8、tokenizers 0.21.4、NumPy 1.26 和可选 PyArrow 19。GPU 资源账本及合格范围见 [资源报告](research/phase5/RESOURCE_PARETO.md)。
+
+    python -m elasticmamba.phase5_reference_checks
+    python -m elasticmamba.phase5_native --help
+    python -m elasticmamba.phase5_future --help
+    python -m elasticmamba.phase5_confirmation --help
+    python -m elasticmamba.phase5_report --help

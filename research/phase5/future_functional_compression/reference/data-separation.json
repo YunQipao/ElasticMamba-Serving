@@ -1,0 +1,24 @@
+{
+  "heldout_documents": 24,
+  "historical_window_scope": "full public books found locally",
+  "contiguous_tokens": 32,
+  "checks": {
+    "calibration": {
+      "documents_reviewed": 4,
+      "matched_windows": {}
+    },
+    "discovery": {
+      "documents_reviewed": 6,
+      "matched_windows": {}
+    },
+    "training": {
+      "documents_reviewed": 5,
+      "matched_windows": {}
+    },
+    "historical_roles_found": {
+      "documents_reviewed": 97,
+      "matched_windows": {}
+    }
+  },
+  "within_test_collisions": 0
+}

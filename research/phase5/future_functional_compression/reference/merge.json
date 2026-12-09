@@ -1,0 +1,12 @@
+{
+  "mixed": {
+    "max_abs": 0.0,
+    "runtime_adapter_parameters": 0,
+    "unique_model_weight_bytes": 513583872
+  },
+  "future": {
+    "max_abs": 0.0,
+    "runtime_adapter_parameters": 0,
+    "unique_model_weight_bytes": 513583872
+  }
+}
