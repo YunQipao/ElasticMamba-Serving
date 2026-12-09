@@ -1,0 +1,1 @@
+{"items": 42, "correct": 20, "interval": {"n": 39, "mean": 0.48717948717948717, "lower": 0.3333333333333333, "upper": 0.6410256410256411}, "reserved_test": 30, "source_sha256": "09e622916280ba04c9352acb1bc5bbe80f11a2598f6f34e934c51d9e6570f378", "scope": "four candidates, answer span first token, not official span accuracy", "pass": true}

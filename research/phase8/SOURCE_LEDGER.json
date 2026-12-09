@@ -1,0 +1,185 @@
+{
+  "train_source_sha256": "3527663986b8295af4f7fcdff1ba1ff3f72d07d61a20f487cb238a6ef92fd955",
+  "dev_source_sha256": "95aa6a52d5d6a735563366753ca50492a658031da74f301ac5238b03966972c9",
+  "lambada_source_sha256": "048a8a2bfcc3360404fb8f0f351c0c92c64200df9a894fd65cbf99bd25469ab0",
+  "tokenizer_sha256": "c24618a1b3e6a38167beff1c72cffd126c3a66254347304b50547d12c5f25624",
+  "book_sha256": {
+    "1661": "922e2a12ccb43a4c9544c260b2166c6ad2097aeb5957faeee113f173bb857cd0",
+    "2701": "b5e88b71a1cda068e9ab1d94344c9d932338ba6da1a66def97a1aecd9cfcc87d",
+    "46": "8c36b93723d454982df045ec0efdf2664e5a48e6b5e2f670e883575f75ad0cc8",
+    "1342": "3f6bb9d6f78e0293b56acd4714dd68cb7d6d1d293402031ce9d5a216bcaf9d75",
+    "219": "1bcdf0a1ac611dd6b70a20d100a07085754da4e90a949d6031717b86cd6d020a"
+  },
+  "phase8_tokens_sha256": "ea0221cb0a4d63c3a75988ad50d55e65df4731b00e63b01f21603d328ffdf952",
+  "article_counts": [
+    313,
+    7,
+    23
+  ],
+  "paragraph_counts": [
+    1000,
+    24,
+    96
+  ],
+  "language_documents": 64,
+  "lambada_documents": 192,
+  "eval_examples": {
+    "seen": 192,
+    "unseen": 384,
+    "natural-qa": 384,
+    "discovery-qa": 96
+  },
+  "phase7_baseline": "d59ece9bd9cfbaed99dfda4ce1a048ab7e979d9f",
+  "phase8_branch": "research/phase8",
+  "frozen_sources": {
+    "geometry": {
+      "source.tar.gz": "f51e327fd7bc72474a569a40d5cfb1f7069ac1d556237cf9117e19459401faee"
+    },
+    "native": {
+      "source.tar.gz": "06de742a9f6a369cab863c7469a76336b23d5ffd203084b597a0c444a1eb4536",
+      "inputs.tar.gz": "6d37b7333c543b9ec76e3fbd6f08d150e502322676cb2b85ab7d6700eff06103",
+      "runner": "cc9f88364590650067eec541711b453fee6c92f7e555f91da6b60c27d6b83a50"
+    },
+    "native-fixed": {
+      "source.tar.gz": "07ae57ec5cc461131db4ef79aa6f7d1a7222314c7a852602bc02f6521354fbc1",
+      "inputs.tar.gz": "549223d68e2825efc95862d164420341bab2779bbe590da7f10cc812b5846b32",
+      "runner": "cc9f88364590650067eec541711b453fee6c92f7e555f91da6b60c27d6b83a50"
+    },
+    "mac": {
+      "source.tar.gz": "eb9817fbd3f87b81a865446901652d1848fadfa09fabc2baf300baee0b0519bc"
+    },
+    "mac-train": {
+      "source.tar.gz": "cc8c7de751a54f18b194fad28639a108085b8b56196e4b2a4042112feedd107e"
+    },
+    "mac-clean": {
+      "source.tar.gz": "0033eef091c9d923e16b8432a3395efae08d706b457aa2a991bbb262c29646d0"
+    },
+    "external": {
+      "source.tar.gz": "c17fb5cdcde89e9e4459d7e53fa702d613f23ccb5a4506d8f4da14d6ea3b5647"
+    },
+    "wrapper": {
+      "source.tar.gz": "414fff9316859604969b217752bfd0cbccd15ef8bae525754f2097e66a916ba9"
+    },
+    "native-transfer": {
+      "source.tar.gz": "8d5ab0f704efab514c6d9ade3de48b43be90215cc7b31f59c5c9d7d392d68ddd",
+      "inputs.tar.gz": "662fa0f8e2d7d134d2df7ce6b8d91517e99accaf492be2f783ad51959762bdbb",
+      "runner": "fe23ffc00f50361c5d2af55ff611bc39c459699ffa463de4760089f44904929b"
+    },
+    "native-gate-old": {
+      "source.tar.gz": "07ae57ec5cc461131db4ef79aa6f7d1a7222314c7a852602bc02f6521354fbc1",
+      "inputs.tar.gz": "e2600c0b1c7985b79183e67f15611d69361a99bbfbd5e040e2dc723c2a26b838",
+      "runner": "f4b54182cbea2b8da98578fd5a37766588e6b81d03212d93115b9e72bf562a46"
+    },
+    "native-gate": {
+      "source.tar.gz": "69a6d646f78e2fbddfe36299ec0be666b8c5ec44502f6521521b427b9d4bf5b2",
+      "inputs.tar.gz": "964055fee40d7d766931c7c16221982010ab5df55fc3bda9a9a8faa891cef9fc",
+      "runner": "61a97bdb90a61b205e5cf2055ab9233973ae598851c3958fda804d35d8af69db"
+    },
+    "native-timing": {
+      "source.tar.gz": "69a6d646f78e2fbddfe36299ec0be666b8c5ec44502f6521521b427b9d4bf5b2",
+      "inputs.tar.gz": "3893664522945d2498fb1ca4b454e067970f8c5865417858164918bca8da1f11",
+      "runner": "e307ea66eca5cdac3fe282d0f746dd9994492103e39fbc3d49d2d910fe246c8c"
+    },
+    "native-control": {
+      "source.tar.gz": "daaff59526febc6259e1f56205d9d2af4c2a22d1bb0dfd7ec5debb1bdf03e4f0",
+      "inputs.tar.gz": "6a9f74f092c33884fb137c46fbb707c78f65d200cb24f67c8ee66e615507820b",
+      "runner": "114da5412aa3b0aff637be854eea49d8487909d78205bf4a3b3d146127fcd345"
+    }
+  },
+  "state_debt_read_only": "ce955a3",
+  "raw_data_policy": "Do not commit source corpora, token fixtures, weights, adapter checkpoints or machine logs.",
+  "known_initial_failures": [
+    "first preparation required too many eligible SQuAD confirmation paragraphs",
+    "JSON list padding type error during initial baseline and training evaluation",
+    "strict two-single-token QuAC fixture yielded one eligible paragraph",
+    "first queued physical gate omitted the layout module and was canceled before GPU acquisition"
+  ],
+  "phase7_public_recovered": "100 verified checkout archive, bundle, commit and per-file manifest in a fresh directory",
+  "quac_source_sha256": "09e622916280ba04c9352acb1bc5bbe80f11a2598f6f34e934c51d9e6570f378",
+  "phase7_private_recovered": "Both Mac and server evidence archives passed their existing SHA256 manifests after checked-prefix resume",
+  "phase8_private_sync": "The complete Mac archive stayed local after approval review declined transfer. Server evidence remains in its isolated experiment result trees.",
+  "native_a100": {
+    "mode": "FP32",
+    "worker_wall_s": 6758.0,
+    "arm_exit_codes": {
+      "130-baseline": 0,
+      "370-baseline": 0,
+      "130-diversity": 0,
+      "130-primary": 0,
+      "370-primary": 0,
+      "130-extent": 0,
+      "130-replicate": 0,
+      "370-replicate": 0
+    },
+    "model_sizes_millions": [
+      130,
+      370
+    ],
+    "heldout_source": "official SQuAD v1.1 dev and de-duplicated LAMBADA",
+    "transfer": {
+      "worker_wall_s": 116.0,
+      "arm_exit_codes": {
+        "130": [
+          0
+        ],
+        "370": [
+          0
+        ]
+      }
+    },
+    "gate": {
+      "worker_wall_s": 63.0,
+      "arm_exit_codes": {
+        "130": [
+          0,
+          0
+        ],
+        "370": [
+          0,
+          0
+        ]
+      }
+    },
+    "timing": {
+      "worker_wall_s": 212.0,
+      "arm_exit_codes": {
+        "b1-r1-full": [
+          0
+        ],
+        "b1-r1-student": [
+          0
+        ],
+        "b1-r2-student": [
+          0
+        ],
+        "b1-r2-full": [
+          0
+        ],
+        "b16-r1-full": [
+          0
+        ],
+        "b16-r1-student": [
+          0
+        ],
+        "b16-r2-student": [
+          0
+        ],
+        "b16-r2-full": [
+          0
+        ]
+      }
+    },
+    "control": {
+      "worker_wall_s": 54.0,
+      "arm_exit_codes": {
+        "130": [
+          0
+        ],
+        "370": [
+          0
+        ]
+      }
+    }
+  },
+  "score_scope": "370M second seed used A/D at native 112 only; both 130M seeds included corresponding adapted Full"
+}

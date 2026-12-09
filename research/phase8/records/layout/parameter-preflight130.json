@@ -1,0 +1,1 @@
+{"bc": {"trainable": 4155648, "finite_gradients": true, "merge_max_abs": 0.0}, "retention": {"trainable": 4156800, "finite_gradients": true, "merge_max_abs": 0.0}, "output": {"trainable": 4414848, "finite_gradients": true, "merge_max_abs": 0.0}}

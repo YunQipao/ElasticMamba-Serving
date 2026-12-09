@@ -1,0 +1,1 @@
+{"counts": {"shared_language": 32256, "supervised": 32340, "natural_qa": 42, "continuation": 21, "reconstruction": 21, "task_context_tokens": 13516}, "teacher_s": 4.184097846969962, "wall_s": 16.802052735351026, "trainable": 4155648, "peak_training_bytes": 5064135680, "curve": []}

@@ -81,3 +81,9 @@ Phase 5 分别测试原生 B/C 状态学习与未来功能压缩。阅读 [协�
 [Phase 7](research/phase7/) 给出查询条件一次性压缩、直接与渐进原生 B/C 恢复及功能子空间证据。入口为 `elasticmamba.phase7_query`、`elasticmamba.phase7_native`、`elasticmamba.phase7_native_language`、`elasticmamba.phase7_geometry` 和 `elasticmamba.phase7_summary`。所需冻结基、书目、复现范围与四层研究门槛见[协议](research/phase7/PROTOCOL.md)及[来源账本](research/phase7/SOURCE_LEDGER.json)。本阶段的论文与部署决定见[阶段判断](research/phase7/PAPER_BRANCH_DECISION.md)。
 
     python -m elasticmamba.phase7_summary --public research/phase7 --output phase7-summary.json
+
+## Phase 8 跨域原生状态学习与查询机制
+
+[Phase 8](research/phase8/) 比较同预算直接原生恢复、自然段落训练与状态参数范围，并控制同一批事实的表格、叙述和查询。原生训练和独立迁移使用 `elasticmamba.phase8_prepare`、`elasticmamba.phase8_native`、`elasticmamba.phase8_native_transfer` 与 `elasticmamba.phase8_context_control`。机制和压缩使用 `elasticmamba.phase8_geometry`、`elasticmamba.phase8_external` 与 `elasticmamba.phase8_query`。[协议](research/phase8/PROTOCOL.md) · [论文与部署判断](research/phase8/PAPER_BRANCH_DECISION.md)
+
+    python -m elasticmamba.phase8_summary --root research/phase8/records --output phase8-summary.json
