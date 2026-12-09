@@ -1,0 +1,123 @@
+{
+  "base_commit": "dd3c2b35384d749c6e027d4428d32a69efbebb08",
+  "branch": "research/phase7",
+  "state_debt_read_only_commit": "ce955a3",
+  "checkpoints": [
+    "state-spaces/mamba2-130m",
+    "state-spaces/mamba2-370m"
+  ],
+  "models": {
+    "130M": "frozen GHOST ordering, Phase 6 initialization",
+    "370M": "frozen 370M BASS basis; separately scored coordinate approximation for native"
+  },
+  "backends": {
+    "reference": "CUDA FP32 on A100-SXM4-40GB and Mac Metal FP32",
+    "CUDA": "Phase 6 compatible isolated Mamba environment"
+  },
+  "raw_archives": "Two SHA256-checked private archives and a separate public checkout bundle",
+  "runs": {
+    "query": {
+      "source.tar.gz": "4ab71d171e27ef863522701cf4a43da4629d9dbf8f1e9e81f7e18c501c671519",
+      "runner": "200c8afb8593734ecfd8d9a2c2da6cbec68264009bdf1ad2d6e37b4a54c07866"
+    },
+    "native": {
+      "source.tar.gz": "0a80ce707d1e8694b1140119d96bf67293abed33235db2d506dfa5ded85e01ab",
+      "runner": "a804d7eaa70a67a917a64e532463ed0bb23ccd2b440e4c58719237a26f161642",
+      "books.tar.gz": "a10c969fd18eb947e583452c3fbd85570a7fde4ef61b53bb00485ce40b1b0125"
+    },
+    "wide": {
+      "source.tar.gz": "787a9b6f0e89e5f11ef46819f3daf7e77735a23d45f9de3a5e048ae1c29ab5ef",
+      "runner": "2644422baf9db6d08b8a1fe38fc8f14f1c2a2bf9e4c029ea77196e2a9f0ac73b"
+    },
+    "language": {
+      "source.tar.gz": "3adb465a6705d497cb8019a0d649c96d5a49cc3f3bd071604f54b31e8a3c4557",
+      "books.tar.gz": "7ff4a821cba8597b6c1c18ccc157e7c38beffd4acd18e25d5f26fc0963a34fd3",
+      "runner": "fc23c25d84997f4d541c5f4a250dd86e1ccefc22371d09946adc8768e9fe4c0f"
+    },
+    "transfer": {
+      "source.tar.gz": "a229a0597725276c1160e8e70279f52f367719009aae05f58c609e0dabe1572a",
+      "runner": "b0acbc9dbbce212bcd5218de42ed9a9870cd40183495cc023e9b597b2ceec4c8"
+    },
+    "gate": {
+      "source.tar.gz": "b20a9f6636795768cc93058dd4fd28c6d9c2b21e63e797d6b182d98b0586a9ad",
+      "runner": "e3509897698a739848cf19495e0d07d7123567c8fc05cff23367866f1f5e3739"
+    },
+    "geometry": {
+      "source.tar.gz": "c8d9d62666766ec093215b645169d24fa153a016e8ce43055c21b8c37138de56"
+    },
+    "mac-native": {
+      "source.tar.gz": "87a8958540d3bb2ba601c3f5c3e9ede6d53c7d89f4c082dd51d942b02a94cd1f"
+    },
+    "mac-repeat": {
+      "source.tar.gz": "886a26f31d112c4e7f246ba50f2c77ccd211affc88a723166b95f6ef654e66b1"
+    },
+    "natural": {
+      "source.tar.gz": "3c4a5a53db0065fe8d7c56043648cd8a45eaf1d484d63b8a94b1d0c95cb29b72"
+    },
+    "geometry-final": {
+      "source.tar.gz": "ffe692f75121df600345151af09f9b3b54c6621fcd7ff8ba7f0f6abdbd22557c"
+    },
+    "visible": {
+      "source.tar.gz": "ad7e5ca5e8bf4a32fb4a62a463866ca46afcd4d5dcd66443d77040790ad57cda"
+    },
+    "context": {
+      "source.tar.gz": "510e4ea2a0e940e32aa7f0c7cefd330435a1fa8b61da31040ab4b939b9b26443"
+    },
+    "timing": {
+      "source.tar.gz": "405fbe5965c599a8c0392011384fdbd379bc294a90a12e6d2a91e078a90c9dc2",
+      "runner": "cc9053d5cbce51677c3a9b3793cf230d32939aff2d795762915090a55378a8b4"
+    },
+    "geometry-heldout": {
+      "source.tar.gz": "23aa89786d61261232cdf812722418b59155d49d619e1b509f505602adb6a30c"
+    }
+  },
+  "initial_failures": {
+    "native": "first run yielded GPU_BUSY; safely retried from identical source and book archive",
+    "geometry": "initial wrong control token and overly strict natural fixture selection; numeric rows kept private",
+    "natural": "sandbox could not expose Metal; repeated with audited device access",
+    "context": "the first Mac wrapper exited after verifying Adapter SHA256, before model evaluation; resumed from verified inputs",
+    "transfer-local": "first local command selected CUDA defaults; CPU/Metal availability correction used the same freeze"
+  },
+  "public_evidence": {
+    "query_conditioned": "per-family binary scores with allocator-independent stage sizes and timings",
+    "progressive_native": "training cost, document NLL, numeric accuracy, tensor layout and fixed-checkpoint gate artifacts",
+    "subspaces": "no source text, model weights, adapters or raw state coordinates"
+  },
+  "corpora": {
+    "language": "Project Gutenberg public plain-text editions, exact data hashes in the data audit",
+    "contexts": [
+      "SQuAD v1.1 dev",
+      "EleutherAI/lambada_openai"
+    ],
+    "synthetic": "seeded facts, private raw prompt material kept outside Git"
+  },
+  "input_sha256": {
+    "mamba2-130m": "f786aff903d8b6f2cef67ff2b1db06a9f44e7780340e6ea6d3dead16b52fc501",
+    "mamba2-370m": "a8b7f4790e02abc88301118b8559014a2d47222582289c93eeeab034ee8ca15d",
+    "tokenizer": "c24618a1b3e6a38167beff1c72cffd126c3a66254347304b50547d12c5f25624",
+    "GHOST130": "25ea462d4ee046465e6d233e8851f1d16e98fad60e5a10b6401fe9778a92bbda",
+    "BASS130": "90d0226f419cc42672dd2a880cf7931f191a7d7c34086f6f0fa787575e44cf3e",
+    "BASS370": "daa824dd854b8be251b66a2376544a02010b17db0013abace6f04c3853edad39",
+    "SQuAD": "95aa6a52d5d6a735563366753ca50492a658031da74f301ac5238b03966972c9",
+    "LAMBADA": "048a8a2bfcc3360404fb8f0f351c0c92c64200df9a894fd65cbf99bd25469ab0"
+  },
+  "historical_baseline_verified": "SHA256 on the Phase 6 checkout, bundle, content manifest, and COMMIT receipt confirmed",
+  "asset_sha256_agreement_mac_and_cuda": [
+    "mamba2-130m",
+    "mamba2-370m",
+    "tokenizer",
+    "GHOST130",
+    "BASS130",
+    "BASS370"
+  ],
+  "exclusive_cuda_job_wall_seconds": {
+    "query": 106,
+    "native130": 1588,
+    "native370": 766,
+    "language": 14,
+    "transfer": 29,
+    "native_packed_gates": 110,
+    "packed_pilot": 217,
+    "total": 2830
+  }
+}

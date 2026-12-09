@@ -1,0 +1,32 @@
+{
+  "130": {
+    "full": {
+      "weight_bytes": 515958528,
+      "conv_bytes": 516096,
+      "ssm_bytes": 18874368
+    },
+    "native112": {
+      "weight_bytes": 513583872,
+      "conv_bytes": 506880,
+      "ssm_bytes": 16515072,
+      "unmerged_trainable_bytes": 16622592,
+      "merged_weight_bytes": 513583872,
+      "merged_adapter_bytes": 0
+    }
+  },
+  "370": {
+    "full": {
+      "weight_bytes": 1473386496,
+      "conv_bytes": 1327104,
+      "ssm_bytes": 50331648
+    },
+    "native112": {
+      "weight_bytes": 1467064320,
+      "conv_bytes": 1308672,
+      "ssm_bytes": 44040192,
+      "unmerged_trainable_bytes": 44255232,
+      "merged_weight_bytes": 1467064320,
+      "merged_adapter_bytes": 0
+    }
+  }
+}

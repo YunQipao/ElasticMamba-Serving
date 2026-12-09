@@ -1,0 +1,78 @@
+{
+  "1": {
+    "full": {
+      "eager_request_ms": 1891.5489679202437,
+      "eager_ttft_ms": 31.984047032892704,
+      "eager_tpot_ms": 14.50652714993339,
+      "graph_request_ms": 153.18593010306358,
+      "graph_ttft_ms": 31.59159468486905,
+      "graph_tpot_ms": 0.9499557454546448,
+      "cache_bytes": 19562496.0,
+      "weight_bytes": 516307200.0,
+      "peak_allocated_mixed_process": 594855936.0,
+      "peak_reserved_mixed_process": 746586112.0,
+      "graph_capture_allocated_bytes": -341751296.0
+    },
+    "student": {
+      "eager_request_ms": 1879.8604081384838,
+      "eager_ttft_ms": 31.66402317583561,
+      "eager_tpot_ms": 14.43649290013127,
+      "graph_request_ms": 152.28198934346437,
+      "graph_ttft_ms": 31.793388072401285,
+      "graph_tpot_ms": 0.9425362950423732,
+      "cache_bytes": 17190912.0,
+      "weight_bytes": 513926400.0,
+      "peak_allocated_mixed_process": 591046656.0,
+      "peak_reserved_mixed_process": 725614592.0,
+      "graph_capture_allocated_bytes": -341751296.0
+    },
+    "per_process_request_change_pct": {
+      "eager": [
+        0.47239383922488276,
+        -1.6967788055155864
+      ],
+      "graph": [
+        -1.0205839836166408,
+        -0.15498945309396772
+      ]
+    }
+  },
+  "16": {
+    "full": {
+      "eager_request_ms": 1973.4901059418917,
+      "eager_ttft_ms": 46.476136427372694,
+      "eager_tpot_ms": 15.05479663683218,
+      "graph_request_ms": 304.70711505040526,
+      "graph_ttft_ms": 56.921512354165316,
+      "graph_tpot_ms": 1.9351554292370565,
+      "cache_bytes": 312999936.0,
+      "weight_bytes": 516307200.0,
+      "peak_allocated_mixed_process": 1022884352.0,
+      "peak_reserved_mixed_process": 2187329536.0,
+      "graph_capture_allocated_bytes": -338734080.0
+    },
+    "student": {
+      "eager_request_ms": 1996.511213015765,
+      "eager_ttft_ms": 46.30547808483243,
+      "eager_tpot_ms": 15.170877657510573,
+      "graph_request_ms": 293.138331733644,
+      "graph_ttft_ms": 57.667845860123634,
+      "graph_tpot_ms": 1.8394674443698023,
+      "cache_bytes": 275054592.0,
+      "weight_bytes": 513926400.0,
+      "peak_allocated_mixed_process": 980142592.0,
+      "peak_reserved_mixed_process": 2143289344.0,
+      "graph_capture_allocated_bytes": -338734080.0
+    },
+    "per_process_request_change_pct": {
+      "eager": [
+        1.1301562495356077,
+        1.2032730685928694
+      ],
+      "graph": [
+        -1.2998481019245278,
+        -6.191922235842185
+      ]
+    }
+  }
+}

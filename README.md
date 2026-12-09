@@ -75,3 +75,9 @@ Phase 5 分别测试原生 B/C 状态学习与未来功能压缩。阅读 [协�
 ## Phase 6 反事实记忆与未知查询
 
 [Phase 6](research/phase6/) 独立检验同数据反事实 KD、同一缓存上的未来查询功能方向与连续查询控制。运行入口为 `elasticmamba.phase6_counterfactual`、`elasticmamba.phase6_functional`、`elasticmamba.phase6_sequential` 和 `elasticmamba.phase6_cuda_gate`。 [冻结协议](research/phase6/PROTOCOL.md) · [决策](research/phase6/NEXT_RESEARCH_PLAN.md)
+
+## Phase 7 科研门槛与状态压缩
+
+[Phase 7](research/phase7/) 给出查询条件一次性压缩、直接与渐进原生 B/C 恢复及功能子空间证据。入口为 `elasticmamba.phase7_query`、`elasticmamba.phase7_native`、`elasticmamba.phase7_native_language`、`elasticmamba.phase7_geometry` 和 `elasticmamba.phase7_summary`。所需冻结基、书目、复现范围与四层研究门槛见[协议](research/phase7/PROTOCOL.md)及[来源账本](research/phase7/SOURCE_LEDGER.json)。本阶段的论文与部署决定见[阶段判断](research/phase7/PAPER_BRANCH_DECISION.md)。
+
+    python -m elasticmamba.phase7_summary --public research/phase7 --output phase7-summary.json

@@ -1,0 +1,102 @@
+{
+  "source": "Project Gutenberg plain UTF-8",
+  "language_discovery_books": [
+    {
+      "id": 2890,
+      "offset": 24514,
+      "sha256": "0791af45e53d11bc3673902da984e4253967d787f5321d0ee1f4e848109b8ad0"
+    },
+    {
+      "id": 42536,
+      "offset": 88556,
+      "sha256": "1ca9edd0ab4c681e70a6fc88befe8d0ffdf6fcaec5b911a0c27c5ddee98f5b77"
+    },
+    {
+      "id": 17144,
+      "offset": 27816,
+      "sha256": "67a6925b3e86d8ed7f3e75c6a44eef32fe920b2dedb1e014105cadafef095dc8"
+    },
+    {
+      "id": 573,
+      "offset": 77920,
+      "sha256": "128bbbb00c34ffae63da2d226897127cb1dfad6a23985606dbc64577f749f149"
+    },
+    {
+      "id": 1251,
+      "offset": 175685,
+      "sha256": "5dae4564bb198fe0291956a681c556497ceed562de75f84a82592032505c9fee"
+    },
+    {
+      "id": 34480,
+      "offset": 1040,
+      "sha256": "f4c523de500923f8ae97c5a89287e5ee3124eec60afc39feb1341f0fceb1647d"
+    }
+  ],
+  "language_final_books": [
+    {
+      "id": 174,
+      "offset": 37558,
+      "sha256": "38f36b510417177aa87a6a24c968e3ec63a447b7df36a9c1a7c5a3f2d9e51547"
+    },
+    {
+      "id": 84,
+      "offset": 85400,
+      "sha256": "2b97b7f8aad508649481d8dd4f6b54f9b965ddb3ba634e9151c815f537b49e42"
+    },
+    {
+      "id": 2781,
+      "offset": 32360,
+      "sha256": "92de2f58f18955871b7be4c162e17bf7724aeb42f3e995af1fdb0d19333a8744"
+    },
+    {
+      "id": 1874,
+      "offset": 1281,
+      "sha256": "8050f391661c1c45bd65c9584b4f93dec46cfc07cc7352e2169899f1e664b290"
+    },
+    {
+      "id": 121,
+      "offset": 88019,
+      "sha256": "273d7d35f8cc0286812bdb26ccc17f362b4f2d0d69a2ec96ca403fac8505b709"
+    },
+    {
+      "id": 103,
+      "offset": 53945,
+      "sha256": "6f608ea2da50caf73245ad2996e4ee3c02ef1aa2152f7fcfe209df9aa39e7512"
+    }
+  ],
+  "language_train_books_sha256": {
+    "1661": "922e2a12ccb43a4c9544c260b2166c6ad2097aeb5957faeee113f173bb857cd0",
+    "2701": "b5e88b71a1cda068e9ab1d94344c9d932338ba6da1a66def97a1aecd9cfcc87d",
+    "46": "8c36b93723d454982df045ec0efdf2664e5a48e6b5e2f670e883575f75ad0cc8",
+    "1342": "3f6bb9d6f78e0293b56acd4714dd68cb7d6d1d293402031ce9d5a216bcaf9d75",
+    "219": "1bcdf0a1ac611dd6b70a20d100a07085754da4e90a949d6031717b86cd6d020a"
+  },
+  "language_final_shared_32_token_windows": 0,
+  "language_final_prior_phase1_calibration_book_ids": [
+    174,
+    84
+  ],
+  "shared_prior_phase5_6_document_ids": {
+    "calibration": [],
+    "discovery": [],
+    "confirmation": [],
+    "phase6-confirmation": []
+  },
+  "phase7_unique_synthetic_prefixes": {
+    "train": 720,
+    "calibration": 12,
+    "discovery": 36,
+    "confirmation": 96,
+    "geometry": 12
+  },
+  "phase7_synthetic_cross_role_exact_matches": 0,
+  "synthetic_role_seeds": {
+    "train": 71103,
+    "calibration": 71201,
+    "discovery": 71327,
+    "confirmation": 71419,
+    "geometry": 71503
+  },
+  "synthetic_template_transfer_families": 48,
+  "synthetic_template_transfer_conditions": 4
+}
