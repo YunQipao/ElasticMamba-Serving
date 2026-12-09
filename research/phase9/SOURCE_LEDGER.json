@@ -1,0 +1,366 @@
+{
+  "sources": {
+    "squad_train": {
+      "source": "squad",
+      "split": "train",
+      "public_release": "https://rajpurkar.github.io/SQuAD-explorer/dataset/train-v1.1.json",
+      "sha256": "3527663986b8295af4f7fcdff1ba1ff3f72d07d61a20f487cb238a6ef92fd955",
+      "eligible_documents": 17058,
+      "selected": 640,
+      "document_clusters": 338,
+      "answer_tokens": {
+        "1": 320,
+        "4": 70,
+        "3": 93,
+        "2": 114,
+        "5": 43
+      },
+      "history_tokens": 95884
+    },
+    "squad_validation": {
+      "source": "squad",
+      "split": "validation",
+      "public_release": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v1.1.json",
+      "sha256": "95aa6a52d5d6a735563366753ca50492a658031da74f301ac5238b03966972c9",
+      "eligible_documents": 1981,
+      "selected": 40,
+      "document_clusters": 40,
+      "answer_tokens": {
+        "2": 7,
+        "5": 3,
+        "1": 6,
+        "3": 8,
+        "4": 6,
+        "8": 2,
+        "6": 4,
+        "7": 4
+      },
+      "history_tokens": 5626,
+      "conditions": {
+        "correct": 40,
+        "none": 40,
+        "far": 40,
+        "unrelated": 40,
+        "second_query": 40,
+        "counterfactual": 13
+      }
+    },
+    "newsqa_train": {
+      "source": "newsqa",
+      "split": "train",
+      "public_release": "https://s3.us-east-2.amazonaws.com/mrqa/release/v2/train/NewsQA.jsonl.gz",
+      "sha256": "f1ccbf2d259ce1094aacde21a53592894248e5778814205dac94f0b086dbe968",
+      "eligible_documents": 10494,
+      "selected": 640,
+      "document_clusters": 640,
+      "answer_tokens": {
+        "1": 320,
+        "3": 96,
+        "4": 80,
+        "2": 87,
+        "5": 57
+      },
+      "history_tokens": 132667
+    },
+    "newsqa_validation": {
+      "source": "newsqa",
+      "split": "validation",
+      "public_release": "https://s3.us-east-2.amazonaws.com/mrqa/release/v2/dev/NewsQA.jsonl.gz",
+      "sha256": "66bfb10cab2029bbc7d1afaece20c35fac341b1c179d15b70fde22a207f096ae",
+      "eligible_documents": 612,
+      "selected": 40,
+      "document_clusters": 40,
+      "answer_tokens": {
+        "4": 5,
+        "5": 7,
+        "6": 7,
+        "1": 6,
+        "2": 8,
+        "3": 6,
+        "8": 1
+      },
+      "history_tokens": 8320,
+      "conditions": {
+        "correct": 40,
+        "none": 40,
+        "far": 40,
+        "unrelated": 40,
+        "counterfactual": 27,
+        "second_query": 36
+      }
+    },
+    "naturalquestions_blind": {
+      "source": "naturalquestions",
+      "split": "blind",
+      "public_release": "https://s3.us-east-2.amazonaws.com/mrqa/release/v2/dev/NaturalQuestionsShort.jsonl.gz",
+      "sha256": "2ba8b2181b520f81b49d62c0e4a23819f33d5dec0e8cf4a623edcda0feb73530",
+      "eligible_documents": 7731,
+      "selected": 128,
+      "document_clusters": 128,
+      "answer_tokens": {
+        "1": 31,
+        "4": 21,
+        "5": 6,
+        "2": 28,
+        "8": 6,
+        "6": 10,
+        "3": 25,
+        "7": 1
+      },
+      "history_tokens": 19227,
+      "conditions": {
+        "correct": 128,
+        "none": 128,
+        "far": 128,
+        "unrelated": 128,
+        "counterfactual": 128
+      }
+    },
+    "triviaqa_blind": {
+      "source": "triviaqa",
+      "split": "blind",
+      "public_release": "https://s3.us-east-2.amazonaws.com/mrqa/release/v2/dev/TriviaQA-web.jsonl.gz",
+      "sha256": "faf8add436de5a5fa81071a4e7190850d7e9a20acc811439e8a127ba8ec25640",
+      "eligible_documents": 4956,
+      "selected": 128,
+      "document_clusters": 128,
+      "answer_tokens": {
+        "1": 24,
+        "3": 31,
+        "2": 42,
+        "4": 16,
+        "7": 2,
+        "5": 9,
+        "8": 2,
+        "6": 2
+      },
+      "history_tokens": 26624,
+      "conditions": {
+        "correct": 128,
+        "none": 128,
+        "far": 128,
+        "unrelated": 128,
+        "counterfactual": 127
+      }
+    }
+  },
+  "tokenizer_sha256": "c24618a1b3e6a38167beff1c72cffd126c3a66254347304b50547d12c5f25624",
+  "fixture_sha256": "7f86fc475062b33870f0e25706cd8307fa358abd3b72b9e9b9bb5df93bc075d1",
+  "max_history": 208,
+  "train_max_answer_tokens": 5,
+  "test_max_answer_tokens": 8,
+  "lexical_dedup": "document groups, normalized question and exact 16-word observed-prefix shingles",
+  "phase8_parent": "63e439aaf62cd9cdec7574296177137eeb5d3e85",
+  "phase8_delivery": "SHA256 verified using the existing execution-side archive, commit and manifest",
+  "phase8_fixture_sha256": "ea0221cb0a4d63c3a75988ad50d55e65df4731b00e63b01f21603d328ffdf952",
+  "phase8_private_archive": "Original approval restriction preserved. Existing execution-side checkpoints and authorized inputs were reused in place.",
+  "hard_fixture": {
+    "sources": {
+      "naturalquestions": {
+        "items": 96,
+        "clusters": 96,
+        "target_tokens": {
+          "1": 24,
+          "2": 25,
+          "3": 14,
+          "4": 12,
+          "5": 11,
+          "6": 4,
+          "7": 4,
+          "8": 2
+        },
+        "answer_and_foil_classes": {
+          "lexical": 55,
+          "capitalized": 35,
+          "year": 3,
+          "date": 1,
+          "numeric": 2
+        },
+        "verbatim_exact_length_type_matched_foils": 288,
+        "foil_offsets": {
+          "second_half": 140,
+          "first_half": 148
+        },
+        "skipped": {
+          "insufficient_matched_foils": 261,
+          "document_or_cluster": 133,
+          "question": 7,
+          "observed_shingle": 3
+        },
+        "primary_blind_cluster_overlap": 0,
+        "release": "https://s3.us-east-2.amazonaws.com/mrqa/release/v2/dev/NaturalQuestionsShort.jsonl.gz",
+        "sha256": "2ba8b2181b520f81b49d62c0e4a23819f33d5dec0e8cf4a623edcda0feb73530"
+      },
+      "triviaqa": {
+        "items": 96,
+        "clusters": 96,
+        "target_tokens": {
+          "1": 39,
+          "2": 37,
+          "3": 12,
+          "4": 5,
+          "5": 3
+        },
+        "answer_and_foil_classes": {
+          "capitalized": 46,
+          "lexical": 46,
+          "numeric": 4
+        },
+        "verbatim_exact_length_type_matched_foils": 288,
+        "foil_offsets": {
+          "second_half": 153,
+          "first_half": 135
+        },
+        "skipped": {
+          "observed_shingle": 9,
+          "insufficient_matched_foils": 197,
+          "document_or_cluster": 10
+        },
+        "primary_blind_cluster_overlap": 0,
+        "release": "https://s3.us-east-2.amazonaws.com/mrqa/release/v2/dev/TriviaQA-web.jsonl.gz",
+        "sha256": "faf8add436de5a5fa81071a4e7190850d7e9a20acc811439e8a127ba8ec25640"
+      }
+    },
+    "tokenizer_sha256": "c24618a1b3e6a38167beff1c72cffd126c3a66254347304b50547d12c5f25624",
+    "primary_fixture_sha256": "7f86fc475062b33870f0e25706cd8307fa358abd3b72b9e9b9bb5df93bc075d1",
+    "fixture_sha256": "f1219ca070e56eaa7a7a9faf0f033f34ee76e5da73d1ae4b2ddb19b57eb48ab1",
+    "primary_blind_clusters": 256,
+    "selection_used_model_scores": false,
+    "excluded_overlap": "primary observed-prefix 16-word shingles, document and cluster hashes, normalized questions",
+    "limitations": "Surface-type heuristics and official plus lexical alias filters. Unlisted semantic aliases or alternate valid answers may remain."
+  },
+  "frozen_packages": {
+    "primary": {
+      "src.tar.gz": "64fbdbc4ba48a317ca32894b4d580f90e8fcc0825a836dcbe5b96ada3502b128",
+      "inputs.tar.gz": "e136fe7cfd5feab99e43fcf4ea74d97911154f13812036585f71052f437265f8",
+      "runner": "da2baf02d7a4677e0d6842ee313f4ab33d678785e2dc49534831dba936b404c8"
+    },
+    "aux": {
+      "src.tar.gz": "654b267bb14ae723dcb5be43cabd2776842adee9d4af2e9e3d5224f513d1fdf8",
+      "inputs.tar.gz": "c95f0e79c2b201b571e57526595dd8618f6026b001f05c80b72f6e5923e642f2",
+      "runner": "d3b574e2537bf0df945ed66579f71820de2e3b86ae6da564ecd245163ded8177"
+    },
+    "aux-initial": {
+      "src.tar.gz": "ea050261bf945239d711d5546fc3a70f5bb1d8764cab2ab976c32ce6c1642391",
+      "inputs.tar.gz": "c95f0e79c2b201b571e57526595dd8618f6026b001f05c80b72f6e5923e642f2",
+      "runner": "4c2f37cfabccd830fa20d5cadb86260fa682fa0ddccc8d74ad310e63a5b8350f"
+    },
+    "aux-short-wait": {
+      "src.tar.gz": "654b267bb14ae723dcb5be43cabd2776842adee9d4af2e9e3d5224f513d1fdf8",
+      "inputs.tar.gz": "c95f0e79c2b201b571e57526595dd8618f6026b001f05c80b72f6e5923e642f2",
+      "runner": "4c2f37cfabccd830fa20d5cadb86260fa682fa0ddccc8d74ad310e63a5b8350f"
+    },
+    "functional": {
+      "src.tar.gz": "e70b39d83c2b6ab860189be25df7359bdf4c2de7145ac9f992b6fed51764a8ec",
+      "inputs.tar.gz": "a73be5c6f11635d569bcf0cef641fd7beb3720b54da67e5f6f54001fc69d35ea",
+      "runner": "8721b4e5d46ba926160cdcd10c0d430b293e6a486826eeec10c8ea3077110e0c"
+    },
+    "packed-retry": {
+      "src.tar.gz": "4bc8a6e79fd41f1be11dbad0da318f9b5b1f84fae4eecc8ca3c95cbc7158be29",
+      "inputs.tar.gz": "0ff91af24f0adf880482fcbe027d928a36586bbf342f0944ebeac8602c2d787c",
+      "runner": "ca4124bdee18eb5daa1d26c6631fc42f7c2f3681dba133df08e3bfeae36ef526"
+    }
+  },
+  "known_recoveries": [
+    "Initial shared-history gradient diagnostic used a novelty effect threshold as a validity check; the original output is retained with independent closed-form and equivalence tests.",
+    "First auxiliary launch canceled while waiting for exclusive GPU, and replaced with a frozen archive that releases cyclic reference adapters before allocator measurement.",
+    "Second auxiliary launch replaced while waiting for GPU to cover the bounded primary evaluation window.",
+    "A local real Full smoke with four QuAC cases used the internal scoring API after the public CLI correctly rejected a limit below 32.",
+    "The initial sandboxed Mac MPS probe failed at device selection. The enabled MPS backend was verified and the actual frozen Full screening completed.",
+    "Initial live report treated a deliberately omitted optional QuAC capacity control as an identifier mismatch. Optional absent comparisons are now omitted, while all populated record IDs still require exact pairing.",
+    "370M Packed adapted-Full batch 16 process exited with signal 11 on its first timing run. An isolated same-checkpoint bounded retry saved the FP32 gate before the timing call.",
+    "The 130M adapted Full reference batch 4 cached-vs-continuous Decode maximum absolute difference was 0.002633, failing the original 0.002 tolerance; the corresponding timing was suppressed."
+  ],
+  "executions": {
+    "primary": {
+      "wall_s": 10666.0,
+      "training_and_baseline_wall_s": 7045.0,
+      "proved_source_data_and_result_file_hashes": true,
+      "numerical_and_status_snapshot_files_cross_verified": 97,
+      "stages": {
+        "baseline-370-Full": 0,
+        "train-370-smoke": 0,
+        "train-370-94101-A-native112": 0,
+        "train-370-94101-B-native112": 0,
+        "train-370-94101-C-native112": 0,
+        "train-370-94101-D-native112": 0,
+        "train-370-94101-C-bass": 0,
+        "train-370-94101-D-bass": 0,
+        "train-370-94101-C-full-adapt": 0,
+        "train-370-94101-D-full-adapt": 0,
+        "train-370-94207-A-native112": 0,
+        "train-370-94207-B-native112": 0,
+        "train-370-94207-C-native112": 0,
+        "train-370-94207-D-native112": 0,
+        "train-370-94207-C-bass": 0,
+        "train-370-94207-D-bass": 0,
+        "train-370-94207-C-full-adapt": 0,
+        "train-370-94207-D-full-adapt": 0,
+        "train-370-grouped": 0,
+        "baseline-130-Full": 0,
+        "train-130-94101-A-native112": 0,
+        "train-130-94101-B-native112": 0,
+        "train-130-94101-C-native112": 0,
+        "train-130-94101-D-native112": 0,
+        "train-130-94101-C-bass": 0,
+        "train-130-94101-D-bass": 0,
+        "train-130-94101-C-full-adapt": 0,
+        "train-130-94101-D-full-adapt": 0,
+        "baseline-370-capacity": 0,
+        "evaluate-370-heldout": 0,
+        "baseline-130-capacity": 0,
+        "evaluate-130-heldout": 0
+      }
+    },
+    "aux": {
+      "wall_s": 1669.0,
+      "proved_source_data_and_result_file_hashes": true,
+      "numerical_and_status_snapshot_files_cross_verified": 51,
+      "stages": {
+        "ablations": 0,
+        "ablations-eval": 0,
+        "370-hard": 0,
+        "370-quac-dialogue": 0,
+        "370-reference-cost": 0,
+        "370-1-native112-packed": 0,
+        "370-1-full-adapt-packed": 0,
+        "370-16-native112-packed": 0,
+        "370-16-full-adapt-packed": 139,
+        "130-hard": 0,
+        "130-quac-dialogue": 0,
+        "130-reference-cost": 1,
+        "130-1-native112-packed": 0,
+        "130-1-full-adapt-packed": 0,
+        "130-16-native112-packed": 0,
+        "130-16-full-adapt-packed": 0
+      }
+    },
+    "functional": {
+      "wall_s": 89.0,
+      "proved_source_data_and_result_file_hashes": true,
+      "numerical_and_status_snapshot_files_cross_verified": 4,
+      "stages": {
+        "primary370": 0,
+        "primary130": 0,
+        "ablation130": 0
+      }
+    },
+    "packed-retry": {
+      "wall_s": 95.0,
+      "proved_source_data_and_result_file_hashes": true,
+      "numerical_and_status_snapshot_files_cross_verified": 3,
+      "stages": {
+        "full-adapt": 0,
+        "native112": 0
+      }
+    }
+  },
+  "cross_endpoints_evidence_manifest_sha256": "9873266dc11be494c2d163bf1dd9d58dcec668d9d1b775480cecc060b646ce7e",
+  "exclusive_run_wall_s": 12519.0,
+  "resources": {
+    "gpu": "A100-SXM4 40GB",
+    "reused_project_environment": true,
+    "matches_quality_by_adapter_digest": true,
+    "base_and_basis_hash_recorded_in_reference_cost": true
+  }
+}

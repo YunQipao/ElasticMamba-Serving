@@ -87,3 +87,9 @@ Phase 5 分别测试原生 B/C 状态学习与未来功能压缩。阅读 [协�
 [Phase 8](research/phase8/) 比较同预算直接原生恢复、自然段落训练与状态参数范围，并控制同一批事实的表格、叙述和查询。原生训练和独立迁移使用 `elasticmamba.phase8_prepare`、`elasticmamba.phase8_native`、`elasticmamba.phase8_native_transfer` 与 `elasticmamba.phase8_context_control`。机制和压缩使用 `elasticmamba.phase8_geometry`、`elasticmamba.phase8_external` 与 `elasticmamba.phase8_query`。[协议](research/phase8/PROTOCOL.md) · [论文与部署判断](research/phase8/PAPER_BRANCH_DECISION.md)
 
     python -m elasticmamba.phase8_summary --root research/phase8/records --output phase8-summary.json
+
+## Phase 9 跨域原生状态学习
+
+[Phase 9](research/phase9/) 使用 SQuAD 和 NewsQA 训练，在完全留出的 NaturalQuestionsShort、TriviaQA-web 上比较完整答案和开放生成。代码入口包括 phase9_data、phase9_eval、phase9_native、phase9_future、phase9_quac、phase9_cost 与 phase9_packed。冻结训练矩阵、数据版本、盲测统计和论文门槛见[协议](research/phase9/PROTOCOL.md)及[论文分流](research/phase9/PAPER_BRANCH_DECISION.md)。
+
+    python -m elasticmamba.phase9_stats --records research/phase9/records/core --output phase9-summary.json

@@ -1,0 +1,142 @@
+{
+  "base_commit": "63e439aaf62cd9cdec7574296177137eeb5d3e85",
+  "model_millions": [
+    370,
+    130
+  ],
+  "seeds_by_model": {
+    "370": [
+      94101,
+      94207
+    ],
+    "130": [
+      94101
+    ]
+  },
+  "training_steps": 680,
+  "public_language_positions": 261120,
+  "matching_sparse_slots": 170,
+  "teacher": "same pretrained Full128",
+  "dtype": "FP32 with TF32 disabled",
+  "optimizer": {
+    "name": "AdamW",
+    "learning_rate": 0.0001,
+    "max_gradient_norm": 1.0
+  },
+  "loss": {
+    "ce_weight": 0.75,
+    "teacher_kl_weight": 0.25,
+    "vocabulary": "full"
+  },
+  "task_batch_padded_tokens_per_sequence": 288,
+  "qa_training_answer_buckets": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "continuation_and_reconstruction_positions_per_slot": [
+    4,
+    4
+  ],
+  "main_arms": [
+    [
+      "A",
+      "native112"
+    ],
+    [
+      "B",
+      "native112"
+    ],
+    [
+      "C",
+      "native112"
+    ],
+    [
+      "D",
+      "native112"
+    ],
+    [
+      "C",
+      "bass"
+    ],
+    [
+      "D",
+      "bass"
+    ],
+    [
+      "C",
+      "full-adapt"
+    ],
+    [
+      "D",
+      "full-adapt"
+    ]
+  ],
+  "multi_future": {
+    "model_millions": 370,
+    "seed": 94101,
+    "recipe": "C",
+    "layout": "native112",
+    "modes": [
+      "grouped",
+      "robust"
+    ],
+    "teacher_kl_temperature": 0.5
+  },
+  "one_component_replaced_by_language": {
+    "model_millions": 130,
+    "seed": 94101,
+    "modes": [
+      "omit-qa",
+      "omit-continuation",
+      "omit-reconstruction"
+    ]
+  },
+  "quality": {
+    "primary_split": "blind",
+    "primary_sources": [
+      "naturalquestions",
+      "triviaqa"
+    ],
+    "primary_metric": "rank_correct",
+    "minimum_effect_pp": 2,
+    "language_delta_nll_upper": 0.1,
+    "deployment_memory_lower_pp": -5
+  },
+  "packed_diagnostic": {
+    "recipe": "C",
+    "seed": 94101,
+    "layouts": [
+      "native112",
+      "full-adapt"
+    ],
+    "batches": [
+      1,
+      16
+    ],
+    "prefill": 128,
+    "decode": 128
+  },
+  "same_reference_diagnostic": {
+    "batches": [
+      1,
+      4
+    ],
+    "prefill": 128,
+    "decode": 32
+  },
+  "same_history_functional_holdout": {
+    "docs_per_blind_source": 48,
+    "condition": [
+      "correct",
+      "no_passage"
+    ],
+    "types": [
+      "qa",
+      "continuation",
+      "reconstruction"
+    ]
+  }
+}

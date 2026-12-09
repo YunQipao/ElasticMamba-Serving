@@ -1,0 +1,1 @@
+{"full": {"logits_max_abs": 3.910064697265625e-05, "state_shapes_equal": true, "trainable_parameters": 11063808}, "bass": {"logits_max_abs": 3.62396240234375e-05, "state_shapes_equal": true, "trainable_parameters": 11063808}}
