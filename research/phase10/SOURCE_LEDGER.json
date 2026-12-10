@@ -1,0 +1,166 @@
+{
+  "parent": "d6f947d78e3beac74668bc81a8e4e5b1bb146406",
+  "phase9_fixture_gzip_sha256": "7f86fc475062b33870f0e25706cd8307fa358abd3b72b9e9b9bb5df93bc075d1",
+  "phase9_fixture_decompressed_sha256": "4fc1269105395dbf4838ca4faffd0abffc7d0bf3f5eb397facded821def04ae2",
+  "phase8_language_fixture_sha256": "ea0221cb0a4d63c3a75988ad50d55e65df4731b00e63b01f21603d328ffdf952",
+  "frozen_remote_package_sha256": {
+    "lowrank": {
+      "src.tar.gz": "7377a98305d673ae61afdb211e2ba558f0e76229799b977c93e030f263f4ca23",
+      "inputs.tar.gz": "8480404cd633dd11cfe82850ba9cdc253f52fcfa09ed634e45164b62f3b76242",
+      "runner": "dfaa2ed6275ad08866fd07e0014c695a727d8b23a1a448bc3794ae6a12a48ecc"
+    },
+    "followup": {
+      "src.tar.gz": "3a46589d872e46dc47e79cb82bfe51aeb2d3385404c9d8b7d2e540adb55bd466",
+      "inputs.tar.gz": "2e6d3e89ac0f0e06f8ba7ad3d4c07ef28e1039161eb6a1d3e70a16b67e6b6b71",
+      "runner": "11eef91c8e3c5fa183505ee03bd53340ebecbe6b894d2ace6386d8dfcc823921"
+    },
+    "confirm": {
+      "src.tar.gz": "648a6474a0da118e99e5004d78c39ada8d759ce31bda6eb57155bb3f46e66fd1",
+      "inputs.tar.gz": "3d583943bdb49d1e897dae385af924b1bbe808459b99cd10461c68ed3d5b95ad",
+      "runner": "e3d22a9c8d208bc460c41d6569b41b40e8ca1021df307f672c851b56f03e2666"
+    },
+    "cost64": {
+      "src.tar.gz": "990e0ebb817d7adceb205968c8efa613b2a390338e3c236e3d87e2a1a47c48bb",
+      "inputs.tar.gz": "1b9d55a0689ed0942d359c5f1c1d3e7e89007c9e898d8cfb540b2f57a2c23b51",
+      "runner": "dd30d6be5cb32b5ce65e7d3398db356d9063b2cd155c6003e61318d6ab331b5e"
+    },
+    "retry": {
+      "src.tar.gz": "6376005c090b2ec6958d4621f6a96039290cf1facb157c45c408c060b013f933",
+      "inputs.tar.gz": "61a421262391a49e8ef219e2ed200ea1412089d40de465709600bcf239eaef56",
+      "runner": "89b2648b4062939c9d53e0a0dd13039ea2756b129461f969150a4e950bf16556"
+    },
+    "cpu": {
+      "src.tar.gz": "f32bbf5b3980da88b244daaa6d2c13879311bd5d817d5b61a75fbd7f6d880c28",
+      "inputs.tar.gz": "b486f4cc7a6490170076728da239c025d3a1affaced2cc1240b4fe50ebcd7514",
+      "runner": "fe82616c3e7fe07d3e12ad0e0b143776f15c6da85f2316f068de5fd537a84d60"
+    },
+    "cpufull": {
+      "src.tar.gz": "80e45ba847980101ecf280876dec633b75de596929105338e45ddb2d9eae4870",
+      "inputs.tar.gz": "b90a6caf26463ab137261e70de423f42ca07689cdad294081947c2a3f02e8c2d",
+      "runner": "d57f92d362967aabc7b238fe5f4c206fe376645aff7598a1975907bf3e1e0a0d"
+    },
+    "cpufunc": {
+      "src.tar.gz": "0fecddbd6578841a7173142fbdaa9d99ef94a8aefa26fed91b269f9cb08a6618",
+      "inputs.tar.gz": "89dd88938c7c835807421d2d487f912e4666472a33938b9b6a274dae09eb24c6",
+      "runner": "177d05cf0dfd4709c6509cbbacfe2c95d896133baf655710c499e262d10c89a7"
+    },
+    "cpurank": {
+      "src.tar.gz": "0697d5c11933a86669532f24e11b39f4c57fb4bf2f0e8c56bae18badd6b522c6",
+      "inputs.tar.gz": "2f747f175a77507fbd1eddcf04bbbcfe6f66f50e80b1c748da3746b48cc77212",
+      "runner": "dc0ad159fcfecc7a7bd8602eb2081658a97b22b5937b77d849838786a1e23fc0"
+    },
+    "cpuint": {
+      "src.tar.gz": "8112c98be5cb61d1035044d5e92b00354cc3faac0245dcb9eb02302dbde898fa",
+      "inputs.tar.gz": "f06e8dfab0e80704b439fb00a03bbad2838ab4cd7c986087a5a4db34062e59cf",
+      "runner": "fbd3c344c38806a6169dedb6f6784554b474fa9ab6430bebc77ad5acad079366"
+    },
+    "cpuint680": {
+      "src.tar.gz": "67e2c45748f2e8920d5ec274affc7e13ae242e04b3004c017466f5192e4f6f34",
+      "inputs.tar.gz": "856c124d3d2528a7c1e0e8b1ff03201e21ecbb66ba782e3e44baa1293c4aea3e",
+      "runner": "a19f623f818b1a2a18908801cc814cb4e3987b4ec85c6d9372013ede95bede30"
+    },
+    "cpurecover": {
+      "src.tar.gz": "05f0b94018ecd9b227d9aa7bbac0f903b26e106708e089394ec25ab4c0813edc",
+      "inputs.tar.gz": "52d1d06d84c0634c7fc35c782d42d609ffd3f5d614696c894a5b65cecf2db430",
+      "runner": "13493305316f3681c2b0c6958d1ba422e811289fc789f0ec49e9919955f87d50"
+    },
+    "cpurecall": {
+      "src.tar.gz": "b96f7d7cd7a367baf04b44a4377f267cba2e3876af330b27776f4e74fc7d6787",
+      "inputs.tar.gz": "ca6f8b9c438a2a2c28fa40aed911a6fabe44119af0784681668f722f6ca6b068",
+      "runner": "d319eeaee1c55a1eead2f08a1164fcbbb673156834455bc22f49a365070464e7"
+    },
+    "cpurecall2": {
+      "src.tar.gz": "71fad33cb557dde972686933c12da27dfd0deb20f9854db26062b45903f3ce39",
+      "inputs.tar.gz": "991eb94e1c06b9352cad659ef72aef5a63908abdd243876c1cb6d22e2e7d347a",
+      "runner": "05b2d0477596c8d40fc8c5a9e001a5235e6c86d41a78c64881423681ce2b0bc3"
+    },
+    "cpudialogue": {
+      "src.tar.gz": "443088ffba2e4ff6706e5f42ec0e4e879182b3b946fa92e9860e2d0a80ff7533",
+      "inputs.tar.gz": "ae58379275d816b9d4206013428108e62fd1ce7f3b6902d128ff3749a2d0b7c6",
+      "runner": "498d07cbe35bda1b465f12e348709e0d3b250d00d6851c1cae6732c163e34afe"
+    },
+    "cpureplicate": {
+      "src.tar.gz": "443088ffba2e4ff6706e5f42ec0e4e879182b3b946fa92e9860e2d0a80ff7533",
+      "inputs.tar.gz": "5fa1ee17428a8557dc653346322013638d1a60319fbeb5b7dbf4ac26e14c89cf",
+      "runner": "cbfb85cb3ba000c96ca520cdbb01bbe815ef27d2bfe3cc76eda9f5f9acbb4d95"
+    }
+  },
+  "receipts_for_public_derived_inputs": [
+    "receipts/blind-benchmark.json",
+    "receipts/dialogue-benchmark.json"
+  ],
+  "state_debt_read_only_reference": "ce955a3",
+  "training": {
+    "seeds": [
+      10101,
+      10207
+    ],
+    "steps": [
+      84,
+      680,
+      2732
+    ],
+    "loss": {
+      "ce": 0.75,
+      "teacher_kl": 0.25
+    },
+    "teacher": "frozen original Full128",
+    "lr": 0.0001,
+    "update_scope": [
+      "B/C rows of in projection",
+      "B/C depthwise Conv weights",
+      "B/C Conv bias"
+    ]
+  },
+  "recording_policy": "only fingerprints, derived aggregate and per-case metrics. Checkpoints, prompts and runtime logs remain private.",
+  "local_model_input_fingerprints": [
+    {
+      "tier": 130,
+      "pretrained_model_repository": "https://huggingface.co/state-spaces/mamba2-130m",
+      "weights_sha256": "f786aff903d8b6f2cef67ff2b1db06a9f44e7780340e6ea6d3dead16b52fc501",
+      "config_sha256": "b4ff95783684446fdaa9633244f7d2f8f9b3809a29f70f24ddb0803f344bc561",
+      "frozen_bass_basis_sha256": "90d0226f419cc42672dd2a880cf7931f191a7d7c34086f6f0fa787575e44cf3e"
+    },
+    {
+      "tier": 370,
+      "pretrained_model_repository": "https://huggingface.co/state-spaces/mamba2-370m",
+      "weights_sha256": "a8b7f4790e02abc88301118b8559014a2d47222582289c93eeeab034ee8ca15d",
+      "config_sha256": "8578c7e2641ad9917128bb1a2d8d894cce9ff25eff345a681e2989be3b81af1f",
+      "frozen_bass_basis_sha256": "daa824dd854b8be251b66a2376544a02010b17db0013abace6f04c3853edad39"
+    }
+  ],
+  "historical_130_ghost_map_sha256": "25ea462d4ee046465e6d233e8851f1d16e98fad60e5a10b6401fe9778a92bbda",
+  "historical_packed_source_sha256": "f9d051941f8f03f08c7e03580eca83a8b7c555e17feaf795ea315339182b6b8a",
+  "coqa_source": "https://downloads.cs.stanford.edu/nlp/data/coqa/coqa-dev-v1.0.json",
+  "coqa_mirror_hash_mismatch": "5f3be0f5045a0ef0812d5132103038c18c8bf882a5bff89dfb6ee031a4e20813",
+  "preserved_preflight_attempts": {
+    "lowrank_first": "Input checksum compared the Phase 9 uncompressed server fixture to its compressed Mac file digest. Runner stopped before GPU; content then independently matched the uncompressed fingerprint.",
+    "followup_confirm_first": "Canceled only after verifying WAIT_FOR_PARENT and no GPU use. 61 eligible development windows made the 64-window requirement infeasible. Re-froze at 60 and kept the development output separate.",
+    "coqa_source_retry": "Stanford first URL had a TLS error; public mirror mismatched the release digest. The alternate Stanford URL matched the release digest exactly.",
+    "followup_canceled_package_sha256": {
+      "src.tar.gz": "a4d0aa237123dd93ee222687183a86144252ae6696764e223e884dc177096f02",
+      "inputs.tar.gz": "8d21e9963b568ea75949c72f1bc1970f29a5cbcc1841ab899fef7a3196f54800",
+      "runner": "aef48ef3b420adf0cdb5288998cd239c32c29301e45baf55abe60424fdbe8cba"
+    },
+    "confirm_canceled_package_sha256": {
+      "src.tar.gz": "22d49a2421f2a9b083c372233f0e6f13e6e87706b2fe54d00fad7a91980e0e85",
+      "inputs.tar.gz": "e37822a49fb17c5c4c82504c86abb21cde989e368c9b44f5859218aafd1c8318",
+      "runner": "e3d22a9c8d208bc460c41d6569b41b40e8ca1021df307f672c851b56f03e2666"
+    },
+    "retry_waiting_attempt": {
+      "src.tar.gz": "b75b5ba1e012c4d592fcc229d8537281762d38bd34289ff1f36228df90997e79",
+      "inputs.tar.gz": "23c17d2754fb33ce6113a2a8f26159e407f55bcb9299a1f8736d523602c9cd39",
+      "runner": "465463547a71fa569c9da7508a130a956d85ebcfa365cb034215662c7ce3f155"
+    }
+  },
+  "experiment_environment": {
+    "gpu": "NVIDIA A100-SXM4-40GB",
+    "driver": "535.104.12",
+    "python": "3.12.3",
+    "torch": "2.7.0a0+7c8ec84dab.nv25.3",
+    "triton": "3.3.1",
+    "mamba_ssm": "2.3.2.post1",
+    "causal_conv1d": "1.6.0",
+    "ssu_tile_rule": "next_power_of_2(dstate)"
+  }
+}

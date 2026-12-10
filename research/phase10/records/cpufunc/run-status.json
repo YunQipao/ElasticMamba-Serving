@@ -1,0 +1,19 @@
+{
+  "events": [
+    [
+      "START",
+      "370_functional_capacity_B",
+      "2026-12-10T07:36:19Z"
+    ],
+    [
+      "END",
+      "370_functional_capacity_B",
+      "0",
+      "2026-12-10T07:48:25Z"
+    ],
+    [
+      "FINISHED",
+      "2026-12-10T07:48:25Z"
+    ]
+  ]
+}

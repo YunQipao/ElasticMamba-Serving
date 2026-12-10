@@ -93,3 +93,18 @@ Phase 5 分别测试原生 B/C 状态学习与未来功能压缩。阅读 [协�
 [Phase 9](research/phase9/) 使用 SQuAD 和 NewsQA 训练，在完全留出的 NaturalQuestionsShort、TriviaQA-web 上比较完整答案和开放生成。代码入口包括 phase9_data、phase9_eval、phase9_native、phase9_future、phase9_quac、phase9_cost 与 phase9_packed。冻结训练矩阵、数据版本、盲测统计和论文门槛见[协议](research/phase9/PROTOCOL.md)及[论文分流](research/phase9/PAPER_BRANCH_DECISION.md)。
 
     python -m elasticmamba.phase9_stats --records research/phase9/records/core --output phase9-summary.json
+
+## Phase 10 原生低秩状态恢复
+
+Phase 10 验证原生 State96/64 恢复、同字节非均匀秩及状态容量与记忆监督的关系。370M 原生 96 在两域完整答案排序接近同训 BASS96，且同检查点的 FP32 Packed 请求更快。适用范围、负结果及复现输入分见 [实验协议](research/phase10/PROTOCOL.md)、[资源结果](research/phase10/QUALITY_RESOURCE_PARETO.md)、[来源账本](research/phase10/SOURCE_LEDGER.json) 和 [论文初稿](research/phase10/PAPER_OUTLINE.md)。
+
+    python -m elasticmamba.phase10_benchmark --help
+    python -m elasticmamba.phase10_dialogue --help
+    python -m elasticmamba.phase10_native --help
+    python -m elasticmamba.phase10_allocation --help
+    python -m elasticmamba.phase10_packed --help
+    python -m elasticmamba.phase10_recall --help
+    python -m elasticmamba.phase10_aux_eval --help
+    python -m elasticmamba.phase10_prefix_efficiency --help
+    python -m elasticmamba.phase10_stats --help
+    python -m elasticmamba.phase10_figures --help

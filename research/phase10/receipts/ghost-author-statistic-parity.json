@@ -1,0 +1,14 @@
+{
+  "author_code_sha256": "de6094f02aed607d588a475f250727b91d1049b610172096fdc690a26567cc6f",
+  "author_commit": "7e58ec7f2bfff8cf3825493e2caa93d72b6e6f0e",
+  "model": "Mamba2-130M",
+  "check": "Layer 0, 2 x 128 development tokens, group 1, horizon 1, FP32 states",
+  "top_coordinate_sets_match": {
+    "64": true,
+    "96": true,
+    "112": true
+  },
+  "max_abs": 0.0078125,
+  "relative_l2": 6.756885984310533e-08,
+  "status": "PASS"
+}

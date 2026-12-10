@@ -1,0 +1,87 @@
+{
+  "fixture_sha256": "fa0ada6eb7f76d463f53135e5fcf353a2662f73ab0e3cd119b6675c0cbcc1f9c",
+  "tokenizer_sha256": "c24618a1b3e6a38167beff1c72cffd126c3a66254347304b50547d12c5f25624",
+  "sources": {
+    "naturalquestions": {
+      "items": 128,
+      "clusters": 128,
+      "target_tokens": {
+        "1": 33,
+        "2": 33,
+        "3": 27,
+        "4": 11,
+        "5": 8,
+        "6": 7,
+        "7": 4,
+        "8": 5
+      },
+      "answer_and_foil_classes": {
+        "capitalized": 40,
+        "lexical": 83,
+        "numeric": 2,
+        "year": 3
+      },
+      "verbatim_exact_length_type_matched_foils": 384,
+      "foil_offsets": {
+        "first_half": 181,
+        "second_half": 203
+      },
+      "skipped": {
+        "insufficient_matched_foils": 203,
+        "observed_shingle": 6,
+        "question": 14
+      },
+      "release": "https://s3.us-east-2.amazonaws.com/mrqa/release/v2/dev/NaturalQuestionsShort.jsonl.gz",
+      "sha256": "2ba8b2181b520f81b49d62c0e4a23819f33d5dec0e8cf4a623edcda0feb73530",
+      "conditions": {
+        "correct": 128,
+        "none": 128,
+        "unrelated": 128,
+        "far": 128,
+        "counterfactual": 128
+      }
+    },
+    "triviaqa": {
+      "items": 128,
+      "clusters": 128,
+      "target_tokens": {
+        "1": 55,
+        "2": 50,
+        "3": 16,
+        "4": 6,
+        "5": 1
+      },
+      "answer_and_foil_classes": {
+        "capitalized": 67,
+        "lexical": 57,
+        "numeric": 3,
+        "year": 1
+      },
+      "verbatim_exact_length_type_matched_foils": 384,
+      "foil_offsets": {
+        "second_half": 200,
+        "first_half": 184
+      },
+      "skipped": {
+        "insufficient_matched_foils": 216,
+        "observed_shingle": 12
+      },
+      "release": "https://s3.us-east-2.amazonaws.com/mrqa/release/v2/dev/TriviaQA-web.jsonl.gz",
+      "sha256": "faf8add436de5a5fa81071a4e7190850d7e9a20acc811439e8a127ba8ec25640",
+      "conditions": {
+        "correct": 128,
+        "none": 128,
+        "unrelated": 128,
+        "far": 128,
+        "counterfactual": 128
+      }
+    }
+  },
+  "samples_use_model_scores": false,
+  "excluded_clusters": 1506,
+  "cluster_overlap": 0,
+  "primary_sha256": "7f86fc475062b33870f0e25706cd8307fa358abd3b72b9e9b9bb5df93bc075d1",
+  "hard_sha256": "f1219ca070e56eaa7a7a9faf0f033f34ee76e5da73d1ae4b2ddb19b57eb48ab1",
+  "counterfactual": "swap two matched verbatim passage spans in place; synthetic edit",
+  "continuous": "append natural previous question and its reference answer"
+}

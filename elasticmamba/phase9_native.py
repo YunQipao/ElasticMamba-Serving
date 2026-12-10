@@ -93,7 +93,9 @@ class Schedule:
             item = self.synthetic[int(rng.integers(len(self.synthetic)))]
             tasks[0] = Task(list(item.ids), [], [item.choices[item.gold]], "synthetic:qa")
         if omit:
-            tasks = [Task(row[:-n], [], row[-n:], "extra_language") if task.label.endswith(f":{omit}") else task
+            omitted = (omit,) if isinstance(omit, str) else omit
+            suffixes = tuple(f":{name}" for name in omitted)
+            tasks = [Task(row[:-n], [], row[-n:], "extra_language") if task.label.endswith(suffixes) else task
                      for row, n, task in zip(ids, lengths, tasks)]
         return tasks, self.pad
 
@@ -170,13 +172,13 @@ class Models:
         return model, None
 
 
-def train(models, layout, fixture, old, tok, a, recipe, seed, steps, objective):
+def train(models, layout, fixture, old, tok, a, recipe, seed, steps, objective, *, sampler_cls=Schedule):
     if objective not in ("ordinary", "grouped", "robust", "omit-qa", "omit-continuation", "omit-reconstruction"):
         raise ValueError(f"unknown objective {objective}")
     torch.manual_seed(seed)
     model, bases = models.build(layout, train=True)
     optimizer = torch.optim.AdamW(model.parameters(), lr=1e-4)
-    sampler = Schedule(fixture, old["language_train"], tok, seed, a.pad)
+    sampler = sampler_cls(fixture, old["language_train"], tok, seed, a.pad)
     counts = Counter()
     curve = []
     peak = 0

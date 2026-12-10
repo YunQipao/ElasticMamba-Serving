@@ -1,0 +1,19 @@
+{
+  "events": [
+    [
+      "START",
+      "CPU_INDEPENDENT_RECALL",
+      "2026-12-10T08:08:24Z"
+    ],
+    [
+      "END",
+      "CPU_INDEPENDENT_RECALL",
+      "124",
+      "2026-12-10T08:58:24Z"
+    ],
+    [
+      "FINISHED",
+      "2026-12-10T08:58:24Z"
+    ]
+  ]
+}

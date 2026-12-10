@@ -1,0 +1,34 @@
+{
+  "models": ["Mamba2-370M", "Mamba2-130M"],
+  "precision": "FP32",
+  "optimizer": {"name": "AdamW", "default_beta_schedule": [0.9, 0.999], "learning_rate": 0.0001, "gradient_clip": 1},
+  "training_recipes": {
+    "A": "language-only",
+    "B": "Phase 9 single-source SQuAD task mixture",
+    "Q": "QA with non-QA task slots replaced by same-length LM",
+    "R": "reconstruction with non-reconstruction task slots replaced by same-length LM",
+    "J": "QA and reconstruction with continuation replaced by same-length LM"
+  },
+  "370M_primary": {"ranks": [96], "layouts": ["native", "bass", "full-adapted"], "seed": 10101, "saved_steps": [680, 2732]},
+  "370M_replication": {"rank": 96, "layouts": ["native", "bass"], "seed": 10207, "steps": 680},
+  "130M_primary": {"rank": 96, "layouts": ["native", "bass", "full-adapted"], "seed": 10101, "steps": 680},
+  "rank64": {"screen_steps": 84, "followup_steps_if_qualified": 680, "seed": 10101},
+  "layer_allocation": {"probe_rank": 64, "other_layers_rank": 96, "protect_half_at": 128, "random_seed": 106081},
+  "capacity_interaction": {"370M": [96, 112, 128], "130M": [96, 128], "adapted_rows_per_lane": 96, "recipes": ["A", "Q", "R", "J"], "seed": 10207, "steps": 680},
+  "quality": {"per_blind_domain": 128, "open_per_domain": 64, "functions_per_blind_domain": 64, "synthetic_families": 288, "dialogue_documents": 100},
+  "resource": {"batches": [1, 16, 32], "primary_prefill_decode": [128, 128], "long_prefill_decode": [512, 64],
+               "primary_interleaved_process_rounds": 3, "repetitions_per_process": 3},
+  "execution": {
+    "370M_96_262k_and_1M": "COMPLETED",
+    "370M_64_32k_and_262k": "COMPLETED",
+    "370M_64_1M": "UNTESTED",
+    "130M_64_32k": "COMPLETED_DEVELOPMENT_GATE_NOT_MET",
+    "130M_64_262k": "UNTESTED",
+    "370M_64_128_protected": "COMPLETED_NO_GO_CURRENT_RECIPE",
+    "130M_64_128_protected_recovery": "INTERRUPTED_DURING_GPU_CONTENTION",
+    "matched_Q_R_J_at_680_steps": "COMPLETED_BOTH_SCALES",
+    "low_rank_FP32_Packed_and_Graph": "COMPLETED",
+    "adapted_370M_active_quantization": "UNTESTED",
+    "BF16_and_Nsight_HBM_L2": "BLOCKED"
+  }
+}

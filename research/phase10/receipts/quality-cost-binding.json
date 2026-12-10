@@ -1,0 +1,25 @@
+{
+  "scope": "370M checkpoint-bound CUDA process rows",
+  "groups": {
+    "followup": {
+      "checkpoint_and_quality": 27,
+      "numerics_passed": 27,
+      "graph_and_eager_timed": 27
+    },
+    "confirm": {
+      "checkpoint_and_quality": 24,
+      "numerics_passed": 24,
+      "graph_and_eager_timed": 24
+    },
+    "cost64": {
+      "checkpoint_and_quality": 12,
+      "numerics_passed": 12,
+      "graph_and_eager_timed": 12
+    },
+    "retry": {
+      "checkpoint_and_quality": 12,
+      "numerics_passed": 12,
+      "graph_and_eager_timed": 12
+    }
+  }
+}

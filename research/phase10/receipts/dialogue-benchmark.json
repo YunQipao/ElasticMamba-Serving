@@ -1,0 +1,19 @@
+{
+  "source_sha256": "dfa367a9733ce53222918d0231d9b3bedc2b8ee831a2845f62dfc70701f2540a",
+  "fixture_sha256": "fbceaec880b5d9ecc459f6c63dee4b3235563f249e6ff87f3caf4a625c4f20cf",
+  "cluster_counts": {
+    "wikipedia": 20,
+    "race": 20,
+    "mctest": 20,
+    "cnn": 20,
+    "gutenberg": 20
+  },
+  "turn_count": 237,
+  "eligibility_skips": {
+    "length": 21,
+    "duplicate_shingle": 1
+  },
+  "quota_per_source": 20,
+  "history_tokens_maximum": 420,
+  "scoring": "local diagnostic, independently prompted EM/F1 and teacher-forced gold preceding turns"
+}

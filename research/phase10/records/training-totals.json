@@ -1,0 +1,41 @@
+{
+  "scope": "completed checkpoint receipts; report highest cumulative step per recipe/layout/seed/objective in each frozen package, separately by model. Excludes time and compute with no saved training receipt, scoring, packaging, wait and graph measurement.",
+  "devices": {
+    "cuda": {
+      "130": {
+        "runs_with_checkpoints": 12,
+        "measured_wall_s": 1630.7923,
+        "teacher_s_measured": 397.1184,
+        "supervised_positions": 2928190,
+        "padded_teacher_positions": 5083008,
+        "peak_allocated_bytes": 4363892224
+      },
+      "370": {
+        "runs_with_checkpoints": 27,
+        "measured_wall_s": 8898.1543,
+        "teacher_s_measured": 1832.4201,
+        "supervised_positions": 8798526,
+        "padded_teacher_positions": 15273216,
+        "peak_allocated_bytes": 12355104768
+      }
+    },
+    "cpu": {
+      "130": {
+        "runs_with_checkpoints": 4,
+        "measured_wall_s": 1421.3301,
+        "teacher_s_measured": 346.9693,
+        "supervised_positions": 130068,
+        "padded_teacher_positions": 225792,
+        "peak_allocated_bytes": null
+      },
+      "370": {
+        "runs_with_checkpoints": 4,
+        "measured_wall_s": 2015.53,
+        "teacher_s_measured": 504.2648,
+        "supervised_positions": 130068,
+        "padded_teacher_positions": 225792,
+        "peak_allocated_bytes": null
+      }
+    }
+  }
+}
