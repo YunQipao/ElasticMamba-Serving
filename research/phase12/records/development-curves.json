@@ -1,0 +1,612 @@
+{
+  "ghost2_replay": {
+    "models": {
+      "original": {
+        "layout": "full",
+        "checkpoint_sha256": null,
+        "fixture_sha256": "9313d0cbd32ba167004599482e58948210308dc74e90fb8a63915fbaf606a68b",
+        "basis_sha256": "daa824dd854b8be251b66a2376544a02010b17db0013abace6f04c3853edad39",
+        "order_sha256": "58fd90472959ff3febc7b6c9a10709bdd85b27c87d072ad69b1e9bcd5ec7b9a8",
+        "overall": {
+          "articles": 32,
+          "qa_correct": 0.6875,
+          "qa_nll": 3.2464167418179084,
+          "continuation_nll": 1.5742393015792577,
+          "cue_reconstruction_nll": 2.394432951152055
+        },
+        "sources": {
+          "naturalquestions": {
+            "articles": 16,
+            "qa_correct": 0.625,
+            "qa_nll": 3.7735063428432722,
+            "continuation_nll": 0.8532797796227336,
+            "cue_reconstruction_nll": 1.8595490747976555
+          },
+          "triviaqa": {
+            "articles": 16,
+            "qa_correct": 0.75,
+            "qa_nll": 2.7193271407925446,
+            "continuation_nll": 2.295198823535782,
+            "cue_reconstruction_nll": 2.9293168275064545
+          }
+        }
+      },
+      "untrained-native96": {
+        "layout": "native96",
+        "checkpoint_sha256": null,
+        "fixture_sha256": "9313d0cbd32ba167004599482e58948210308dc74e90fb8a63915fbaf606a68b",
+        "basis_sha256": "daa824dd854b8be251b66a2376544a02010b17db0013abace6f04c3853edad39",
+        "order_sha256": "58fd90472959ff3febc7b6c9a10709bdd85b27c87d072ad69b1e9bcd5ec7b9a8",
+        "overall": {
+          "articles": 32,
+          "qa_correct": 0.6875,
+          "qa_nll": 3.4047293513301913,
+          "continuation_nll": 1.6170774624552893,
+          "cue_reconstruction_nll": 2.5603560297253125
+        },
+        "sources": {
+          "naturalquestions": {
+            "articles": 16,
+            "qa_correct": 0.625,
+            "qa_nll": 3.944352322852258,
+            "continuation_nll": 0.8981725287684614,
+            "cue_reconstruction_nll": 1.939694102551357
+          },
+          "triviaqa": {
+            "articles": 16,
+            "qa_correct": 0.75,
+            "qa_nll": 2.8651063798081244,
+            "continuation_nll": 2.335982396142117,
+            "cue_reconstruction_nll": 3.181017956899268
+          }
+        }
+      },
+      "fixed-bass96": {
+        "layout": "bass96",
+        "checkpoint_sha256": null,
+        "fixture_sha256": "9313d0cbd32ba167004599482e58948210308dc74e90fb8a63915fbaf606a68b",
+        "basis_sha256": "daa824dd854b8be251b66a2376544a02010b17db0013abace6f04c3853edad39",
+        "order_sha256": "58fd90472959ff3febc7b6c9a10709bdd85b27c87d072ad69b1e9bcd5ec7b9a8",
+        "overall": {
+          "articles": 32,
+          "qa_correct": 0.6875,
+          "qa_nll": 3.426257618269134,
+          "continuation_nll": 1.6214817305718132,
+          "cue_reconstruction_nll": 2.519951414947883
+        },
+        "sources": {
+          "naturalquestions": {
+            "articles": 16,
+            "qa_correct": 0.625,
+            "qa_nll": 4.035461502218823,
+            "continuation_nll": 0.9160745822134408,
+            "cue_reconstruction_nll": 1.9379412167582473
+          },
+          "triviaqa": {
+            "articles": 16,
+            "qa_correct": 0.75,
+            "qa_nll": 2.8170537343194457,
+            "continuation_nll": 2.3268888789301854,
+            "cue_reconstruction_nll": 3.1019616131375187
+          }
+        }
+      },
+      "R0-full96-12107-84": {
+        "layout": "full96",
+        "checkpoint_sha256": "ae08b7a233ec0600755343ed1163fa6f29a1ca8bf727cfb380f65ec207f239ee",
+        "fixture_sha256": "9313d0cbd32ba167004599482e58948210308dc74e90fb8a63915fbaf606a68b",
+        "basis_sha256": "daa824dd854b8be251b66a2376544a02010b17db0013abace6f04c3853edad39",
+        "order_sha256": "58fd90472959ff3febc7b6c9a10709bdd85b27c87d072ad69b1e9bcd5ec7b9a8",
+        "overall": {
+          "articles": 32,
+          "qa_correct": 0.75,
+          "qa_nll": 2.8242672275543477,
+          "continuation_nll": 1.5891806278714826,
+          "cue_reconstruction_nll": 2.0342670140673533
+        },
+        "sources": {
+          "naturalquestions": {
+            "articles": 16,
+            "qa_correct": 0.75,
+            "qa_nll": 3.1921415563580617,
+            "continuation_nll": 0.8842687480017333,
+            "cue_reconstruction_nll": 1.565168881353145
+          },
+          "triviaqa": {
+            "articles": 16,
+            "qa_correct": 0.75,
+            "qa_nll": 2.456392898750634,
+            "continuation_nll": 2.2940925077412317,
+            "cue_reconstruction_nll": 2.5033651467815616
+          }
+        }
+      },
+      "R0-full96-12107-680": {
+        "layout": "full96",
+        "checkpoint_sha256": "5fbaaa9aeeccb45875415e1d1917cb04975a92a15ebf73b44eaba69abcf9693d",
+        "fixture_sha256": "9313d0cbd32ba167004599482e58948210308dc74e90fb8a63915fbaf606a68b",
+        "basis_sha256": "daa824dd854b8be251b66a2376544a02010b17db0013abace6f04c3853edad39",
+        "order_sha256": "58fd90472959ff3febc7b6c9a10709bdd85b27c87d072ad69b1e9bcd5ec7b9a8",
+        "overall": {
+          "articles": 32,
+          "qa_correct": 0.71875,
+          "qa_nll": 2.491277999271036,
+          "continuation_nll": 1.534770914260191,
+          "cue_reconstruction_nll": 1.322130652986118
+        },
+        "sources": {
+          "naturalquestions": {
+            "articles": 16,
+            "qa_correct": 0.6875,
+            "qa_nll": 2.677771603718914,
+            "continuation_nll": 0.7770751770913101,
+            "cue_reconstruction_nll": 1.0895850434559406
+          },
+          "triviaqa": {
+            "articles": 16,
+            "qa_correct": 0.75,
+            "qa_nll": 2.304784394823158,
+            "continuation_nll": 2.292466651429072,
+            "cue_reconstruction_nll": 1.5546762625162955
+          }
+        }
+      },
+      "BAL-full96-12107-84": {
+        "layout": "full96",
+        "checkpoint_sha256": "6d58f12f640fb3c6d72783432b9b9c118e79b2db7c7151d4be3b4cd97f84af09",
+        "fixture_sha256": "9313d0cbd32ba167004599482e58948210308dc74e90fb8a63915fbaf606a68b",
+        "basis_sha256": "daa824dd854b8be251b66a2376544a02010b17db0013abace6f04c3853edad39",
+        "order_sha256": "58fd90472959ff3febc7b6c9a10709bdd85b27c87d072ad69b1e9bcd5ec7b9a8",
+        "overall": {
+          "articles": 32,
+          "qa_correct": 0.75,
+          "qa_nll": 2.7738267955166673,
+          "continuation_nll": 1.5917145371895756,
+          "cue_reconstruction_nll": 2.026857634146893
+        },
+        "sources": {
+          "naturalquestions": {
+            "articles": 16,
+            "qa_correct": 0.75,
+            "qa_nll": 3.0998653432361607,
+            "continuation_nll": 0.8932537179628895,
+            "cue_reconstruction_nll": 1.557298568950614
+          },
+          "triviaqa": {
+            "articles": 16,
+            "qa_correct": 0.75,
+            "qa_nll": 2.447788247797174,
+            "continuation_nll": 2.290175356416262,
+            "cue_reconstruction_nll": 2.496416699343172
+          }
+        }
+      },
+      "BAL-full96-12107-680": {
+        "layout": "full96",
+        "checkpoint_sha256": "be11ba3cbc3889491f17efc24bad79aace814daf93dac8b79cd75962fc68d90b",
+        "fixture_sha256": "9313d0cbd32ba167004599482e58948210308dc74e90fb8a63915fbaf606a68b",
+        "basis_sha256": "daa824dd854b8be251b66a2376544a02010b17db0013abace6f04c3853edad39",
+        "order_sha256": "58fd90472959ff3febc7b6c9a10709bdd85b27c87d072ad69b1e9bcd5ec7b9a8",
+        "overall": {
+          "articles": 32,
+          "qa_correct": 0.71875,
+          "qa_nll": 2.4985413847525897,
+          "continuation_nll": 1.533534344565589,
+          "cue_reconstruction_nll": 1.306002864196472
+        },
+        "sources": {
+          "naturalquestions": {
+            "articles": 16,
+            "qa_correct": 0.6875,
+            "qa_nll": 2.657893187993371,
+            "continuation_nll": 0.7794134959860449,
+            "cue_reconstruction_nll": 1.0845231911058022
+          },
+          "triviaqa": {
+            "articles": 16,
+            "qa_correct": 0.75,
+            "qa_nll": 2.3391895815118082,
+            "continuation_nll": 2.2876551931451328,
+            "cue_reconstruction_nll": 1.527482537287142
+          }
+        }
+      },
+      "R0-native96-12107-84": {
+        "layout": "native96",
+        "checkpoint_sha256": "5f659eb4104eaa1ec6a4321277f832ac22883f8fd1e731a48eb26df6dcfbf14b",
+        "fixture_sha256": "9313d0cbd32ba167004599482e58948210308dc74e90fb8a63915fbaf606a68b",
+        "basis_sha256": "daa824dd854b8be251b66a2376544a02010b17db0013abace6f04c3853edad39",
+        "order_sha256": "58fd90472959ff3febc7b6c9a10709bdd85b27c87d072ad69b1e9bcd5ec7b9a8",
+        "overall": {
+          "articles": 32,
+          "qa_correct": 0.71875,
+          "qa_nll": 2.8778213277339315,
+          "continuation_nll": 1.6267214261430794,
+          "cue_reconstruction_nll": 2.1649319226752795
+        },
+        "sources": {
+          "naturalquestions": {
+            "articles": 16,
+            "qa_correct": 0.6875,
+            "qa_nll": 3.236736132471075,
+            "continuation_nll": 0.9204779172913248,
+            "cue_reconstruction_nll": 1.6069587659529532
+          },
+          "triviaqa": {
+            "articles": 16,
+            "qa_correct": 0.75,
+            "qa_nll": 2.5189065229967884,
+            "continuation_nll": 2.332964934994834,
+            "cue_reconstruction_nll": 2.7229050793976057
+          }
+        }
+      },
+      "R0-native96-12107-680": {
+        "layout": "native96",
+        "checkpoint_sha256": "9f4744289c9a2066bb757b393b8f40b28e1cced1e0cf61728301f1fdf0a91a0c",
+        "fixture_sha256": "9313d0cbd32ba167004599482e58948210308dc74e90fb8a63915fbaf606a68b",
+        "basis_sha256": "daa824dd854b8be251b66a2376544a02010b17db0013abace6f04c3853edad39",
+        "order_sha256": "58fd90472959ff3febc7b6c9a10709bdd85b27c87d072ad69b1e9bcd5ec7b9a8",
+        "overall": {
+          "articles": 32,
+          "qa_correct": 0.6875,
+          "qa_nll": 2.6190526797697693,
+          "continuation_nll": 1.5615356687669149,
+          "cue_reconstruction_nll": 1.4748552096884993
+        },
+        "sources": {
+          "naturalquestions": {
+            "articles": 16,
+            "qa_correct": 0.625,
+            "qa_nll": 2.8693963566523353,
+            "continuation_nll": 0.7910894572644708,
+            "cue_reconstruction_nll": 1.1394140412453737
+          },
+          "triviaqa": {
+            "articles": 16,
+            "qa_correct": 0.75,
+            "qa_nll": 2.3687090028872033,
+            "continuation_nll": 2.331981880269359,
+            "cue_reconstruction_nll": 1.8102963781316248
+          }
+        }
+      },
+      "BAL-native96-12107-84": {
+        "layout": "native96",
+        "checkpoint_sha256": "755d41016f009cc14215881ef0ff02b449fc2891267247262364a590541daf44",
+        "fixture_sha256": "9313d0cbd32ba167004599482e58948210308dc74e90fb8a63915fbaf606a68b",
+        "basis_sha256": "daa824dd854b8be251b66a2376544a02010b17db0013abace6f04c3853edad39",
+        "order_sha256": "58fd90472959ff3febc7b6c9a10709bdd85b27c87d072ad69b1e9bcd5ec7b9a8",
+        "overall": {
+          "articles": 32,
+          "qa_correct": 0.71875,
+          "qa_nll": 2.8278157663988015,
+          "continuation_nll": 1.6290948122458366,
+          "cue_reconstruction_nll": 2.159825913841331
+        },
+        "sources": {
+          "naturalquestions": {
+            "articles": 16,
+            "qa_correct": 0.6875,
+            "qa_nll": 3.1430726447736865,
+            "continuation_nll": 0.93012885801228,
+            "cue_reconstruction_nll": 1.6025367777482984
+          },
+          "triviaqa": {
+            "articles": 16,
+            "qa_correct": 0.75,
+            "qa_nll": 2.512558888023917,
+            "continuation_nll": 2.3280607664793935,
+            "cue_reconstruction_nll": 2.717115049934364
+          }
+        }
+      },
+      "BAL-native96-12107-680": {
+        "layout": "native96",
+        "checkpoint_sha256": "a3af047af2681376f0738d07fe46ff6bdfd63f049af546bdf48766c69c3dfeff",
+        "fixture_sha256": "9313d0cbd32ba167004599482e58948210308dc74e90fb8a63915fbaf606a68b",
+        "basis_sha256": "daa824dd854b8be251b66a2376544a02010b17db0013abace6f04c3853edad39",
+        "order_sha256": "58fd90472959ff3febc7b6c9a10709bdd85b27c87d072ad69b1e9bcd5ec7b9a8",
+        "overall": {
+          "articles": 32,
+          "qa_correct": 0.6875,
+          "qa_nll": 2.6387645261619888,
+          "continuation_nll": 1.5755606597564102,
+          "cue_reconstruction_nll": 1.4456927557050534
+        },
+        "sources": {
+          "naturalquestions": {
+            "articles": 16,
+            "qa_correct": 0.625,
+            "qa_nll": 2.869337777551361,
+            "continuation_nll": 0.8260561401040813,
+            "cue_reconstruction_nll": 1.1174975367052582
+          },
+          "triviaqa": {
+            "articles": 16,
+            "qa_correct": 0.75,
+            "qa_nll": 2.4081912747726166,
+            "continuation_nll": 2.325065179408739,
+            "cue_reconstruction_nll": 1.7738879747048486
+          }
+        }
+      },
+      "R0-bass96-12107-84": {
+        "layout": "bass96",
+        "checkpoint_sha256": "d5a47e969bdf1f2951a7d917b66d6f3a63d99862dd498acea2c446fd3464d4a6",
+        "fixture_sha256": "9313d0cbd32ba167004599482e58948210308dc74e90fb8a63915fbaf606a68b",
+        "basis_sha256": "daa824dd854b8be251b66a2376544a02010b17db0013abace6f04c3853edad39",
+        "order_sha256": "58fd90472959ff3febc7b6c9a10709bdd85b27c87d072ad69b1e9bcd5ec7b9a8",
+        "overall": {
+          "articles": 32,
+          "qa_correct": 0.71875,
+          "qa_nll": 2.9816305674316705,
+          "continuation_nll": 1.6247684181537807,
+          "cue_reconstruction_nll": 2.155687974459795
+        },
+        "sources": {
+          "naturalquestions": {
+            "articles": 16,
+            "qa_correct": 0.6875,
+            "qa_nll": 3.4128397575865774,
+            "continuation_nll": 0.931445981023694,
+            "cue_reconstruction_nll": 1.6493915321769919
+          },
+          "triviaqa": {
+            "articles": 16,
+            "qa_correct": 0.75,
+            "qa_nll": 2.5504213772767645,
+            "continuation_nll": 2.3180908552838675,
+            "cue_reconstruction_nll": 2.661984416742598
+          }
+        }
+      },
+      "R0-bass96-12107-680": {
+        "layout": "bass96",
+        "checkpoint_sha256": "65c56e294b7ec5743ec1c1e0c1d93719836d368b27323764f3a95ef8febca62f",
+        "fixture_sha256": "9313d0cbd32ba167004599482e58948210308dc74e90fb8a63915fbaf606a68b",
+        "basis_sha256": "daa824dd854b8be251b66a2376544a02010b17db0013abace6f04c3853edad39",
+        "order_sha256": "58fd90472959ff3febc7b6c9a10709bdd85b27c87d072ad69b1e9bcd5ec7b9a8",
+        "overall": {
+          "articles": 32,
+          "qa_correct": 0.71875,
+          "qa_nll": 2.574365076735414,
+          "continuation_nll": 1.5544605227822217,
+          "cue_reconstruction_nll": 1.3988215600655138
+        },
+        "sources": {
+          "naturalquestions": {
+            "articles": 16,
+            "qa_correct": 0.6875,
+            "qa_nll": 2.780358321437234,
+            "continuation_nll": 0.8100178092553052,
+            "cue_reconstruction_nll": 1.1010172274214653
+          },
+          "triviaqa": {
+            "articles": 16,
+            "qa_correct": 0.75,
+            "qa_nll": 2.3683718320335934,
+            "continuation_nll": 2.298903236309138,
+            "cue_reconstruction_nll": 1.6966258927095623
+          }
+        }
+      },
+      "BAL-bass96-12107-84": {
+        "layout": "bass96",
+        "checkpoint_sha256": "b3b2e6bb455c5108a82664b7bb678b8d27fa715421426fe3b021cd5f65a71808",
+        "fixture_sha256": "9313d0cbd32ba167004599482e58948210308dc74e90fb8a63915fbaf606a68b",
+        "basis_sha256": "daa824dd854b8be251b66a2376544a02010b17db0013abace6f04c3853edad39",
+        "order_sha256": "58fd90472959ff3febc7b6c9a10709bdd85b27c87d072ad69b1e9bcd5ec7b9a8",
+        "overall": {
+          "articles": 32,
+          "qa_correct": 0.71875,
+          "qa_nll": 2.919461413884748,
+          "continuation_nll": 1.6296061297847189,
+          "cue_reconstruction_nll": 2.148823528139289
+        },
+        "sources": {
+          "naturalquestions": {
+            "articles": 16,
+            "qa_correct": 0.6875,
+            "qa_nll": 3.2990264924968264,
+            "continuation_nll": 0.9441877949658306,
+            "cue_reconstruction_nll": 1.6413915663257228
+          },
+          "triviaqa": {
+            "articles": 16,
+            "qa_correct": 0.75,
+            "qa_nll": 2.53989633527267,
+            "continuation_nll": 2.3150244646036073,
+            "cue_reconstruction_nll": 2.656255489952855
+          }
+        }
+      },
+      "BAL-bass96-12107-680": {
+        "layout": "bass96",
+        "checkpoint_sha256": "79a9774e726d952b816511f34a1e6328167de84cb64c23b3bc8d3d27b7a794dc",
+        "fixture_sha256": "9313d0cbd32ba167004599482e58948210308dc74e90fb8a63915fbaf606a68b",
+        "basis_sha256": "daa824dd854b8be251b66a2376544a02010b17db0013abace6f04c3853edad39",
+        "order_sha256": "58fd90472959ff3febc7b6c9a10709bdd85b27c87d072ad69b1e9bcd5ec7b9a8",
+        "overall": {
+          "articles": 32,
+          "qa_correct": 0.6875,
+          "qa_nll": 2.585900406588345,
+          "continuation_nll": 1.5549508467754067,
+          "cue_reconstruction_nll": 1.3869516068940158
+        },
+        "sources": {
+          "naturalquestions": {
+            "articles": 16,
+            "qa_correct": 0.625,
+            "qa_nll": 2.774198017125552,
+            "continuation_nll": 0.8136247333489961,
+            "cue_reconstruction_nll": 1.1095270766742544
+          },
+          "triviaqa": {
+            "articles": 16,
+            "qa_correct": 0.75,
+            "qa_nll": 2.3976027960511375,
+            "continuation_nll": 2.296276960201817,
+            "cue_reconstruction_nll": 1.664376137113777
+          }
+        }
+      }
+    },
+    "scope": "Fixed32 development articles,16/source, repeated across models;5-token continuation/8-token unique-cue reconstruction. No blind endpoint selection, no independent sample-size multiplication, no inference of exact GPU-compute matching from wall-prefix curves."
+  },
+  "spectral_wall_prefix": {
+    "models": {
+      "B-native96-12101-2732": {
+        "layout": "native96",
+        "checkpoint_sha256": "97c4c8455525bbc4e9ca7305746d4f4917480c773750769484e1a8099eda323d",
+        "fixture_sha256": "9313d0cbd32ba167004599482e58948210308dc74e90fb8a63915fbaf606a68b",
+        "basis_sha256": "daa824dd854b8be251b66a2376544a02010b17db0013abace6f04c3853edad39",
+        "order_sha256": null,
+        "overall": {
+          "articles": 32,
+          "qa_correct": 0.75,
+          "qa_nll": 2.794645634744476,
+          "continuation_nll": 1.636523849427184,
+          "cue_reconstruction_nll": 1.2696615780529044
+        },
+        "sources": {
+          "naturalquestions": {
+            "articles": 16,
+            "qa_correct": 0.75,
+            "qa_nll": 3.0596845538881703,
+            "continuation_nll": 0.9205676998505232,
+            "cue_reconstruction_nll": 0.9860256148148778
+          },
+          "triviaqa": {
+            "articles": 16,
+            "qa_correct": 0.75,
+            "qa_nll": 2.5296067156007815,
+            "continuation_nll": 2.3524799990038447,
+            "cue_reconstruction_nll": 1.553297541290931
+          }
+        }
+      },
+      "B-bass96-12101-native-time-budget": {
+        "layout": "bass96",
+        "checkpoint_sha256": "2ea41cb33ff8b850af618a39c1da357d8fc6c6eab19e1dc8ead4f68244c32357",
+        "fixture_sha256": "9313d0cbd32ba167004599482e58948210308dc74e90fb8a63915fbaf606a68b",
+        "basis_sha256": "daa824dd854b8be251b66a2376544a02010b17db0013abace6f04c3853edad39",
+        "order_sha256": null,
+        "overall": {
+          "articles": 32,
+          "qa_correct": 0.71875,
+          "qa_nll": 2.6261663954664454,
+          "continuation_nll": 1.5865845944340244,
+          "cue_reconstruction_nll": 1.267369585610055
+        },
+        "sources": {
+          "naturalquestions": {
+            "articles": 16,
+            "qa_correct": 0.6875,
+            "qa_nll": 2.836448141931517,
+            "continuation_nll": 0.8381335544970696,
+            "cue_reconstruction_nll": 1.0064891436030052
+          },
+          "triviaqa": {
+            "articles": 16,
+            "qa_correct": 0.75,
+            "qa_nll": 2.415884649001373,
+            "continuation_nll": 2.3350356343709793,
+            "cue_reconstruction_nll": 1.528250027617105
+          }
+        }
+      },
+      "B-bass96e128-12101-native-time-budget": {
+        "layout": "bass96e128",
+        "checkpoint_sha256": "0e2dabc0a53b6c733ab1dfa3fd2c36de6e99a44f33434eb1a04ea162ee9eb144",
+        "fixture_sha256": "9313d0cbd32ba167004599482e58948210308dc74e90fb8a63915fbaf606a68b",
+        "basis_sha256": "daa824dd854b8be251b66a2376544a02010b17db0013abace6f04c3853edad39",
+        "order_sha256": null,
+        "overall": {
+          "articles": 32,
+          "qa_correct": 0.71875,
+          "qa_nll": 2.653604858162165,
+          "continuation_nll": 1.5845902364735795,
+          "cue_reconstruction_nll": 1.2076865934894272
+        },
+        "sources": {
+          "naturalquestions": {
+            "articles": 16,
+            "qa_correct": 0.6875,
+            "qa_nll": 2.8987343186126964,
+            "continuation_nll": 0.8306735250201378,
+            "cue_reconstruction_nll": 0.969114645646755
+          },
+          "triviaqa": {
+            "articles": 16,
+            "qa_correct": 0.75,
+            "qa_nll": 2.408475397711633,
+            "continuation_nll": 2.3385069479270215,
+            "cue_reconstruction_nll": 1.4462585413320994
+          }
+        }
+      },
+      "B-full96-12101-native-time-budget": {
+        "layout": "full96",
+        "checkpoint_sha256": "c4a85955e580af563daf6b15d5f2d10d180989ab3d822998996c916b43ad4e7b",
+        "fixture_sha256": "9313d0cbd32ba167004599482e58948210308dc74e90fb8a63915fbaf606a68b",
+        "basis_sha256": "daa824dd854b8be251b66a2376544a02010b17db0013abace6f04c3853edad39",
+        "order_sha256": null,
+        "overall": {
+          "articles": 32,
+          "qa_correct": 0.71875,
+          "qa_nll": 2.6332849424789213,
+          "continuation_nll": 1.558624828394181,
+          "cue_reconstruction_nll": 1.2150235254667905
+        },
+        "sources": {
+          "naturalquestions": {
+            "articles": 16,
+            "qa_correct": 0.6875,
+            "qa_nll": 2.8660674100768424,
+            "continuation_nll": 0.7875694001448202,
+            "cue_reconstruction_nll": 0.9895459131928419
+          },
+          "triviaqa": {
+            "articles": 16,
+            "qa_correct": 0.75,
+            "qa_nll": 2.400502474881,
+            "continuation_nll": 2.3296802566435417,
+            "cue_reconstruction_nll": 1.440501137740739
+          }
+        }
+      },
+      "B-full128-12101-native-time-budget": {
+        "layout": "full128",
+        "checkpoint_sha256": "7a0634ed85d188acb342bfc94444f634104cc853e29377ba3f0ce4904b8e5a05",
+        "fixture_sha256": "9313d0cbd32ba167004599482e58948210308dc74e90fb8a63915fbaf606a68b",
+        "basis_sha256": "daa824dd854b8be251b66a2376544a02010b17db0013abace6f04c3853edad39",
+        "order_sha256": null,
+        "overall": {
+          "articles": 32,
+          "qa_correct": 0.75,
+          "qa_nll": 2.6767609609612197,
+          "continuation_nll": 1.5593309516091498,
+          "cue_reconstruction_nll": 1.2025005577141883
+        },
+        "sources": {
+          "naturalquestions": {
+            "articles": 16,
+            "qa_correct": 0.6875,
+            "qa_nll": 2.88144350522028,
+            "continuation_nll": 0.7824128838678469,
+            "cue_reconstruction_nll": 0.9346077468683234
+          },
+          "triviaqa": {
+            "articles": 16,
+            "qa_correct": 0.8125,
+            "qa_nll": 2.4720784167021597,
+            "continuation_nll": 2.336249019350453,
+            "cue_reconstruction_nll": 1.4703933685600532
+          }
+        }
+      }
+    },
+    "scope": "Fixed32 development articles,16/source, repeated across models;5-token continuation/8-token unique-cue reconstruction. No blind endpoint selection, no independent sample-size multiplication, no inference of exact GPU-compute matching from wall-prefix curves."
+  }
+}

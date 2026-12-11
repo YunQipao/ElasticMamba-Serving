@@ -120,8 +120,8 @@ Phase11三轮90进程正式主矩阵通过原FP32、Graph、八文档概率与�
 
 ## Phase12 — final confirmation and bounded retention
 
-[Phase12](research/phase12/)基于冻结Phase11提交独立维护。第二训练种子的五个百万Token匹配臂已完成，含全部128维B/C行可训练的更强BASS和Full控制。新确认库含每域320篇规范文章，完整来源与历史Token排重通过；正式质量输出尚待回收，不能提前判定复验成功。
+[Phase12](research/phase12/)基于冻结Phase11提交独立维护。完成第二训练种子五个百万Token匹配臂、640篇新规范文章的13检查点评价，以及64个新增数值/资源进程。96维主要排序非劣性未在全部比较中确认；开放EM相对同训BASS的独立门槛通过，b16暖态Graph请求相对更强BASS减少10.40%/5.79%。64维通过预设次要排序门槛，相对BASS请求减少11.74%/9.81%，活跃缓存相对FP32 Full减少48.49%；开放生成和通用记忆仍有限制。
 
-[证据矩阵](research/phase12/PAPER_EVIDENCE_MATRIX.md)区分已完成、未运行及访问阻塞；[论文准备状态](research/phase12/PAPER_READINESS.md)和[英文工作稿](paper/main.md)保留缺失结果占位。双种子局部梯度与问题无关先验控制限制了功能恢复的解释。旧90进程计时、4.912%旧栈未达5%门槛及其他历史失败均保留。
+[证据矩阵](research/phase12/PAPER_EVIDENCE_MATRIX.md)、[论文准备状态](research/phase12/PAPER_READINESS.md)及[英文初稿](paper/main.md)完整报告不确定区间、候选先验、冷启动和生命周期代价。普通均衡重放改善五项校正后记忆指标，但自然QA保持未确认、教师位置为普通B的3.516倍，不认定为新算法。累计17.98个指定进程小时不等于GPU独占时间；并行阶段最低剩余显存1.43GiB低于3GiB目标，保留偏差。旧90进程计时及旧栈4.912%未达5%等历史结论不变。
 
 [复现入口](research/phase12/RUNBOOK.md)包含冻结训练、来源排重、完整答案评价及同检查点数值/资源验证。训练和质量允许显存充足时同卡并行；正式计时要求无争用窗口。本阶段不授权push、merge、拆仓或自动启动下一阶段。

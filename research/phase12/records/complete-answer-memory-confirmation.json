@@ -1,0 +1,5395 @@
+{
+  "arms": {
+    "B-bass96-12101-2732": {
+      "layout": "bass96",
+      "checkpoint_sha256": "925ede6401ff0bb1af8a510faee20108a878f99cca8b3e57e28ad1f8580fdb96",
+      "endpoints": {
+        "color:near": {
+          "n": 128,
+          "correct": 59,
+          "mean": 0.4609375,
+          "lo": 0.3497320550329619,
+          "hi": 0.5761721369135347,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.25,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.2109375,
+            "lo": 0.0703125,
+            "hi": 0.3515625,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.25,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.2109375,
+            "lo": 0.078125,
+            "hi": 0.34375,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 53,
+            "retained_correct": 47,
+            "retention_fraction": 0.8867924528301887,
+            "new_error": 6,
+            "new_correct": 12
+          }
+        },
+        "color:far": {
+          "n": 128,
+          "correct": 54,
+          "mean": 0.421875,
+          "lo": 0.3136773324354538,
+          "hi": 0.5381310514575397,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.25,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.171875,
+            "lo": 0.03125,
+            "hi": 0.3125,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.2578125,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.1640625,
+            "lo": 0.015625,
+            "hi": 0.3125,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 55,
+            "retained_correct": 48,
+            "retention_fraction": 0.8727272727272727,
+            "new_error": 7,
+            "new_correct": 6
+          }
+        },
+        "number:near": {
+          "n": 128,
+          "correct": 69,
+          "mean": 0.5390625,
+          "lo": 0.4238278630864652,
+          "hi": 0.6502679449670381,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.25,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.2890625,
+            "lo": 0.1640625,
+            "hi": 0.4140625,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.2578125,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.28125,
+            "lo": 0.1484375,
+            "hi": 0.4140625,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 59,
+            "retained_correct": 52,
+            "retention_fraction": 0.8813559322033898,
+            "new_error": 7,
+            "new_correct": 17
+          }
+        },
+        "number:far": {
+          "n": 128,
+          "correct": 66,
+          "mean": 0.515625,
+          "lo": 0.40132258730351467,
+          "hi": 0.6283157359178866,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.25,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.265625,
+            "lo": 0.125,
+            "hi": 0.40625,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.234375,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.28125,
+            "lo": 0.1328125,
+            "hi": 0.421875,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 59,
+            "retained_correct": 56,
+            "retention_fraction": 0.9491525423728814,
+            "new_error": 3,
+            "new_correct": 10
+          }
+        },
+        "relation:near": {
+          "n": 128,
+          "correct": 50,
+          "mean": 0.390625,
+          "lo": 0.2853232546764074,
+          "hi": 0.5072084827737835,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.25,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.140625,
+            "lo": 0.03125,
+            "hi": 0.2578125,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.25,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.140625,
+            "lo": 0.03125,
+            "hi": 0.25,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 50,
+            "retained_correct": 43,
+            "retention_fraction": 0.86,
+            "new_error": 7,
+            "new_correct": 7
+          }
+        },
+        "relation:far": {
+          "n": 128,
+          "correct": 56,
+          "mean": 0.4375,
+          "lo": 0.32801867468529083,
+          "hi": 0.5534280324291039,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.25,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.1875,
+            "lo": 0.0390625,
+            "hi": 0.3359375,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.25,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.1875,
+            "lo": 0.0390625,
+            "hi": 0.3359375,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 49,
+            "retained_correct": 40,
+            "retention_fraction": 0.8163265306122449,
+            "new_error": 9,
+            "new_correct": 16
+          }
+        }
+      }
+    },
+    "B-bass96e128-12101-2732": {
+      "layout": "bass96e128",
+      "checkpoint_sha256": "cbf49b0c40541b8e5eba9c2a39cfb500b01bda5118fdbae083c95b64172957b0",
+      "endpoints": {
+        "color:near": {
+          "n": 128,
+          "correct": 64,
+          "mean": 0.5,
+          "lo": 0.38645082902640937,
+          "hi": 0.6135491709735906,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.25,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.25,
+            "lo": 0.1015625,
+            "hi": 0.3984375,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.25,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.25,
+            "lo": 0.1171875,
+            "hi": 0.3828125,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 53,
+            "retained_correct": 48,
+            "retention_fraction": 0.9056603773584906,
+            "new_error": 5,
+            "new_correct": 16
+          }
+        },
+        "color:far": {
+          "n": 128,
+          "correct": 54,
+          "mean": 0.421875,
+          "lo": 0.3136773324354538,
+          "hi": 0.5381310514575397,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.25,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.171875,
+            "lo": 0.03125,
+            "hi": 0.3125,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.2578125,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.1640625,
+            "lo": 0.015625,
+            "hi": 0.3125,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 55,
+            "retained_correct": 48,
+            "retention_fraction": 0.8727272727272727,
+            "new_error": 7,
+            "new_correct": 6
+          }
+        },
+        "number:near": {
+          "n": 128,
+          "correct": 67,
+          "mean": 0.5234375,
+          "lo": 0.40879794823822346,
+          "hi": 0.6356595365938785,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.25,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.2734375,
+            "lo": 0.1484375,
+            "hi": 0.3984375,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.2578125,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.265625,
+            "lo": 0.1328125,
+            "hi": 0.3984375,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 59,
+            "retained_correct": 50,
+            "retention_fraction": 0.847457627118644,
+            "new_error": 9,
+            "new_correct": 17
+          }
+        },
+        "number:far": {
+          "n": 128,
+          "correct": 66,
+          "mean": 0.515625,
+          "lo": 0.40132258730351467,
+          "hi": 0.6283157359178866,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.25,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.265625,
+            "lo": 0.125,
+            "hi": 0.40625,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.234375,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.28125,
+            "lo": 0.1328125,
+            "hi": 0.421875,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 59,
+            "retained_correct": 56,
+            "retention_fraction": 0.9491525423728814,
+            "new_error": 3,
+            "new_correct": 10
+          }
+        },
+        "relation:near": {
+          "n": 128,
+          "correct": 50,
+          "mean": 0.390625,
+          "lo": 0.2853232546764074,
+          "hi": 0.5072084827737835,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.25,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.140625,
+            "lo": 0.03125,
+            "hi": 0.2578125,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.25,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.140625,
+            "lo": 0.03125,
+            "hi": 0.2578125,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 50,
+            "retained_correct": 42,
+            "retention_fraction": 0.84,
+            "new_error": 8,
+            "new_correct": 8
+          }
+        },
+        "relation:far": {
+          "n": 128,
+          "correct": 56,
+          "mean": 0.4375,
+          "lo": 0.32801867468529083,
+          "hi": 0.5534280324291039,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.25,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.1875,
+            "lo": 0.0390625,
+            "hi": 0.3359375,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.25,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.1875,
+            "lo": 0.0390625,
+            "hi": 0.3359375,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 49,
+            "retained_correct": 40,
+            "retention_fraction": 0.8163265306122449,
+            "new_error": 9,
+            "new_correct": 16
+          }
+        }
+      }
+    },
+    "B-full96-12101-2732": {
+      "layout": "full96",
+      "checkpoint_sha256": "692dcb6f94793e69159d1393c8a61883aef34be4ad54f3fdaf77e24758687117",
+      "endpoints": {
+        "color:near": {
+          "n": 128,
+          "correct": 58,
+          "mean": 0.453125,
+          "lo": 0.3424675949385142,
+          "hi": 0.5686174353972818,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.234375,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.21875,
+            "lo": 0.0859375,
+            "hi": 0.3515625,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.25,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.203125,
+            "lo": 0.078125,
+            "hi": 0.3359375,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 53,
+            "retained_correct": 48,
+            "retention_fraction": 0.9056603773584906,
+            "new_error": 5,
+            "new_correct": 10
+          }
+        },
+        "color:far": {
+          "n": 128,
+          "correct": 52,
+          "mean": 0.40625,
+          "lo": 0.2994449494814859,
+          "hi": 0.5227251111901062,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.234375,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.171875,
+            "lo": 0.03125,
+            "hi": 0.3125,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.2578125,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.1484375,
+            "lo": 0.012988281249999734,
+            "hi": 0.2890625,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 55,
+            "retained_correct": 47,
+            "retention_fraction": 0.8545454545454545,
+            "new_error": 8,
+            "new_correct": 5
+          }
+        },
+        "number:near": {
+          "n": 128,
+          "correct": 68,
+          "mean": 0.53125,
+          "lo": 0.41629968536344397,
+          "hi": 0.6429769610793585,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.25,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.28125,
+            "lo": 0.140625,
+            "hi": 0.4140625,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.234375,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.296875,
+            "lo": 0.15625,
+            "hi": 0.4375,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 59,
+            "retained_correct": 50,
+            "retention_fraction": 0.847457627118644,
+            "new_error": 9,
+            "new_correct": 18
+          }
+        },
+        "number:far": {
+          "n": 128,
+          "correct": 65,
+          "mean": 0.5078125,
+          "lo": 0.39387355671405616,
+          "hi": 0.6209456048966445,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.25,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.2578125,
+            "lo": 0.1171875,
+            "hi": 0.3984375,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.234375,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.2734375,
+            "lo": 0.1328125,
+            "hi": 0.4140625,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 59,
+            "retained_correct": 55,
+            "retention_fraction": 0.9322033898305084,
+            "new_error": 4,
+            "new_correct": 10
+          }
+        },
+        "relation:near": {
+          "n": 128,
+          "correct": 50,
+          "mean": 0.390625,
+          "lo": 0.2853232546764074,
+          "hi": 0.5072084827737835,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.25,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.140625,
+            "lo": 0.03125,
+            "hi": 0.25,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.25,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.140625,
+            "lo": 0.03125,
+            "hi": 0.25,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 50,
+            "retained_correct": 44,
+            "retention_fraction": 0.88,
+            "new_error": 6,
+            "new_correct": 6
+          }
+        },
+        "relation:far": {
+          "n": 128,
+          "correct": 56,
+          "mean": 0.4375,
+          "lo": 0.32801867468529083,
+          "hi": 0.5534280324291039,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.25,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.1875,
+            "lo": 0.046875,
+            "hi": 0.328125,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.25,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.1875,
+            "lo": 0.046875,
+            "hi": 0.328125,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 49,
+            "retained_correct": 42,
+            "retention_fraction": 0.8571428571428571,
+            "new_error": 7,
+            "new_correct": 14
+          }
+        }
+      }
+    },
+    "B-native64-11101-ordinary-2732": {
+      "layout": "native64",
+      "checkpoint_sha256": "eabcd89c2aceb4aabff1d9c467b738889570076c31dc90095bc565396b6e5a7f",
+      "endpoints": {
+        "color:near": {
+          "n": 128,
+          "correct": 53,
+          "mean": 0.4140625,
+          "lo": 0.3065474214186486,
+          "hi": 0.5304418008636442,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.2421875,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.171875,
+            "lo": 0.046875,
+            "hi": 0.296875,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.25,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.1640625,
+            "lo": 0.0390625,
+            "hi": 0.2890625,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 53,
+            "retained_correct": 39,
+            "retention_fraction": 0.7358490566037735,
+            "new_error": 14,
+            "new_correct": 14
+          }
+        },
+        "color:far": {
+          "n": 128,
+          "correct": 56,
+          "mean": 0.4375,
+          "lo": 0.32801867468529083,
+          "hi": 0.5534280324291039,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.2421875,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.1953125,
+            "lo": 0.0703125,
+            "hi": 0.3203125,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.2578125,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.1796875,
+            "lo": 0.0234375,
+            "hi": 0.3359375,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 55,
+            "retained_correct": 42,
+            "retention_fraction": 0.7636363636363637,
+            "new_error": 13,
+            "new_correct": 14
+          }
+        },
+        "number:near": {
+          "n": 128,
+          "correct": 66,
+          "mean": 0.515625,
+          "lo": 0.40132258730351467,
+          "hi": 0.6283157359178866,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.25,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.265625,
+            "lo": 0.15625,
+            "hi": 0.3828125,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.25,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.265625,
+            "lo": 0.1484375,
+            "hi": 0.3828125,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 59,
+            "retained_correct": 41,
+            "retention_fraction": 0.6949152542372882,
+            "new_error": 18,
+            "new_correct": 25
+          }
+        },
+        "number:far": {
+          "n": 128,
+          "correct": 66,
+          "mean": 0.515625,
+          "lo": 0.40132258730351467,
+          "hi": 0.6283157359178866,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.25,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.265625,
+            "lo": 0.1328125,
+            "hi": 0.3984375,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.234375,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.28125,
+            "lo": 0.140625,
+            "hi": 0.4140625,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 59,
+            "retained_correct": 53,
+            "retention_fraction": 0.8983050847457628,
+            "new_error": 6,
+            "new_correct": 13
+          }
+        },
+        "relation:near": {
+          "n": 128,
+          "correct": 52,
+          "mean": 0.40625,
+          "lo": 0.2994449494814859,
+          "hi": 0.5227251111901062,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.25,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.15625,
+            "lo": 0.03125,
+            "hi": 0.28125,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.2578125,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.1484375,
+            "lo": 0.0234375,
+            "hi": 0.2734375,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 50,
+            "retained_correct": 41,
+            "retention_fraction": 0.82,
+            "new_error": 9,
+            "new_correct": 11
+          }
+        },
+        "relation:far": {
+          "n": 128,
+          "correct": 57,
+          "mean": 0.4453125,
+          "lo": 0.33522976091475953,
+          "hi": 0.5610361078103359,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.25,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.1953125,
+            "lo": 0.0234375,
+            "hi": 0.359375,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.25,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.1953125,
+            "lo": 0.03125,
+            "hi": 0.359375,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 49,
+            "retained_correct": 35,
+            "retention_fraction": 0.7142857142857143,
+            "new_error": 14,
+            "new_correct": 22
+          }
+        }
+      }
+    },
+    "B-native96-12101-2732": {
+      "layout": "native96",
+      "checkpoint_sha256": "97c4c8455525bbc4e9ca7305746d4f4917480c773750769484e1a8099eda323d",
+      "endpoints": {
+        "color:near": {
+          "n": 128,
+          "correct": 62,
+          "mean": 0.484375,
+          "lo": 0.3716842640821134,
+          "hi": 0.5986774126964853,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.25,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.234375,
+            "lo": 0.1015625,
+            "hi": 0.3671875,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.25,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.234375,
+            "lo": 0.1015625,
+            "hi": 0.3671875,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 53,
+            "retained_correct": 47,
+            "retention_fraction": 0.8867924528301887,
+            "new_error": 6,
+            "new_correct": 15
+          }
+        },
+        "color:far": {
+          "n": 128,
+          "correct": 56,
+          "mean": 0.4375,
+          "lo": 0.32801867468529083,
+          "hi": 0.5534280324291039,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.25,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.1875,
+            "lo": 0.046875,
+            "hi": 0.328125,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.2578125,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.1796875,
+            "lo": 0.0390625,
+            "hi": 0.3125,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 55,
+            "retained_correct": 47,
+            "retention_fraction": 0.8545454545454545,
+            "new_error": 8,
+            "new_correct": 9
+          }
+        },
+        "number:near": {
+          "n": 128,
+          "correct": 71,
+          "mean": 0.5546875,
+          "lo": 0.43896389218966414,
+          "hi": 0.6647702390852404,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.25,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.3046875,
+            "lo": 0.171875,
+            "hi": 0.4375,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.2578125,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.296875,
+            "lo": 0.1640625,
+            "hi": 0.4296875,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 59,
+            "retained_correct": 52,
+            "retention_fraction": 0.8813559322033898,
+            "new_error": 7,
+            "new_correct": 19
+          }
+        },
+        "number:far": {
+          "n": 128,
+          "correct": 68,
+          "mean": 0.53125,
+          "lo": 0.41629968536344397,
+          "hi": 0.6429769610793585,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.25,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.28125,
+            "lo": 0.1484375,
+            "hi": 0.4140625,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.2421875,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.2890625,
+            "lo": 0.1484375,
+            "hi": 0.4296875,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 59,
+            "retained_correct": 56,
+            "retention_fraction": 0.9491525423728814,
+            "new_error": 3,
+            "new_correct": 12
+          }
+        },
+        "relation:near": {
+          "n": 128,
+          "correct": 51,
+          "mean": 0.3984375,
+          "lo": 0.2923701437499605,
+          "hi": 0.514980755310931,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.25,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.1484375,
+            "lo": 0.03125,
+            "hi": 0.265625,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.25,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.1484375,
+            "lo": 0.03125,
+            "hi": 0.265625,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 50,
+            "retained_correct": 42,
+            "retention_fraction": 0.84,
+            "new_error": 8,
+            "new_correct": 9
+          }
+        },
+        "relation:far": {
+          "n": 128,
+          "correct": 55,
+          "mean": 0.4296875,
+          "lo": 0.3208344778572032,
+          "hi": 0.5457930676464909,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.25,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.1796875,
+            "lo": 0.03125,
+            "hi": 0.328125,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.25,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.1796875,
+            "lo": 0.03125,
+            "hi": 0.328125,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 49,
+            "retained_correct": 40,
+            "retention_fraction": 0.8163265306122449,
+            "new_error": 9,
+            "new_correct": 15
+          }
+        }
+      }
+    },
+    "BAL-bass96-12107-680": {
+      "layout": "bass96",
+      "checkpoint_sha256": "79a9774e726d952b816511f34a1e6328167de84cb64c23b3bc8d3d27b7a794dc",
+      "endpoints": {
+        "color:near": {
+          "n": 128,
+          "correct": 72,
+          "mean": 0.5625,
+          "lo": 0.44657196757089607,
+          "hi": 0.6719813253147091,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.1796875,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.3828125,
+            "lo": 0.234375,
+            "hi": 0.53125,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.2578125,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.3046875,
+            "lo": 0.1484375,
+            "hi": 0.453125,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 53,
+            "retained_correct": 44,
+            "retention_fraction": 0.8301886792452831,
+            "new_error": 9,
+            "new_correct": 28
+          }
+        },
+        "color:far": {
+          "n": 128,
+          "correct": 64,
+          "mean": 0.5,
+          "lo": 0.38645082902640937,
+          "hi": 0.6135491709735906,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.1796875,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.3203125,
+            "lo": 0.1640625,
+            "hi": 0.46875,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.2578125,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.2421875,
+            "lo": 0.0859375,
+            "hi": 0.3984375,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 55,
+            "retained_correct": 45,
+            "retention_fraction": 0.8181818181818182,
+            "new_error": 10,
+            "new_correct": 19
+          }
+        },
+        "number:near": {
+          "n": 128,
+          "correct": 84,
+          "mean": 0.65625,
+          "lo": 0.5400286404800557,
+          "hi": 0.756354591733957,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.25,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.40625,
+            "lo": 0.265625,
+            "hi": 0.5390625,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.21875,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.4375,
+            "lo": 0.296875,
+            "hi": 0.578125,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 59,
+            "retained_correct": 53,
+            "retention_fraction": 0.8983050847457628,
+            "new_error": 6,
+            "new_correct": 31
+          }
+        },
+        "number:far": {
+          "n": 128,
+          "correct": 84,
+          "mean": 0.65625,
+          "lo": 0.5400286404800557,
+          "hi": 0.756354591733957,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.25,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.40625,
+            "lo": 0.265625,
+            "hi": 0.5390625,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.234375,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.421875,
+            "lo": 0.28125,
+            "hi": 0.5546875,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 59,
+            "retained_correct": 56,
+            "retention_fraction": 0.9491525423728814,
+            "new_error": 3,
+            "new_correct": 28
+          }
+        },
+        "relation:near": {
+          "n": 128,
+          "correct": 64,
+          "mean": 0.5,
+          "lo": 0.38645082902640937,
+          "hi": 0.6135491709735906,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.25,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.25,
+            "lo": 0.125,
+            "hi": 0.375,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.25,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.25,
+            "lo": 0.125,
+            "hi": 0.375,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 50,
+            "retained_correct": 42,
+            "retention_fraction": 0.84,
+            "new_error": 8,
+            "new_correct": 22
+          }
+        },
+        "relation:far": {
+          "n": 128,
+          "correct": 62,
+          "mean": 0.484375,
+          "lo": 0.3716842640821134,
+          "hi": 0.5986774126964853,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.25,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.234375,
+            "lo": 0.09375,
+            "hi": 0.375,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.25,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.234375,
+            "lo": 0.09375,
+            "hi": 0.375,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 49,
+            "retained_correct": 41,
+            "retention_fraction": 0.8367346938775511,
+            "new_error": 8,
+            "new_correct": 21
+          }
+        }
+      }
+    },
+    "BAL-full96-12107-680": {
+      "layout": "full96",
+      "checkpoint_sha256": "be11ba3cbc3889491f17efc24bad79aace814daf93dac8b79cd75962fc68d90b",
+      "endpoints": {
+        "color:near": {
+          "n": 128,
+          "correct": 76,
+          "mean": 0.59375,
+          "lo": 0.47727488880989377,
+          "hi": 0.700555050518514,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.21875,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.375,
+            "lo": 0.1953125,
+            "hi": 0.546875,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.2578125,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.3359375,
+            "lo": 0.1875,
+            "hi": 0.4765625,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 53,
+            "retained_correct": 48,
+            "retention_fraction": 0.9056603773584906,
+            "new_error": 5,
+            "new_correct": 28
+          }
+        },
+        "color:far": {
+          "n": 128,
+          "correct": 70,
+          "mean": 0.546875,
+          "lo": 0.43138256460271807,
+          "hi": 0.6575324050614857,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.21875,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.328125,
+            "lo": 0.15625,
+            "hi": 0.4921875,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.2578125,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.2890625,
+            "lo": 0.1328125,
+            "hi": 0.4453125,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 55,
+            "retained_correct": 46,
+            "retention_fraction": 0.8363636363636363,
+            "new_error": 9,
+            "new_correct": 24
+          }
+        },
+        "number:near": {
+          "n": 128,
+          "correct": 81,
+          "mean": 0.6328125,
+          "lo": 0.5162787106810054,
+          "hi": 0.7356470367009056,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.25,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.3828125,
+            "lo": 0.234375,
+            "hi": 0.5234375,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.234375,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.3984375,
+            "lo": 0.25,
+            "hi": 0.5390625,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 59,
+            "retained_correct": 52,
+            "retention_fraction": 0.8813559322033898,
+            "new_error": 7,
+            "new_correct": 29
+          }
+        },
+        "number:far": {
+          "n": 128,
+          "correct": 85,
+          "mean": 0.6640625,
+          "lo": 0.548005540211381,
+          "hi": 0.7631968536133324,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.25,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.4140625,
+            "lo": 0.265625,
+            "hi": 0.5546875,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.234375,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.4296875,
+            "lo": 0.2890625,
+            "hi": 0.5625,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 59,
+            "retained_correct": 56,
+            "retention_fraction": 0.9491525423728814,
+            "new_error": 3,
+            "new_correct": 29
+          }
+        },
+        "relation:near": {
+          "n": 128,
+          "correct": 68,
+          "mean": 0.53125,
+          "lo": 0.41629968536344397,
+          "hi": 0.6429769610793585,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.25,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.28125,
+            "lo": 0.1484375,
+            "hi": 0.4140625,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.25,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.28125,
+            "lo": 0.1484375,
+            "hi": 0.4140625,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 50,
+            "retained_correct": 42,
+            "retention_fraction": 0.84,
+            "new_error": 8,
+            "new_correct": 26
+          }
+        },
+        "relation:far": {
+          "n": 128,
+          "correct": 70,
+          "mean": 0.546875,
+          "lo": 0.43138256460271807,
+          "hi": 0.6575324050614857,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.25,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.296875,
+            "lo": 0.1640625,
+            "hi": 0.4296875,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.2578125,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.2890625,
+            "lo": 0.15625,
+            "hi": 0.421875,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 49,
+            "retained_correct": 41,
+            "retention_fraction": 0.8367346938775511,
+            "new_error": 8,
+            "new_correct": 29
+          }
+        }
+      }
+    },
+    "BAL-native96-12107-680": {
+      "layout": "native96",
+      "checkpoint_sha256": "a3af047af2681376f0738d07fe46ff6bdfd63f049af546bdf48766c69c3dfeff",
+      "endpoints": {
+        "color:near": {
+          "n": 128,
+          "correct": 75,
+          "mean": 0.5859375,
+          "lo": 0.46955819913635566,
+          "hi": 0.6934525785813513,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.234375,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.3515625,
+            "lo": 0.171875,
+            "hi": 0.5234375,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.2578125,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.328125,
+            "lo": 0.1875,
+            "hi": 0.46875,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 53,
+            "retained_correct": 49,
+            "retention_fraction": 0.9245283018867925,
+            "new_error": 4,
+            "new_correct": 26
+          }
+        },
+        "color:far": {
+          "n": 128,
+          "correct": 80,
+          "mean": 0.625,
+          "lo": 0.5084209367312525,
+          "hi": 0.7286856490399577,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.234375,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.390625,
+            "lo": 0.2109375,
+            "hi": 0.5625,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.2578125,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.3671875,
+            "lo": 0.2109375,
+            "hi": 0.515625,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 55,
+            "retained_correct": 51,
+            "retention_fraction": 0.9272727272727272,
+            "new_error": 4,
+            "new_correct": 29
+          }
+        },
+        "number:near": {
+          "n": 128,
+          "correct": 84,
+          "mean": 0.65625,
+          "lo": 0.5400286404800557,
+          "hi": 0.756354591733957,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.25,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.40625,
+            "lo": 0.2578125,
+            "hi": 0.546875,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.234375,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.421875,
+            "lo": 0.2734375,
+            "hi": 0.5625,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 59,
+            "retained_correct": 57,
+            "retention_fraction": 0.9661016949152542,
+            "new_error": 2,
+            "new_correct": 27
+          }
+        },
+        "number:far": {
+          "n": 128,
+          "correct": 92,
+          "mean": 0.71875,
+          "lo": 0.6047413831001952,
+          "hi": 0.8101951419994228,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.25,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.46875,
+            "lo": 0.328125,
+            "hi": 0.6015625,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.234375,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.484375,
+            "lo": 0.34375,
+            "hi": 0.6171875,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 59,
+            "retained_correct": 59,
+            "retention_fraction": 1.0,
+            "new_error": 0,
+            "new_correct": 33
+          }
+        },
+        "relation:near": {
+          "n": 128,
+          "correct": 66,
+          "mean": 0.515625,
+          "lo": 0.40132258730351467,
+          "hi": 0.6283157359178866,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.25,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.265625,
+            "lo": 0.140625,
+            "hi": 0.3984375,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.2578125,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.2578125,
+            "lo": 0.1328125,
+            "hi": 0.3828125,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 50,
+            "retained_correct": 42,
+            "retention_fraction": 0.84,
+            "new_error": 8,
+            "new_correct": 24
+          }
+        },
+        "relation:far": {
+          "n": 128,
+          "correct": 78,
+          "mean": 0.609375,
+          "lo": 0.4927915172262164,
+          "hi": 0.7146767453235926,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.25,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.359375,
+            "lo": 0.21875,
+            "hi": 0.5,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.265625,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.34375,
+            "lo": 0.203125,
+            "hi": 0.484375,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 49,
+            "retained_correct": 43,
+            "retention_fraction": 0.8775510204081632,
+            "new_error": 6,
+            "new_correct": 35
+          }
+        }
+      }
+    },
+    "P10-bass64-11101-ordinary-2732": {
+      "layout": "bass64",
+      "checkpoint_sha256": "f942f3325b99b77f1a55dd332d9387368c1bcc276cec177b0bb6fd96bbbb4885",
+      "endpoints": {
+        "color:near": {
+          "n": 128,
+          "correct": 54,
+          "mean": 0.421875,
+          "lo": 0.3136773324354538,
+          "hi": 0.5381310514575397,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.25,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.171875,
+            "lo": 0.0390625,
+            "hi": 0.3046875,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.25,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.171875,
+            "lo": 0.0390625,
+            "hi": 0.3046875,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 53,
+            "retained_correct": 41,
+            "retention_fraction": 0.7735849056603774,
+            "new_error": 12,
+            "new_correct": 13
+          }
+        },
+        "color:far": {
+          "n": 128,
+          "correct": 51,
+          "mean": 0.3984375,
+          "lo": 0.2923701437499605,
+          "hi": 0.514980755310931,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.25,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.1484375,
+            "lo": 0.0078125,
+            "hi": 0.2890625,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.2578125,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.140625,
+            "lo": -0.0078125,
+            "hi": 0.28125,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 55,
+            "retained_correct": 42,
+            "retention_fraction": 0.7636363636363637,
+            "new_error": 13,
+            "new_correct": 9
+          }
+        },
+        "number:near": {
+          "n": 128,
+          "correct": 57,
+          "mean": 0.4453125,
+          "lo": 0.33522976091475953,
+          "hi": 0.5610361078103359,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.25,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.1953125,
+            "lo": 0.1015625,
+            "hi": 0.296875,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.25,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.1953125,
+            "lo": 0.1015625,
+            "hi": 0.296875,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 59,
+            "retained_correct": 40,
+            "retention_fraction": 0.6779661016949152,
+            "new_error": 19,
+            "new_correct": 17
+          }
+        },
+        "number:far": {
+          "n": 128,
+          "correct": 63,
+          "mean": 0.4921875,
+          "lo": 0.3790543951033555,
+          "hi": 0.6061264432859439,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.25,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.2421875,
+            "lo": 0.1328125,
+            "hi": 0.359375,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.2421875,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.25,
+            "lo": 0.1171875,
+            "hi": 0.3828125,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 59,
+            "retained_correct": 51,
+            "retention_fraction": 0.864406779661017,
+            "new_error": 8,
+            "new_correct": 12
+          }
+        },
+        "relation:near": {
+          "n": 128,
+          "correct": 50,
+          "mean": 0.390625,
+          "lo": 0.2853232546764074,
+          "hi": 0.5072084827737835,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.25,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.140625,
+            "lo": 0.0,
+            "hi": 0.28125,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.25,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.140625,
+            "lo": 0.0,
+            "hi": 0.28125,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 50,
+            "retained_correct": 36,
+            "retention_fraction": 0.72,
+            "new_error": 14,
+            "new_correct": 14
+          }
+        },
+        "relation:far": {
+          "n": 128,
+          "correct": 51,
+          "mean": 0.3984375,
+          "lo": 0.2923701437499605,
+          "hi": 0.514980755310931,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.25,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.1484375,
+            "lo": -0.015625,
+            "hi": 0.3125,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.25,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.1484375,
+            "lo": -0.015625,
+            "hi": 0.3125,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 49,
+            "retained_correct": 34,
+            "retention_fraction": 0.6938775510204082,
+            "new_error": 15,
+            "new_correct": 17
+          }
+        }
+      }
+    },
+    "P10-full64-11101-ordinary-2732": {
+      "layout": "full64",
+      "checkpoint_sha256": "f935b11c9fe2100e213d4c72644179b97889a5cefa25dc97ba4aa4e03d8d6af3",
+      "endpoints": {
+        "color:near": {
+          "n": 128,
+          "correct": 54,
+          "mean": 0.421875,
+          "lo": 0.3136773324354538,
+          "hi": 0.5381310514575397,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.25,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.171875,
+            "lo": 0.03125,
+            "hi": 0.3125,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.25,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.171875,
+            "lo": 0.0390625,
+            "hi": 0.3125,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 53,
+            "retained_correct": 43,
+            "retention_fraction": 0.8113207547169812,
+            "new_error": 10,
+            "new_correct": 11
+          }
+        },
+        "color:far": {
+          "n": 128,
+          "correct": 53,
+          "mean": 0.4140625,
+          "lo": 0.3065474214186486,
+          "hi": 0.5304418008636442,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.25,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.1640625,
+            "lo": 0.015625,
+            "hi": 0.3125,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.2578125,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.15625,
+            "lo": 0.0078125,
+            "hi": 0.3046875,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 55,
+            "retained_correct": 46,
+            "retention_fraction": 0.8363636363636363,
+            "new_error": 9,
+            "new_correct": 7
+          }
+        },
+        "number:near": {
+          "n": 128,
+          "correct": 67,
+          "mean": 0.5234375,
+          "lo": 0.40879794823822346,
+          "hi": 0.6356595365938785,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.25,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.2734375,
+            "lo": 0.1328125,
+            "hi": 0.40625,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.234375,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.2890625,
+            "lo": 0.1484375,
+            "hi": 0.4296875,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 59,
+            "retained_correct": 49,
+            "retention_fraction": 0.8305084745762712,
+            "new_error": 10,
+            "new_correct": 18
+          }
+        },
+        "number:far": {
+          "n": 128,
+          "correct": 68,
+          "mean": 0.53125,
+          "lo": 0.41629968536344397,
+          "hi": 0.6429769610793585,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.25,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.28125,
+            "lo": 0.1328125,
+            "hi": 0.421875,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.234375,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.296875,
+            "lo": 0.15625,
+            "hi": 0.4375,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 59,
+            "retained_correct": 55,
+            "retention_fraction": 0.9322033898305084,
+            "new_error": 4,
+            "new_correct": 13
+          }
+        },
+        "relation:near": {
+          "n": 128,
+          "correct": 54,
+          "mean": 0.421875,
+          "lo": 0.3136773324354538,
+          "hi": 0.5381310514575397,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.25,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.171875,
+            "lo": 0.0234375,
+            "hi": 0.3203125,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.25,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.171875,
+            "lo": 0.0234375,
+            "hi": 0.3203125,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 50,
+            "retained_correct": 38,
+            "retention_fraction": 0.76,
+            "new_error": 12,
+            "new_correct": 16
+          }
+        },
+        "relation:far": {
+          "n": 128,
+          "correct": 55,
+          "mean": 0.4296875,
+          "lo": 0.3208344778572032,
+          "hi": 0.5457930676464909,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.25,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.1796875,
+            "lo": 0.0234375,
+            "hi": 0.3359375,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.25,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.1796875,
+            "lo": 0.0234375,
+            "hi": 0.3359375,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 49,
+            "retained_correct": 37,
+            "retention_fraction": 0.7551020408163265,
+            "new_error": 12,
+            "new_correct": 18
+          }
+        }
+      }
+    },
+    "P10-native64-11101-ordinary-2732": {
+      "layout": "native64",
+      "checkpoint_sha256": "61d6244b9c1c2b56e4a22e01ec623baf0b2ae6dc3fc75985230e06fa58b30ce7",
+      "endpoints": {
+        "color:near": {
+          "n": 128,
+          "correct": 55,
+          "mean": 0.4296875,
+          "lo": 0.3208344778572032,
+          "hi": 0.5457930676464909,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.25,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.1796875,
+            "lo": 0.0703125,
+            "hi": 0.2890625,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.25,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.1796875,
+            "lo": 0.0390625,
+            "hi": 0.3203125,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 53,
+            "retained_correct": 40,
+            "retention_fraction": 0.7547169811320755,
+            "new_error": 13,
+            "new_correct": 15
+          }
+        },
+        "color:far": {
+          "n": 128,
+          "correct": 55,
+          "mean": 0.4296875,
+          "lo": 0.3208344778572032,
+          "hi": 0.5457930676464909,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.25,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.1796875,
+            "lo": 0.044238281249999734,
+            "hi": 0.3203125,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.2578125,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.171875,
+            "lo": 0.015625,
+            "hi": 0.3203125,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 55,
+            "retained_correct": 45,
+            "retention_fraction": 0.8181818181818182,
+            "new_error": 10,
+            "new_correct": 10
+          }
+        },
+        "number:near": {
+          "n": 128,
+          "correct": 67,
+          "mean": 0.5234375,
+          "lo": 0.40879794823822346,
+          "hi": 0.6356595365938785,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.25,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.2734375,
+            "lo": 0.1640625,
+            "hi": 0.3828125,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.25,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.2734375,
+            "lo": 0.15625,
+            "hi": 0.390625,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 59,
+            "retained_correct": 40,
+            "retention_fraction": 0.6779661016949152,
+            "new_error": 19,
+            "new_correct": 27
+          }
+        },
+        "number:far": {
+          "n": 128,
+          "correct": 59,
+          "mean": 0.4609375,
+          "lo": 0.3497320550329619,
+          "hi": 0.5761721369135347,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.25,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.2109375,
+            "lo": 0.078125,
+            "hi": 0.34375,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.2421875,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.21875,
+            "lo": 0.09375,
+            "hi": 0.3515625,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 59,
+            "retained_correct": 46,
+            "retention_fraction": 0.7796610169491526,
+            "new_error": 13,
+            "new_correct": 13
+          }
+        },
+        "relation:near": {
+          "n": 128,
+          "correct": 47,
+          "mean": 0.3671875,
+          "lo": 0.26435296329909447,
+          "hi": 0.48372128931899455,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.25,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.1171875,
+            "lo": -0.015625,
+            "hi": 0.25,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.2578125,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.109375,
+            "lo": -0.0234375,
+            "hi": 0.2421875,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 50,
+            "retained_correct": 35,
+            "retention_fraction": 0.7,
+            "new_error": 15,
+            "new_correct": 12
+          }
+        },
+        "relation:far": {
+          "n": 128,
+          "correct": 55,
+          "mean": 0.4296875,
+          "lo": 0.3208344778572032,
+          "hi": 0.5457930676464909,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.25,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.1796875,
+            "lo": 0.015625,
+            "hi": 0.34375,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.25,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.1796875,
+            "lo": 0.015625,
+            "hi": 0.34375,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 49,
+            "retained_correct": 35,
+            "retention_fraction": 0.7142857142857143,
+            "new_error": 14,
+            "new_correct": 20
+          }
+        }
+      }
+    },
+    "R0-bass96-12107-680": {
+      "layout": "bass96",
+      "checkpoint_sha256": "65c56e294b7ec5743ec1c1e0c1d93719836d368b27323764f3a95ef8febca62f",
+      "endpoints": {
+        "color:near": {
+          "n": 128,
+          "correct": 61,
+          "mean": 0.4765625,
+          "lo": 0.36434046340612153,
+          "hi": 0.5912020517617766,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.234375,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.2421875,
+            "lo": 0.1015625,
+            "hi": 0.3828125,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.25,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.2265625,
+            "lo": 0.0859375,
+            "hi": 0.359375,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 53,
+            "retained_correct": 48,
+            "retention_fraction": 0.9056603773584906,
+            "new_error": 5,
+            "new_correct": 13
+          }
+        },
+        "color:far": {
+          "n": 128,
+          "correct": 53,
+          "mean": 0.4140625,
+          "lo": 0.3065474214186486,
+          "hi": 0.5304418008636442,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.234375,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.1796875,
+            "lo": 0.03125,
+            "hi": 0.328125,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.2578125,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.15625,
+            "lo": 0.0078125,
+            "hi": 0.3046875,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 55,
+            "retained_correct": 47,
+            "retention_fraction": 0.8545454545454545,
+            "new_error": 8,
+            "new_correct": 6
+          }
+        },
+        "number:near": {
+          "n": 128,
+          "correct": 67,
+          "mean": 0.5234375,
+          "lo": 0.40879794823822346,
+          "hi": 0.6356595365938785,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.25,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.2734375,
+            "lo": 0.140625,
+            "hi": 0.3984375,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.2578125,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.265625,
+            "lo": 0.125,
+            "hi": 0.40625,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 59,
+            "retained_correct": 52,
+            "retention_fraction": 0.8813559322033898,
+            "new_error": 7,
+            "new_correct": 15
+          }
+        },
+        "number:far": {
+          "n": 128,
+          "correct": 64,
+          "mean": 0.5,
+          "lo": 0.38645082902640937,
+          "hi": 0.6135491709735906,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.25,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.25,
+            "lo": 0.109375,
+            "hi": 0.390625,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.234375,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.265625,
+            "lo": 0.1171875,
+            "hi": 0.40625,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 59,
+            "retained_correct": 57,
+            "retention_fraction": 0.9661016949152542,
+            "new_error": 2,
+            "new_correct": 7
+          }
+        },
+        "relation:near": {
+          "n": 128,
+          "correct": 56,
+          "mean": 0.4375,
+          "lo": 0.32801867468529083,
+          "hi": 0.5534280324291039,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.25,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.1875,
+            "lo": 0.078125,
+            "hi": 0.3046875,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.25,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.1875,
+            "lo": 0.078125,
+            "hi": 0.3046875,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 50,
+            "retained_correct": 45,
+            "retention_fraction": 0.9,
+            "new_error": 5,
+            "new_correct": 11
+          }
+        },
+        "relation:far": {
+          "n": 128,
+          "correct": 56,
+          "mean": 0.4375,
+          "lo": 0.32801867468529083,
+          "hi": 0.5534280324291039,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.25,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.1875,
+            "lo": 0.03125,
+            "hi": 0.3359375,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.25,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.1875,
+            "lo": 0.03125,
+            "hi": 0.3359375,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 49,
+            "retained_correct": 42,
+            "retention_fraction": 0.8571428571428571,
+            "new_error": 7,
+            "new_correct": 14
+          }
+        }
+      }
+    },
+    "R0-full96-12107-680": {
+      "layout": "full96",
+      "checkpoint_sha256": "5fbaaa9aeeccb45875415e1d1917cb04975a92a15ebf73b44eaba69abcf9693d",
+      "endpoints": {
+        "color:near": {
+          "n": 128,
+          "correct": 58,
+          "mean": 0.453125,
+          "lo": 0.3424675949385142,
+          "hi": 0.5686174353972818,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.2265625,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.2265625,
+            "lo": 0.0625,
+            "hi": 0.390625,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.25,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.203125,
+            "lo": 0.0625,
+            "hi": 0.34375,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 53,
+            "retained_correct": 48,
+            "retention_fraction": 0.9056603773584906,
+            "new_error": 5,
+            "new_correct": 10
+          }
+        },
+        "color:far": {
+          "n": 128,
+          "correct": 51,
+          "mean": 0.3984375,
+          "lo": 0.2923701437499605,
+          "hi": 0.514980755310931,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.2265625,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.171875,
+            "lo": 0.015625,
+            "hi": 0.328125,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.2578125,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.140625,
+            "lo": -0.0078125,
+            "hi": 0.2890625,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 55,
+            "retained_correct": 46,
+            "retention_fraction": 0.8363636363636363,
+            "new_error": 9,
+            "new_correct": 5
+          }
+        },
+        "number:near": {
+          "n": 128,
+          "correct": 69,
+          "mean": 0.5390625,
+          "lo": 0.4238278630864652,
+          "hi": 0.6502679449670381,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.25,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.2890625,
+            "lo": 0.1484375,
+            "hi": 0.4296875,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.234375,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.3046875,
+            "lo": 0.1640625,
+            "hi": 0.4453125,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 59,
+            "retained_correct": 52,
+            "retention_fraction": 0.8813559322033898,
+            "new_error": 7,
+            "new_correct": 17
+          }
+        },
+        "number:far": {
+          "n": 128,
+          "correct": 62,
+          "mean": 0.484375,
+          "lo": 0.3716842640821134,
+          "hi": 0.5986774126964853,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.25,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.234375,
+            "lo": 0.078125,
+            "hi": 0.3828125,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.234375,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.25,
+            "lo": 0.109375,
+            "hi": 0.390625,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 59,
+            "retained_correct": 53,
+            "retention_fraction": 0.8983050847457628,
+            "new_error": 6,
+            "new_correct": 9
+          }
+        },
+        "relation:near": {
+          "n": 128,
+          "correct": 58,
+          "mean": 0.453125,
+          "lo": 0.3424675949385142,
+          "hi": 0.5686174353972818,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.25,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.203125,
+            "lo": 0.078125,
+            "hi": 0.328125,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.25,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.203125,
+            "lo": 0.078125,
+            "hi": 0.328125,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 50,
+            "retained_correct": 44,
+            "retention_fraction": 0.88,
+            "new_error": 6,
+            "new_correct": 14
+          }
+        },
+        "relation:far": {
+          "n": 128,
+          "correct": 55,
+          "mean": 0.4296875,
+          "lo": 0.3208344778572032,
+          "hi": 0.5457930676464909,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.25,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.1796875,
+            "lo": 0.015625,
+            "hi": 0.3359375,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.25,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.1796875,
+            "lo": 0.015625,
+            "hi": 0.34375,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 49,
+            "retained_correct": 38,
+            "retention_fraction": 0.7755102040816326,
+            "new_error": 11,
+            "new_correct": 17
+          }
+        }
+      }
+    },
+    "R0-native96-12107-680": {
+      "layout": "native96",
+      "checkpoint_sha256": "9f4744289c9a2066bb757b393b8f40b28e1cced1e0cf61728301f1fdf0a91a0c",
+      "endpoints": {
+        "color:near": {
+          "n": 128,
+          "correct": 54,
+          "mean": 0.421875,
+          "lo": 0.3136773324354538,
+          "hi": 0.5381310514575397,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.2421875,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.1796875,
+            "lo": 0.015625,
+            "hi": 0.34375,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.25,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.171875,
+            "lo": 0.0390625,
+            "hi": 0.3046875,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 53,
+            "retained_correct": 49,
+            "retention_fraction": 0.9245283018867925,
+            "new_error": 4,
+            "new_correct": 5
+          }
+        },
+        "color:far": {
+          "n": 128,
+          "correct": 53,
+          "mean": 0.4140625,
+          "lo": 0.3065474214186486,
+          "hi": 0.5304418008636442,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.2421875,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.171875,
+            "lo": 0.0078125,
+            "hi": 0.328125,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.2578125,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.15625,
+            "lo": 0.0078125,
+            "hi": 0.3046875,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 55,
+            "retained_correct": 48,
+            "retention_fraction": 0.8727272727272727,
+            "new_error": 7,
+            "new_correct": 5
+          }
+        },
+        "number:near": {
+          "n": 128,
+          "correct": 69,
+          "mean": 0.5390625,
+          "lo": 0.4238278630864652,
+          "hi": 0.6502679449670381,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.25,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.2890625,
+            "lo": 0.1484375,
+            "hi": 0.421875,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.234375,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.3046875,
+            "lo": 0.1640625,
+            "hi": 0.4453125,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 59,
+            "retained_correct": 53,
+            "retention_fraction": 0.8983050847457628,
+            "new_error": 6,
+            "new_correct": 16
+          }
+        },
+        "number:far": {
+          "n": 128,
+          "correct": 64,
+          "mean": 0.5,
+          "lo": 0.38645082902640937,
+          "hi": 0.6135491709735906,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.25,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.25,
+            "lo": 0.1015625,
+            "hi": 0.390625,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.234375,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.265625,
+            "lo": 0.125,
+            "hi": 0.40625,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 59,
+            "retained_correct": 53,
+            "retention_fraction": 0.8983050847457628,
+            "new_error": 6,
+            "new_correct": 11
+          }
+        },
+        "relation:near": {
+          "n": 128,
+          "correct": 56,
+          "mean": 0.4375,
+          "lo": 0.32801867468529083,
+          "hi": 0.5534280324291039,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.25,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.1875,
+            "lo": 0.0703125,
+            "hi": 0.3125,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.25,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.1875,
+            "lo": 0.0703125,
+            "hi": 0.3046875,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 50,
+            "retained_correct": 43,
+            "retention_fraction": 0.86,
+            "new_error": 7,
+            "new_correct": 13
+          }
+        },
+        "relation:far": {
+          "n": 128,
+          "correct": 57,
+          "mean": 0.4453125,
+          "lo": 0.33522976091475953,
+          "hi": 0.5610361078103359,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.25,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.1953125,
+            "lo": 0.03125,
+            "hi": 0.359375,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.25,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.1953125,
+            "lo": 0.03125,
+            "hi": 0.359375,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 49,
+            "retained_correct": 39,
+            "retention_fraction": 0.7959183673469388,
+            "new_error": 10,
+            "new_correct": 18
+          }
+        }
+      }
+    },
+    "R05-bass96-11103-680": {
+      "layout": "bass96",
+      "checkpoint_sha256": "af181114bec822416f02faa4b189e35e316232252d78b1b292d809af7164c26b",
+      "endpoints": {
+        "color:near": {
+          "n": 128,
+          "correct": 55,
+          "mean": 0.4296875,
+          "lo": 0.3208344778572032,
+          "hi": 0.5457930676464909,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.2578125,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.171875,
+            "lo": 0.020800781249999734,
+            "hi": 0.3203125,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.2578125,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.171875,
+            "lo": 0.0234375,
+            "hi": 0.3203125,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 53,
+            "retained_correct": 44,
+            "retention_fraction": 0.8301886792452831,
+            "new_error": 9,
+            "new_correct": 11
+          }
+        },
+        "color:far": {
+          "n": 128,
+          "correct": 53,
+          "mean": 0.4140625,
+          "lo": 0.3065474214186486,
+          "hi": 0.5304418008636442,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.2578125,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.15625,
+            "lo": 0.0078125,
+            "hi": 0.3046875,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.2578125,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.15625,
+            "lo": 0.0078125,
+            "hi": 0.3046875,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 55,
+            "retained_correct": 47,
+            "retention_fraction": 0.8545454545454545,
+            "new_error": 8,
+            "new_correct": 6
+          }
+        },
+        "number:near": {
+          "n": 128,
+          "correct": 67,
+          "mean": 0.5234375,
+          "lo": 0.40879794823822346,
+          "hi": 0.6356595365938785,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.25,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.2734375,
+            "lo": 0.125,
+            "hi": 0.4140625,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.234375,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.2890625,
+            "lo": 0.140625,
+            "hi": 0.4296875,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 59,
+            "retained_correct": 52,
+            "retention_fraction": 0.8813559322033898,
+            "new_error": 7,
+            "new_correct": 15
+          }
+        },
+        "number:far": {
+          "n": 128,
+          "correct": 60,
+          "mean": 0.46875,
+          "lo": 0.3570230389206414,
+          "hi": 0.583700314636556,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.25,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.21875,
+            "lo": 0.0703125,
+            "hi": 0.3671875,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.234375,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.234375,
+            "lo": 0.0859375,
+            "hi": 0.375,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 59,
+            "retained_correct": 54,
+            "retention_fraction": 0.9152542372881356,
+            "new_error": 5,
+            "new_correct": 6
+          }
+        },
+        "relation:near": {
+          "n": 128,
+          "correct": 52,
+          "mean": 0.40625,
+          "lo": 0.2994449494814859,
+          "hi": 0.5227251111901062,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.25,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.15625,
+            "lo": 0.0,
+            "hi": 0.3125,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.25,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.15625,
+            "lo": 0.0,
+            "hi": 0.3125,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 50,
+            "retained_correct": 34,
+            "retention_fraction": 0.68,
+            "new_error": 16,
+            "new_correct": 18
+          }
+        },
+        "relation:far": {
+          "n": 128,
+          "correct": 57,
+          "mean": 0.4453125,
+          "lo": 0.33522976091475953,
+          "hi": 0.5610361078103359,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.25,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.1953125,
+            "lo": 0.03125,
+            "hi": 0.359375,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.25,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.1953125,
+            "lo": 0.03125,
+            "hi": 0.359375,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 49,
+            "retained_correct": 38,
+            "retention_fraction": 0.7755102040816326,
+            "new_error": 11,
+            "new_correct": 19
+          }
+        }
+      }
+    },
+    "R05-full96-11103-680": {
+      "layout": "full96",
+      "checkpoint_sha256": "d40e89ee997aa7fb24d72715db9fdad8661c444952a5db28ff1fd3a552be1117",
+      "endpoints": {
+        "color:near": {
+          "n": 128,
+          "correct": 55,
+          "mean": 0.4296875,
+          "lo": 0.3208344778572032,
+          "hi": 0.5457930676464909,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.2578125,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.171875,
+            "lo": 0.03125,
+            "hi": 0.3125,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.2578125,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.171875,
+            "lo": 0.03125,
+            "hi": 0.3125,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 53,
+            "retained_correct": 45,
+            "retention_fraction": 0.8490566037735849,
+            "new_error": 8,
+            "new_correct": 10
+          }
+        },
+        "color:far": {
+          "n": 128,
+          "correct": 53,
+          "mean": 0.4140625,
+          "lo": 0.3065474214186486,
+          "hi": 0.5304418008636442,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.2578125,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.15625,
+            "lo": 0.0078125,
+            "hi": 0.3046875,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.2578125,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.15625,
+            "lo": 0.0078125,
+            "hi": 0.3046875,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 55,
+            "retained_correct": 47,
+            "retention_fraction": 0.8545454545454545,
+            "new_error": 8,
+            "new_correct": 6
+          }
+        },
+        "number:near": {
+          "n": 128,
+          "correct": 59,
+          "mean": 0.4609375,
+          "lo": 0.3497320550329619,
+          "hi": 0.5761721369135347,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.25,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.2109375,
+            "lo": 0.0546875,
+            "hi": 0.359375,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.234375,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.2265625,
+            "lo": 0.078125,
+            "hi": 0.375,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 59,
+            "retained_correct": 47,
+            "retention_fraction": 0.7966101694915254,
+            "new_error": 12,
+            "new_correct": 12
+          }
+        },
+        "number:far": {
+          "n": 128,
+          "correct": 59,
+          "mean": 0.4609375,
+          "lo": 0.3497320550329619,
+          "hi": 0.5761721369135347,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.25,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.2109375,
+            "lo": 0.0546875,
+            "hi": 0.3671875,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.234375,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.2265625,
+            "lo": 0.0859375,
+            "hi": 0.3671875,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 59,
+            "retained_correct": 52,
+            "retention_fraction": 0.8813559322033898,
+            "new_error": 7,
+            "new_correct": 7
+          }
+        },
+        "relation:near": {
+          "n": 128,
+          "correct": 54,
+          "mean": 0.421875,
+          "lo": 0.3136773324354538,
+          "hi": 0.5381310514575397,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.25,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.171875,
+            "lo": 0.0078125,
+            "hi": 0.3359375,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.25,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.171875,
+            "lo": 0.0078125,
+            "hi": 0.328125,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 50,
+            "retained_correct": 32,
+            "retention_fraction": 0.64,
+            "new_error": 18,
+            "new_correct": 22
+          }
+        },
+        "relation:far": {
+          "n": 128,
+          "correct": 57,
+          "mean": 0.4453125,
+          "lo": 0.33522976091475953,
+          "hi": 0.5610361078103359,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.25,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.1953125,
+            "lo": 0.03125,
+            "hi": 0.359375,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.25,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.1953125,
+            "lo": 0.03125,
+            "hi": 0.359375,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 49,
+            "retained_correct": 38,
+            "retention_fraction": 0.7755102040816326,
+            "new_error": 11,
+            "new_correct": 19
+          }
+        }
+      }
+    },
+    "R05-native96-11103-680": {
+      "layout": "native96",
+      "checkpoint_sha256": "c70516cfeb4368ad826c7e6e589dc59c0ec029d1fd4302968629dab4a7b96733",
+      "endpoints": {
+        "color:near": {
+          "n": 128,
+          "correct": 55,
+          "mean": 0.4296875,
+          "lo": 0.3208344778572032,
+          "hi": 0.5457930676464909,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.1953125,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.234375,
+            "lo": 0.078125,
+            "hi": 0.390625,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.2578125,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.171875,
+            "lo": 0.03125,
+            "hi": 0.3125,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 53,
+            "retained_correct": 46,
+            "retention_fraction": 0.8679245283018868,
+            "new_error": 7,
+            "new_correct": 9
+          }
+        },
+        "color:far": {
+          "n": 128,
+          "correct": 53,
+          "mean": 0.4140625,
+          "lo": 0.3065474214186486,
+          "hi": 0.5304418008636442,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.1953125,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.21875,
+            "lo": 0.0703125,
+            "hi": 0.3671875,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.2578125,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.15625,
+            "lo": 0.0078125,
+            "hi": 0.3046875,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 55,
+            "retained_correct": 47,
+            "retention_fraction": 0.8545454545454545,
+            "new_error": 8,
+            "new_correct": 6
+          }
+        },
+        "number:near": {
+          "n": 128,
+          "correct": 61,
+          "mean": 0.4765625,
+          "lo": 0.36434046340612153,
+          "hi": 0.5912020517617766,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.25,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.2265625,
+            "lo": 0.0703125,
+            "hi": 0.375,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.234375,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.2421875,
+            "lo": 0.09375,
+            "hi": 0.390625,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 59,
+            "retained_correct": 48,
+            "retention_fraction": 0.8135593220338984,
+            "new_error": 11,
+            "new_correct": 13
+          }
+        },
+        "number:far": {
+          "n": 128,
+          "correct": 59,
+          "mean": 0.4609375,
+          "lo": 0.3497320550329619,
+          "hi": 0.5761721369135347,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.25,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.2109375,
+            "lo": 0.0546875,
+            "hi": 0.3671875,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.234375,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.2265625,
+            "lo": 0.078125,
+            "hi": 0.375,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 59,
+            "retained_correct": 52,
+            "retention_fraction": 0.8813559322033898,
+            "new_error": 7,
+            "new_correct": 7
+          }
+        },
+        "relation:near": {
+          "n": 128,
+          "correct": 55,
+          "mean": 0.4296875,
+          "lo": 0.3208344778572032,
+          "hi": 0.5457930676464909,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.25,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.1796875,
+            "lo": 0.0234375,
+            "hi": 0.3359375,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.25,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.1796875,
+            "lo": 0.0234375,
+            "hi": 0.328125,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 50,
+            "retained_correct": 35,
+            "retention_fraction": 0.7,
+            "new_error": 15,
+            "new_correct": 20
+          }
+        },
+        "relation:far": {
+          "n": 128,
+          "correct": 57,
+          "mean": 0.4453125,
+          "lo": 0.33522976091475953,
+          "hi": 0.5610361078103359,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.25,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.1953125,
+            "lo": 0.03125,
+            "hi": 0.359375,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.25,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.1953125,
+            "lo": 0.03125,
+            "hi": 0.359375,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 49,
+            "retained_correct": 38,
+            "retention_fraction": 0.7755102040816326,
+            "new_error": 11,
+            "new_correct": 19
+          }
+        }
+      }
+    },
+    "original": {
+      "layout": "full",
+      "checkpoint_sha256": null,
+      "endpoints": {
+        "color:near": {
+          "n": 128,
+          "correct": 53,
+          "mean": 0.4140625,
+          "lo": 0.3065474214186486,
+          "hi": 0.5304418008636442,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.25,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.1640625,
+            "lo": 0.0,
+            "hi": 0.328125,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.25,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.1640625,
+            "lo": 0.0390625,
+            "hi": 0.2890625,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 53,
+            "retained_correct": 53,
+            "retention_fraction": 1.0,
+            "new_error": 0,
+            "new_correct": 0
+          }
+        },
+        "color:far": {
+          "n": 128,
+          "correct": 55,
+          "mean": 0.4296875,
+          "lo": 0.3208344778572032,
+          "hi": 0.5457930676464909,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.25,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.1796875,
+            "lo": 0.0234375,
+            "hi": 0.328125,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.25,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.1796875,
+            "lo": 0.046875,
+            "hi": 0.3125,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 55,
+            "retained_correct": 55,
+            "retention_fraction": 1.0,
+            "new_error": 0,
+            "new_correct": 0
+          }
+        },
+        "number:near": {
+          "n": 128,
+          "correct": 59,
+          "mean": 0.4609375,
+          "lo": 0.3497320550329619,
+          "hi": 0.5761721369135347,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.25,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.2109375,
+            "lo": 0.0625,
+            "hi": 0.3515625,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.234375,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.2265625,
+            "lo": 0.078125,
+            "hi": 0.375,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 59,
+            "retained_correct": 59,
+            "retention_fraction": 1.0,
+            "new_error": 0,
+            "new_correct": 0
+          }
+        },
+        "number:far": {
+          "n": 128,
+          "correct": 59,
+          "mean": 0.4609375,
+          "lo": 0.3497320550329619,
+          "hi": 0.5761721369135347,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.25,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.2109375,
+            "lo": 0.0703125,
+            "hi": 0.359375,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.234375,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.2265625,
+            "lo": 0.0703125,
+            "hi": 0.375,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 59,
+            "retained_correct": 59,
+            "retention_fraction": 1.0,
+            "new_error": 0,
+            "new_correct": 0
+          }
+        },
+        "relation:near": {
+          "n": 128,
+          "correct": 50,
+          "mean": 0.390625,
+          "lo": 0.2853232546764074,
+          "hi": 0.5072084827737835,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.25,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.140625,
+            "lo": 0.0390625,
+            "hi": 0.25,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.25,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.140625,
+            "lo": 0.0390625,
+            "hi": 0.2421875,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 50,
+            "retained_correct": 50,
+            "retention_fraction": 1.0,
+            "new_error": 0,
+            "new_correct": 0
+          }
+        },
+        "relation:far": {
+          "n": 128,
+          "correct": 49,
+          "mean": 0.3828125,
+          "lo": 0.2783045570225609,
+          "hi": 0.49940801881692937,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.25,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.1328125,
+            "lo": 0.0078125,
+            "hi": 0.265625,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.25,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.1328125,
+            "lo": 0.0078125,
+            "hi": 0.2578125,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 49,
+            "retained_correct": 49,
+            "retention_fraction": 1.0,
+            "new_error": 0,
+            "new_correct": 0
+          }
+        }
+      }
+    },
+    "untrained-native96": {
+      "layout": "native96",
+      "checkpoint_sha256": null,
+      "endpoints": {
+        "color:near": {
+          "n": 128,
+          "correct": 51,
+          "mean": 0.3984375,
+          "lo": 0.2923701437499605,
+          "hi": 0.514980755310931,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.25,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.1484375,
+            "lo": -0.0234375,
+            "hi": 0.3203125,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.25,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.1484375,
+            "lo": 0.0234375,
+            "hi": 0.2734375,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 53,
+            "retained_correct": 46,
+            "retention_fraction": 0.8679245283018868,
+            "new_error": 7,
+            "new_correct": 5
+          }
+        },
+        "color:far": {
+          "n": 128,
+          "correct": 51,
+          "mean": 0.3984375,
+          "lo": 0.2923701437499605,
+          "hi": 0.514980755310931,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.25,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.1484375,
+            "lo": -0.015625,
+            "hi": 0.3125,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.25,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.1484375,
+            "lo": 0.015625,
+            "hi": 0.28125,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 55,
+            "retained_correct": 45,
+            "retention_fraction": 0.8181818181818182,
+            "new_error": 10,
+            "new_correct": 6
+          }
+        },
+        "number:near": {
+          "n": 128,
+          "correct": 59,
+          "mean": 0.4609375,
+          "lo": 0.3497320550329619,
+          "hi": 0.5761721369135347,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.25,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.2109375,
+            "lo": 0.0703125,
+            "hi": 0.3515625,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.2421875,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.21875,
+            "lo": 0.078125,
+            "hi": 0.359375,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 59,
+            "retained_correct": 53,
+            "retention_fraction": 0.8983050847457628,
+            "new_error": 6,
+            "new_correct": 6
+          }
+        },
+        "number:far": {
+          "n": 128,
+          "correct": 56,
+          "mean": 0.4375,
+          "lo": 0.32801867468529083,
+          "hi": 0.5534280324291039,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.25,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.1875,
+            "lo": 0.0546875,
+            "hi": 0.3203125,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.25,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.1875,
+            "lo": 0.046875,
+            "hi": 0.328125,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 59,
+            "retained_correct": 47,
+            "retention_fraction": 0.7966101694915254,
+            "new_error": 12,
+            "new_correct": 9
+          }
+        },
+        "relation:near": {
+          "n": 128,
+          "correct": 51,
+          "mean": 0.3984375,
+          "lo": 0.2923701437499605,
+          "hi": 0.514980755310931,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.25,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.1484375,
+            "lo": 0.0390625,
+            "hi": 0.265625,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.25,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.1484375,
+            "lo": 0.0390625,
+            "hi": 0.265625,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 50,
+            "retained_correct": 47,
+            "retention_fraction": 0.94,
+            "new_error": 3,
+            "new_correct": 4
+          }
+        },
+        "relation:far": {
+          "n": 128,
+          "correct": 51,
+          "mean": 0.3984375,
+          "lo": 0.2923701437499605,
+          "hi": 0.514980755310931,
+          "alpha": 0.008333333333333333,
+          "above_chance_25pp": true,
+          "no_history_answer_match": 0.25,
+          "correct_minus_no_history": {
+            "n": 128,
+            "mean": 0.1484375,
+            "lo": 0.03125,
+            "hi": 0.2734375,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "unrelated_history_answer_match": 0.25,
+          "correct_minus_unrelated_history": {
+            "n": 128,
+            "mean": 0.1484375,
+            "lo": 0.03125,
+            "hi": 0.265625,
+            "alpha": 0.008333333333333333,
+            "resamples": 100000,
+            "unit": "canonical source article, one fixed question per article"
+          },
+          "original_full_conditional": {
+            "reference_correct": 49,
+            "retained_correct": 48,
+            "retention_fraction": 0.9795918367346939,
+            "new_error": 1,
+            "new_correct": 3
+          }
+        }
+      }
+    }
+  },
+  "primary_balanced_minus_R0": {
+    "BAL-native96-12107-680__minus__R0-native96-12107-680": {
+      "color:far": {
+        "n": 128,
+        "mean": 0.2109375,
+        "lo": 0.1015625,
+        "hi": 0.32900390625002274,
+        "alpha": 0.002777777777777778,
+        "resamples": 100000,
+        "unit": "canonical source article, one fixed question per article",
+        "counts": {
+          "retained_correct": 51,
+          "reference_correct": 53,
+          "new_error": 2,
+          "new_correct": 29
+        },
+        "noninferior_5pp": true,
+        "retained_correct": 51,
+        "reference_correct": 53,
+        "new_error": 2,
+        "new_correct": 29
+      },
+      "color:near": {
+        "n": 128,
+        "mean": 0.1640625,
+        "lo": 0.046875,
+        "hi": 0.28125,
+        "alpha": 0.002777777777777778,
+        "resamples": 100000,
+        "unit": "canonical source article, one fixed question per article",
+        "counts": {
+          "retained_correct": 50,
+          "reference_correct": 54,
+          "new_error": 4,
+          "new_correct": 25
+        },
+        "noninferior_5pp": true,
+        "retained_correct": 50,
+        "reference_correct": 54,
+        "new_error": 4,
+        "new_correct": 25
+      },
+      "number:far": {
+        "n": 128,
+        "mean": 0.21875,
+        "lo": 0.1015625,
+        "hi": 0.3359375,
+        "alpha": 0.002777777777777778,
+        "resamples": 100000,
+        "unit": "canonical source article, one fixed question per article",
+        "counts": {
+          "retained_correct": 62,
+          "reference_correct": 64,
+          "new_error": 2,
+          "new_correct": 30
+        },
+        "noninferior_5pp": true,
+        "retained_correct": 62,
+        "reference_correct": 64,
+        "new_error": 2,
+        "new_correct": 30
+      },
+      "number:near": {
+        "n": 128,
+        "mean": 0.1171875,
+        "lo": 0.0078125,
+        "hi": 0.234375,
+        "alpha": 0.002777777777777778,
+        "resamples": 100000,
+        "unit": "canonical source article, one fixed question per article",
+        "counts": {
+          "retained_correct": 64,
+          "reference_correct": 69,
+          "new_error": 5,
+          "new_correct": 20
+        },
+        "noninferior_5pp": true,
+        "retained_correct": 64,
+        "reference_correct": 69,
+        "new_error": 5,
+        "new_correct": 20
+      },
+      "relation:far": {
+        "n": 128,
+        "mean": 0.1640625,
+        "lo": 0.046875,
+        "hi": 0.2890625,
+        "alpha": 0.002777777777777778,
+        "resamples": 100000,
+        "unit": "canonical source article, one fixed question per article",
+        "counts": {
+          "retained_correct": 52,
+          "reference_correct": 57,
+          "new_error": 5,
+          "new_correct": 26
+        },
+        "noninferior_5pp": true,
+        "retained_correct": 52,
+        "reference_correct": 57,
+        "new_error": 5,
+        "new_correct": 26
+      },
+      "relation:near": {
+        "n": 128,
+        "mean": 0.078125,
+        "lo": -0.0234375,
+        "hi": 0.1875,
+        "alpha": 0.002777777777777778,
+        "resamples": 100000,
+        "unit": "canonical source article, one fixed question per article",
+        "counts": {
+          "retained_correct": 50,
+          "reference_correct": 56,
+          "new_error": 6,
+          "new_correct": 16
+        },
+        "noninferior_5pp": true,
+        "retained_correct": 50,
+        "reference_correct": 56,
+        "new_error": 6,
+        "new_correct": 16
+      }
+    },
+    "BAL-bass96-12107-680__minus__R0-bass96-12107-680": {
+      "color:far": {
+        "n": 128,
+        "mean": 0.0859375,
+        "lo": -0.0078125,
+        "hi": 0.1875,
+        "alpha": 0.002777777777777778,
+        "resamples": 100000,
+        "unit": "canonical source article, one fixed question per article",
+        "counts": {
+          "retained_correct": 49,
+          "reference_correct": 53,
+          "new_error": 4,
+          "new_correct": 15
+        },
+        "noninferior_5pp": true,
+        "retained_correct": 49,
+        "reference_correct": 53,
+        "new_error": 4,
+        "new_correct": 15
+      },
+      "color:near": {
+        "n": 128,
+        "mean": 0.0859375,
+        "lo": -0.0234375,
+        "hi": 0.203125,
+        "alpha": 0.002777777777777778,
+        "resamples": 100000,
+        "unit": "canonical source article, one fixed question per article",
+        "counts": {
+          "retained_correct": 54,
+          "reference_correct": 61,
+          "new_error": 7,
+          "new_correct": 18
+        },
+        "noninferior_5pp": true,
+        "retained_correct": 54,
+        "reference_correct": 61,
+        "new_error": 7,
+        "new_correct": 18
+      },
+      "number:far": {
+        "n": 128,
+        "mean": 0.15625,
+        "lo": 0.0546875,
+        "hi": 0.2734375,
+        "alpha": 0.002777777777777778,
+        "resamples": 100000,
+        "unit": "canonical source article, one fixed question per article",
+        "counts": {
+          "retained_correct": 62,
+          "reference_correct": 64,
+          "new_error": 2,
+          "new_correct": 22
+        },
+        "noninferior_5pp": true,
+        "retained_correct": 62,
+        "reference_correct": 64,
+        "new_error": 2,
+        "new_correct": 22
+      },
+      "number:near": {
+        "n": 128,
+        "mean": 0.1328125,
+        "lo": 0.015625,
+        "hi": 0.25,
+        "alpha": 0.002777777777777778,
+        "resamples": 100000,
+        "unit": "canonical source article, one fixed question per article",
+        "counts": {
+          "retained_correct": 62,
+          "reference_correct": 67,
+          "new_error": 5,
+          "new_correct": 22
+        },
+        "noninferior_5pp": true,
+        "retained_correct": 62,
+        "reference_correct": 67,
+        "new_error": 5,
+        "new_correct": 22
+      },
+      "relation:far": {
+        "n": 128,
+        "mean": 0.046875,
+        "lo": -0.0390625,
+        "hi": 0.140625,
+        "alpha": 0.002777777777777778,
+        "resamples": 100000,
+        "unit": "canonical source article, one fixed question per article",
+        "counts": {
+          "retained_correct": 52,
+          "reference_correct": 56,
+          "new_error": 4,
+          "new_correct": 10
+        },
+        "noninferior_5pp": true,
+        "retained_correct": 52,
+        "reference_correct": 56,
+        "new_error": 4,
+        "new_correct": 10
+      },
+      "relation:near": {
+        "n": 128,
+        "mean": 0.0625,
+        "lo": -0.0390625,
+        "hi": 0.171875,
+        "alpha": 0.002777777777777778,
+        "resamples": 100000,
+        "unit": "canonical source article, one fixed question per article",
+        "counts": {
+          "retained_correct": 50,
+          "reference_correct": 56,
+          "new_error": 6,
+          "new_correct": 14
+        },
+        "noninferior_5pp": true,
+        "retained_correct": 50,
+        "reference_correct": 56,
+        "new_error": 6,
+        "new_correct": 14
+      }
+    },
+    "BAL-full96-12107-680__minus__R0-full96-12107-680": {
+      "color:far": {
+        "n": 128,
+        "mean": 0.1484375,
+        "lo": 0.03125,
+        "hi": 0.2734375,
+        "alpha": 0.002777777777777778,
+        "resamples": 100000,
+        "unit": "canonical source article, one fixed question per article",
+        "counts": {
+          "retained_correct": 46,
+          "reference_correct": 51,
+          "new_error": 5,
+          "new_correct": 24
+        },
+        "noninferior_5pp": true,
+        "retained_correct": 46,
+        "reference_correct": 51,
+        "new_error": 5,
+        "new_correct": 24
+      },
+      "color:near": {
+        "n": 128,
+        "mean": 0.140625,
+        "lo": 0.03125,
+        "hi": 0.2578125,
+        "alpha": 0.002777777777777778,
+        "resamples": 100000,
+        "unit": "canonical source article, one fixed question per article",
+        "counts": {
+          "retained_correct": 53,
+          "reference_correct": 58,
+          "new_error": 5,
+          "new_correct": 23
+        },
+        "noninferior_5pp": true,
+        "retained_correct": 53,
+        "reference_correct": 58,
+        "new_error": 5,
+        "new_correct": 23
+      },
+      "number:far": {
+        "n": 128,
+        "mean": 0.1796875,
+        "lo": 0.0859375,
+        "hi": 0.2890625,
+        "alpha": 0.002777777777777778,
+        "resamples": 100000,
+        "unit": "canonical source article, one fixed question per article",
+        "counts": {
+          "retained_correct": 62,
+          "reference_correct": 62,
+          "new_error": 0,
+          "new_correct": 23
+        },
+        "noninferior_5pp": true,
+        "retained_correct": 62,
+        "reference_correct": 62,
+        "new_error": 0,
+        "new_correct": 23
+      },
+      "number:near": {
+        "n": 128,
+        "mean": 0.09375,
+        "lo": -0.0078125,
+        "hi": 0.1953125,
+        "alpha": 0.002777777777777778,
+        "resamples": 100000,
+        "unit": "canonical source article, one fixed question per article",
+        "counts": {
+          "retained_correct": 65,
+          "reference_correct": 69,
+          "new_error": 4,
+          "new_correct": 16
+        },
+        "noninferior_5pp": true,
+        "retained_correct": 65,
+        "reference_correct": 69,
+        "new_error": 4,
+        "new_correct": 16
+      },
+      "relation:far": {
+        "n": 128,
+        "mean": 0.1171875,
+        "lo": 0.0,
+        "hi": 0.234375,
+        "alpha": 0.002777777777777778,
+        "resamples": 100000,
+        "unit": "canonical source article, one fixed question per article",
+        "counts": {
+          "retained_correct": 49,
+          "reference_correct": 55,
+          "new_error": 6,
+          "new_correct": 21
+        },
+        "noninferior_5pp": true,
+        "retained_correct": 49,
+        "reference_correct": 55,
+        "new_error": 6,
+        "new_correct": 21
+      },
+      "relation:near": {
+        "n": 128,
+        "mean": 0.078125,
+        "lo": -0.0234375,
+        "hi": 0.1796875,
+        "alpha": 0.002777777777777778,
+        "resamples": 100000,
+        "unit": "canonical source article, one fixed question per article",
+        "counts": {
+          "retained_correct": 53,
+          "reference_correct": 58,
+          "new_error": 5,
+          "new_correct": 15
+        },
+        "noninferior_5pp": true,
+        "retained_correct": 53,
+        "reference_correct": 58,
+        "new_error": 5,
+        "new_correct": 15
+      }
+    }
+  },
+  "secondary": {
+    "BAL-native96-12107-680__minus__BAL-bass96-12107-680": {
+      "color:far": {
+        "n": 128,
+        "mean": 0.125,
+        "lo": 0.0390625,
+        "hi": 0.21875,
+        "alpha": 0.008333333333333333,
+        "resamples": 100000,
+        "unit": "canonical source article, one fixed question per article",
+        "counts": {
+          "retained_correct": 61,
+          "reference_correct": 64,
+          "new_error": 3,
+          "new_correct": 19
+        },
+        "noninferior_5pp": true,
+        "retained_correct": 61,
+        "reference_correct": 64,
+        "new_error": 3,
+        "new_correct": 19
+      },
+      "color:near": {
+        "n": 128,
+        "mean": 0.0234375,
+        "lo": -0.0859375,
+        "hi": 0.1328125,
+        "alpha": 0.008333333333333333,
+        "resamples": 100000,
+        "unit": "canonical source article, one fixed question per article",
+        "counts": {
+          "retained_correct": 60,
+          "reference_correct": 72,
+          "new_error": 12,
+          "new_correct": 15
+        },
+        "noninferior_5pp": false,
+        "retained_correct": 60,
+        "reference_correct": 72,
+        "new_error": 12,
+        "new_correct": 15
+      },
+      "number:far": {
+        "n": 128,
+        "mean": 0.0625,
+        "lo": 0.0,
+        "hi": 0.140625,
+        "alpha": 0.008333333333333333,
+        "resamples": 100000,
+        "unit": "canonical source article, one fixed question per article",
+        "counts": {
+          "retained_correct": 82,
+          "reference_correct": 84,
+          "new_error": 2,
+          "new_correct": 10
+        },
+        "noninferior_5pp": true,
+        "retained_correct": 82,
+        "reference_correct": 84,
+        "new_error": 2,
+        "new_correct": 10
+      },
+      "number:near": {
+        "n": 128,
+        "mean": 0.0,
+        "lo": -0.078125,
+        "hi": 0.078125,
+        "alpha": 0.008333333333333333,
+        "resamples": 100000,
+        "unit": "canonical source article, one fixed question per article",
+        "counts": {
+          "retained_correct": 77,
+          "reference_correct": 84,
+          "new_error": 7,
+          "new_correct": 7
+        },
+        "noninferior_5pp": false,
+        "retained_correct": 77,
+        "reference_correct": 84,
+        "new_error": 7,
+        "new_correct": 7
+      },
+      "relation:far": {
+        "n": 128,
+        "mean": 0.125,
+        "lo": 0.0546875,
+        "hi": 0.2109375,
+        "alpha": 0.008333333333333333,
+        "resamples": 100000,
+        "unit": "canonical source article, one fixed question per article",
+        "counts": {
+          "retained_correct": 62,
+          "reference_correct": 62,
+          "new_error": 0,
+          "new_correct": 16
+        },
+        "noninferior_5pp": true,
+        "retained_correct": 62,
+        "reference_correct": 62,
+        "new_error": 0,
+        "new_correct": 16
+      },
+      "relation:near": {
+        "n": 128,
+        "mean": 0.015625,
+        "lo": -0.0546875,
+        "hi": 0.0859375,
+        "alpha": 0.008333333333333333,
+        "resamples": 100000,
+        "unit": "canonical source article, one fixed question per article",
+        "counts": {
+          "retained_correct": 59,
+          "reference_correct": 64,
+          "new_error": 5,
+          "new_correct": 7
+        },
+        "noninferior_5pp": false,
+        "retained_correct": 59,
+        "reference_correct": 64,
+        "new_error": 5,
+        "new_correct": 7
+      }
+    },
+    "BAL-native96-12107-680__minus__BAL-full96-12107-680": {
+      "color:far": {
+        "n": 128,
+        "mean": 0.078125,
+        "lo": -0.0078125,
+        "hi": 0.1640625,
+        "alpha": 0.008333333333333333,
+        "resamples": 100000,
+        "unit": "canonical source article, one fixed question per article",
+        "counts": {
+          "retained_correct": 66,
+          "reference_correct": 70,
+          "new_error": 4,
+          "new_correct": 14
+        },
+        "noninferior_5pp": true,
+        "retained_correct": 66,
+        "reference_correct": 70,
+        "new_error": 4,
+        "new_correct": 14
+      },
+      "color:near": {
+        "n": 128,
+        "mean": -0.0078125,
+        "lo": -0.0859375,
+        "hi": 0.0703125,
+        "alpha": 0.008333333333333333,
+        "resamples": 100000,
+        "unit": "canonical source article, one fixed question per article",
+        "counts": {
+          "retained_correct": 68,
+          "reference_correct": 76,
+          "new_error": 8,
+          "new_correct": 7
+        },
+        "noninferior_5pp": false,
+        "retained_correct": 68,
+        "reference_correct": 76,
+        "new_error": 8,
+        "new_correct": 7
+      },
+      "number:far": {
+        "n": 128,
+        "mean": 0.0546875,
+        "lo": -0.015625,
+        "hi": 0.1328125,
+        "alpha": 0.008333333333333333,
+        "resamples": 100000,
+        "unit": "canonical source article, one fixed question per article",
+        "counts": {
+          "retained_correct": 82,
+          "reference_correct": 85,
+          "new_error": 3,
+          "new_correct": 10
+        },
+        "noninferior_5pp": true,
+        "retained_correct": 82,
+        "reference_correct": 85,
+        "new_error": 3,
+        "new_correct": 10
+      },
+      "number:near": {
+        "n": 128,
+        "mean": 0.0234375,
+        "lo": -0.046875,
+        "hi": 0.1015625,
+        "alpha": 0.008333333333333333,
+        "resamples": 100000,
+        "unit": "canonical source article, one fixed question per article",
+        "counts": {
+          "retained_correct": 76,
+          "reference_correct": 81,
+          "new_error": 5,
+          "new_correct": 8
+        },
+        "noninferior_5pp": true,
+        "retained_correct": 76,
+        "reference_correct": 81,
+        "new_error": 5,
+        "new_correct": 8
+      },
+      "relation:far": {
+        "n": 128,
+        "mean": 0.0625,
+        "lo": 0.015625,
+        "hi": 0.125,
+        "alpha": 0.008333333333333333,
+        "resamples": 100000,
+        "unit": "canonical source article, one fixed question per article",
+        "counts": {
+          "retained_correct": 70,
+          "reference_correct": 70,
+          "new_error": 0,
+          "new_correct": 8
+        },
+        "noninferior_5pp": true,
+        "retained_correct": 70,
+        "reference_correct": 70,
+        "new_error": 0,
+        "new_correct": 8
+      },
+      "relation:near": {
+        "n": 128,
+        "mean": -0.015625,
+        "lo": -0.0859375,
+        "hi": 0.046875,
+        "alpha": 0.008333333333333333,
+        "resamples": 100000,
+        "unit": "canonical source article, one fixed question per article",
+        "counts": {
+          "retained_correct": 62,
+          "reference_correct": 68,
+          "new_error": 6,
+          "new_correct": 4
+        },
+        "noninferior_5pp": false,
+        "retained_correct": 62,
+        "reference_correct": 68,
+        "new_error": 6,
+        "new_correct": 4
+      }
+    },
+    "P10-native64-11101-ordinary-2732__minus__P10-bass64-11101-ordinary-2732": {
+      "color:far": {
+        "n": 128,
+        "mean": 0.03125,
+        "lo": -0.0234375,
+        "hi": 0.09375,
+        "alpha": 0.008333333333333333,
+        "resamples": 100000,
+        "unit": "canonical source article, one fixed question per article",
+        "counts": {
+          "retained_correct": 49,
+          "reference_correct": 51,
+          "new_error": 2,
+          "new_correct": 6
+        },
+        "noninferior_5pp": true,
+        "retained_correct": 49,
+        "reference_correct": 51,
+        "new_error": 2,
+        "new_correct": 6
+      },
+      "color:near": {
+        "n": 128,
+        "mean": 0.0078125,
+        "lo": -0.0703125,
+        "hi": 0.0859375,
+        "alpha": 0.008333333333333333,
+        "resamples": 100000,
+        "unit": "canonical source article, one fixed question per article",
+        "counts": {
+          "retained_correct": 47,
+          "reference_correct": 54,
+          "new_error": 7,
+          "new_correct": 8
+        },
+        "noninferior_5pp": false,
+        "retained_correct": 47,
+        "reference_correct": 54,
+        "new_error": 7,
+        "new_correct": 8
+      },
+      "number:far": {
+        "n": 128,
+        "mean": -0.03125,
+        "lo": -0.125,
+        "hi": 0.0625,
+        "alpha": 0.008333333333333333,
+        "resamples": 100000,
+        "unit": "canonical source article, one fixed question per article",
+        "counts": {
+          "retained_correct": 51,
+          "reference_correct": 63,
+          "new_error": 12,
+          "new_correct": 8
+        },
+        "noninferior_5pp": false,
+        "retained_correct": 51,
+        "reference_correct": 63,
+        "new_error": 12,
+        "new_correct": 8
+      },
+      "number:near": {
+        "n": 128,
+        "mean": 0.078125,
+        "lo": -0.0234375,
+        "hi": 0.1796875,
+        "alpha": 0.008333333333333333,
+        "resamples": 100000,
+        "unit": "canonical source article, one fixed question per article",
+        "counts": {
+          "retained_correct": 49,
+          "reference_correct": 57,
+          "new_error": 8,
+          "new_correct": 18
+        },
+        "noninferior_5pp": true,
+        "retained_correct": 49,
+        "reference_correct": 57,
+        "new_error": 8,
+        "new_correct": 18
+      },
+      "relation:far": {
+        "n": 128,
+        "mean": 0.03125,
+        "lo": -0.015625,
+        "hi": 0.0859375,
+        "alpha": 0.008333333333333333,
+        "resamples": 100000,
+        "unit": "canonical source article, one fixed question per article",
+        "counts": {
+          "retained_correct": 50,
+          "reference_correct": 51,
+          "new_error": 1,
+          "new_correct": 5
+        },
+        "noninferior_5pp": true,
+        "retained_correct": 50,
+        "reference_correct": 51,
+        "new_error": 1,
+        "new_correct": 5
+      },
+      "relation:near": {
+        "n": 128,
+        "mean": -0.0234375,
+        "lo": -0.1015625,
+        "hi": 0.0546875,
+        "alpha": 0.008333333333333333,
+        "resamples": 100000,
+        "unit": "canonical source article, one fixed question per article",
+        "counts": {
+          "retained_correct": 41,
+          "reference_correct": 50,
+          "new_error": 9,
+          "new_correct": 6
+        },
+        "noninferior_5pp": false,
+        "retained_correct": 41,
+        "reference_correct": 50,
+        "new_error": 9,
+        "new_correct": 6
+      }
+    },
+    "P10-native64-11101-ordinary-2732__minus__P10-full64-11101-ordinary-2732": {
+      "color:far": {
+        "n": 128,
+        "mean": 0.015625,
+        "lo": -0.03125,
+        "hi": 0.0703125,
+        "alpha": 0.008333333333333333,
+        "resamples": 100000,
+        "unit": "canonical source article, one fixed question per article",
+        "counts": {
+          "retained_correct": 51,
+          "reference_correct": 53,
+          "new_error": 2,
+          "new_correct": 4
+        },
+        "noninferior_5pp": true,
+        "retained_correct": 51,
+        "reference_correct": 53,
+        "new_error": 2,
+        "new_correct": 4
+      },
+      "color:near": {
+        "n": 128,
+        "mean": 0.0078125,
+        "lo": -0.09375,
+        "hi": 0.109375,
+        "alpha": 0.008333333333333333,
+        "resamples": 100000,
+        "unit": "canonical source article, one fixed question per article",
+        "counts": {
+          "retained_correct": 43,
+          "reference_correct": 54,
+          "new_error": 11,
+          "new_correct": 12
+        },
+        "noninferior_5pp": false,
+        "retained_correct": 43,
+        "reference_correct": 54,
+        "new_error": 11,
+        "new_correct": 12
+      },
+      "number:far": {
+        "n": 128,
+        "mean": -0.0703125,
+        "lo": -0.1484375,
+        "hi": 0.0,
+        "alpha": 0.008333333333333333,
+        "resamples": 100000,
+        "unit": "canonical source article, one fixed question per article",
+        "counts": {
+          "retained_correct": 57,
+          "reference_correct": 68,
+          "new_error": 11,
+          "new_correct": 2
+        },
+        "noninferior_5pp": false,
+        "retained_correct": 57,
+        "reference_correct": 68,
+        "new_error": 11,
+        "new_correct": 2
+      },
+      "number:near": {
+        "n": 128,
+        "mean": 0.0,
+        "lo": -0.109375,
+        "hi": 0.109375,
+        "alpha": 0.008333333333333333,
+        "resamples": 100000,
+        "unit": "canonical source article, one fixed question per article",
+        "counts": {
+          "retained_correct": 54,
+          "reference_correct": 67,
+          "new_error": 13,
+          "new_correct": 13
+        },
+        "noninferior_5pp": false,
+        "retained_correct": 54,
+        "reference_correct": 67,
+        "new_error": 13,
+        "new_correct": 13
+      },
+      "relation:far": {
+        "n": 128,
+        "mean": 0.0,
+        "lo": -0.0625,
+        "hi": 0.0546875,
+        "alpha": 0.008333333333333333,
+        "resamples": 100000,
+        "unit": "canonical source article, one fixed question per article",
+        "counts": {
+          "retained_correct": 51,
+          "reference_correct": 55,
+          "new_error": 4,
+          "new_correct": 4
+        },
+        "noninferior_5pp": false,
+        "retained_correct": 51,
+        "reference_correct": 55,
+        "new_error": 4,
+        "new_correct": 4
+      },
+      "relation:near": {
+        "n": 128,
+        "mean": -0.0546875,
+        "lo": -0.171875,
+        "hi": 0.0625,
+        "alpha": 0.008333333333333333,
+        "resamples": 100000,
+        "unit": "canonical source article, one fixed question per article",
+        "counts": {
+          "retained_correct": 34,
+          "reference_correct": 54,
+          "new_error": 20,
+          "new_correct": 13
+        },
+        "noninferior_5pp": false,
+        "retained_correct": 34,
+        "reference_correct": 54,
+        "new_error": 20,
+        "new_correct": 13
+      }
+    }
+  },
+  "development": {
+    "BAL-bass96-12107-680": {
+      "color:near": {
+        "families": 32,
+        "accuracy": 0.53125
+      },
+      "color:far": {
+        "families": 32,
+        "accuracy": 0.59375
+      },
+      "number:near": {
+        "families": 32,
+        "accuracy": 0.53125
+      },
+      "number:far": {
+        "families": 32,
+        "accuracy": 0.5625
+      },
+      "relation:near": {
+        "families": 32,
+        "accuracy": 0.59375
+      },
+      "relation:far": {
+        "families": 32,
+        "accuracy": 0.59375
+      }
+    },
+    "BAL-bass96-12107-84": {
+      "color:near": {
+        "families": 32,
+        "accuracy": 0.5625
+      },
+      "color:far": {
+        "families": 32,
+        "accuracy": 0.46875
+      },
+      "number:near": {
+        "families": 32,
+        "accuracy": 0.375
+      },
+      "number:far": {
+        "families": 32,
+        "accuracy": 0.40625
+      },
+      "relation:near": {
+        "families": 32,
+        "accuracy": 0.375
+      },
+      "relation:far": {
+        "families": 32,
+        "accuracy": 0.375
+      }
+    },
+    "BAL-full96-12107-680": {
+      "color:near": {
+        "families": 32,
+        "accuracy": 0.65625
+      },
+      "color:far": {
+        "families": 32,
+        "accuracy": 0.625
+      },
+      "number:near": {
+        "families": 32,
+        "accuracy": 0.65625
+      },
+      "number:far": {
+        "families": 32,
+        "accuracy": 0.59375
+      },
+      "relation:near": {
+        "families": 32,
+        "accuracy": 0.65625
+      },
+      "relation:far": {
+        "families": 32,
+        "accuracy": 0.59375
+      }
+    },
+    "BAL-full96-12107-84": {
+      "color:near": {
+        "families": 32,
+        "accuracy": 0.59375
+      },
+      "color:far": {
+        "families": 32,
+        "accuracy": 0.4375
+      },
+      "number:near": {
+        "families": 32,
+        "accuracy": 0.375
+      },
+      "number:far": {
+        "families": 32,
+        "accuracy": 0.40625
+      },
+      "relation:near": {
+        "families": 32,
+        "accuracy": 0.40625
+      },
+      "relation:far": {
+        "families": 32,
+        "accuracy": 0.375
+      }
+    },
+    "BAL-native96-12107-680": {
+      "color:near": {
+        "families": 32,
+        "accuracy": 0.6875
+      },
+      "color:far": {
+        "families": 32,
+        "accuracy": 0.65625
+      },
+      "number:near": {
+        "families": 32,
+        "accuracy": 0.59375
+      },
+      "number:far": {
+        "families": 32,
+        "accuracy": 0.5625
+      },
+      "relation:near": {
+        "families": 32,
+        "accuracy": 0.625
+      },
+      "relation:far": {
+        "families": 32,
+        "accuracy": 0.625
+      }
+    },
+    "BAL-native96-12107-84": {
+      "color:near": {
+        "families": 32,
+        "accuracy": 0.53125
+      },
+      "color:far": {
+        "families": 32,
+        "accuracy": 0.5
+      },
+      "number:near": {
+        "families": 32,
+        "accuracy": 0.40625
+      },
+      "number:far": {
+        "families": 32,
+        "accuracy": 0.40625
+      },
+      "relation:near": {
+        "families": 32,
+        "accuracy": 0.46875
+      },
+      "relation:far": {
+        "families": 32,
+        "accuracy": 0.5625
+      }
+    },
+    "R0-bass96-12107-680": {
+      "color:near": {
+        "families": 32,
+        "accuracy": 0.3125
+      },
+      "color:far": {
+        "families": 32,
+        "accuracy": 0.375
+      },
+      "number:near": {
+        "families": 32,
+        "accuracy": 0.3125
+      },
+      "number:far": {
+        "families": 32,
+        "accuracy": 0.46875
+      },
+      "relation:near": {
+        "families": 32,
+        "accuracy": 0.34375
+      },
+      "relation:far": {
+        "families": 32,
+        "accuracy": 0.34375
+      }
+    },
+    "R0-bass96-12107-84": {
+      "color:near": {
+        "families": 32,
+        "accuracy": 0.34375
+      },
+      "color:far": {
+        "families": 32,
+        "accuracy": 0.34375
+      },
+      "number:near": {
+        "families": 32,
+        "accuracy": 0.34375
+      },
+      "number:far": {
+        "families": 32,
+        "accuracy": 0.375
+      },
+      "relation:near": {
+        "families": 32,
+        "accuracy": 0.3125
+      },
+      "relation:far": {
+        "families": 32,
+        "accuracy": 0.3125
+      }
+    },
+    "R0-full96-12107-680": {
+      "color:near": {
+        "families": 32,
+        "accuracy": 0.28125
+      },
+      "color:far": {
+        "families": 32,
+        "accuracy": 0.375
+      },
+      "number:near": {
+        "families": 32,
+        "accuracy": 0.40625
+      },
+      "number:far": {
+        "families": 32,
+        "accuracy": 0.4375
+      },
+      "relation:near": {
+        "families": 32,
+        "accuracy": 0.3125
+      },
+      "relation:far": {
+        "families": 32,
+        "accuracy": 0.34375
+      }
+    },
+    "R0-full96-12107-84": {
+      "color:near": {
+        "families": 32,
+        "accuracy": 0.34375
+      },
+      "color:far": {
+        "families": 32,
+        "accuracy": 0.375
+      },
+      "number:near": {
+        "families": 32,
+        "accuracy": 0.3125
+      },
+      "number:far": {
+        "families": 32,
+        "accuracy": 0.34375
+      },
+      "relation:near": {
+        "families": 32,
+        "accuracy": 0.3125
+      },
+      "relation:far": {
+        "families": 32,
+        "accuracy": 0.34375
+      }
+    },
+    "R0-native96-12107-680": {
+      "color:near": {
+        "families": 32,
+        "accuracy": 0.5
+      },
+      "color:far": {
+        "families": 32,
+        "accuracy": 0.40625
+      },
+      "number:near": {
+        "families": 32,
+        "accuracy": 0.34375
+      },
+      "number:far": {
+        "families": 32,
+        "accuracy": 0.40625
+      },
+      "relation:near": {
+        "families": 32,
+        "accuracy": 0.34375
+      },
+      "relation:far": {
+        "families": 32,
+        "accuracy": 0.46875
+      }
+    },
+    "R0-native96-12107-84": {
+      "color:near": {
+        "families": 32,
+        "accuracy": 0.40625
+      },
+      "color:far": {
+        "families": 32,
+        "accuracy": 0.375
+      },
+      "number:near": {
+        "families": 32,
+        "accuracy": 0.375
+      },
+      "number:far": {
+        "families": 32,
+        "accuracy": 0.3125
+      },
+      "relation:near": {
+        "families": 32,
+        "accuracy": 0.3125
+      },
+      "relation:far": {
+        "families": 32,
+        "accuracy": 0.4375
+      }
+    }
+  },
+  "scope": "128 independent families/task; near/far reuse families and are not independent replications. Fixed18-contrast primary replay family; separate six-endpoint reference/control intervals. Ordinary replay is prior art. Chance acceptance alone does not rule out first/majority-fact priors."
+}

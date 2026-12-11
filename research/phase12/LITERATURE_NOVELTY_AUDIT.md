@@ -24,3 +24,7 @@ The potential contribution remains a controlled empirical comparison of pretrain
 ## Provenance implementation
 
 Original NQ metadata and original TriviaQA RC Wikipedia filename/title fields are used for source identity, followed by MediaWiki canonical page IDs and redirects. MRQA's passage-prefix proxy and a multiframe web-source filename do not certify article independence. Selected-column Parquet reads and source hashes are archived privately with code/aggregate receipts available for reproduction. Dataset release substitution occurs before new QA scores, because the old web release cannot supply the required audited sample. This is an evaluation-validity correction, not a claimed compression algorithm.
+
+## Exact rotated-baseline implementation audit
+
+The read-only inherited370M basis builder is preserved by file/commit hash in`receipts/rotated-baseline-mechanism.json`. ItsQ=orth(LcV) prefix and shared write/read projection agree with publishedBASS§5.2; this is a direct mechanism precedent, not a novel orthogonalization. Calibration uses2,048 rather than the paper's4,096 tokens, with a locally implemented group/RMS-dt estimator and recovery/execution stack. The all128-row arm is a stronger adaptation-scope control for that fixed basis, not a claim to exhaust all published BASS/SPAR variants. No experiment or mapping is changed by this documentation audit. [Primary method](https://arxiv.org/html/2610.36617v2#S5.SS2).

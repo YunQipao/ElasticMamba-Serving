@@ -289,6 +289,51 @@
         "runner": "cc10e62a9b941aace6e16255fa0ee312f6800b363c19d70b9c7149cc33e6ba76"
       },
       "scope": "Immutable source/input/runner package; raw inputs remain outsideGit; upload does not imply successful execution"
+    },
+    {
+      "stage": "closeout",
+      "frozen_package": "phase12-closeout-ed4407d4e5b1b65e",
+      "sha256": {
+        "src.tar.gz": "f2721b46b849604574679bf2d62d0be8d4426a8afad13076101aebbab711c3d1",
+        "inputs.tar.gz": "bce53546f84238d54910c6651402045921be4efb4f55002eedad9270203a3bf6",
+        "runner": "9175ae3f4158f6f7ec4b9d88fc154dce63d6cc27a9ffd10ed8030d3ebf8da505"
+      },
+      "execution_stages": [
+        "diagnosis-actual-objective",
+        "replayqa-source-validated",
+        "performance-source-validated",
+        "curves-source-validated"
+      ],
+      "scope": "One immutable uploaded source/input/runner package; four sequential substages, no additional training and no duplicated package/process charge"
     }
-  ]
+  ],
+  "analysis_code_sha256": {
+    "elasticmamba/phase12_benchmark.py": "4282c42647aa3bd920442df738588f2bfff5592f2b503fcf864329665e6b394b",
+    "elasticmamba/phase12_conditions.py": "63f70c4882c87a9875f67fb6eaf77e90b39e462639ca6f5459b422fdd14d45b6",
+    "elasticmamba/phase12_cost_stats.py": "3d65c63536e037dfae20fa26a4dfae38839974835bcae4f9d34aa181920e22a4",
+    "elasticmamba/phase12_curve_stats.py": "aea7105f5bac8b75a854a976e4372cecd5f093eadbca92488bc031d470fe841c",
+    "elasticmamba/phase12_curves.py": "be465beb9ee50a17b667a12403623251f815d70331a4fdac775bfd44d707ebdc",
+    "elasticmamba/phase12_figures.py": "73256938a9379c46a69c4a1f2a26d6cf4a3634153469331d58328230b9ec8ec6",
+    "elasticmamba/phase12_formal.py": "e15facf48663ac0e164884a5d3ca9d29b7f87869dfc9e67da53bd9533d71bfd6",
+    "elasticmamba/phase12_functions.py": "fb41e853c91e6caec4faac8f2d34057e9756af0fcbeebb725edd5438d6d913e4",
+    "elasticmamba/phase12_gradient_stats.py": "4520612d24c66bae3ad82f4daeca908bdbcf24fa6717ea77e8b27258aec4a112",
+    "elasticmamba/phase12_historical_stats.py": "efe8c382918c38aa9513be6e99f358861acba4eedc1edae543397ca5302ad6f5",
+    "elasticmamba/phase12_history_overlap.py": "16868a46c4ddc7ee1de43326f026cdfffe51d4c198861ae873f57fedc9078ed6",
+    "elasticmamba/phase12_history_sources.py": "155a751959e28ea86f9a5862ac934e3d3db443c2a4349a0fce989e6b29628a92",
+    "elasticmamba/phase12_memory_eval.py": "bb2decd04e9389e1982ed314ae69022471440f17b0fa4f8b53550c9d686e57c5",
+    "elasticmamba/phase12_memory_priors.py": "61fde718235f784b80e9f7be1f526f7e3f81e12fcbcec20e12967da53014b21b",
+    "elasticmamba/phase12_memory_stats.py": "be2b57e3c95304f96e19275f34519523e05e28490636e482df5b3d47e4574ebd",
+    "elasticmamba/phase12_packed.py": "2e9ff907f007560c603ff35ca369a1c12c810b96a2cbdf76869d44cee59625d7",
+    "elasticmamba/phase12_provenance.py": "a38200b3089380c42bff28e5a52051bf90e842e8c3753e601249004316c54a41",
+    "elasticmamba/phase12_quality.py": "b0a2ff6893f1b0581370bb9f482206c8121fbd5654cc52aafe266b760be2b547",
+    "elasticmamba/phase12_replay.py": "34f217adc8b0e04baa0f8436ccd74a6ac9e14e19498fdd52d4478287633c4e0d",
+    "elasticmamba/phase12_replay_quality_stats.py": "52161dbab4c825513c8ffeee59018095ffb965c5f023f02978970ee85d79fd38",
+    "elasticmamba/phase12_resource_stats.py": "b7b863a7b9ed4488883ac7aec7fdcbee51c8ebcc841c761fe9ef94049034e555",
+    "elasticmamba/phase12_resource_tables.py": "564fa37c9b7fce7563fb5833c1e80da0d2d8d574587d76fe3c5be4888d34ce3a",
+    "elasticmamba/phase12_retention_analysis.py": "5cf8beb0650ec1cb49913ec01296be61e085a0403fcd730fe1e26656023d30ce",
+    "elasticmamba/phase12_source_download.py": "570459cd5abd6dd571a28f254d10372bc5f0957077c0835ec57e6b740e2cc4c4",
+    "elasticmamba/phase12_stats.py": "d151066790125a40584b8a80b7fcf97d9e4fe817539704fe107c5e38111f68ce",
+    "elasticmamba/phase12_train.py": "949010bba3674480c60a583316dad0aefdc63f1a1c24c9526813d3cab11f81c5"
+  },
+  "critical_gpu_executor_sha256": "2e9ff907f007560c603ff35ca369a1c12c810b96a2cbdf76869d44cee59625d7"
 }

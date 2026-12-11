@@ -1,0 +1,51 @@
+{
+  "critical_inference_files": {
+    "elasticmamba/phase10_native.py": "e96aa8cbeb7c79eb7d0b7563a9410b93fae1bbe3c01895515beecce3d316caaf",
+    "elasticmamba/phase5_reference.py": "82450424a05fe9de2a435457007c72e487dfee7d01ae980a1ea6b3f7dad0487d",
+    "elasticmamba/phase7_cache.py": "636bfe5fed1880470287568121fb65231278269c728d8c95a3f413ab42931ab6",
+    "elasticmamba/phase2_state.py": "e3eeb7c3e37cb5bf80deaeac76c1e1dcf22691f3eee62b6e6d10e8c2a4e680c5",
+    "elasticmamba/cuda_screen.py": "c5040af2c0b45658a3a7727c391ae697e2bdd68dd71799cb75eb4f9a5ca9ded8",
+    "elasticmamba/inherited/scan_precision.py": "9553ca510b7df6b2797feb5b59fc5f91b23f2dd5add20c126fe8472307186db7",
+    "elasticmamba/inherited/ssd_precision_cuda.py": "df02b0c56752f890eda5f1242bd4b01c2d7d00ccc7cb6707fc3770e2bad56e87"
+  },
+  "execution_package_files": {
+    "main": {
+      "elasticmamba/phase10_native.py": "e96aa8cbeb7c79eb7d0b7563a9410b93fae1bbe3c01895515beecce3d316caaf",
+      "elasticmamba/phase5_reference.py": "82450424a05fe9de2a435457007c72e487dfee7d01ae980a1ea6b3f7dad0487d",
+      "elasticmamba/phase7_cache.py": "636bfe5fed1880470287568121fb65231278269c728d8c95a3f413ab42931ab6",
+      "elasticmamba/phase2_state.py": "e3eeb7c3e37cb5bf80deaeac76c1e1dcf22691f3eee62b6e6d10e8c2a4e680c5",
+      "elasticmamba/cuda_screen.py": "c5040af2c0b45658a3a7727c391ae697e2bdd68dd71799cb75eb4f9a5ca9ded8",
+      "elasticmamba/inherited/scan_precision.py": "9553ca510b7df6b2797feb5b59fc5f91b23f2dd5add20c126fe8472307186db7",
+      "elasticmamba/inherited/ssd_precision_cuda.py": "df02b0c56752f890eda5f1242bd4b01c2d7d00ccc7cb6707fc3770e2bad56e87"
+    },
+    "quality-source-validated": {
+      "elasticmamba/phase10_native.py": "e96aa8cbeb7c79eb7d0b7563a9410b93fae1bbe3c01895515beecce3d316caaf",
+      "elasticmamba/phase5_reference.py": "82450424a05fe9de2a435457007c72e487dfee7d01ae980a1ea6b3f7dad0487d",
+      "elasticmamba/phase7_cache.py": "636bfe5fed1880470287568121fb65231278269c728d8c95a3f413ab42931ab6",
+      "elasticmamba/phase2_state.py": "e3eeb7c3e37cb5bf80deaeac76c1e1dcf22691f3eee62b6e6d10e8c2a4e680c5",
+      "elasticmamba/cuda_screen.py": "c5040af2c0b45658a3a7727c391ae697e2bdd68dd71799cb75eb4f9a5ca9ded8",
+      "elasticmamba/inherited/scan_precision.py": "9553ca510b7df6b2797feb5b59fc5f91b23f2dd5add20c126fe8472307186db7",
+      "elasticmamba/inherited/ssd_precision_cuda.py": "df02b0c56752f890eda5f1242bd4b01c2d7d00ccc7cb6707fc3770e2bad56e87"
+    },
+    "replay-balanced": {
+      "elasticmamba/phase10_native.py": "e96aa8cbeb7c79eb7d0b7563a9410b93fae1bbe3c01895515beecce3d316caaf",
+      "elasticmamba/phase5_reference.py": "82450424a05fe9de2a435457007c72e487dfee7d01ae980a1ea6b3f7dad0487d",
+      "elasticmamba/phase7_cache.py": "636bfe5fed1880470287568121fb65231278269c728d8c95a3f413ab42931ab6",
+      "elasticmamba/phase2_state.py": "e3eeb7c3e37cb5bf80deaeac76c1e1dcf22691f3eee62b6e6d10e8c2a4e680c5",
+      "elasticmamba/cuda_screen.py": "c5040af2c0b45658a3a7727c391ae697e2bdd68dd71799cb75eb4f9a5ca9ded8",
+      "elasticmamba/inherited/scan_precision.py": "9553ca510b7df6b2797feb5b59fc5f91b23f2dd5add20c126fe8472307186db7",
+      "elasticmamba/inherited/ssd_precision_cuda.py": "df02b0c56752f890eda5f1242bd4b01c2d7d00ccc7cb6707fc3770e2bad56e87"
+    },
+    "closeout": {
+      "elasticmamba/phase10_native.py": "e96aa8cbeb7c79eb7d0b7563a9410b93fae1bbe3c01895515beecce3d316caaf",
+      "elasticmamba/phase5_reference.py": "82450424a05fe9de2a435457007c72e487dfee7d01ae980a1ea6b3f7dad0487d",
+      "elasticmamba/phase7_cache.py": "636bfe5fed1880470287568121fb65231278269c728d8c95a3f413ab42931ab6",
+      "elasticmamba/phase2_state.py": "e3eeb7c3e37cb5bf80deaeac76c1e1dcf22691f3eee62b6e6d10e8c2a4e680c5",
+      "elasticmamba/cuda_screen.py": "c5040af2c0b45658a3a7727c391ae697e2bdd68dd71799cb75eb4f9a5ca9ded8",
+      "elasticmamba/inherited/scan_precision.py": "9553ca510b7df6b2797feb5b59fc5f91b23f2dd5add20c126fe8472307186db7",
+      "elasticmamba/inherited/ssd_precision_cuda.py": "df02b0c56752f890eda5f1242bd4b01c2d7d00ccc7cb6707fc3770e2bad56e87"
+    }
+  },
+  "all_versions_match": true,
+  "scope": "Critical shared model, recurrence, conversion and precision source parity across training, final quality, replay and closeout; data/compiler/analysis modules may differ as recorded. Frozen job sources are not modified."
+}

@@ -37,8 +37,9 @@ def summarize(records, assets, executor_sha, fixture_sha):
         asset_bound=all(fingerprints.get(k)==assets[k]['sha256'] for k in ('pretrained_weights','config','basis','packed_source')) and fingerprints.get('executor')==executor_sha
         if fingerprints.get('order'):
             rank='64' if row['layout'].endswith('64') else '96';asset_bound &= fingerprints['order']==assets['ghost2_order_'+rank]['sha256']
-        distances=errors(row.get('gates',[]))
-        detailed_pass=bool(distances and all(x['allclose'] and x['relative_l2']<=2e-5 for x in distances))
+        graph_distances=errors(row.get('benchmark',{}).get('graph_gate',{}))
+        distances=errors(row.get('gates',[]))+graph_distances+errors(probe.get('gate',{}))
+        detailed_pass=bool(distances and graph_distances and all(x['allclose'] and x['relative_l2']<=2e-5 for x in distances))
         numerical=bool(detailed_pass and row.get('passed') and row.get('benchmark',{}).get('graph_pass') and row.get('cold_process_stages',{}).get('first_request_finite'))
         active=row['conv_bytes']+row['ssm_bytes'];cache=None
         if round_id==9:

@@ -1,0 +1,94 @@
+{
+  "rank_correct": {
+    "naturalquestions": {
+      "n": 320,
+      "mean": 0.021875,
+      "lo": -0.028125,
+      "hi": 0.075,
+      "alpha": 0.0125,
+      "resamples": 100000,
+      "unit": "canonical source article, one fixed question per article",
+      "noninferior_5pp": true,
+      "planning_n80_true_zero": 598,
+      "planning_n80_true_minus2pp": 1659,
+      "paired_outcomes": {
+        "retained_correct": 204,
+        "new_error": 18,
+        "new_correct": 25,
+        "n": 320
+      }
+    },
+    "triviaqa": {
+      "n": 320,
+      "mean": -0.009375,
+      "lo": -0.046875,
+      "hi": 0.028125,
+      "alpha": 0.0125,
+      "resamples": 100000,
+      "unit": "canonical source article, one fixed question per article",
+      "noninferior_5pp": true,
+      "planning_n80_true_zero": 321,
+      "planning_n80_true_minus2pp": 890,
+      "paired_outcomes": {
+        "retained_correct": 235,
+        "new_error": 13,
+        "new_correct": 10,
+        "n": 320
+      }
+    },
+    "macro": {
+      "n": 640,
+      "mean": 0.0062499999999999995,
+      "lo": -0.025,
+      "hi": 0.037500000000000006,
+      "alpha": 0.0125,
+      "resamples": 100000,
+      "unit": "stratified independent source articles, equal domain weights",
+      "weakest_domain_point_effect": -0.009375,
+      "weakest_domain_simultaneous_lower": -0.046875
+    }
+  },
+  "open_em": {
+    "naturalquestions": {
+      "n": 320,
+      "mean": 0.021875,
+      "lo": -0.015625,
+      "hi": 0.0625,
+      "alpha": 0.0125,
+      "resamples": 100000,
+      "unit": "canonical source article, one fixed question per article",
+      "paired_outcomes": {
+        "retained_correct": 40,
+        "new_error": 9,
+        "new_correct": 16,
+        "n": 320
+      }
+    },
+    "triviaqa": {
+      "n": 320,
+      "mean": -0.028125,
+      "lo": -0.06875,
+      "hi": 0.0125,
+      "alpha": 0.0125,
+      "resamples": 100000,
+      "unit": "canonical source article, one fixed question per article",
+      "paired_outcomes": {
+        "retained_correct": 80,
+        "new_error": 18,
+        "new_correct": 9,
+        "n": 320
+      }
+    },
+    "macro": {
+      "n": 640,
+      "mean": -0.003125000000000001,
+      "lo": -0.03125,
+      "hi": 0.025,
+      "alpha": 0.0125,
+      "resamples": 100000,
+      "unit": "stratified independent source articles, equal domain weights",
+      "weakest_domain_point_effect": -0.028125,
+      "weakest_domain_simultaneous_lower": -0.06875
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "reference_repository": "https://github.com/YunQipao/Mamba-State-Debt",
+  "reference_commit": "ce955a31139f94e6f69337ca4408b96d0a599bf7",
+  "source_path": "research/phase3h/basis370.py",
+  "source_sha256": "e661cdaa871742b40c8788f74d6294766c2242fa723bb730a2fa146f31c26042",
+  "calibration_source_tokens": 2048,
+  "construction": "Wc from post-Conv B scaled by RMS dt across heads; Wo from post-Conv C; PSD roots Lc/Lo; SVD(Lo.T@Lc)=U S V.T; Q=QR(Lc@V); use shared orthonormal prefix Q_r for write/read",
+  "classification": "BASS mechanism-level adaptation: orthonormal balanced-subspace prefix agrees with published section5.2;2048-token inherited calibration rather than published4096; local recovery/runtime, not full official reproduction",
+  "new_upper_bound": "All128 original B/C rows are trainable under this same fixed basis; not a claim to exhaust every rotated recovery method",
+  "primary_source": "https://arxiv.org/html/2610.36617v2#S5.SS2"
+}

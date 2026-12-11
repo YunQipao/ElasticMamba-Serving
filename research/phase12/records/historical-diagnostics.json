@@ -1,0 +1,730 @@
+{
+  "arms": {
+    "B-bass96-12101-2732": {
+      "checkpoint_sha256": "925ede6401ff0bb1af8a510faee20108a878f99cca8b3e57e28ad1f8580fdb96",
+      "counts_and_means": {
+        "seen": {
+          "observations": 192,
+          "clusters": 96,
+          "metric": "correct",
+          "mean_cluster_value": 0.859375,
+          "mean_observation_value": 0.859375,
+          "correct": 165
+        },
+        "unseen": {
+          "observations": 384,
+          "clusters": 96,
+          "metric": "correct",
+          "mean_cluster_value": 0.8515625,
+          "mean_observation_value": 0.8515625,
+          "correct": 327
+        },
+        "natural-qa": {
+          "observations": 384,
+          "clusters": 23,
+          "metric": "correct",
+          "mean_cluster_value": 0.8660173160173159,
+          "mean_observation_value": 0.8515625,
+          "correct": 327
+        },
+        "language": {
+          "observations": 64,
+          "clusters": 23,
+          "metric": "nll",
+          "mean_cluster_value": 2.855048304018767,
+          "mean_observation_value": 2.8765534050762653
+        },
+        "lambada": {
+          "observations": 192,
+          "clusters": 192,
+          "metric": "correct",
+          "mean_cluster_value": 0.5104166666666666,
+          "mean_observation_value": 0.5104166666666666,
+          "correct": 98
+        }
+      },
+      "versus_original": {
+        "language": {
+          "all": {
+            "clusters": 23,
+            "mean": 0.006525146039787698,
+            "lo": -0.009724468286486638,
+            "hi": 0.02502841344778095
+          }
+        },
+        "lambada": {
+          "all": {
+            "clusters": 192,
+            "mean": -0.057291666666666664,
+            "lo": -0.125,
+            "hi": 0.005208333333333333
+          }
+        }
+      }
+    },
+    "B-bass96e128-12101-2732": {
+      "checkpoint_sha256": "cbf49b0c40541b8e5eba9c2a39cfb500b01bda5118fdbae083c95b64172957b0",
+      "counts_and_means": {
+        "seen": {
+          "observations": 192,
+          "clusters": 96,
+          "metric": "correct",
+          "mean_cluster_value": 0.8385416666666666,
+          "mean_observation_value": 0.8385416666666666,
+          "correct": 161
+        },
+        "unseen": {
+          "observations": 384,
+          "clusters": 96,
+          "metric": "correct",
+          "mean_cluster_value": 0.875,
+          "mean_observation_value": 0.875,
+          "correct": 336
+        },
+        "natural-qa": {
+          "observations": 384,
+          "clusters": 23,
+          "metric": "correct",
+          "mean_cluster_value": 0.8816017316017316,
+          "mean_observation_value": 0.8645833333333334,
+          "correct": 332
+        },
+        "language": {
+          "observations": 64,
+          "clusters": 23,
+          "metric": "nll",
+          "mean_cluster_value": 2.859405832417345,
+          "mean_observation_value": 2.881002936512232
+        },
+        "lambada": {
+          "observations": 192,
+          "clusters": 192,
+          "metric": "correct",
+          "mean_cluster_value": 0.5,
+          "mean_observation_value": 0.5,
+          "correct": 96
+        }
+      },
+      "versus_original": {
+        "language": {
+          "all": {
+            "clusters": 23,
+            "mean": 0.010882674438365991,
+            "lo": -0.005367513847523842,
+            "hi": 0.03018771197268953
+          }
+        },
+        "lambada": {
+          "all": {
+            "clusters": 192,
+            "mean": -0.06770833333333333,
+            "lo": -0.140625,
+            "hi": -0.005208333333333333
+          }
+        }
+      }
+    },
+    "B-full128-12101-2732": {
+      "checkpoint_sha256": "bff9d447b02a3a79738f4500d18394f4ff0fc2db99e0cb29910d6d451d1180be",
+      "counts_and_means": {
+        "seen": {
+          "observations": 192,
+          "clusters": 96,
+          "metric": "correct",
+          "mean_cluster_value": 0.90625,
+          "mean_observation_value": 0.90625,
+          "correct": 174
+        },
+        "unseen": {
+          "observations": 384,
+          "clusters": 96,
+          "metric": "correct",
+          "mean_cluster_value": 0.8645833333333334,
+          "mean_observation_value": 0.8645833333333334,
+          "correct": 332
+        },
+        "natural-qa": {
+          "observations": 384,
+          "clusters": 23,
+          "metric": "correct",
+          "mean_cluster_value": 0.859474402409185,
+          "mean_observation_value": 0.8411458333333334,
+          "correct": 323
+        },
+        "language": {
+          "observations": 64,
+          "clusters": 23,
+          "metric": "nll",
+          "mean_cluster_value": 2.8493474539351347,
+          "mean_observation_value": 2.8712608497589827
+        },
+        "lambada": {
+          "observations": 192,
+          "clusters": 192,
+          "metric": "correct",
+          "mean_cluster_value": 0.5208333333333334,
+          "mean_observation_value": 0.5208333333333334,
+          "correct": 100
+        }
+      },
+      "versus_original": {
+        "language": {
+          "all": {
+            "clusters": 23,
+            "mean": 0.0008242959561555282,
+            "lo": -0.014052487337502882,
+            "hi": 0.016735930287319813
+          }
+        },
+        "lambada": {
+          "all": {
+            "clusters": 192,
+            "mean": -0.046875,
+            "lo": -0.10416666666666667,
+            "hi": 0.0
+          }
+        }
+      }
+    },
+    "B-full96-12101-2732": {
+      "checkpoint_sha256": "692dcb6f94793e69159d1393c8a61883aef34be4ad54f3fdaf77e24758687117",
+      "counts_and_means": {
+        "seen": {
+          "observations": 192,
+          "clusters": 96,
+          "metric": "correct",
+          "mean_cluster_value": 0.9166666666666666,
+          "mean_observation_value": 0.9166666666666666,
+          "correct": 176
+        },
+        "unseen": {
+          "observations": 384,
+          "clusters": 96,
+          "metric": "correct",
+          "mean_cluster_value": 0.8567708333333334,
+          "mean_observation_value": 0.8567708333333334,
+          "correct": 329
+        },
+        "natural-qa": {
+          "observations": 384,
+          "clusters": 23,
+          "metric": "correct",
+          "mean_cluster_value": 0.8453957274609449,
+          "mean_observation_value": 0.8385416666666666,
+          "correct": 322
+        },
+        "language": {
+          "observations": 64,
+          "clusters": 23,
+          "metric": "nll",
+          "mean_cluster_value": 2.8490796608625404,
+          "mean_observation_value": 2.8705527298152447
+        },
+        "lambada": {
+          "observations": 192,
+          "clusters": 192,
+          "metric": "correct",
+          "mean_cluster_value": 0.546875,
+          "mean_observation_value": 0.546875,
+          "correct": 105
+        }
+      },
+      "versus_original": {
+        "language": {
+          "all": {
+            "clusters": 23,
+            "mean": 0.0005565028835609915,
+            "lo": -0.013760822610434703,
+            "hi": 0.014894839590010672
+          }
+        },
+        "lambada": {
+          "all": {
+            "clusters": 192,
+            "mean": -0.020833333333333332,
+            "lo": -0.078125,
+            "hi": 0.03125
+          }
+        }
+      }
+    },
+    "B-native96-12101-2732": {
+      "checkpoint_sha256": "97c4c8455525bbc4e9ca7305746d4f4917480c773750769484e1a8099eda323d",
+      "counts_and_means": {
+        "seen": {
+          "observations": 192,
+          "clusters": 96,
+          "metric": "correct",
+          "mean_cluster_value": 0.8802083333333334,
+          "mean_observation_value": 0.8802083333333334,
+          "correct": 169
+        },
+        "unseen": {
+          "observations": 384,
+          "clusters": 96,
+          "metric": "correct",
+          "mean_cluster_value": 0.8385416666666666,
+          "mean_observation_value": 0.8385416666666666,
+          "correct": 322
+        },
+        "natural-qa": {
+          "observations": 384,
+          "clusters": 23,
+          "metric": "correct",
+          "mean_cluster_value": 0.8558512140033878,
+          "mean_observation_value": 0.84375,
+          "correct": 324
+        },
+        "language": {
+          "observations": 64,
+          "clusters": 23,
+          "metric": "nll",
+          "mean_cluster_value": 2.867980390527974,
+          "mean_observation_value": 2.890008222311735
+        },
+        "lambada": {
+          "observations": 192,
+          "clusters": 192,
+          "metric": "correct",
+          "mean_cluster_value": 0.5208333333333334,
+          "mean_observation_value": 0.5208333333333334,
+          "correct": 100
+        }
+      },
+      "versus_original": {
+        "language": {
+          "all": {
+            "clusters": 23,
+            "mean": 0.01945723254899472,
+            "lo": 0.002940300301365231,
+            "hi": 0.03803531753196237
+          }
+        },
+        "lambada": {
+          "all": {
+            "clusters": 192,
+            "mean": -0.046875,
+            "lo": -0.11979166666666667,
+            "hi": 0.015625
+          }
+        }
+      }
+    },
+    "BAL-bass96-12107-680": {
+      "checkpoint_sha256": "79a9774e726d952b816511f34a1e6328167de84cb64c23b3bc8d3d27b7a794dc",
+      "counts_and_means": {
+        "seen": {
+          "observations": 192,
+          "clusters": 96,
+          "metric": "correct",
+          "mean_cluster_value": 0.9166666666666666,
+          "mean_observation_value": 0.9166666666666666,
+          "correct": 176
+        },
+        "unseen": {
+          "observations": 384,
+          "clusters": 96,
+          "metric": "correct",
+          "mean_cluster_value": 0.9192708333333334,
+          "mean_observation_value": 0.9192708333333334,
+          "correct": 353
+        },
+        "natural-qa": {
+          "observations": 384,
+          "clusters": 23,
+          "metric": "correct",
+          "mean_cluster_value": 0.8521245059288539,
+          "mean_observation_value": 0.828125,
+          "correct": 318
+        },
+        "language": {
+          "observations": 64,
+          "clusters": 23,
+          "metric": "nll",
+          "mean_cluster_value": 2.8628967926122137,
+          "mean_observation_value": 2.882702946662903
+        },
+        "lambada": {
+          "observations": 192,
+          "clusters": 192,
+          "metric": "correct",
+          "mean_cluster_value": 0.5260416666666666,
+          "mean_observation_value": 0.5260416666666666,
+          "correct": 101
+        }
+      },
+      "versus_original": {
+        "language": {
+          "all": {
+            "clusters": 23,
+            "mean": 0.014373634633234733,
+            "lo": 0.0022592415872979285,
+            "hi": 0.0277397542191301
+          }
+        },
+        "lambada": {
+          "all": {
+            "clusters": 192,
+            "mean": -0.041666666666666664,
+            "lo": -0.109375,
+            "hi": 0.020833333333333332
+          }
+        }
+      }
+    },
+    "BAL-full96-12107-680": {
+      "checkpoint_sha256": "be11ba3cbc3889491f17efc24bad79aace814daf93dac8b79cd75962fc68d90b",
+      "counts_and_means": {
+        "seen": {
+          "observations": 192,
+          "clusters": 96,
+          "metric": "correct",
+          "mean_cluster_value": 0.9427083333333334,
+          "mean_observation_value": 0.9427083333333334,
+          "correct": 181
+        },
+        "unseen": {
+          "observations": 384,
+          "clusters": 96,
+          "metric": "correct",
+          "mean_cluster_value": 0.9479166666666666,
+          "mean_observation_value": 0.9479166666666666,
+          "correct": 364
+        },
+        "natural-qa": {
+          "observations": 384,
+          "clusters": 23,
+          "metric": "correct",
+          "mean_cluster_value": 0.8578063241106719,
+          "mean_observation_value": 0.8333333333333334,
+          "correct": 320
+        },
+        "language": {
+          "observations": 64,
+          "clusters": 23,
+          "metric": "nll",
+          "mean_cluster_value": 2.8515781384159404,
+          "mean_observation_value": 2.871891461312771
+        },
+        "lambada": {
+          "observations": 192,
+          "clusters": 192,
+          "metric": "correct",
+          "mean_cluster_value": 0.5729166666666666,
+          "mean_observation_value": 0.5729166666666666,
+          "correct": 110
+        }
+      },
+      "versus_original": {
+        "language": {
+          "all": {
+            "clusters": 23,
+            "mean": 0.0030549804369608565,
+            "lo": -0.006012960726368254,
+            "hi": 0.012299529331317952
+          }
+        },
+        "lambada": {
+          "all": {
+            "clusters": 192,
+            "mean": 0.005208333333333333,
+            "lo": -0.036458333333333336,
+            "hi": 0.052083333333333336
+          }
+        }
+      }
+    },
+    "BAL-native96-12107-680": {
+      "checkpoint_sha256": "a3af047af2681376f0738d07fe46ff6bdfd63f049af546bdf48766c69c3dfeff",
+      "counts_and_means": {
+        "seen": {
+          "observations": 192,
+          "clusters": 96,
+          "metric": "correct",
+          "mean_cluster_value": 0.921875,
+          "mean_observation_value": 0.921875,
+          "correct": 177
+        },
+        "unseen": {
+          "observations": 384,
+          "clusters": 96,
+          "metric": "correct",
+          "mean_cluster_value": 0.8619791666666666,
+          "mean_observation_value": 0.8619791666666666,
+          "correct": 331
+        },
+        "natural-qa": {
+          "observations": 384,
+          "clusters": 23,
+          "metric": "correct",
+          "mean_cluster_value": 0.864071616789008,
+          "mean_observation_value": 0.828125,
+          "correct": 318
+        },
+        "language": {
+          "observations": 64,
+          "clusters": 23,
+          "metric": "nll",
+          "mean_cluster_value": 2.8616489618296788,
+          "mean_observation_value": 2.884972397238016
+        },
+        "lambada": {
+          "observations": 192,
+          "clusters": 192,
+          "metric": "correct",
+          "mean_cluster_value": 0.546875,
+          "mean_observation_value": 0.546875,
+          "correct": 105
+        }
+      },
+      "versus_original": {
+        "language": {
+          "all": {
+            "clusters": 23,
+            "mean": 0.013125803850699164,
+            "lo": -0.00018769849901613978,
+            "hi": 0.026347566534211674
+          }
+        },
+        "lambada": {
+          "all": {
+            "clusters": 192,
+            "mean": -0.020833333333333332,
+            "lo": -0.08333333333333333,
+            "hi": 0.041666666666666664
+          }
+        }
+      }
+    },
+    "R0-bass96-12107-680": {
+      "checkpoint_sha256": "65c56e294b7ec5743ec1c1e0c1d93719836d368b27323764f3a95ef8febca62f",
+      "counts_and_means": {
+        "seen": {
+          "observations": 192,
+          "clusters": 96,
+          "metric": "correct",
+          "mean_cluster_value": 0.84375,
+          "mean_observation_value": 0.84375,
+          "correct": 162
+        },
+        "unseen": {
+          "observations": 384,
+          "clusters": 96,
+          "metric": "correct",
+          "mean_cluster_value": 0.8307291666666666,
+          "mean_observation_value": 0.8307291666666666,
+          "correct": 319
+        },
+        "natural-qa": {
+          "observations": 384,
+          "clusters": 23,
+          "metric": "correct",
+          "mean_cluster_value": 0.8565711462450594,
+          "mean_observation_value": 0.8307291666666666,
+          "correct": 319
+        },
+        "language": {
+          "observations": 64,
+          "clusters": 23,
+          "metric": "nll",
+          "mean_cluster_value": 2.860513357033476,
+          "mean_observation_value": 2.880987349897623
+        },
+        "lambada": {
+          "observations": 192,
+          "clusters": 192,
+          "metric": "correct",
+          "mean_cluster_value": 0.5208333333333334,
+          "mean_observation_value": 0.5208333333333334,
+          "correct": 100
+        }
+      },
+      "versus_original": {
+        "language": {
+          "all": {
+            "clusters": 23,
+            "mean": 0.011990199054496874,
+            "lo": -0.0008777081836824827,
+            "hi": 0.0250852361494217
+          }
+        },
+        "lambada": {
+          "all": {
+            "clusters": 192,
+            "mean": -0.046875,
+            "lo": -0.11458333333333333,
+            "hi": 0.015625
+          }
+        }
+      }
+    },
+    "R0-full96-12107-680": {
+      "checkpoint_sha256": "5fbaaa9aeeccb45875415e1d1917cb04975a92a15ebf73b44eaba69abcf9693d",
+      "counts_and_means": {
+        "seen": {
+          "observations": 192,
+          "clusters": 96,
+          "metric": "correct",
+          "mean_cluster_value": 0.9114583333333334,
+          "mean_observation_value": 0.9114583333333334,
+          "correct": 175
+        },
+        "unseen": {
+          "observations": 384,
+          "clusters": 96,
+          "metric": "correct",
+          "mean_cluster_value": 0.890625,
+          "mean_observation_value": 0.890625,
+          "correct": 342
+        },
+        "natural-qa": {
+          "observations": 384,
+          "clusters": 23,
+          "metric": "correct",
+          "mean_cluster_value": 0.861217767739507,
+          "mean_observation_value": 0.8333333333333334,
+          "correct": 320
+        },
+        "language": {
+          "observations": 64,
+          "clusters": 23,
+          "metric": "nll",
+          "mean_cluster_value": 2.855112906469815,
+          "mean_observation_value": 2.875125829130411
+        },
+        "lambada": {
+          "observations": 192,
+          "clusters": 192,
+          "metric": "correct",
+          "mean_cluster_value": 0.5677083333333334,
+          "mean_observation_value": 0.5677083333333334,
+          "correct": 109
+        }
+      },
+      "versus_original": {
+        "language": {
+          "all": {
+            "clusters": 23,
+            "mean": 0.0065897484908357335,
+            "lo": -0.002823027076496594,
+            "hi": 0.015963008117992533
+          }
+        },
+        "lambada": {
+          "all": {
+            "clusters": 192,
+            "mean": 0.0,
+            "lo": -0.046875,
+            "hi": 0.046875
+          }
+        }
+      }
+    },
+    "R0-native96-12107-680": {
+      "checkpoint_sha256": "9f4744289c9a2066bb757b393b8f40b28e1cced1e0cf61728301f1fdf0a91a0c",
+      "counts_and_means": {
+        "seen": {
+          "observations": 192,
+          "clusters": 96,
+          "metric": "correct",
+          "mean_cluster_value": 0.8541666666666666,
+          "mean_observation_value": 0.8541666666666666,
+          "correct": 164
+        },
+        "unseen": {
+          "observations": 384,
+          "clusters": 96,
+          "metric": "correct",
+          "mean_cluster_value": 0.8098958333333334,
+          "mean_observation_value": 0.8098958333333334,
+          "correct": 311
+        },
+        "natural-qa": {
+          "observations": 384,
+          "clusters": 23,
+          "metric": "correct",
+          "mean_cluster_value": 0.8646715603237342,
+          "mean_observation_value": 0.8333333333333334,
+          "correct": 320
+        },
+        "language": {
+          "observations": 64,
+          "clusters": 23,
+          "metric": "nll",
+          "mean_cluster_value": 2.868911681946925,
+          "mean_observation_value": 2.891172621399164
+        },
+        "lambada": {
+          "observations": 192,
+          "clusters": 192,
+          "metric": "correct",
+          "mean_cluster_value": 0.546875,
+          "mean_observation_value": 0.546875,
+          "correct": 105
+        }
+      },
+      "versus_original": {
+        "language": {
+          "all": {
+            "clusters": 23,
+            "mean": 0.020388523967945632,
+            "lo": 0.009460282848365064,
+            "hi": 0.03229540850085337
+          }
+        },
+        "lambada": {
+          "all": {
+            "clusters": 192,
+            "mean": -0.020833333333333332,
+            "lo": -0.08333333333333333,
+            "hi": 0.041666666666666664
+          }
+        }
+      }
+    }
+  },
+  "original": {
+    "seen": {
+      "observations": 192,
+      "clusters": 96,
+      "metric": "correct",
+      "mean_cluster_value": 0.9166666666666666,
+      "mean_observation_value": 0.9166666666666666,
+      "correct": 176
+    },
+    "unseen": {
+      "observations": 384,
+      "clusters": 96,
+      "metric": "correct",
+      "mean_cluster_value": 0.6953125,
+      "mean_observation_value": 0.6953125,
+      "correct": 267
+    },
+    "natural-qa": {
+      "observations": 384,
+      "clusters": 23,
+      "metric": "correct",
+      "mean_cluster_value": 0.753129117259552,
+      "mean_observation_value": 0.7213541666666666,
+      "correct": 277
+    },
+    "language": {
+      "observations": 64,
+      "clusters": 23,
+      "metric": "nll",
+      "mean_cluster_value": 2.84852315797898,
+      "mean_observation_value": 2.8683696687221527
+    },
+    "lambada": {
+      "observations": 192,
+      "clusters": 192,
+      "metric": "correct",
+      "mean_cluster_value": 0.5677083333333334,
+      "mean_observation_value": 0.5677083333333334,
+      "correct": 109
+    }
+  },
+  "original_numeric_source_sha256": "28fd5c117d1f7cad49524195e4ca51da83947bda1aad69b80a32cbd7d5685e8d",
+  "diagnostic_alpha": 0.002272727272727273,
+  "scope": "Historical64 SQuAD paragraph segments from23 article clusters and192 fixed LAMBADA documents; not new general language confirmation or held-out book perplexity. Paired IDs verified locally; only aggregate counts/cluster means/10000-resample differences exported. Separately labeled conservative diagnostic family; no primary model selection or deployment equivalence inferred."
+}

@@ -1,0 +1,16 @@
+{
+  "own_phase12_modules_active": 0,
+  "observer_finished": true,
+  "samples": 1023,
+  "valid_device_samples": 1023,
+  "observation_start_epoch": 1796982619.8577874,
+  "observation_end_epoch": 1797013439.2303088,
+  "observed_wall_hours": 8.560936811500126,
+  "observed_context_count_max": 4,
+  "fraction_samples_multiple_contexts": 0.6373411534701857,
+  "minimum_device_free_MiB": 1463.0,
+  "maximum_device_used_MiB": 38876.0,
+  "mean_device_utilization_percent": 88.90224828934507,
+  "maximum_device_power_W": 339.14,
+  "scope": "Anonymous whole-card30-second samples. May include shared activity; not per-process GPU time, exclusive allocation or hardware counters. No raw machine log, PID, command line or connection information exported."
+}

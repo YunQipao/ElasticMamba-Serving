@@ -1,15 +1,15 @@
 {
   "status": "PASS",
-  "tests": 17,
+  "tests": 21,
   "command": "python -m unittest discover -s tests -p test_*.py -q",
-  "runtime": "Python3.9 / Torch2.8 CPU FP32",
+  "runtime": "Existing Python3.9 / Torch2.8 CPU FP32",
   "source_sha256": {
-    "tests/test_phase12_baselines.py": "3b5c9cc851cfe57170b92f7af7b8fb623a48e282ec810e9a11988162ee643974",
-    "elasticmamba/phase12_curves.py": "be465beb9ee50a17b667a12403623251f815d70331a4fdac775bfd44d707ebdc",
-    "elasticmamba/phase12_memory_stats.py": "be2b57e3c95304f96e19275f34519523e05e28490636e482df5b3d47e4574ebd",
-    "elasticmamba/phase12_resource_stats.py": "1a9034382130d26f1ff66a82f738d2acd1cc931c7ebcb6a4eeb487c093f53fe3",
-    "elasticmamba/phase12_stats.py": "d151066790125a40584b8a80b7fcf97d9e4fe817539704fe107c5e38111f68ce"
+    "tests/test_phase11_autotune_compat.py": "51e12922ae7e8ddb9a76e21e64f46237bacc37e6a45184fe4b1f5bb3674778a2",
+    "tests/test_phase11_checkpoint.py": "7e04a76ea72ef8032763ccc618d09750e0d34d425aecccd9ddda3f3b097732e9",
+    "tests/test_phase12_baselines.py": "8f6f3df4e18989a32853eae54d924c68abbf466c6f0131d59ebf28e438a077a2",
+    "tests/test_phase12_memory_stats.py": "e76492c27c1504f1424a5f4a2247f6e955ff7235b1a36d903ddfc0ea6064d3b9",
+    "tests/test_reference.py": "9525db15bb1be445059c0cb64a37be2237ac9d9f34e0e4367f6b873c1d526abe"
   },
   "scope": "Full unittest discovery after objective-gradient and checkpoint-binding checks; FP32 CUDA acceptance remains separate",
-  "figure_reproduction": "Both generated PNGs reproduce byte-identically from public aggregate inputs"
+  "figure_reproduction": "Five aggregate-only PNGs regenerated; final new ranking/resource figures visually inspected; plotting uses a separate existing dependency path"
 }

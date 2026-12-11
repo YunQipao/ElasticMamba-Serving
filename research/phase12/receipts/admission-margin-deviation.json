@@ -1,0 +1,11 @@
+{
+  "nominal_admission_reserve_MiB": 3072,
+  "observed_minimum_free_MiB": 1463.0,
+  "minimum_context_count": 4,
+  "minimum_observed_utc": "2026-12-11T11:39:23.886325+00:00",
+  "below_nominal_reserve_samples": 5,
+  "sample_interval_s": 30,
+  "valid_samples": 1023,
+  "deviation": "Nominal pilot-based admission did not guarantee a3GiB whole-card reserve during all transients. Record the miss; do not claim continuously maintained margin.",
+  "interpretation": "Whole-card observations cannot attribute allocation to individual or external processes. Completed corrected training/evaluation statuses and all64 accepted resource processes report no OOM; no global machine-log or other-user health claim. Future parallel admission should be more conservative and account for long-shape peaks/variance; no further experiments are launched."
+}

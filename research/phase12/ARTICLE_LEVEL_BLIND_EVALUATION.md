@@ -1,6 +1,6 @@
 # Article-level blind evaluation
 
-**Sole admitted primary artifact:** SHA256 `9313d0cbd32ba167004599482e58948210308dc74e90fb8a63915fbaf606a68b`. Both earlier source-invalid cohorts and their scores remain diagnostic records, not final confirmation. Their complete matrices are not stitched into this cohort. Formal final scoring has started on the execution endpoint; no final blind quality file has yet been received in the last verified numeric export.
+**Sole admitted primary artifact:** SHA256 `9313d0cbd32ba167004599482e58948210308dc74e90fb8a63915fbaf606a68b`. Both earlier source-invalid cohorts and their scores remain diagnostic records, not final confirmation. Their complete matrices are not stitched into this cohort. All13 frozen model outputs have been received and verified against this exact artifact, basis and tokenizer. See`receipts/final-quality-bindings.json` and`records/article-quality-confirmation.json`.
 
 ## Recorded source isolation
 
@@ -29,6 +29,12 @@ The primary ranking family reserves alpha=.05/12 across two frozen seeds, three 
 
 Open EM/F1 and article-control intervals are separately labeled. Historical open-EM variance suggests approximately686/473 articles/domain for80% power against BASS at true zero difference under the conservative correction;320/domain does not guarantee open noninferiority. The changed Wikipedia subdomain makes the old web variance planning-only. Ranking cannot establish open EM equivalence or prove article utilization. Candidate priors, absence/unrelated controls and response to counterfactual edits must be disclosed even if ranking noninferiority passes.
 
-## Final results status
+## Received primary96 results
 
-Final13-checkpoint confirmation is running remotely, but its outputs are not yet available in the last verified export. Source-integrity admission is complete; statistical quality confirmation is not complete merely because the input audit passed. Both preliminary OriginalFull tables are retained only in explicitly source-failed aggregate files. No primary success or failure is inferred from them.
+All frozen96-dimensional primary arms have now been received from the sole admitted cohort. See`STRONG_BASELINE_CONFIRMATION.md`, `records/article-quality-96-confirmation.json` and the article-paired forest figure. The initial source-invalid outputs are not used. Point differences versus selected-row/all-row BASS are small, but four of the ten reserved available domain/reference comparisons do not meet the−5pp simultaneous lower-bound condition. In particular, neither seed passes both domains against selected-row BASS. This is completed evaluation with statistically inconclusive noninferiority, not an endpoint-access block or a demonstrated>5pp loss.
+
+The two-domain OriginalFull reference scores67.188/76.875% with correct articles versus49.062/75.000% with no article. NewNative96 scores69.688/76.562% versus50.625/75.625%. Wikipedia is dominated by candidate/question priors and must not be treated as a strong pure-memory result. NQ shows a larger descriptive context-use effect. OriginalFull counterfactual joint success is49/315 and51/317; newNative is74/315 and64/317. These edits test local response, not general counterfactual reasoning.
+
+All frozenState64 references have also been collected; its secondary candidate-ranking comparison passes both domain margins against matchedBASS and matchedFull, while its openEM does not pass every domain margin. No data, checkpoint, final endpoint, margin or sample size is changed based on the observed96 results.
+
+Both final confirmation sources use Wikipedia content despite disjoint canonical articles and different source question collections. This is cross-source/article evidence, not proof of cross-genre natural-context generalization. Both known-source exclusion and the literal16-token audit leave unobserved semantic/pretraining overlap outside the claim.

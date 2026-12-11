@@ -1,21 +1,21 @@
-# Remaining Phase12 work and stopping rules
+# Phase12 closeout and author review
 
-This document lists closeout of the authorized phase, not a Phase13 plan.
+This is a stopping plan, not authorization for Phase13 or further training.
 
-## PriorityA: finish the frozen empirical confirmation
+## Completed bounded execution and final delivery
 
-Recover access to the execution endpoint and collect existing outputs first. Do not restart completed training or replace the final9313… fixture. Complete fixed13-checkpoint article evaluation, then source/parameter-matched paired statistics and open/control endpoints. If an arm fails, retain its exit/status and label the exact comparison BLOCKED/UNTESTED rather than selecting a different model.
+All already frozen shape/active-cache screens and development curves are complete:64/64 resource processes accepted,13 article-checkpoint outputs and all six corrected replay arms collected. Failed/superseded runs and costs remain preserved. The owned observer is stopped and no own GPU module remains. Final delivery verifies source/quality/asset hashes, figures, public-content scope and approved code/aggregate synchronization, then commits onlyresearch/phase12 locally. No experiment queue is left for automatic continuation.
 
-Execute only the prepared checkpoint-bound new performance subset after own training/quality jobs close and a quiet window exists. Primary batch16 shapes128/128 and512/64 require three interleaved independent processes; b1/b32/cache-reservation screens have narrower claims. Retain old90 processes separately. No second-GPU transfer without the existing authorization requirement.
+## Author review decision
 
-## Bounded taskB closeout
+Retain one paper: *What Survives State Compression? A Matched-Training Study of Native and Rotated Selective State Space Models*. Its defensible framing is controlled empirical evidence, not a new coordinate-pruning, balanced-rotation, distillation, replay or shared-training algorithm. Report the96 primary ranking uncertainty, separately supported96 openEM endpoint,64 secondary ranking/resource point, functional gains/costs and cold/lifecycle regressions together.
 
-Finish the fixed R0/BAL six-arm262k matrix, secondary128-article QA, corrected384-family memory and development snapshots. Add only the prepared actual CE/KD local probe if measured headroom permits. Same16 bundles across models do not increase independent sample count. No automatic PCGrad training or1M expansion: require the prospective stable-conflict/learning and cost evidence. No4M, no saturatedR05 expansion, no new64 training in the current closeout.
+Submission preparation is conditional on that scope being accepted by the authors. Do not advertise completeFull equivalence, end-to-end QA/Serving speed, universal quantization/hardware Pareto, strict exclusive-training-compute superiority or original shared-prefix novelty. The generic teacher-forced request benchmark is not the latency of the four-candidate scoring or free-generationQA pipeline.
 
-Question-agnostic majority priors are strong on the new complete-answer tasks. Report them and actual article/history controls; do not redesign confirmation after observing performance. If they explain apparent retention, narrow the functional interpretation and preserve that negative evidence.
+## If a stronger claim is later requested
 
-## Paper and stopping
+- A retained joint96 ranking headline needs a prospectively powered new article cohort; do not adapt the current test set, margin or model to its results. Current paired variance suggests around1,045 NQ articles for80% power at a true−2pp effect against strongerBASS, not an automatic sample extension.
+- A broad deployment or general model-replacement claim needs its own language/open/multiturn quality, matched quantization, lifecycle and authorized hardware evidence. Both current confirmation sources useWikipedia; no cross-genre claim is established.
+- A separate retention algorithm paper needs a distinct controlled mechanism beyond ordinary replay/PCGrad plus stronger recovery baselines and replication. Current data do not meet that threshold. Optional64 replay, all-row balanced BASS and standardPCGrad are UNTESTED rather than disproven, but are not launched merely to prolong the project.
 
-Keep one matched-training empirical paper. Existing coordinate pruning, rotation, KD, replay and tree state routing are not new algorithms. Bound claims to endpoints that actually pass their own interval, numerical and execution requirements; disclose the4.912% old-stack practical-threshold failure, open-answer uncertainty and absent cross-hardware evidence. State64 may remain a functional boundary.
-
-After filling evidence and exact resource/cost tables, finalize the English draft, check public contents, synchronize only approved source/aggregates with SHA256, commit only`research/phase12`, and stop for review. No publish/merge/repository split or automatic next phase.
+No further1M/4M expansion, ordinaryHead/Residual/nonuniform/old-progressive work, online query compression, Serving scheduler, ordinary shared-history development or new repository is started. Preserve all historical thresholds and negative/untested records and await review.

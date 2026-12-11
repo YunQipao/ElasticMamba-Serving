@@ -1,0 +1,11 @@
+{
+  "execution_source_files_verified": 220,
+  "mismatches": [],
+  "scope": "Read-only rehash of explicitly schema-validated original numeric result files; no raw logs or weights read",
+  "archive_sha256": "db55b98cdc36cc0016319058959510f128f41bf27649b4078e7e7438a131bd63",
+  "manifest_sha256": "f84d14f1b03eaf7831a350a6a6c1a564bae339c551f1495c6f6466e157749f56",
+  "local_original_bytes_verified": true,
+  "exported_files": 220,
+  "rejected_payloads": 0,
+  "export_policy": "explicit result filename families; schema recursion; no text payload keys, paths, credentials, token arrays, unregistered strings or logs; source bytes retained only after validation"
+}

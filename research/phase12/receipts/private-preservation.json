@@ -1,0 +1,12 @@
+{
+  "scope": "Local private delta, not synchronized or included in Git; extends independently preserved intake/access-checkpoint archives. No weights or remote raw machine logs downloaded.",
+  "files": 269,
+  "manifest_sha256": "70d0725aaac7bc4085f2a43f5c6b7dd9a1c88635579426418592e476fa674e5c",
+  "numeric_archive_sha256": "db55b98cdc36cc0016319058959510f128f41bf27649b4078e7e7438a131bd63",
+  "all_local_members_rehashed": true,
+  "frozen_closeout_sha256": {
+    "src.tar.gz": "f2721b46b849604574679bf2d62d0be8d4426a8afad13076101aebbab711c3d1",
+    "inputs.tar.gz": "bce53546f84238d54910c6651402045921be4efb4f55002eedad9270203a3bf6",
+    "runner": "9175ae3f4158f6f7ec4b9d88fc154dce63d6cc27a9ffd10ed8030d3ebf8da505"
+  }
+}

@@ -68,7 +68,7 @@ class WiderBaselineTest(unittest.TestCase):
 
     def test_resource_acceptance_requires_quality_assets_and_clean_window(self):
         assets={k:{'sha256':'asset'} for k in ('pretrained_weights','config','basis','packed_source')}
-        for invalid in (None,'quality','assets','contention'):
+        for invalid in (None,'quality','assets','contention','graph'):
             with tempfile.TemporaryDirectory() as folder:
                 root=Path(folder);quality=root/'quality-source-validated';quality.mkdir()
                 q={'checkpoint_sha256':'checkpoint','layout':'native96','fixture_sha256':'fixture','basis_sha256':'asset','order_sha256':None}
@@ -77,10 +77,11 @@ class WiderBaselineTest(unittest.TestCase):
                 row={'batch':16,'prefill':128,'decode':128,'gates':[{'allclose':True,'relative_l2':1e-5,'max_abs':1e-5}],'layout':'native96','checkpoint_sha256':'checkpoint',
                      'quality_sha256':hashlib.sha256(payload).hexdigest(),'passed':True,
                      'quality_probe':probe,'input_fingerprints':{**{k:'asset' for k in assets},'executor':'executor'},
-                     'benchmark':{'graph_pass':True,'timing':{'graph':[{'request_ms':100.}]}},
+                     'benchmark':{'graph_pass':True,'graph_gate':{'step_logits':[{'allclose':True,'relative_l2':1e-5,'max_abs':1e-5}]},'timing':{'graph':[{'request_ms':100.}]}},
                      'cold_process_stages':{'first_request_finite':True},
                      'conv_bytes':160,'ssm_bytes':1600,'weight_and_packed_buffer_bytes':1000,'basis_bytes':0,'ranks':[96]}
                 window={'clean':invalid!='contention','maximum_observed_cuda_contexts':1,'exit_code':0}
+                if invalid=='graph':row['benchmark']['graph_gate']['step_logits'][0]['relative_l2']=3e-5
                 if invalid=='quality':row['quality_sha256']='unbound'
                 if invalid=='assets':row['input_fingerprints']['basis']='changed'
                 perf=root/'performance-source-validated';(perf/'measurements').mkdir(parents=True);(perf/'windows').mkdir()
