@@ -1,0 +1,623 @@
+{
+  "scope": "Post-hoc conservative sensitivity over every named independent-request paired contrast and matched interaction in the six-arm answer-replay matrix; no selection by sign. Not a replacement for frozen per-contrast six-endpoint intervals or any original gate. Sequential/load-specific exploratory endpoints excluded.",
+  "comparisons": 102,
+  "family_alpha": 0.05,
+  "bootstrap_replicates": 1000000,
+  "seed": 1110102,
+  "expected_resamples_per_tail": 245.09803921568627,
+  "results": {
+    "R0-bass96-11103-680:fixed_full:color:far": {
+      "clusters": 96,
+      "mean": -0.03125,
+      "lo": -0.14583333333333334,
+      "hi": 0.08854166666666667
+    },
+    "R0-bass96-11103-680:fixed_full:color:near": {
+      "clusters": 96,
+      "mean": -0.010416666666666666,
+      "lo": -0.08854166666666667,
+      "hi": 0.07291666666666667
+    },
+    "R0-bass96-11103-680:matched_full:color:far": {
+      "clusters": 96,
+      "mean": -0.078125,
+      "lo": -0.17708333333333334,
+      "hi": 0.015625
+    },
+    "R0-bass96-11103-680:matched_full:color:near": {
+      "clusters": 96,
+      "mean": 0.11458333333333333,
+      "lo": 0.036458333333333336,
+      "hi": 0.20833333333333334
+    },
+    "R0-full96-11103-680:fixed_full:color:far": {
+      "clusters": 96,
+      "mean": 0.046875,
+      "lo": -0.10416666666666667,
+      "hi": 0.203125
+    },
+    "R0-full96-11103-680:fixed_full:color:near": {
+      "clusters": 96,
+      "mean": -0.125,
+      "lo": -0.234375,
+      "hi": -0.026041666666666668
+    },
+    "R0-native96-11103-680:fixed_full:color:far": {
+      "clusters": 96,
+      "mean": -0.078125,
+      "lo": -0.19791666666666666,
+      "hi": 0.036458333333333336
+    },
+    "R0-native96-11103-680:fixed_full:color:near": {
+      "clusters": 96,
+      "mean": -0.234375,
+      "lo": -0.3645833333333333,
+      "hi": -0.11458333333333333
+    },
+    "R0-native96-11103-680:matched_bass:color:far": {
+      "clusters": 96,
+      "mean": -0.046875,
+      "lo": -0.15104166666666666,
+      "hi": 0.041666666666666664
+    },
+    "R0-native96-11103-680:matched_bass:color:near": {
+      "clusters": 96,
+      "mean": -0.22395833333333334,
+      "lo": -0.3489583333333333,
+      "hi": -0.11458333333333333
+    },
+    "R0-native96-11103-680:matched_full:color:far": {
+      "clusters": 96,
+      "mean": -0.125,
+      "lo": -0.23958333333333334,
+      "hi": -0.026041666666666668
+    },
+    "R0-native96-11103-680:matched_full:color:near": {
+      "clusters": 96,
+      "mean": -0.109375,
+      "lo": -0.19791666666666666,
+      "hi": -0.03125
+    },
+    "R05-bass96-11103-680:fixed_full:color:far": {
+      "clusters": 96,
+      "mean": 0.06770833333333333,
+      "lo": -0.046875,
+      "hi": 0.19270833333333334
+    },
+    "R05-bass96-11103-680:fixed_full:color:near": {
+      "clusters": 96,
+      "mean": 0.07291666666666667,
+      "lo": 0.010416666666666666,
+      "hi": 0.16666666666666666
+    },
+    "R05-bass96-11103-680:matched_full:color:far": {
+      "clusters": 96,
+      "mean": -0.14583333333333334,
+      "lo": -0.265625,
+      "hi": -0.046875
+    },
+    "R05-bass96-11103-680:matched_full:color:near": {
+      "clusters": 96,
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+    },
+    "R05-bass96-11103-680:recipe_R0:color:far": {
+      "clusters": 96,
+      "mean": 0.09895833333333333,
+      "lo": 0.010416666666666666,
+      "hi": 0.19270833333333334
+    },
+    "R05-bass96-11103-680:recipe_R0:color:near": {
+      "clusters": 96,
+      "mean": 0.08333333333333333,
+      "lo": 0.015625,
+      "hi": 0.171875
+    },
+    "R05-full96-11103-680:fixed_full:color:far": {
+      "clusters": 96,
+      "mean": 0.21354166666666666,
+      "lo": 0.08333333333333333,
+      "hi": 0.3645833333333333
+    },
+    "R05-full96-11103-680:fixed_full:color:near": {
+      "clusters": 96,
+      "mean": 0.07291666666666667,
+      "lo": 0.010416666666666666,
+      "hi": 0.16666666666666666
+    },
+    "R05-full96-11103-680:recipe_R0:color:far": {
+      "clusters": 96,
+      "mean": 0.16666666666666666,
+      "lo": 0.06770833333333333,
+      "hi": 0.28125
+    },
+    "R05-full96-11103-680:recipe_R0:color:near": {
+      "clusters": 96,
+      "mean": 0.19791666666666666,
+      "lo": 0.09375,
+      "hi": 0.3177083333333333
+    },
+    "R05-native96-11103-680:fixed_full:color:far": {
+      "clusters": 96,
+      "mean": 0.16145833333333334,
+      "lo": 0.0625,
+      "hi": 0.2864583333333333
+    },
+    "R05-native96-11103-680:fixed_full:color:near": {
+      "clusters": 96,
+      "mean": 0.057291666666666664,
+      "lo": 0.005208333333333333,
+      "hi": 0.13541666666666666
+    },
+    "R05-native96-11103-680:matched_bass:color:far": {
+      "clusters": 96,
+      "mean": 0.09375,
+      "lo": 0.010416666666666666,
+      "hi": 0.19270833333333334
+    },
+    "R05-native96-11103-680:matched_bass:color:near": {
+      "clusters": 96,
+      "mean": -0.015625,
+      "lo": -0.06770833333333333,
+      "hi": 0.0
+    },
+    "R05-native96-11103-680:matched_full:color:far": {
+      "clusters": 96,
+      "mean": -0.052083333333333336,
+      "lo": -0.14583333333333334,
+      "hi": 0.020833333333333332
+    },
+    "R05-native96-11103-680:matched_full:color:near": {
+      "clusters": 96,
+      "mean": -0.015625,
+      "lo": -0.06770833333333333,
+      "hi": 0.0
+    },
+    "R05-native96-11103-680:recipe_R0:color:far": {
+      "clusters": 96,
+      "mean": 0.23958333333333334,
+      "lo": 0.125,
+      "hi": 0.3645833333333333
+    },
+    "R05-native96-11103-680:recipe_R0:color:near": {
+      "clusters": 96,
+      "mean": 0.2916666666666667,
+      "lo": 0.171875,
+      "hi": 0.4270833333333333
+    },
+    "interaction-bass:color:far": {
+      "clusters": 96,
+      "mean": 0.140625,
+      "lo": 0.046875,
+      "hi": 0.25
+    },
+    "interaction-bass:color:near": {
+      "clusters": 96,
+      "mean": 0.20833333333333334,
+      "lo": 0.08854166666666667,
+      "hi": 0.3385416666666667
+    },
+    "interaction-full:color:far": {
+      "clusters": 96,
+      "mean": 0.07291666666666667,
+      "lo": -0.03125,
+      "hi": 0.18229166666666666
+    },
+    "interaction-full:color:near": {
+      "clusters": 96,
+      "mean": 0.09375,
+      "lo": 0.005208333333333333,
+      "hi": 0.1875
+    },
+    "R0-bass96-11103-680:fixed_full:number:far": {
+      "clusters": 96,
+      "mean": 0.10416666666666667,
+      "lo": 0.026041666666666668,
+      "hi": 0.203125
+    },
+    "R0-bass96-11103-680:fixed_full:number:near": {
+      "clusters": 96,
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+    },
+    "R0-bass96-11103-680:matched_full:number:far": {
+      "clusters": 96,
+      "mean": 0.010416666666666666,
+      "lo": -0.046875,
+      "hi": 0.06770833333333333
+    },
+    "R0-bass96-11103-680:matched_full:number:near": {
+      "clusters": 96,
+      "mean": -0.015625,
+      "lo": -0.052083333333333336,
+      "hi": 0.0
+    },
+    "R0-full96-11103-680:fixed_full:number:far": {
+      "clusters": 96,
+      "mean": 0.09375,
+      "lo": 0.010416666666666666,
+      "hi": 0.19791666666666666
+    },
+    "R0-full96-11103-680:fixed_full:number:near": {
+      "clusters": 96,
+      "mean": 0.015625,
+      "lo": 0.0,
+      "hi": 0.052083333333333336
+    },
+    "R0-native96-11103-680:fixed_full:number:far": {
+      "clusters": 96,
+      "mean": 0.0625,
+      "lo": -0.005208333333333333,
+      "hi": 0.15625
+    },
+    "R0-native96-11103-680:fixed_full:number:near": {
+      "clusters": 96,
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+    },
+    "R0-native96-11103-680:matched_bass:number:far": {
+      "clusters": 96,
+      "mean": -0.041666666666666664,
+      "lo": -0.11458333333333333,
+      "hi": 0.015625
+    },
+    "R0-native96-11103-680:matched_bass:number:near": {
+      "clusters": 96,
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+    },
+    "R0-native96-11103-680:matched_full:number:far": {
+      "clusters": 96,
+      "mean": -0.03125,
+      "lo": -0.109375,
+      "hi": 0.041666666666666664
+    },
+    "R0-native96-11103-680:matched_full:number:near": {
+      "clusters": 96,
+      "mean": -0.015625,
+      "lo": -0.052083333333333336,
+      "hi": 0.0
+    },
+    "R05-bass96-11103-680:fixed_full:number:far": {
+      "clusters": 96,
+      "mean": 0.3854166666666667,
+      "lo": 0.234375,
+      "hi": 0.5416666666666666
+    },
+    "R05-bass96-11103-680:fixed_full:number:near": {
+      "clusters": 96,
+      "mean": 0.046875,
+      "lo": 0.0,
+      "hi": 0.11458333333333333
+    },
+    "R05-bass96-11103-680:matched_full:number:far": {
+      "clusters": 96,
+      "mean": 0.015625,
+      "lo": -0.041666666666666664,
+      "hi": 0.078125
+    },
+    "R05-bass96-11103-680:matched_full:number:near": {
+      "clusters": 96,
+      "mean": 0.005208333333333333,
+      "lo": -0.052083333333333336,
+      "hi": 0.0625
+    },
+    "R05-bass96-11103-680:recipe_R0:number:far": {
+      "clusters": 96,
+      "mean": 0.28125,
+      "lo": 0.16145833333333334,
+      "hi": 0.4166666666666667
+    },
+    "R05-bass96-11103-680:recipe_R0:number:near": {
+      "clusters": 96,
+      "mean": 0.046875,
+      "lo": 0.0,
+      "hi": 0.11458333333333333
+    },
+    "R05-full96-11103-680:fixed_full:number:far": {
+      "clusters": 96,
+      "mean": 0.3697916666666667,
+      "lo": 0.22916666666666666,
+      "hi": 0.5208333333333334
+    },
+    "R05-full96-11103-680:fixed_full:number:near": {
+      "clusters": 96,
+      "mean": 0.041666666666666664,
+      "lo": 0.0,
+      "hi": 0.09895833333333333
+    },
+    "R05-full96-11103-680:recipe_R0:number:far": {
+      "clusters": 96,
+      "mean": 0.2760416666666667,
+      "lo": 0.16145833333333334,
+      "hi": 0.4010416666666667
+    },
+    "R05-full96-11103-680:recipe_R0:number:near": {
+      "clusters": 96,
+      "mean": 0.026041666666666668,
+      "lo": 0.0,
+      "hi": 0.07291666666666667
+    },
+    "R05-native96-11103-680:fixed_full:number:far": {
+      "clusters": 96,
+      "mean": 0.2552083333333333,
+      "lo": 0.125,
+      "hi": 0.4010416666666667
+    },
+    "R05-native96-11103-680:fixed_full:number:near": {
+      "clusters": 96,
+      "mean": 0.015625,
+      "lo": 0.0,
+      "hi": 0.052083333333333336
+    },
+    "R05-native96-11103-680:matched_bass:number:far": {
+      "clusters": 96,
+      "mean": -0.13020833333333334,
+      "lo": -0.234375,
+      "hi": -0.041666666666666664
+    },
+    "R05-native96-11103-680:matched_bass:number:near": {
+      "clusters": 96,
+      "mean": -0.03125,
+      "lo": -0.08333333333333333,
+      "hi": 0.0
+    },
+    "R05-native96-11103-680:matched_full:number:far": {
+      "clusters": 96,
+      "mean": -0.11458333333333333,
+      "lo": -0.21354166666666666,
+      "hi": -0.036458333333333336
+    },
+    "R05-native96-11103-680:matched_full:number:near": {
+      "clusters": 96,
+      "mean": -0.026041666666666668,
+      "lo": -0.07291666666666667,
+      "hi": 0.0
+    },
+    "R05-native96-11103-680:recipe_R0:number:far": {
+      "clusters": 96,
+      "mean": 0.19270833333333334,
+      "lo": 0.08333333333333333,
+      "hi": 0.3229166666666667
+    },
+    "R05-native96-11103-680:recipe_R0:number:near": {
+      "clusters": 96,
+      "mean": 0.015625,
+      "lo": 0.0,
+      "hi": 0.052083333333333336
+    },
+    "interaction-bass:number:far": {
+      "clusters": 96,
+      "mean": -0.08854166666666667,
+      "lo": -0.20833333333333334,
+      "hi": 0.026041666666666668
+    },
+    "interaction-bass:number:near": {
+      "clusters": 96,
+      "mean": -0.03125,
+      "lo": -0.08333333333333333,
+      "hi": 0.0
+    },
+    "interaction-full:number:far": {
+      "clusters": 96,
+      "mean": -0.08333333333333333,
+      "lo": -0.203125,
+      "hi": 0.03125
+    },
+    "interaction-full:number:near": {
+      "clusters": 96,
+      "mean": -0.010416666666666666,
+      "lo": -0.0625,
+      "hi": 0.041666666666666664
+    },
+    "R0-bass96-11103-680:fixed_full:relation:far": {
+      "clusters": 96,
+      "mean": 0.140625,
+      "lo": 0.041666666666666664,
+      "hi": 0.2604166666666667
+    },
+    "R0-bass96-11103-680:fixed_full:relation:near": {
+      "clusters": 96,
+      "mean": 0.109375,
+      "lo": 0.020833333333333332,
+      "hi": 0.21354166666666666
+    },
+    "R0-bass96-11103-680:matched_full:relation:far": {
+      "clusters": 96,
+      "mean": 0.020833333333333332,
+      "lo": -0.052083333333333336,
+      "hi": 0.09895833333333333
+    },
+    "R0-bass96-11103-680:matched_full:relation:near": {
+      "clusters": 96,
+      "mean": -0.03125,
+      "lo": -0.09375,
+      "hi": 0.03125
+    },
+    "R0-full96-11103-680:fixed_full:relation:far": {
+      "clusters": 96,
+      "mean": 0.11979166666666667,
+      "lo": 0.026041666666666668,
+      "hi": 0.234375
+    },
+    "R0-full96-11103-680:fixed_full:relation:near": {
+      "clusters": 96,
+      "mean": 0.140625,
+      "lo": 0.046875,
+      "hi": 0.2552083333333333
+    },
+    "R0-native96-11103-680:fixed_full:relation:far": {
+      "clusters": 96,
+      "mean": 0.09375,
+      "lo": 0.005208333333333333,
+      "hi": 0.203125
+    },
+    "R0-native96-11103-680:fixed_full:relation:near": {
+      "clusters": 96,
+      "mean": 0.026041666666666668,
+      "lo": -0.057291666666666664,
+      "hi": 0.125
+    },
+    "R0-native96-11103-680:matched_bass:relation:far": {
+      "clusters": 96,
+      "mean": -0.046875,
+      "lo": -0.13020833333333334,
+      "hi": 0.026041666666666668
+    },
+    "R0-native96-11103-680:matched_bass:relation:near": {
+      "clusters": 96,
+      "mean": -0.08333333333333333,
+      "lo": -0.15625,
+      "hi": -0.015625
+    },
+    "R0-native96-11103-680:matched_full:relation:far": {
+      "clusters": 96,
+      "mean": -0.026041666666666668,
+      "lo": -0.10416666666666667,
+      "hi": 0.046875
+    },
+    "R0-native96-11103-680:matched_full:relation:near": {
+      "clusters": 96,
+      "mean": -0.11458333333333333,
+      "lo": -0.20833333333333334,
+      "hi": -0.036458333333333336
+    },
+    "R05-bass96-11103-680:fixed_full:relation:far": {
+      "clusters": 96,
+      "mean": 0.3854166666666667,
+      "lo": 0.24479166666666666,
+      "hi": 0.5364583333333334
+    },
+    "R05-bass96-11103-680:fixed_full:relation:near": {
+      "clusters": 96,
+      "mean": 0.3020833333333333,
+      "lo": 0.16145833333333334,
+      "hi": 0.453125
+    },
+    "R05-bass96-11103-680:matched_full:relation:far": {
+      "clusters": 96,
+      "mean": -0.052083333333333336,
+      "lo": -0.11458333333333333,
+      "hi": -0.005208333333333333
+    },
+    "R05-bass96-11103-680:matched_full:relation:near": {
+      "clusters": 96,
+      "mean": -0.015625,
+      "lo": -0.052083333333333336,
+      "hi": 0.0
+    },
+    "R05-bass96-11103-680:recipe_R0:relation:far": {
+      "clusters": 96,
+      "mean": 0.24479166666666666,
+      "lo": 0.13020833333333334,
+      "hi": 0.375
+    },
+    "R05-bass96-11103-680:recipe_R0:relation:near": {
+      "clusters": 96,
+      "mean": 0.19270833333333334,
+      "lo": 0.09375,
+      "hi": 0.3072916666666667
+    },
+    "R05-full96-11103-680:fixed_full:relation:far": {
+      "clusters": 96,
+      "mean": 0.4375,
+      "lo": 0.2916666666666667,
+      "hi": 0.5885416666666666
+    },
+    "R05-full96-11103-680:fixed_full:relation:near": {
+      "clusters": 96,
+      "mean": 0.3177083333333333,
+      "lo": 0.171875,
+      "hi": 0.4791666666666667
+    },
+    "R05-full96-11103-680:recipe_R0:relation:far": {
+      "clusters": 96,
+      "mean": 0.3177083333333333,
+      "lo": 0.1875,
+      "hi": 0.4583333333333333
+    },
+    "R05-full96-11103-680:recipe_R0:relation:near": {
+      "clusters": 96,
+      "mean": 0.17708333333333334,
+      "lo": 0.07291666666666667,
+      "hi": 0.3020833333333333
+    },
+    "R05-native96-11103-680:fixed_full:relation:far": {
+      "clusters": 96,
+      "mean": 0.4895833333333333,
+      "lo": 0.3333333333333333,
+      "hi": 0.640625
+    },
+    "R05-native96-11103-680:fixed_full:relation:near": {
+      "clusters": 96,
+      "mean": 0.2760416666666667,
+      "lo": 0.140625,
+      "hi": 0.4270833333333333
+    },
+    "R05-native96-11103-680:matched_bass:relation:far": {
+      "clusters": 96,
+      "mean": 0.10416666666666667,
+      "lo": 0.026041666666666668,
+      "hi": 0.20833333333333334
+    },
+    "R05-native96-11103-680:matched_bass:relation:near": {
+      "clusters": 96,
+      "mean": -0.026041666666666668,
+      "lo": -0.09375,
+      "hi": 0.026041666666666668
+    },
+    "R05-native96-11103-680:matched_full:relation:far": {
+      "clusters": 96,
+      "mean": 0.052083333333333336,
+      "lo": -0.010416666666666666,
+      "hi": 0.13541666666666666
+    },
+    "R05-native96-11103-680:matched_full:relation:near": {
+      "clusters": 96,
+      "mean": -0.041666666666666664,
+      "lo": -0.11458333333333333,
+      "hi": 0.0
+    },
+    "R05-native96-11103-680:recipe_R0:relation:far": {
+      "clusters": 96,
+      "mean": 0.3958333333333333,
+      "lo": 0.25,
+      "hi": 0.546875
+    },
+    "R05-native96-11103-680:recipe_R0:relation:near": {
+      "clusters": 96,
+      "mean": 0.25,
+      "lo": 0.13020833333333334,
+      "hi": 0.3854166666666667
+    },
+    "interaction-bass:relation:far": {
+      "clusters": 96,
+      "mean": 0.15104166666666666,
+      "lo": 0.046875,
+      "hi": 0.2708333333333333
+    },
+    "interaction-bass:relation:near": {
+      "clusters": 96,
+      "mean": 0.057291666666666664,
+      "lo": -0.03125,
+      "hi": 0.14583333333333334
+    },
+    "interaction-full:relation:far": {
+      "clusters": 96,
+      "mean": 0.078125,
+      "lo": -0.015625,
+      "hi": 0.1875
+    },
+    "interaction-full:relation:near": {
+      "clusters": 96,
+      "mean": 0.07291666666666667,
+      "lo": -0.036458333333333336,
+      "hi": 0.17708333333333334
+    }
+  },
+  "input_recall_sha256": "9d996b3bfe082a1a651cc1aa28402922d40dc68cedc02e82008054a8856d8965"
+}

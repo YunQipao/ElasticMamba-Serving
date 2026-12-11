@@ -1,0 +1,11 @@
+{
+  "branch": "research/phase11",
+  "parent": "a5146e0c0bcd846aaf54eef3c401b1668f28997f",
+  "local_commit_authorized": true,
+  "push_authorized": false,
+  "merge_authorized": false,
+  "new_repository_authorized": false,
+  "allowed_delivery": ["source", "configurations", "reports", "bibliography", "aggregate numeric results", "source and asset fingerprints"],
+  "excluded": ["weights", "adapters", "raw examples", "machine logs", "keys", "connection details", "restricted historical private archives"],
+  "historical_branches": "preserve without merge or replacement"
+}

@@ -1,0 +1,10 @@
+{
+  "torch": "2.4.0+cu121",
+  "cuda_runtime": "12.1",
+  "triton": "3.0.0",
+  "mamba_ssm": "2.2.2",
+  "causal_conv1d": "1.4.0",
+  "dependency_imports_pass": true,
+  "numerical_and_timing_status": "PENDING separate frozen software-version repeat",
+  "scope": "Existing isolated binary stack, no installation or source/environment modification; same A100 hardware"
+}

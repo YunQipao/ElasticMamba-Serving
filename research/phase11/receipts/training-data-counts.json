@@ -1,0 +1,28 @@
+{
+  "language_training_streams": 5,
+  "language_training_tokens": 680198,
+  "language_bank_sha256": "ea0221cb0a4d63c3a75988ad50d55e65df4731b00e63b01f21603d328ffdf952",
+  "natural_training_fixture_sha256": "4fc1269105395dbf4838ca4faffd0abffc7d0bf3f5eb397facded821def04ae2",
+  "available_train": {
+    "squad": {
+      "records": 640,
+      "clusters": 338
+    },
+    "newsqa": {
+      "records": 640,
+      "clusters": 640
+    }
+  },
+  "recipe_B_task_source": "squad only; NewsQA available in shared fixture but not sampled by B",
+  "inherited_eval": {
+    "validation": {
+      "records": 80,
+      "clusters": 80
+    },
+    "historical_blind": {
+      "records": 256,
+      "clusters": 256
+    }
+  },
+  "scope": "Source counts only; final Phase11 QA and recall banks are separate"
+}

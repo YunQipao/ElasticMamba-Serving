@@ -1,0 +1,15 @@
+{
+  "checkpoint_sha256": "d312c538b729c052fd9e67baf30351df2e243a6ce4ad55d3e3cdc437abcd2ca6",
+  "language": {
+    "segments": 64,
+    "source_clusters": 23,
+    "segment_mean_nll": 2.950902819633484,
+    "token_weighted_nll": 2.9497356425992036,
+    "equal_cluster_mean_nll": 2.9268178255085786
+  },
+  "lambada": {
+    "correct": 97,
+    "n": 192
+  },
+  "scope": "corrects language-only strided input; original positioned QA/LAMBADA already use contiguous tensors; raw first result retained"
+}

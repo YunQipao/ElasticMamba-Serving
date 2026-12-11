@@ -1,0 +1,12 @@
+{
+  "python": "3.12.3",
+  "torch": "2.7.0a0+7c8ec84dab.nv25.03",
+  "cuda_runtime": "12.8",
+  "triton": "3.3.1",
+  "mamba_ssm": "2.3.2.post1",
+  "causal_conv1d": "1.6.0",
+  "gpu_model_memoryMiB_driver": "NVIDIA A100-SXM4-40GB, 40960, 535.104.12",
+  "experiment_precision": "FP32 weights/state/output; inherited FP64 transition-prefix accumulation/subtraction",
+  "experiment_triton_f32_default": "ieee",
+  "scope": "Read-only package/hardware metadata; same installed primary environment, no package changes; no host identity or connection details."
+}

@@ -1,0 +1,28 @@
+{
+  "nq": {
+    "record_fields": {
+      "context": 12836,
+      "qas": 12836,
+      "context_tokens": 12836
+    },
+    "counts": {
+      "records": 12836,
+      "id_with_double_dash": 0,
+      "explicit_url_or_title_fields": 0
+    }
+  },
+  "trivia": {
+    "record_fields": {
+      "id": 7785,
+      "context": 7785,
+      "qas": 7785,
+      "context_tokens": 7785
+    },
+    "counts": {
+      "records": 7785,
+      "id_with_double_dash": 7785,
+      "explicit_url_or_title_fields": 0
+    }
+  },
+  "scope": "Public release schema audit only; original Wikipedia article identity is unavailable in NQ MRQA fields. Frozen prefix/shingle clustering and endpoints unchanged."
+}

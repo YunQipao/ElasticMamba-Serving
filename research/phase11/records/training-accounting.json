@@ -1,0 +1,2721 @@
+{
+  "trajectories_at_latest_saved_step": [
+    {
+      "source": "recovery/370/ghost2/B-native64-11101-ordinary-680-training.json",
+      "metadata": {
+        "recipe": "B",
+        "layout": "native64",
+        "objective": "ordinary",
+        "seed": 11101,
+        "step": 680,
+        "counts": {
+          "shared_language": 261120,
+          "actual_input_tokens": 373230,
+          "supervised": 263243,
+          "padded_teacher_tokens": 577280,
+          "teacher_forwards": 680,
+          "squad:qa": 763,
+          "squad:continuation": 680,
+          "squad:reconstruction": 680
+        },
+        "teacher_s": 123.54142310097814,
+        "wall_s": 585.4239068571478,
+        "trainable_parameters": 6322176,
+        "peak_training_bytes": 11985551360,
+        "curve": [
+          [
+            128,
+            1.6544126272201538
+          ],
+          [
+            256,
+            2.100557804107666
+          ],
+          [
+            384,
+            1.1405428647994995
+          ],
+          [
+            512,
+            1.7483057975769043
+          ],
+          [
+            640,
+            1.8066041469573975
+          ],
+          [
+            680,
+            1.0372544527053833
+          ]
+        ],
+        "schedule_sha256": "473669fcd93f3c5278231678e76a3b302d177899e95b4d9cd92052ee4ef9a24d",
+        "checkpoint_sha256": "335697f925ecb1530ab87197dfa5a96ba8dc1a7437fb7c08926d11df0bbfeb38"
+      }
+    },
+    {
+      "source": "recovery/370/ghost2/P10-native64-11101-ordinary-680-training.json",
+      "metadata": {
+        "recipe": "P10",
+        "layout": "native64",
+        "objective": "ordinary",
+        "seed": 11101,
+        "step": 680,
+        "counts": {
+          "shared_language": 234112,
+          "actual_input_tokens": 384405,
+          "retention:synthetic_sequence": 27008,
+          "supervised": 263243,
+          "padded_teacher_tokens": 577280,
+          "teacher_forwards": 680,
+          "squad:qa": 763,
+          "squad:continuation": 680,
+          "squad:reconstruction": 680
+        },
+        "teacher_s": 122.30896796565503,
+        "wall_s": 579.2070831181481,
+        "trainable_parameters": 6322176,
+        "peak_training_bytes": 11985551360,
+        "curve": [
+          [
+            128,
+            1.6463319063186646
+          ],
+          [
+            256,
+            2.1106996536254883
+          ],
+          [
+            384,
+            1.1551423072814941
+          ],
+          [
+            512,
+            1.7182419300079346
+          ],
+          [
+            640,
+            1.796536922454834
+          ],
+          [
+            680,
+            1.0645867586135864
+          ]
+        ],
+        "schedule_sha256": "ca8b391e9e8870da7ee4136a6d700f14cd673360a51b0df8e5ec05f195d35d83",
+        "checkpoint_sha256": "0ed4ed89d183229272854b163c82b4e1106a9a12d2ff7e577779fd26e318bb5a"
+      }
+    },
+    {
+      "source": "recovery/370/spectrum/B-bass64-11101-ordinary-680-training.json",
+      "metadata": {
+        "recipe": "B",
+        "layout": "bass64",
+        "objective": "ordinary",
+        "seed": 11101,
+        "step": 680,
+        "counts": {
+          "shared_language": 261120,
+          "actual_input_tokens": 373230,
+          "supervised": 263243,
+          "padded_teacher_tokens": 577280,
+          "teacher_forwards": 680,
+          "squad:qa": 763,
+          "squad:continuation": 680,
+          "squad:reconstruction": 680
+        },
+        "teacher_s": 123.22524104360491,
+        "wall_s": 595.9992570411414,
+        "trainable_parameters": 6322176,
+        "peak_training_bytes": 11470437376,
+        "curve": [
+          [
+            128,
+            1.7194052934646606
+          ],
+          [
+            256,
+            2.0017809867858887
+          ],
+          [
+            384,
+            1.153344988822937
+          ],
+          [
+            512,
+            1.7189934253692627
+          ],
+          [
+            640,
+            1.897470235824585
+          ],
+          [
+            680,
+            1.0477077960968018
+          ]
+        ],
+        "schedule_sha256": "473669fcd93f3c5278231678e76a3b302d177899e95b4d9cd92052ee4ef9a24d",
+        "checkpoint_sha256": "e8dda5e99480ddad0697f6f9b0e36c21bb3ee4f381ae94db506e7f79cd2bb30f"
+      }
+    },
+    {
+      "source": "recovery/370/spectrum/B-full64-11101-ordinary-680-training.json",
+      "metadata": {
+        "recipe": "B",
+        "layout": "full64",
+        "objective": "ordinary",
+        "seed": 11101,
+        "step": 680,
+        "counts": {
+          "shared_language": 261120,
+          "actual_input_tokens": 373230,
+          "supervised": 263243,
+          "padded_teacher_tokens": 577280,
+          "teacher_forwards": 680,
+          "squad:qa": 763,
+          "squad:continuation": 680,
+          "squad:reconstruction": 680
+        },
+        "teacher_s": 123.95438696071506,
+        "wall_s": 608.0657913908362,
+        "trainable_parameters": 6322176,
+        "peak_training_bytes": 12341582848,
+        "curve": [
+          [
+            128,
+            1.5625627040863037
+          ],
+          [
+            256,
+            1.9045310020446777
+          ],
+          [
+            384,
+            0.7782129049301147
+          ],
+          [
+            512,
+            1.490107536315918
+          ],
+          [
+            640,
+            1.7427871227264404
+          ],
+          [
+            680,
+            0.9974057078361511
+          ]
+        ],
+        "schedule_sha256": "473669fcd93f3c5278231678e76a3b302d177899e95b4d9cd92052ee4ef9a24d",
+        "checkpoint_sha256": "dfe51ee35932028cc076a20a00eefde4c3667cf796e7df2936da3c3cc4d947c2"
+      }
+    },
+    {
+      "source": "recovery/370/spectrum/B-native64-11101-ordinary-680-training.json",
+      "metadata": {
+        "recipe": "B",
+        "layout": "native64",
+        "objective": "ordinary",
+        "seed": 11101,
+        "step": 680,
+        "counts": {
+          "shared_language": 261120,
+          "actual_input_tokens": 373230,
+          "supervised": 263243,
+          "padded_teacher_tokens": 577280,
+          "teacher_forwards": 680,
+          "squad:qa": 763,
+          "squad:continuation": 680,
+          "squad:reconstruction": 680
+        },
+        "teacher_s": 123.84823173936456,
+        "wall_s": 585.513987665996,
+        "trainable_parameters": 6322176,
+        "peak_training_bytes": 11985551360,
+        "curve": [
+          [
+            128,
+            1.9818912744522095
+          ],
+          [
+            256,
+            2.171846628189087
+          ],
+          [
+            384,
+            1.3752497434616089
+          ],
+          [
+            512,
+            1.6691083908081055
+          ],
+          [
+            640,
+            2.070497989654541
+          ],
+          [
+            680,
+            1.2585728168487549
+          ]
+        ],
+        "schedule_sha256": "473669fcd93f3c5278231678e76a3b302d177899e95b4d9cd92052ee4ef9a24d",
+        "checkpoint_sha256": "4d02e3903d02a42952bdf224e0b413aa44765c836d5f2cc476ef6abaf2b6a71f"
+      }
+    },
+    {
+      "source": "recovery/370/spectrum/P10-bass64-11101-ordinary-680-training.json",
+      "metadata": {
+        "recipe": "P10",
+        "layout": "bass64",
+        "objective": "ordinary",
+        "seed": 11101,
+        "step": 680,
+        "counts": {
+          "shared_language": 234112,
+          "actual_input_tokens": 384405,
+          "retention:synthetic_sequence": 27008,
+          "supervised": 263243,
+          "padded_teacher_tokens": 577280,
+          "teacher_forwards": 680,
+          "squad:qa": 763,
+          "squad:continuation": 680,
+          "squad:reconstruction": 680
+        },
+        "teacher_s": 123.21102521382272,
+        "wall_s": 596.2306776400656,
+        "trainable_parameters": 6322176,
+        "peak_training_bytes": 11470437376,
+        "curve": [
+          [
+            128,
+            1.716135859489441
+          ],
+          [
+            256,
+            2.0078749656677246
+          ],
+          [
+            384,
+            1.2092636823654175
+          ],
+          [
+            512,
+            1.6883398294448853
+          ],
+          [
+            640,
+            1.8677091598510742
+          ],
+          [
+            680,
+            1.067136287689209
+          ]
+        ],
+        "schedule_sha256": "ca8b391e9e8870da7ee4136a6d700f14cd673360a51b0df8e5ec05f195d35d83",
+        "checkpoint_sha256": "df884fc7f63781c7623b22ce5e8305998745e5090f69d70f470339e0bb02da51"
+      }
+    },
+    {
+      "source": "recovery/370/spectrum/P10-full64-11101-ordinary-680-training.json",
+      "metadata": {
+        "recipe": "P10",
+        "layout": "full64",
+        "objective": "ordinary",
+        "seed": 11101,
+        "step": 680,
+        "counts": {
+          "shared_language": 234112,
+          "actual_input_tokens": 384405,
+          "retention:synthetic_sequence": 27008,
+          "supervised": 263243,
+          "padded_teacher_tokens": 577280,
+          "teacher_forwards": 680,
+          "squad:qa": 763,
+          "squad:continuation": 680,
+          "squad:reconstruction": 680
+        },
+        "teacher_s": 123.9708018405363,
+        "wall_s": 608.1900233449414,
+        "trainable_parameters": 6322176,
+        "peak_training_bytes": 12341582848,
+        "curve": [
+          [
+            128,
+            1.5575798749923706
+          ],
+          [
+            256,
+            1.9099743366241455
+          ],
+          [
+            384,
+            0.7794544100761414
+          ],
+          [
+            512,
+            1.4890038967132568
+          ],
+          [
+            640,
+            1.7176982164382935
+          ],
+          [
+            680,
+            1.0103724002838135
+          ]
+        ],
+        "schedule_sha256": "ca8b391e9e8870da7ee4136a6d700f14cd673360a51b0df8e5ec05f195d35d83",
+        "checkpoint_sha256": "d7508cb49a3c5deb9ac48c98690ac2bbd97e6cd3443cde88b004521a367f87d6"
+      }
+    },
+    {
+      "source": "recovery/370/spectrum/P10-native64-11101-ordinary-680-training.json",
+      "metadata": {
+        "recipe": "P10",
+        "layout": "native64",
+        "objective": "ordinary",
+        "seed": 11101,
+        "step": 680,
+        "counts": {
+          "shared_language": 234112,
+          "actual_input_tokens": 384405,
+          "retention:synthetic_sequence": 27008,
+          "supervised": 263243,
+          "padded_teacher_tokens": 577280,
+          "teacher_forwards": 680,
+          "squad:qa": 763,
+          "squad:continuation": 680,
+          "squad:reconstruction": 680
+        },
+        "teacher_s": 120.86784121301025,
+        "wall_s": 574.0089465584606,
+        "trainable_parameters": 6322176,
+        "peak_training_bytes": 11985551360,
+        "curve": [
+          [
+            128,
+            1.9629591703414917
+          ],
+          [
+            256,
+            2.161165714263916
+          ],
+          [
+            384,
+            1.3798387050628662
+          ],
+          [
+            512,
+            1.661907434463501
+          ],
+          [
+            640,
+            1.9894225597381592
+          ],
+          [
+            680,
+            1.2567609548568726
+          ]
+        ],
+        "schedule_sha256": "ca8b391e9e8870da7ee4136a6d700f14cd673360a51b0df8e5ec05f195d35d83",
+        "checkpoint_sha256": "2d0d4e44b897bb405980f523aefb24e0e1ff240dd4681aa81ce28167502ecb9e"
+      }
+    },
+    {
+      "source": "recovery/370/train/A-bass96-11101-ordinary-680-training.json",
+      "metadata": {
+        "recipe": "A",
+        "layout": "bass96",
+        "objective": "ordinary",
+        "seed": 11101,
+        "step": 680,
+        "counts": {
+          "shared_language": 261120,
+          "actual_input_tokens": 348160,
+          "supervised": 263243,
+          "padded_teacher_tokens": 577280,
+          "teacher_forwards": 680,
+          "extra_language": 2123
+        },
+        "teacher_s": 124.10304248705506,
+        "wall_s": 610.5439414372668,
+        "trainable_parameters": 9483264,
+        "peak_training_bytes": 12172401664,
+        "curve": [
+          [
+            128,
+            3.273979663848877
+          ],
+          [
+            256,
+            2.6640801429748535
+          ],
+          [
+            384,
+            3.0793724060058594
+          ],
+          [
+            512,
+            2.003960371017456
+          ],
+          [
+            640,
+            1.7813535928726196
+          ],
+          [
+            680,
+            2.4258103370666504
+          ]
+        ],
+        "schedule_sha256": "2afae0392aef27aa90e4050768eb8d964b09aca44ebbfb3307458d080a0eb461",
+        "checkpoint_sha256": "a27d3d95e1d6a5bd4ef117eae91cada132c327f3025aebe26ccd8ddf30272358"
+      }
+    },
+    {
+      "source": "recovery/370/train/A-full96-11101-ordinary-680-training.json",
+      "metadata": {
+        "recipe": "A",
+        "layout": "full96",
+        "objective": "ordinary",
+        "seed": 11101,
+        "step": 680,
+        "counts": {
+          "shared_language": 261120,
+          "actual_input_tokens": 348160,
+          "supervised": 263243,
+          "padded_teacher_tokens": 577280,
+          "teacher_forwards": 680,
+          "extra_language": 2123
+        },
+        "teacher_s": 182.2342571504414,
+        "wall_s": 891.1994427032769,
+        "trainable_parameters": 9483264,
+        "peak_training_bytes": 12392209408,
+        "curve": [
+          [
+            128,
+            3.3108408451080322
+          ],
+          [
+            256,
+            2.6602864265441895
+          ],
+          [
+            384,
+            3.069047212600708
+          ],
+          [
+            512,
+            1.9592106342315674
+          ],
+          [
+            640,
+            1.7659494876861572
+          ],
+          [
+            680,
+            2.434391498565674
+          ]
+        ],
+        "schedule_sha256": "2afae0392aef27aa90e4050768eb8d964b09aca44ebbfb3307458d080a0eb461",
+        "checkpoint_sha256": "f31cfbb25a828f7fca0b4f47f7c8339b04936379bd7f285649c47cd8fa39ea02"
+      }
+    },
+    {
+      "source": "recovery/370/train/A-native96-11101-ordinary-680-training.json",
+      "metadata": {
+        "recipe": "A",
+        "layout": "native96",
+        "objective": "ordinary",
+        "seed": 11101,
+        "step": 680,
+        "counts": {
+          "shared_language": 261120,
+          "actual_input_tokens": 348160,
+          "supervised": 263243,
+          "padded_teacher_tokens": 577280,
+          "teacher_forwards": 680,
+          "extra_language": 2123
+        },
+        "teacher_s": 122.51217684987932,
+        "wall_s": 594.6987269287929,
+        "trainable_parameters": 9483264,
+        "peak_training_bytes": 12670202880,
+        "curve": [
+          [
+            128,
+            3.3054001331329346
+          ],
+          [
+            256,
+            2.671539068222046
+          ],
+          [
+            384,
+            3.0654349327087402
+          ],
+          [
+            512,
+            2.025859832763672
+          ],
+          [
+            640,
+            1.7984458208084106
+          ],
+          [
+            680,
+            2.413078784942627
+          ]
+        ],
+        "schedule_sha256": "2afae0392aef27aa90e4050768eb8d964b09aca44ebbfb3307458d080a0eb461",
+        "checkpoint_sha256": "2978743c3178f1d27c2662c5428dc32b4dba546b3f630801f37647d6633b5180"
+      }
+    },
+    {
+      "source": "recovery/370/train/B-bass96-11101-ordinary-680-training.json",
+      "metadata": {
+        "recipe": "B",
+        "layout": "bass96",
+        "objective": "ordinary",
+        "seed": 11101,
+        "step": 680,
+        "counts": {
+          "shared_language": 261120,
+          "actual_input_tokens": 373230,
+          "supervised": 263243,
+          "padded_teacher_tokens": 577280,
+          "teacher_forwards": 680,
+          "squad:qa": 763,
+          "squad:continuation": 680,
+          "squad:reconstruction": 680
+        },
+        "teacher_s": 123.56841307133436,
+        "wall_s": 609.5684062121436,
+        "trainable_parameters": 9483264,
+        "peak_training_bytes": 12172401664,
+        "curve": [
+          [
+            128,
+            1.4269896745681763
+          ],
+          [
+            256,
+            1.848030924797058
+          ],
+          [
+            384,
+            0.8602551221847534
+          ],
+          [
+            512,
+            1.5855591297149658
+          ],
+          [
+            640,
+            1.6706831455230713
+          ],
+          [
+            680,
+            0.9891840219497681
+          ]
+        ],
+        "schedule_sha256": "473669fcd93f3c5278231678e76a3b302d177899e95b4d9cd92052ee4ef9a24d",
+        "checkpoint_sha256": "7bbcf354f9923929c1db952f664a24f372fa5d89e2d735ae2fdaa5dbe028d414"
+      }
+    },
+    {
+      "source": "recovery/370/train/B-full96-11101-ordinary-680-training.json",
+      "metadata": {
+        "recipe": "B",
+        "layout": "full96",
+        "objective": "ordinary",
+        "seed": 11101,
+        "step": 680,
+        "counts": {
+          "shared_language": 261120,
+          "actual_input_tokens": 373230,
+          "supervised": 263243,
+          "padded_teacher_tokens": 577280,
+          "teacher_forwards": 680,
+          "squad:qa": 763,
+          "squad:continuation": 680,
+          "squad:reconstruction": 680
+        },
+        "teacher_s": 178.89511055592448,
+        "wall_s": 874.944440250285,
+        "trainable_parameters": 9483264,
+        "peak_training_bytes": 12392209408,
+        "curve": [
+          [
+            128,
+            1.5020976066589355
+          ],
+          [
+            256,
+            1.8670982122421265
+          ],
+          [
+            384,
+            0.7574403882026672
+          ],
+          [
+            512,
+            1.4546540975570679
+          ],
+          [
+            640,
+            1.6229697465896606
+          ],
+          [
+            680,
+            0.9551482200622559
+          ]
+        ],
+        "schedule_sha256": "473669fcd93f3c5278231678e76a3b302d177899e95b4d9cd92052ee4ef9a24d",
+        "checkpoint_sha256": "8e7129d15348314cc564b4f904179f818ffabffae970a785e4b0a151c9cb4347"
+      }
+    },
+    {
+      "source": "recovery/370/train/B-native96-11101-ordinary-680-training.json",
+      "metadata": {
+        "recipe": "B",
+        "layout": "native96",
+        "objective": "ordinary",
+        "seed": 11101,
+        "step": 680,
+        "counts": {
+          "shared_language": 261120,
+          "actual_input_tokens": 373230,
+          "supervised": 263243,
+          "padded_teacher_tokens": 577280,
+          "teacher_forwards": 680,
+          "squad:qa": 763,
+          "squad:continuation": 680,
+          "squad:reconstruction": 680
+        },
+        "teacher_s": 108.62435227818787,
+        "wall_s": 528.7081063697115,
+        "trainable_parameters": 9483264,
+        "peak_training_bytes": 12670202880,
+        "curve": [
+          [
+            128,
+            1.59575355052948
+          ],
+          [
+            256,
+            1.9870033264160156
+          ],
+          [
+            384,
+            0.918799877166748
+          ],
+          [
+            512,
+            1.5038580894470215
+          ],
+          [
+            640,
+            1.791621208190918
+          ],
+          [
+            680,
+            1.0385180711746216
+          ]
+        ],
+        "schedule_sha256": "473669fcd93f3c5278231678e76a3b302d177899e95b4d9cd92052ee4ef9a24d",
+        "checkpoint_sha256": "bf56f8b1b76e724432f941a41f1f22f6c8813515c1c02d39333f59e5d80ba2f2"
+      }
+    },
+    {
+      "source": "recovery/370/train/P05-bass96-11101-ordinary-680-training.json",
+      "metadata": {
+        "recipe": "P05",
+        "layout": "bass96",
+        "objective": "ordinary",
+        "seed": 11101,
+        "step": 680,
+        "counts": {
+          "shared_language": 248192,
+          "actual_input_tokens": 378374,
+          "supervised": 263243,
+          "padded_teacher_tokens": 577280,
+          "teacher_forwards": 680,
+          "squad:qa": 763,
+          "squad:continuation": 680,
+          "squad:reconstruction": 680,
+          "retention:synthetic_sequence": 12928
+        },
+        "teacher_s": 123.87148727849126,
+        "wall_s": 610.0876303752884,
+        "trainable_parameters": 9483264,
+        "peak_training_bytes": 12172401664,
+        "curve": [
+          [
+            128,
+            1.42557692527771
+          ],
+          [
+            256,
+            1.8535810708999634
+          ],
+          [
+            384,
+            0.8629751205444336
+          ],
+          [
+            512,
+            1.5840845108032227
+          ],
+          [
+            640,
+            1.6679072380065918
+          ],
+          [
+            680,
+            0.9970601797103882
+          ]
+        ],
+        "schedule_sha256": "ea533c19338002547ec8fb8e73de875eff35b9c05dd43a36ce5eb5a30473b33c",
+        "checkpoint_sha256": "1ae21f6539d0cd38fcd22518ac7470686d7360f6f157ee8dd0041910a8a0b243"
+      }
+    },
+    {
+      "source": "recovery/370/train/P05-full96-11101-ordinary-680-training.json",
+      "metadata": {
+        "recipe": "P05",
+        "layout": "full96",
+        "objective": "ordinary",
+        "seed": 11101,
+        "step": 680,
+        "counts": {
+          "shared_language": 248192,
+          "actual_input_tokens": 378374,
+          "supervised": 263243,
+          "padded_teacher_tokens": 577280,
+          "teacher_forwards": 680,
+          "squad:qa": 763,
+          "squad:continuation": 680,
+          "squad:reconstruction": 680,
+          "retention:synthetic_sequence": 12928
+        },
+        "teacher_s": 121.1238909587264,
+        "wall_s": 597.2890836047009,
+        "trainable_parameters": 9483264,
+        "peak_training_bytes": 12392209408,
+        "curve": [
+          [
+            128,
+            1.4984254837036133
+          ],
+          [
+            256,
+            1.8746932744979858
+          ],
+          [
+            384,
+            0.7580369710922241
+          ],
+          [
+            512,
+            1.449575424194336
+          ],
+          [
+            640,
+            1.6013952493667603
+          ],
+          [
+            680,
+            0.9629613757133484
+          ]
+        ],
+        "schedule_sha256": "ea533c19338002547ec8fb8e73de875eff35b9c05dd43a36ce5eb5a30473b33c",
+        "checkpoint_sha256": "a3978df93b1b67e765c4397a520f5ffec584cdd73eca46667ee920db796994cf"
+      }
+    },
+    {
+      "source": "recovery/370/train/P05-native96-11101-ordinary-680-training.json",
+      "metadata": {
+        "recipe": "P05",
+        "layout": "native96",
+        "objective": "ordinary",
+        "seed": 11101,
+        "step": 680,
+        "counts": {
+          "shared_language": 248192,
+          "actual_input_tokens": 378374,
+          "supervised": 263243,
+          "padded_teacher_tokens": 577280,
+          "teacher_forwards": 680,
+          "squad:qa": 763,
+          "squad:continuation": 680,
+          "squad:reconstruction": 680,
+          "retention:synthetic_sequence": 12928
+        },
+        "teacher_s": 69.9023882849142,
+        "wall_s": 352.1062735207379,
+        "trainable_parameters": 9483264,
+        "peak_training_bytes": 12670202880,
+        "curve": [
+          [
+            128,
+            1.5981639623641968
+          ],
+          [
+            256,
+            1.9873510599136353
+          ],
+          [
+            384,
+            0.9188445806503296
+          ],
+          [
+            512,
+            1.4826655387878418
+          ],
+          [
+            640,
+            1.775808572769165
+          ],
+          [
+            680,
+            1.0429613590240479
+          ]
+        ],
+        "schedule_sha256": "ea533c19338002547ec8fb8e73de875eff35b9c05dd43a36ce5eb5a30473b33c",
+        "checkpoint_sha256": "f137371ff9002ad1eaa66f5a747443c67e14eb409dda6ff84c7e21127f631666"
+      }
+    },
+    {
+      "source": "recovery/370/train/P10-bass96-11101-ordinary-680-training.json",
+      "metadata": {
+        "recipe": "P10",
+        "layout": "bass96",
+        "objective": "ordinary",
+        "seed": 11101,
+        "step": 680,
+        "counts": {
+          "shared_language": 234112,
+          "actual_input_tokens": 384405,
+          "retention:synthetic_sequence": 27008,
+          "supervised": 263243,
+          "padded_teacher_tokens": 577280,
+          "teacher_forwards": 680,
+          "squad:qa": 763,
+          "squad:continuation": 680,
+          "squad:reconstruction": 680
+        },
+        "teacher_s": 122.76707519032061,
+        "wall_s": 606.2579987021163,
+        "trainable_parameters": 9483264,
+        "peak_training_bytes": 12172401664,
+        "curve": [
+          [
+            128,
+            1.4200849533081055
+          ],
+          [
+            256,
+            1.853015661239624
+          ],
+          [
+            384,
+            0.8604830503463745
+          ],
+          [
+            512,
+            1.5803272724151611
+          ],
+          [
+            640,
+            1.6603128910064697
+          ],
+          [
+            680,
+            1.0051631927490234
+          ]
+        ],
+        "schedule_sha256": "ca8b391e9e8870da7ee4136a6d700f14cd673360a51b0df8e5ec05f195d35d83",
+        "checkpoint_sha256": "fc550948e532fffc1537728e7ccf0d794c2b3c0d8a390c5db6f82321f1bcaefa"
+      }
+    },
+    {
+      "source": "recovery/370/train/P10-full96-11101-ordinary-680-training.json",
+      "metadata": {
+        "recipe": "P10",
+        "layout": "full96",
+        "objective": "ordinary",
+        "seed": 11101,
+        "step": 680,
+        "counts": {
+          "shared_language": 234112,
+          "actual_input_tokens": 384405,
+          "retention:synthetic_sequence": 27008,
+          "supervised": 263243,
+          "padded_teacher_tokens": 577280,
+          "teacher_forwards": 680,
+          "squad:qa": 763,
+          "squad:continuation": 680,
+          "squad:reconstruction": 680
+        },
+        "teacher_s": 132.3298738822341,
+        "wall_s": 647.2393033094704,
+        "trainable_parameters": 9483264,
+        "peak_training_bytes": 12392209408,
+        "curve": [
+          [
+            128,
+            1.4924416542053223
+          ],
+          [
+            256,
+            1.8771603107452393
+          ],
+          [
+            384,
+            0.7550577521324158
+          ],
+          [
+            512,
+            1.4537557363510132
+          ],
+          [
+            640,
+            1.5904958248138428
+          ],
+          [
+            680,
+            0.9698270559310913
+          ]
+        ],
+        "schedule_sha256": "ca8b391e9e8870da7ee4136a6d700f14cd673360a51b0df8e5ec05f195d35d83",
+        "checkpoint_sha256": "886d37b5a4d69c872d936f72d5068015cdeed5e05f49b57eb9171b2e32583321"
+      }
+    },
+    {
+      "source": "recovery/370/train/P10-native96-11101-ordinary-680-training.json",
+      "metadata": {
+        "recipe": "P10",
+        "layout": "native96",
+        "objective": "ordinary",
+        "seed": 11101,
+        "step": 680,
+        "counts": {
+          "shared_language": 234112,
+          "actual_input_tokens": 384405,
+          "retention:synthetic_sequence": 27008,
+          "supervised": 263243,
+          "padded_teacher_tokens": 577280,
+          "teacher_forwards": 680,
+          "squad:qa": 763,
+          "squad:continuation": 680,
+          "squad:reconstruction": 680
+        },
+        "teacher_s": 78.03676433581859,
+        "wall_s": 385.4836693573743,
+        "trainable_parameters": 9483264,
+        "peak_training_bytes": 12670202880,
+        "curve": [
+          [
+            128,
+            1.5966696739196777
+          ],
+          [
+            256,
+            1.9794893264770508
+          ],
+          [
+            384,
+            0.9182416200637817
+          ],
+          [
+            512,
+            1.4754565954208374
+          ],
+          [
+            640,
+            1.771805763244629
+          ],
+          [
+            680,
+            1.045412302017212
+          ]
+        ],
+        "schedule_sha256": "ca8b391e9e8870da7ee4136a6d700f14cd673360a51b0df8e5ec05f195d35d83",
+        "checkpoint_sha256": "7dcc8ff1d291745a0cad4ff9d48c7d49cfacac2e925593a3a654d7b0af60c33a"
+      }
+    },
+    {
+      "source": "capacity/370/train/B-bass64-11101-ordinary-2732-training.json",
+      "metadata": {
+        "recipe": "B",
+        "layout": "bass64",
+        "objective": "ordinary",
+        "seed": 11101,
+        "step": 2732,
+        "counts": {
+          "shared_language": 1049088,
+          "actual_input_tokens": 1500399,
+          "supervised": 1057624,
+          "padded_teacher_tokens": 2279424,
+          "teacher_forwards": 2732,
+          "squad:qa": 3072,
+          "squad:continuation": 2732,
+          "squad:reconstruction": 2732
+        },
+        "teacher_s": 488.1141929505393,
+        "wall_s": 2361.325893607922,
+        "trainable_parameters": 6322176,
+        "peak_training_bytes": 11470437376,
+        "curve": [
+          [
+            128,
+            1.7324568033218384
+          ],
+          [
+            256,
+            2.01090407371521
+          ],
+          [
+            384,
+            1.1904417276382446
+          ],
+          [
+            512,
+            1.740070104598999
+          ],
+          [
+            640,
+            1.9028971195220947
+          ],
+          [
+            768,
+            1.4483606815338135
+          ],
+          [
+            896,
+            1.3416792154312134
+          ],
+          [
+            1024,
+            0.9785084128379822
+          ],
+          [
+            1152,
+            1.071109414100647
+          ],
+          [
+            1280,
+            0.3879406452178955
+          ],
+          [
+            1408,
+            0.82203209400177
+          ],
+          [
+            1536,
+            0.9645887613296509
+          ],
+          [
+            1664,
+            0.9631224274635315
+          ],
+          [
+            1792,
+            1.124776840209961
+          ],
+          [
+            1920,
+            0.6465449929237366
+          ],
+          [
+            2048,
+            0.848845362663269
+          ],
+          [
+            2176,
+            0.9615770578384399
+          ],
+          [
+            2304,
+            1.4843394756317139
+          ],
+          [
+            2432,
+            0.7249343395233154
+          ],
+          [
+            2560,
+            1.1581408977508545
+          ],
+          [
+            2688,
+            0.7701203227043152
+          ],
+          [
+            2732,
+            0.6500170230865479
+          ]
+        ],
+        "schedule_sha256": "47777bce14976fbd071b190f1ce6ede18845bdf41e2a3c958b42fa56b475a7f8",
+        "checkpoint_sha256": "a340299c9bf36c4100b581dbb8b97313481c6708c9867c0d1da9130b5ecad946"
+      }
+    },
+    {
+      "source": "capacity/370/train/B-full64-11101-ordinary-2732-training.json",
+      "metadata": {
+        "recipe": "B",
+        "layout": "full64",
+        "objective": "ordinary",
+        "seed": 11101,
+        "step": 2732,
+        "counts": {
+          "shared_language": 1049088,
+          "actual_input_tokens": 1500399,
+          "supervised": 1057624,
+          "padded_teacher_tokens": 2279424,
+          "teacher_forwards": 2732,
+          "squad:qa": 3072,
+          "squad:continuation": 2732,
+          "squad:reconstruction": 2732
+        },
+        "teacher_s": 414.30445728078485,
+        "wall_s": 2034.8583572050557,
+        "trainable_parameters": 6322176,
+        "peak_training_bytes": 12341582848,
+        "curve": [
+          [
+            128,
+            1.5578150749206543
+          ],
+          [
+            256,
+            1.8833661079406738
+          ],
+          [
+            384,
+            0.7922137975692749
+          ],
+          [
+            512,
+            1.4981741905212402
+          ],
+          [
+            640,
+            1.7255085706710815
+          ],
+          [
+            768,
+            1.3938442468643188
+          ],
+          [
+            896,
+            1.1917449235916138
+          ],
+          [
+            1024,
+            0.8550618290901184
+          ],
+          [
+            1152,
+            0.9612568616867065
+          ],
+          [
+            1280,
+            0.342118501663208
+          ],
+          [
+            1408,
+            0.813647449016571
+          ],
+          [
+            1536,
+            0.9784706830978394
+          ],
+          [
+            1664,
+            0.9950212836265564
+          ],
+          [
+            1792,
+            1.0908180475234985
+          ],
+          [
+            1920,
+            0.6650806069374084
+          ],
+          [
+            2048,
+            0.8591611385345459
+          ],
+          [
+            2176,
+            0.9342353343963623
+          ],
+          [
+            2304,
+            1.5457319021224976
+          ],
+          [
+            2432,
+            0.6432211399078369
+          ],
+          [
+            2560,
+            1.1568257808685303
+          ],
+          [
+            2688,
+            0.7565715909004211
+          ],
+          [
+            2732,
+            0.6023343801498413
+          ]
+        ],
+        "schedule_sha256": "47777bce14976fbd071b190f1ce6ede18845bdf41e2a3c958b42fa56b475a7f8",
+        "checkpoint_sha256": "498ac0d12de1d73ff1ea955eafa880d8bfc0c93915509b564d0c984d90015dc6"
+      }
+    },
+    {
+      "source": "capacity/370/train/B-native64-11101-ordinary-2732-training.json",
+      "metadata": {
+        "recipe": "B",
+        "layout": "native64",
+        "objective": "ordinary",
+        "seed": 11101,
+        "step": 2732,
+        "counts": {
+          "shared_language": 1049088,
+          "actual_input_tokens": 1500399,
+          "supervised": 1057624,
+          "padded_teacher_tokens": 2279424,
+          "teacher_forwards": 2732,
+          "squad:qa": 3072,
+          "squad:continuation": 2732,
+          "squad:reconstruction": 2732
+        },
+        "teacher_s": 488.09030399285257,
+        "wall_s": 2307.0080851130188,
+        "trainable_parameters": 6322176,
+        "peak_training_bytes": 11985551360,
+        "curve": [
+          [
+            128,
+            1.6544126272201538
+          ],
+          [
+            256,
+            2.100557804107666
+          ],
+          [
+            384,
+            1.1405428647994995
+          ],
+          [
+            512,
+            1.7483057975769043
+          ],
+          [
+            640,
+            1.8066041469573975
+          ],
+          [
+            768,
+            1.3816115856170654
+          ],
+          [
+            896,
+            1.297701120376587
+          ],
+          [
+            1024,
+            0.9382001757621765
+          ],
+          [
+            1152,
+            1.006293535232544
+          ],
+          [
+            1280,
+            0.368005633354187
+          ],
+          [
+            1408,
+            0.736727774143219
+          ],
+          [
+            1536,
+            0.9936666488647461
+          ],
+          [
+            1664,
+            1.0527251958847046
+          ],
+          [
+            1792,
+            1.1026115417480469
+          ],
+          [
+            1920,
+            0.641103208065033
+          ],
+          [
+            2048,
+            0.906222939491272
+          ],
+          [
+            2176,
+            0.9560152292251587
+          ],
+          [
+            2304,
+            1.5798574686050415
+          ],
+          [
+            2432,
+            0.6308378577232361
+          ],
+          [
+            2560,
+            1.1738649606704712
+          ],
+          [
+            2688,
+            0.8341871500015259
+          ],
+          [
+            2732,
+            0.6002901792526245
+          ]
+        ],
+        "schedule_sha256": "47777bce14976fbd071b190f1ce6ede18845bdf41e2a3c958b42fa56b475a7f8",
+        "checkpoint_sha256": "eabcd89c2aceb4aabff1d9c467b738889570076c31dc90095bc565396b6e5a7f"
+      }
+    },
+    {
+      "source": "capacity/370/train/P10-bass64-11101-ordinary-2732-training.json",
+      "metadata": {
+        "recipe": "P10",
+        "layout": "bass64",
+        "objective": "ordinary",
+        "seed": 11101,
+        "step": 2732,
+        "counts": {
+          "shared_language": 945152,
+          "actual_input_tokens": 1544727,
+          "retention:synthetic_sequence": 103936,
+          "supervised": 1057624,
+          "padded_teacher_tokens": 2279424,
+          "teacher_forwards": 2732,
+          "squad:qa": 3072,
+          "squad:continuation": 2732,
+          "squad:reconstruction": 2732
+        },
+        "teacher_s": 490.8044058335945,
+        "wall_s": 2370.569223814644,
+        "trainable_parameters": 6322176,
+        "peak_training_bytes": 11470437376,
+        "curve": [
+          [
+            128,
+            1.7282167673110962
+          ],
+          [
+            256,
+            2.0137739181518555
+          ],
+          [
+            384,
+            1.2296032905578613
+          ],
+          [
+            512,
+            1.7075293064117432
+          ],
+          [
+            640,
+            1.8788987398147583
+          ],
+          [
+            768,
+            1.4415360689163208
+          ],
+          [
+            896,
+            1.3394230604171753
+          ],
+          [
+            1024,
+            0.9948687553405762
+          ],
+          [
+            1152,
+            1.0799611806869507
+          ],
+          [
+            1280,
+            0.39547020196914673
+          ],
+          [
+            1408,
+            0.8182889223098755
+          ],
+          [
+            1536,
+            0.9666851162910461
+          ],
+          [
+            1664,
+            0.9077407121658325
+          ],
+          [
+            1792,
+            1.1095696687698364
+          ],
+          [
+            1920,
+            0.6479781270027161
+          ],
+          [
+            2048,
+            0.8584630489349365
+          ],
+          [
+            2176,
+            0.9590408205986023
+          ],
+          [
+            2304,
+            1.4912536144256592
+          ],
+          [
+            2432,
+            0.7154619693756104
+          ],
+          [
+            2560,
+            1.1642154455184937
+          ],
+          [
+            2688,
+            0.7694810032844543
+          ],
+          [
+            2732,
+            0.6495319604873657
+          ]
+        ],
+        "schedule_sha256": "795a6ba1ab0386e002c13ce834d4e73ecab34c394cac90b6cc3d086de77fc2d8",
+        "checkpoint_sha256": "f942f3325b99b77f1a55dd332d9387368c1bcc276cec177b0bb6fd96bbbb4885"
+      }
+    },
+    {
+      "source": "capacity/370/train/P10-full64-11101-ordinary-2732-training.json",
+      "metadata": {
+        "recipe": "P10",
+        "layout": "full64",
+        "objective": "ordinary",
+        "seed": 11101,
+        "step": 2732,
+        "counts": {
+          "shared_language": 945152,
+          "actual_input_tokens": 1544727,
+          "retention:synthetic_sequence": 103936,
+          "supervised": 1057624,
+          "padded_teacher_tokens": 2279424,
+          "teacher_forwards": 2732,
+          "squad:qa": 3072,
+          "squad:continuation": 2732,
+          "squad:reconstruction": 2732
+        },
+        "teacher_s": 251.85554728191346,
+        "wall_s": 1275.4673660797998,
+        "trainable_parameters": 6322176,
+        "peak_training_bytes": 12341582848,
+        "curve": [
+          [
+            128,
+            1.5527064800262451
+          ],
+          [
+            256,
+            1.8939776420593262
+          ],
+          [
+            384,
+            0.7928115725517273
+          ],
+          [
+            512,
+            1.504862904548645
+          ],
+          [
+            640,
+            1.688336968421936
+          ],
+          [
+            768,
+            1.3791563510894775
+          ],
+          [
+            896,
+            1.1831094026565552
+          ],
+          [
+            1024,
+            0.8509741425514221
+          ],
+          [
+            1152,
+            0.9693198204040527
+          ],
+          [
+            1280,
+            0.34186017513275146
+          ],
+          [
+            1408,
+            0.8041807413101196
+          ],
+          [
+            1536,
+            0.9720240235328674
+          ],
+          [
+            1664,
+            0.9994592070579529
+          ],
+          [
+            1792,
+            1.0873218774795532
+          ],
+          [
+            1920,
+            0.6675032377243042
+          ],
+          [
+            2048,
+            0.8541905879974365
+          ],
+          [
+            2176,
+            0.9317950010299683
+          ],
+          [
+            2304,
+            1.5461199283599854
+          ],
+          [
+            2432,
+            0.6420753598213196
+          ],
+          [
+            2560,
+            1.157609462738037
+          ],
+          [
+            2688,
+            0.735689640045166
+          ],
+          [
+            2732,
+            0.6011911630630493
+          ]
+        ],
+        "schedule_sha256": "795a6ba1ab0386e002c13ce834d4e73ecab34c394cac90b6cc3d086de77fc2d8",
+        "checkpoint_sha256": "f935b11c9fe2100e213d4c72644179b97889a5cefa25dc97ba4aa4e03d8d6af3"
+      }
+    },
+    {
+      "source": "capacity/370/train/P10-native64-11101-ordinary-2732-training.json",
+      "metadata": {
+        "recipe": "P10",
+        "layout": "native64",
+        "objective": "ordinary",
+        "seed": 11101,
+        "step": 2732,
+        "counts": {
+          "shared_language": 945152,
+          "actual_input_tokens": 1544727,
+          "retention:synthetic_sequence": 103936,
+          "supervised": 1057624,
+          "padded_teacher_tokens": 2279424,
+          "teacher_forwards": 2732,
+          "squad:qa": 3072,
+          "squad:continuation": 2732,
+          "squad:reconstruction": 2732
+        },
+        "teacher_s": 486.3620290327817,
+        "wall_s": 2298.3247948447242,
+        "trainable_parameters": 6322176,
+        "peak_training_bytes": 11985551360,
+        "curve": [
+          [
+            128,
+            1.6463319063186646
+          ],
+          [
+            256,
+            2.1106996536254883
+          ],
+          [
+            384,
+            1.1551423072814941
+          ],
+          [
+            512,
+            1.7182419300079346
+          ],
+          [
+            640,
+            1.796536922454834
+          ],
+          [
+            768,
+            1.3996117115020752
+          ],
+          [
+            896,
+            1.279611587524414
+          ],
+          [
+            1024,
+            0.9502082467079163
+          ],
+          [
+            1152,
+            1.0124237537384033
+          ],
+          [
+            1280,
+            0.36843645572662354
+          ],
+          [
+            1408,
+            0.7563799619674683
+          ],
+          [
+            1536,
+            0.9878817200660706
+          ],
+          [
+            1664,
+            1.0107078552246094
+          ],
+          [
+            1792,
+            1.1164751052856445
+          ],
+          [
+            1920,
+            0.6532931327819824
+          ],
+          [
+            2048,
+            0.9069232940673828
+          ],
+          [
+            2176,
+            0.9435673356056213
+          ],
+          [
+            2304,
+            1.5897043943405151
+          ],
+          [
+            2432,
+            0.6443561315536499
+          ],
+          [
+            2560,
+            1.1768934726715088
+          ],
+          [
+            2688,
+            0.8351905345916748
+          ],
+          [
+            2732,
+            0.5955186486244202
+          ]
+        ],
+        "schedule_sha256": "795a6ba1ab0386e002c13ce834d4e73ecab34c394cac90b6cc3d086de77fc2d8",
+        "checkpoint_sha256": "61d6244b9c1c2b56e4a22e01ec623baf0b2ae6dc3fc75985230e06fa58b30ce7"
+      }
+    },
+    {
+      "source": "answer/370/train/R0-bass96-11103-680-training.json",
+      "metadata": {
+        "recipe": "R0",
+        "layout": "bass96",
+        "seed": 11103,
+        "step": 680,
+        "objective": "ordinary-answer-replay",
+        "counts": {
+          "supervised": 263243,
+          "shared_language": 248370,
+          "matched_language:answer": 12750,
+          "padded_teacher_tokens": 4455360,
+          "teacher_forwards": 2210,
+          "actual_input_tokens": 2077423,
+          "squad:qa": 763,
+          "squad:continuation": 680,
+          "squad:reconstruction": 680
+        },
+        "curve": [
+          [
+            64,
+            1.6480720043182373
+          ],
+          [
+            128,
+            1.744771122932434
+          ],
+          [
+            192,
+            1.666812777519226
+          ],
+          [
+            256,
+            0.6540693044662476
+          ],
+          [
+            320,
+            0.8537295460700989
+          ],
+          [
+            384,
+            1.0665879249572754
+          ],
+          [
+            448,
+            1.3767131567001343
+          ],
+          [
+            512,
+            0.6759623289108276
+          ],
+          [
+            576,
+            2.0434720516204834
+          ],
+          [
+            640,
+            0.6784141063690186
+          ],
+          [
+            680,
+            0.6838696002960205
+          ]
+        ],
+        "microbatch": 8,
+        "wall_s": 3590.1022503888234,
+        "teacher_s": 784.4314145212993,
+        "trainable_parameters": 9483264,
+        "peak_training_bytes": 19856817664,
+        "schedule_sha256": "915740f4bbdfa2f2e64db8b3c017f8e0fa0b31189a85e56fbb0964b2961ebe92",
+        "checkpoint_sha256": "0f5e2d4a027f0d5abd17b8ea5db7b3d1bba1731a4d9965843c255d87c27eb26c"
+      }
+    },
+    {
+      "source": "answer/370/train/R0-full96-11103-680-training.json",
+      "metadata": {
+        "recipe": "R0",
+        "layout": "full96",
+        "seed": 11103,
+        "step": 680,
+        "objective": "ordinary-answer-replay",
+        "counts": {
+          "supervised": 263243,
+          "shared_language": 248370,
+          "matched_language:answer": 12750,
+          "padded_teacher_tokens": 4455360,
+          "teacher_forwards": 2210,
+          "actual_input_tokens": 2077423,
+          "squad:qa": 763,
+          "squad:continuation": 680,
+          "squad:reconstruction": 680
+        },
+        "curve": [
+          [
+            64,
+            1.643598198890686
+          ],
+          [
+            128,
+            1.752211093902588
+          ],
+          [
+            192,
+            1.658138632774353
+          ],
+          [
+            256,
+            0.593849778175354
+          ],
+          [
+            320,
+            0.7620981335639954
+          ],
+          [
+            384,
+            1.1828663349151611
+          ],
+          [
+            448,
+            1.4518717527389526
+          ],
+          [
+            512,
+            0.7037084698677063
+          ],
+          [
+            576,
+            2.068527936935425
+          ],
+          [
+            640,
+            0.6670592427253723
+          ],
+          [
+            680,
+            0.6937967538833618
+          ]
+        ],
+        "microbatch": 8,
+        "wall_s": 3554.9019961524755,
+        "teacher_s": 771.1194181833416,
+        "trainable_parameters": 9483264,
+        "peak_training_bytes": 20645871104,
+        "schedule_sha256": "915740f4bbdfa2f2e64db8b3c017f8e0fa0b31189a85e56fbb0964b2961ebe92",
+        "checkpoint_sha256": "d577bc5680c1b9287dfacc520d8634eea0ba476452f01567d65be35230ac8656"
+      }
+    },
+    {
+      "source": "answer/370/train/R0-native96-11103-680-training.json",
+      "metadata": {
+        "recipe": "R0",
+        "layout": "native96",
+        "seed": 11103,
+        "step": 680,
+        "objective": "ordinary-answer-replay",
+        "counts": {
+          "supervised": 263243,
+          "shared_language": 248370,
+          "matched_language:answer": 12750,
+          "padded_teacher_tokens": 4455360,
+          "teacher_forwards": 2210,
+          "actual_input_tokens": 2077423,
+          "squad:qa": 763,
+          "squad:continuation": 680,
+          "squad:reconstruction": 680
+        },
+        "curve": [
+          [
+            64,
+            1.6882359981536865
+          ],
+          [
+            128,
+            1.8217103481292725
+          ],
+          [
+            192,
+            1.7808974981307983
+          ],
+          [
+            256,
+            0.653450608253479
+          ],
+          [
+            320,
+            0.8231891989707947
+          ],
+          [
+            384,
+            1.231310248374939
+          ],
+          [
+            448,
+            1.3972522020339966
+          ],
+          [
+            512,
+            0.7168505191802979
+          ],
+          [
+            576,
+            2.1171019077301025
+          ],
+          [
+            640,
+            0.682439386844635
+          ],
+          [
+            680,
+            0.7722861766815186
+          ]
+        ],
+        "microbatch": 8,
+        "wall_s": 3557.7826367598027,
+        "teacher_s": 786.078703738749,
+        "trainable_parameters": 9483264,
+        "peak_training_bytes": 19616089600,
+        "schedule_sha256": "915740f4bbdfa2f2e64db8b3c017f8e0fa0b31189a85e56fbb0964b2961ebe92",
+        "checkpoint_sha256": "da73defffac2106682457c9d48f9fd0a04ab72b0dd0c4edc4e7e6125fa96989d"
+      }
+    },
+    {
+      "source": "answer/370/train/R05-bass96-11103-680-training.json",
+      "metadata": {
+        "recipe": "R05",
+        "layout": "bass96",
+        "seed": 11103,
+        "step": 680,
+        "objective": "ordinary-answer-replay",
+        "counts": {
+          "supervised": 263243,
+          "shared_language": 248370,
+          "retention:answer": 12750,
+          "padded_teacher_tokens": 4455360,
+          "teacher_forwards": 2210,
+          "actual_input_tokens": 2077423,
+          "squad:qa": 763,
+          "squad:continuation": 680,
+          "squad:reconstruction": 680
+        },
+        "curve": [
+          [
+            64,
+            1.5543915033340454
+          ],
+          [
+            128,
+            1.737391471862793
+          ],
+          [
+            192,
+            1.650462031364441
+          ],
+          [
+            256,
+            0.6391867995262146
+          ],
+          [
+            320,
+            0.8702698349952698
+          ],
+          [
+            384,
+            1.0741146802902222
+          ],
+          [
+            448,
+            1.4140145778656006
+          ],
+          [
+            512,
+            0.6761620044708252
+          ],
+          [
+            576,
+            2.0270228385925293
+          ],
+          [
+            640,
+            0.674957811832428
+          ],
+          [
+            680,
+            0.6720156073570251
+          ]
+        ],
+        "microbatch": 8,
+        "wall_s": 3579.468314752914,
+        "teacher_s": 782.3078808356076,
+        "trainable_parameters": 9483264,
+        "peak_training_bytes": 19856817664,
+        "schedule_sha256": "0bd36f7e7b4d1079bebeafe84d389bd701262250892a82b584da8193dd961eed",
+        "checkpoint_sha256": "af181114bec822416f02faa4b189e35e316232252d78b1b292d809af7164c26b"
+      }
+    },
+    {
+      "source": "answer/370/train/R05-full96-11103-680-training.json",
+      "metadata": {
+        "recipe": "R05",
+        "layout": "full96",
+        "seed": 11103,
+        "step": 680,
+        "objective": "ordinary-answer-replay",
+        "counts": {
+          "supervised": 263243,
+          "shared_language": 248370,
+          "retention:answer": 12750,
+          "padded_teacher_tokens": 4455360,
+          "teacher_forwards": 2210,
+          "actual_input_tokens": 2077423,
+          "squad:qa": 763,
+          "squad:continuation": 680,
+          "squad:reconstruction": 680
+        },
+        "curve": [
+          [
+            64,
+            1.5220656394958496
+          ],
+          [
+            128,
+            1.7397466897964478
+          ],
+          [
+            192,
+            1.6395665407180786
+          ],
+          [
+            256,
+            0.5874221324920654
+          ],
+          [
+            320,
+            0.7697817087173462
+          ],
+          [
+            384,
+            1.1633763313293457
+          ],
+          [
+            448,
+            1.4859470129013062
+          ],
+          [
+            512,
+            0.6961821913719177
+          ],
+          [
+            576,
+            2.066985607147217
+          ],
+          [
+            640,
+            0.6657894253730774
+          ],
+          [
+            680,
+            0.6870769262313843
+          ]
+        ],
+        "microbatch": 8,
+        "wall_s": 3577.4413138572127,
+        "teacher_s": 773.376201572828,
+        "trainable_parameters": 9483264,
+        "peak_training_bytes": 20645871104,
+        "schedule_sha256": "0bd36f7e7b4d1079bebeafe84d389bd701262250892a82b584da8193dd961eed",
+        "checkpoint_sha256": "d40e89ee997aa7fb24d72715db9fdad8661c444952a5db28ff1fd3a552be1117"
+      }
+    },
+    {
+      "source": "answer/370/train/R05-native96-11103-680-training.json",
+      "metadata": {
+        "recipe": "R05",
+        "layout": "native96",
+        "seed": 11103,
+        "step": 680,
+        "objective": "ordinary-answer-replay",
+        "counts": {
+          "supervised": 263243,
+          "shared_language": 248370,
+          "retention:answer": 12750,
+          "padded_teacher_tokens": 4455360,
+          "teacher_forwards": 2210,
+          "actual_input_tokens": 2077423,
+          "squad:qa": 763,
+          "squad:continuation": 680,
+          "squad:reconstruction": 680
+        },
+        "curve": [
+          [
+            64,
+            1.5890965461730957
+          ],
+          [
+            128,
+            1.8076578378677368
+          ],
+          [
+            192,
+            1.7813496589660645
+          ],
+          [
+            256,
+            0.6367379426956177
+          ],
+          [
+            320,
+            0.8316099047660828
+          ],
+          [
+            384,
+            1.2150434255599976
+          ],
+          [
+            448,
+            1.3728606700897217
+          ],
+          [
+            512,
+            0.7078431844711304
+          ],
+          [
+            576,
+            2.1210460662841797
+          ],
+          [
+            640,
+            0.6877602934837341
+          ],
+          [
+            680,
+            0.7745846509933472
+          ]
+        ],
+        "microbatch": 8,
+        "wall_s": 3523.988266753964,
+        "teacher_s": 776.1304721115157,
+        "trainable_parameters": 9483264,
+        "peak_training_bytes": 19616089600,
+        "schedule_sha256": "0bd36f7e7b4d1079bebeafe84d389bd701262250892a82b584da8193dd961eed",
+        "checkpoint_sha256": "c70516cfeb4368ad826c7e6e589dc59c0ec029d1fd4302968629dab4a7b96733"
+      }
+    },
+    {
+      "source": "ghost/370/train/B-native96-10101-ordinary-2732-training.json",
+      "metadata": {
+        "recipe": "B",
+        "layout": "native96",
+        "objective": "ordinary",
+        "seed": 10101,
+        "step": 2732,
+        "counts": {
+          "shared_language": 1049088,
+          "actual_input_tokens": 1495713,
+          "supervised": 1057624,
+          "padded_teacher_tokens": 2289664,
+          "teacher_forwards": 2732,
+          "squad:qa": 3072,
+          "squad:continuation": 2732,
+          "squad:reconstruction": 2732
+        },
+        "teacher_s": 615.4163900082931,
+        "wall_s": 2948.457136738114,
+        "trainable_parameters": 9483264,
+        "peak_training_bytes": 12690135040,
+        "curve": [
+          [
+            128,
+            1.811954379081726
+          ],
+          [
+            256,
+            0.815400242805481
+          ],
+          [
+            384,
+            1.4238251447677612
+          ],
+          [
+            512,
+            0.8561378717422485
+          ],
+          [
+            640,
+            1.3868019580841064
+          ],
+          [
+            768,
+            0.6289030313491821
+          ],
+          [
+            896,
+            1.1983284950256348
+          ],
+          [
+            1024,
+            0.797248363494873
+          ],
+          [
+            1152,
+            1.0409297943115234
+          ],
+          [
+            1280,
+            0.7360284328460693
+          ],
+          [
+            1408,
+            0.4658440053462982
+          ],
+          [
+            1536,
+            0.5192540287971497
+          ],
+          [
+            1664,
+            0.7914093136787415
+          ],
+          [
+            1792,
+            0.878369927406311
+          ],
+          [
+            1920,
+            0.8504996299743652
+          ],
+          [
+            2048,
+            1.3830400705337524
+          ],
+          [
+            2176,
+            0.7622589468955994
+          ],
+          [
+            2304,
+            0.7383376359939575
+          ],
+          [
+            2432,
+            1.2844761610031128
+          ],
+          [
+            2560,
+            0.805479884147644
+          ],
+          [
+            2688,
+            0.48762649297714233
+          ],
+          [
+            2732,
+            0.8052228689193726
+          ]
+        ],
+        "schedule_sha256": "65b04176541464ef47fb15a595ff638163b81d2174bcfec1c99747791f4f489b",
+        "checkpoint_sha256": "54e51629ed123c42e8d5327bf4b8e86be0c97ee688ac794e630cdc31d68236b2"
+      }
+    }
+  ],
+  "checkpointed_supervision_counts": {
+    "shared_language": 13516588,
+    "actual_input_tokens": 30578676,
+    "supervised": 14247686,
+    "padded_teacher_tokens": 54243968,
+    "teacher_forwards": 45984,
+    "squad:qa": 39053,
+    "squad:continuation": 34764,
+    "squad:reconstruction": 34764,
+    "retention:synthetic_sequence": 539648,
+    "extra_language": 6369,
+    "matched_language:answer": 38250,
+    "retention:answer": 38250
+  },
+  "within_recipe_checks": [
+    {
+      "group": [
+        "answer/370/train",
+        "R0",
+        11103,
+        84,
+        "ordinary-answer-replay",
+        "96"
+      ],
+      "sources": [
+        "answer/370/train/R0-bass96-11103-84-training.json",
+        "answer/370/train/R0-full96-11103-84-training.json",
+        "answer/370/train/R0-native96-11103-84-training.json"
+      ],
+      "counts_equal": true,
+      "schedule_sha_equal": true,
+      "trainable_parameters_equal": true
+    },
+    {
+      "group": [
+        "answer/370/train",
+        "R0",
+        11103,
+        680,
+        "ordinary-answer-replay",
+        "96"
+      ],
+      "sources": [
+        "answer/370/train/R0-bass96-11103-680-training.json",
+        "answer/370/train/R0-full96-11103-680-training.json",
+        "answer/370/train/R0-native96-11103-680-training.json"
+      ],
+      "counts_equal": true,
+      "schedule_sha_equal": true,
+      "trainable_parameters_equal": true
+    },
+    {
+      "group": [
+        "answer/370/train",
+        "R05",
+        11103,
+        84,
+        "ordinary-answer-replay",
+        "96"
+      ],
+      "sources": [
+        "answer/370/train/R05-bass96-11103-84-training.json",
+        "answer/370/train/R05-full96-11103-84-training.json",
+        "answer/370/train/R05-native96-11103-84-training.json"
+      ],
+      "counts_equal": true,
+      "schedule_sha_equal": true,
+      "trainable_parameters_equal": true
+    },
+    {
+      "group": [
+        "answer/370/train",
+        "R05",
+        11103,
+        680,
+        "ordinary-answer-replay",
+        "96"
+      ],
+      "sources": [
+        "answer/370/train/R05-bass96-11103-680-training.json",
+        "answer/370/train/R05-full96-11103-680-training.json",
+        "answer/370/train/R05-native96-11103-680-training.json"
+      ],
+      "counts_equal": true,
+      "schedule_sha_equal": true,
+      "trainable_parameters_equal": true
+    },
+    {
+      "group": [
+        "capacity/370/train",
+        "B",
+        11101,
+        84,
+        "ordinary",
+        "64"
+      ],
+      "sources": [
+        "capacity/370/train/B-bass64-11101-ordinary-84-training.json",
+        "capacity/370/train/B-full64-11101-ordinary-84-training.json",
+        "capacity/370/train/B-native64-11101-ordinary-84-training.json"
+      ],
+      "counts_equal": true,
+      "schedule_sha_equal": true,
+      "trainable_parameters_equal": true
+    },
+    {
+      "group": [
+        "capacity/370/train",
+        "B",
+        11101,
+        680,
+        "ordinary",
+        "64"
+      ],
+      "sources": [
+        "capacity/370/train/B-bass64-11101-ordinary-680-training.json",
+        "capacity/370/train/B-full64-11101-ordinary-680-training.json",
+        "capacity/370/train/B-native64-11101-ordinary-680-training.json"
+      ],
+      "counts_equal": true,
+      "schedule_sha_equal": true,
+      "trainable_parameters_equal": true
+    },
+    {
+      "group": [
+        "capacity/370/train",
+        "B",
+        11101,
+        2732,
+        "ordinary",
+        "64"
+      ],
+      "sources": [
+        "capacity/370/train/B-bass64-11101-ordinary-2732-training.json",
+        "capacity/370/train/B-full64-11101-ordinary-2732-training.json",
+        "capacity/370/train/B-native64-11101-ordinary-2732-training.json"
+      ],
+      "counts_equal": true,
+      "schedule_sha_equal": true,
+      "trainable_parameters_equal": true
+    },
+    {
+      "group": [
+        "capacity/370/train",
+        "P10",
+        11101,
+        84,
+        "ordinary",
+        "64"
+      ],
+      "sources": [
+        "capacity/370/train/P10-bass64-11101-ordinary-84-training.json",
+        "capacity/370/train/P10-full64-11101-ordinary-84-training.json",
+        "capacity/370/train/P10-native64-11101-ordinary-84-training.json"
+      ],
+      "counts_equal": true,
+      "schedule_sha_equal": true,
+      "trainable_parameters_equal": true
+    },
+    {
+      "group": [
+        "capacity/370/train",
+        "P10",
+        11101,
+        680,
+        "ordinary",
+        "64"
+      ],
+      "sources": [
+        "capacity/370/train/P10-bass64-11101-ordinary-680-training.json",
+        "capacity/370/train/P10-full64-11101-ordinary-680-training.json",
+        "capacity/370/train/P10-native64-11101-ordinary-680-training.json"
+      ],
+      "counts_equal": true,
+      "schedule_sha_equal": true,
+      "trainable_parameters_equal": true
+    },
+    {
+      "group": [
+        "capacity/370/train",
+        "P10",
+        11101,
+        2732,
+        "ordinary",
+        "64"
+      ],
+      "sources": [
+        "capacity/370/train/P10-bass64-11101-ordinary-2732-training.json",
+        "capacity/370/train/P10-full64-11101-ordinary-2732-training.json",
+        "capacity/370/train/P10-native64-11101-ordinary-2732-training.json"
+      ],
+      "counts_equal": true,
+      "schedule_sha_equal": true,
+      "trainable_parameters_equal": true
+    },
+    {
+      "group": [
+        "recovery/370/spectrum",
+        "B",
+        11101,
+        84,
+        "ordinary",
+        "64"
+      ],
+      "sources": [
+        "recovery/370/spectrum/B-bass64-11101-ordinary-84-training.json",
+        "recovery/370/spectrum/B-full64-11101-ordinary-84-training.json",
+        "recovery/370/spectrum/B-native64-11101-ordinary-84-training.json"
+      ],
+      "counts_equal": true,
+      "schedule_sha_equal": true,
+      "trainable_parameters_equal": true
+    },
+    {
+      "group": [
+        "recovery/370/spectrum",
+        "B",
+        11101,
+        680,
+        "ordinary",
+        "64"
+      ],
+      "sources": [
+        "recovery/370/spectrum/B-bass64-11101-ordinary-680-training.json",
+        "recovery/370/spectrum/B-full64-11101-ordinary-680-training.json",
+        "recovery/370/spectrum/B-native64-11101-ordinary-680-training.json"
+      ],
+      "counts_equal": true,
+      "schedule_sha_equal": true,
+      "trainable_parameters_equal": true
+    },
+    {
+      "group": [
+        "recovery/370/spectrum",
+        "P10",
+        11101,
+        84,
+        "ordinary",
+        "64"
+      ],
+      "sources": [
+        "recovery/370/spectrum/P10-bass64-11101-ordinary-84-training.json",
+        "recovery/370/spectrum/P10-full64-11101-ordinary-84-training.json",
+        "recovery/370/spectrum/P10-native64-11101-ordinary-84-training.json"
+      ],
+      "counts_equal": true,
+      "schedule_sha_equal": true,
+      "trainable_parameters_equal": true
+    },
+    {
+      "group": [
+        "recovery/370/spectrum",
+        "P10",
+        11101,
+        680,
+        "ordinary",
+        "64"
+      ],
+      "sources": [
+        "recovery/370/spectrum/P10-bass64-11101-ordinary-680-training.json",
+        "recovery/370/spectrum/P10-full64-11101-ordinary-680-training.json",
+        "recovery/370/spectrum/P10-native64-11101-ordinary-680-training.json"
+      ],
+      "counts_equal": true,
+      "schedule_sha_equal": true,
+      "trainable_parameters_equal": true
+    },
+    {
+      "group": [
+        "recovery/370/train",
+        "A",
+        11101,
+        84,
+        "ordinary",
+        "96"
+      ],
+      "sources": [
+        "recovery/370/train/A-bass96-11101-ordinary-84-training.json",
+        "recovery/370/train/A-full96-11101-ordinary-84-training.json",
+        "recovery/370/train/A-native96-11101-ordinary-84-training.json"
+      ],
+      "counts_equal": true,
+      "schedule_sha_equal": true,
+      "trainable_parameters_equal": true
+    },
+    {
+      "group": [
+        "recovery/370/train",
+        "A",
+        11101,
+        680,
+        "ordinary",
+        "96"
+      ],
+      "sources": [
+        "recovery/370/train/A-bass96-11101-ordinary-680-training.json",
+        "recovery/370/train/A-full96-11101-ordinary-680-training.json",
+        "recovery/370/train/A-native96-11101-ordinary-680-training.json"
+      ],
+      "counts_equal": true,
+      "schedule_sha_equal": true,
+      "trainable_parameters_equal": true
+    },
+    {
+      "group": [
+        "recovery/370/train",
+        "B",
+        11101,
+        84,
+        "ordinary",
+        "96"
+      ],
+      "sources": [
+        "recovery/370/train/B-bass96-11101-ordinary-84-training.json",
+        "recovery/370/train/B-full96-11101-ordinary-84-training.json",
+        "recovery/370/train/B-native96-11101-ordinary-84-training.json"
+      ],
+      "counts_equal": true,
+      "schedule_sha_equal": true,
+      "trainable_parameters_equal": true
+    },
+    {
+      "group": [
+        "recovery/370/train",
+        "B",
+        11101,
+        680,
+        "ordinary",
+        "96"
+      ],
+      "sources": [
+        "recovery/370/train/B-bass96-11101-ordinary-680-training.json",
+        "recovery/370/train/B-full96-11101-ordinary-680-training.json",
+        "recovery/370/train/B-native96-11101-ordinary-680-training.json"
+      ],
+      "counts_equal": true,
+      "schedule_sha_equal": true,
+      "trainable_parameters_equal": true
+    },
+    {
+      "group": [
+        "recovery/370/train",
+        "P05",
+        11101,
+        84,
+        "ordinary",
+        "96"
+      ],
+      "sources": [
+        "recovery/370/train/P05-bass96-11101-ordinary-84-training.json",
+        "recovery/370/train/P05-full96-11101-ordinary-84-training.json",
+        "recovery/370/train/P05-native96-11101-ordinary-84-training.json"
+      ],
+      "counts_equal": true,
+      "schedule_sha_equal": true,
+      "trainable_parameters_equal": true
+    },
+    {
+      "group": [
+        "recovery/370/train",
+        "P05",
+        11101,
+        680,
+        "ordinary",
+        "96"
+      ],
+      "sources": [
+        "recovery/370/train/P05-bass96-11101-ordinary-680-training.json",
+        "recovery/370/train/P05-full96-11101-ordinary-680-training.json",
+        "recovery/370/train/P05-native96-11101-ordinary-680-training.json"
+      ],
+      "counts_equal": true,
+      "schedule_sha_equal": true,
+      "trainable_parameters_equal": true
+    },
+    {
+      "group": [
+        "recovery/370/train",
+        "P10",
+        11101,
+        84,
+        "ordinary",
+        "96"
+      ],
+      "sources": [
+        "recovery/370/train/P10-bass96-11101-ordinary-84-training.json",
+        "recovery/370/train/P10-full96-11101-ordinary-84-training.json",
+        "recovery/370/train/P10-native96-11101-ordinary-84-training.json"
+      ],
+      "counts_equal": true,
+      "schedule_sha_equal": true,
+      "trainable_parameters_equal": true
+    },
+    {
+      "group": [
+        "recovery/370/train",
+        "P10",
+        11101,
+        680,
+        "ordinary",
+        "96"
+      ],
+      "sources": [
+        "recovery/370/train/P10-bass96-11101-ordinary-680-training.json",
+        "recovery/370/train/P10-full96-11101-ordinary-680-training.json",
+        "recovery/370/train/P10-native96-11101-ordinary-680-training.json"
+      ],
+      "counts_equal": true,
+      "schedule_sha_equal": true,
+      "trainable_parameters_equal": true
+    }
+  ],
+  "all_observed_within_recipe_checks_pass": true,
+  "scope": "Highest saved step per output-directory/recipe/layout/seed/objective; separate restarted jobs count separately. Running steps after the latest artifact and interrupted runs without artifacts are not reconstructed. Teacher-forward time is a component of training elapsed time, not an additional process clock. Different jobs may overlap on the same device; runtime comparisons require their contention records. Count fields use different denominators and are not all summable. Training wall_s starts after model/optimizer construction; process clocks additionally include startup. Teacher_s is a synchronized host-section measurement, not exclusive device-kernel time. Equal supervised positions do not imply equal input/teacher compute."
+}

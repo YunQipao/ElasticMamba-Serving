@@ -1,0 +1,24 @@
+{
+  "model": "ut-enyac/quamba2-370m-w8a8",
+  "revision": "92fe1bb9e283ab39c24440f3d0edb1109ccf3387",
+  "files": [
+    {
+      "file": "config.json",
+      "bytes": 517,
+      "sha256": "7c96e46920b70aef0703d89a7089890ede77e2f393e86dbbab633ae14ec43e9d"
+    },
+    {
+      "file": "license.txt",
+      "bytes": 11273,
+      "sha256": "4f0b80f3a6831bc2860748e924fa87acfa967d1359a8f89dd9bbca2b98d7d1ae"
+    },
+    {
+      "file": "pytorch_model.bin",
+      "bytes": 421783264,
+      "sha256": "d312c538b729c052fd9e67baf30351df2e243a6ce4ad55d3e3cdc437abcd2ca6"
+    }
+  ],
+  "server_sha256_verified": true,
+  "actual_cached_prefill_and_8_decode_finite": true,
+  "local_temporary_weight_cleanup": "only this run newly downloaded weight file, after hash and load checks"
+}

@@ -1,0 +1,205 @@
+{
+  "scope": "Legacy same-binary interpreter-path attempt; stricter final physical executor is separate. Missing benchmark means gate rejection, not missing speedup. Top1 is not an acceptance criterion.",
+  "attempts": [
+    {
+      "layout": "bass96",
+      "checkpoint_sha256": "759e2d1caf4c34b1f1672ba2eeeb6366faca9820e6b2f83bd606274793c57286",
+      "passed": false,
+      "benchmark_present": false,
+      "prefill": [
+        {
+          "max_abs": 0.05432701110839844,
+          "relative_l2": 0.0008540121315569578,
+          "allclose": false,
+          "kl_reference_to_candidate": 1.2247007257745389e-06,
+          "top1_agreement": 1.0
+        },
+        {
+          "max_abs": 0.0644068717956543,
+          "relative_l2": 0.0008212335620771611,
+          "allclose": false,
+          "kl_reference_to_candidate": 8.982494532831992e-07,
+          "top1_agreement": 1.0
+        }
+      ]
+    },
+    {
+      "layout": "bass96",
+      "checkpoint_sha256": "759e2d1caf4c34b1f1672ba2eeeb6366faca9820e6b2f83bd606274793c57286",
+      "passed": false,
+      "benchmark_present": false,
+      "prefill": [
+        {
+          "max_abs": 0.055980682373046875,
+          "relative_l2": 0.0008669544224846795,
+          "allclose": false,
+          "kl_reference_to_candidate": 1.2338284577805315e-06,
+          "top1_agreement": 1.0
+        },
+        {
+          "max_abs": 0.05375480651855469,
+          "relative_l2": 0.0007717499710937631,
+          "allclose": false,
+          "kl_reference_to_candidate": 8.597146624936184e-07,
+          "top1_agreement": 1.0
+        }
+      ]
+    },
+    {
+      "layout": "bass96",
+      "checkpoint_sha256": "759e2d1caf4c34b1f1672ba2eeeb6366faca9820e6b2f83bd606274793c57286",
+      "passed": false,
+      "benchmark_present": false,
+      "prefill": [
+        {
+          "max_abs": 0.05432701110839844,
+          "relative_l2": 0.0008544789536582357,
+          "allclose": false,
+          "kl_reference_to_candidate": 1.201708122983571e-06,
+          "top1_agreement": 1.0
+        },
+        {
+          "max_abs": 0.0644068717956543,
+          "relative_l2": 0.000837456910779246,
+          "allclose": false,
+          "kl_reference_to_candidate": 9.10283001114129e-07,
+          "top1_agreement": 1.0
+        }
+      ]
+    },
+    {
+      "layout": "full96",
+      "checkpoint_sha256": "b6a95f42829d02b201198488bde7ac988a026b15fee98e37a9bfc0ac3c96bfcf",
+      "passed": false,
+      "benchmark_present": false,
+      "prefill": [
+        {
+          "max_abs": 0.061786651611328125,
+          "relative_l2": 0.000894249962908291,
+          "allclose": false,
+          "kl_reference_to_candidate": 1.0953058170648738e-06,
+          "top1_agreement": 1.0
+        },
+        {
+          "max_abs": 0.061328887939453125,
+          "relative_l2": 0.0008561091509838845,
+          "allclose": false,
+          "kl_reference_to_candidate": 8.04359423288518e-07,
+          "top1_agreement": 1.0
+        }
+      ]
+    },
+    {
+      "layout": "full96",
+      "checkpoint_sha256": "b6a95f42829d02b201198488bde7ac988a026b15fee98e37a9bfc0ac3c96bfcf",
+      "passed": false,
+      "benchmark_present": false,
+      "prefill": [
+        {
+          "max_abs": 0.061786651611328125,
+          "relative_l2": 0.0008968638769055899,
+          "allclose": false,
+          "kl_reference_to_candidate": 1.0960529690787562e-06,
+          "top1_agreement": 1.0
+        },
+        {
+          "max_abs": 0.061328887939453125,
+          "relative_l2": 0.0008396680532595512,
+          "allclose": false,
+          "kl_reference_to_candidate": 7.951674191879791e-07,
+          "top1_agreement": 1.0
+        }
+      ]
+    },
+    {
+      "layout": "full96",
+      "checkpoint_sha256": "b6a95f42829d02b201198488bde7ac988a026b15fee98e37a9bfc0ac3c96bfcf",
+      "passed": false,
+      "benchmark_present": false,
+      "prefill": [
+        {
+          "max_abs": 0.06394577026367188,
+          "relative_l2": 0.0009128441911676548,
+          "allclose": false,
+          "kl_reference_to_candidate": 1.0759626404620393e-06,
+          "top1_agreement": 1.0
+        },
+        {
+          "max_abs": 0.06165313720703125,
+          "relative_l2": 0.0008552067832362707,
+          "allclose": false,
+          "kl_reference_to_candidate": 7.984135333402928e-07,
+          "top1_agreement": 1.0
+        }
+      ]
+    },
+    {
+      "layout": "native96",
+      "checkpoint_sha256": "25a42f809f8ce6b7b156913526495bfdad6e3a195b78bfba280231dece11e91c",
+      "passed": false,
+      "benchmark_present": false,
+      "prefill": [
+        {
+          "max_abs": 0.05532264709472656,
+          "relative_l2": 0.0008623694948570105,
+          "allclose": false,
+          "kl_reference_to_candidate": 1.2375742734661874e-06,
+          "top1_agreement": 1.0
+        },
+        {
+          "max_abs": 0.056430816650390625,
+          "relative_l2": 0.0007673775166041581,
+          "allclose": false,
+          "kl_reference_to_candidate": 8.61326727550531e-07,
+          "top1_agreement": 1.0
+        }
+      ]
+    },
+    {
+      "layout": "native96",
+      "checkpoint_sha256": "25a42f809f8ce6b7b156913526495bfdad6e3a195b78bfba280231dece11e91c",
+      "passed": false,
+      "benchmark_present": false,
+      "prefill": [
+        {
+          "max_abs": 0.05532264709472656,
+          "relative_l2": 0.0008599048196335362,
+          "allclose": false,
+          "kl_reference_to_candidate": 1.2461435699441688e-06,
+          "top1_agreement": 1.0
+        },
+        {
+          "max_abs": 0.056430816650390625,
+          "relative_l2": 0.0007850524382697944,
+          "allclose": false,
+          "kl_reference_to_candidate": 8.626429096509076e-07,
+          "top1_agreement": 1.0
+        }
+      ]
+    },
+    {
+      "layout": "native96",
+      "checkpoint_sha256": "25a42f809f8ce6b7b156913526495bfdad6e3a195b78bfba280231dece11e91c",
+      "passed": false,
+      "benchmark_present": false,
+      "prefill": [
+        {
+          "max_abs": 0.05739021301269531,
+          "relative_l2": 0.00084933374185327,
+          "allclose": false,
+          "kl_reference_to_candidate": 1.1569085953082324e-06,
+          "top1_agreement": 1.0
+        },
+        {
+          "max_abs": 0.05693244934082031,
+          "relative_l2": 0.000761014335659775,
+          "allclose": false,
+          "kl_reference_to_candidate": 8.411836317130241e-07,
+          "top1_agreement": 1.0
+        }
+      ]
+    }
+  ],
+  "all_nine_fp32_rejected": true,
+  "diagnosis": "Legacy runner did not set TRITON_F32_DEFAULT. Final queued executor explicitly sets ieee; causality or correction remains unconfirmed until actual final gates."
+}

@@ -1,0 +1,14 @@
+{
+  "values": {
+    "R0": {
+      "qa": 0.6875,
+      "memory": 0.8715277777777778
+    },
+    "R05": {
+      "qa": 0.7,
+      "memory": 0.96875
+    }
+  },
+  "advance": true,
+  "scope": "Development promotion only; separate confirmation required"
+}

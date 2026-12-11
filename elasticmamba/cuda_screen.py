@@ -205,6 +205,8 @@ def benchmark(model, all_ids, split, repetitions):
     passed = all(map(passes, step_metrics)) and all(map(passes, gate["cache"]))
     del eager_logits, eager_cache, graph_cache
     measurements = {"eager": [], "graph": []}
+    preparation_peak_allocated = torch.cuda.max_memory_allocated()
+    preparation_peak_reserved = torch.cuda.max_memory_reserved()
     torch.cuda.reset_peak_memory_stats()
     for repeat in range(repetitions):
         modes = [("eager", step), ("graph", replay)] if repeat % 2 == 0 else [("graph", replay), ("eager", step)]
@@ -225,7 +227,10 @@ def benchmark(model, all_ids, split, repetitions):
             "graph_capture_allocator_delta_bytes": graph_delta,
             "graph_pass": passed, "timing": measurements, "weight_bytes": sum(sizes.values()),
             "cache_bytes": cache_size, "peak_allocated_mixed_process": torch.cuda.max_memory_allocated(),
-            "peak_reserved_mixed_process": torch.cuda.max_memory_reserved()}
+            "peak_reserved_mixed_process": torch.cuda.max_memory_reserved(),
+            "process_lifetime_peak_allocated_bytes": max(preparation_peak_allocated, torch.cuda.max_memory_allocated()),
+            "process_lifetime_peak_reserved_bytes": max(preparation_peak_reserved, torch.cuda.max_memory_reserved()),
+            "peak_scope": "lifetime includes initialization, reference verification and capture; legacy mixed_process fields cover timed inference phase"}
 
 
 @torch.inference_mode()

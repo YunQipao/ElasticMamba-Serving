@@ -1,0 +1,89 @@
+{
+  "fixture_sha256": "c9b3fffcdbf29ef0c9c3a10802a812d31d7eb9bbd366da5537e2216f3deacab7",
+  "tokenizer_sha256": "c24618a1b3e6a38167beff1c72cffd126c3a66254347304b50547d12c5f25624",
+  "sources": {
+    "naturalquestions": {
+      "items": 128,
+      "clusters": 128,
+      "target_tokens": {
+        "1": 36,
+        "2": 32,
+        "3": 30,
+        "4": 12,
+        "5": 5,
+        "6": 8,
+        "7": 2,
+        "8": 3
+      },
+      "answer_and_foil_classes": {
+        "capitalized": 52,
+        "lexical": 68,
+        "numeric": 1,
+        "year": 7
+      },
+      "verbatim_exact_length_type_matched_foils": 384,
+      "foil_offsets": {
+        "first_half": 186,
+        "second_half": 198
+      },
+      "skipped": {
+        "insufficient_matched_foils": 809,
+        "observed_shingle": 18,
+        "question": 103,
+        "document_or_cluster": 1
+      },
+      "release": "https://s3.us-east-2.amazonaws.com/mrqa/release/v2/dev/NaturalQuestionsShort.jsonl.gz",
+      "sha256": "2ba8b2181b520f81b49d62c0e4a23819f33d5dec0e8cf4a623edcda0feb73530",
+      "conditions": {
+        "correct": 128,
+        "none": 128,
+        "unrelated": 128,
+        "far": 128,
+        "counterfactual": 128
+      }
+    },
+    "triviaqa": {
+      "items": 128,
+      "clusters": 128,
+      "target_tokens": {
+        "1": 55,
+        "2": 45,
+        "3": 21,
+        "4": 5,
+        "5": 2
+      },
+      "answer_and_foil_classes": {
+        "capitalized": 67,
+        "lexical": 56,
+        "year": 2,
+        "numeric": 3
+      },
+      "verbatim_exact_length_type_matched_foils": 384,
+      "foil_offsets": {
+        "first_half": 202,
+        "second_half": 182
+      },
+      "skipped": {
+        "insufficient_matched_foils": 891,
+        "observed_shingle": 51,
+        "document_or_cluster": 2
+      },
+      "release": "https://s3.us-east-2.amazonaws.com/mrqa/release/v2/dev/TriviaQA-web.jsonl.gz",
+      "sha256": "faf8add436de5a5fa81071a4e7190850d7e9a20acc811439e8a127ba8ec25640",
+      "conditions": {
+        "correct": 128,
+        "none": 128,
+        "unrelated": 128,
+        "far": 128,
+        "counterfactual": 127
+      }
+    }
+  },
+  "samples_use_model_scores": false,
+  "excluded_clusters": 2402,
+  "cluster_overlap": 0,
+  "primary_sha256": "7f86fc475062b33870f0e25706cd8307fa358abd3b72b9e9b9bb5df93bc075d1",
+  "hard_sha256": "f1219ca070e56eaa7a7a9faf0f033f34ee76e5da73d1ae4b2ddb19b57eb48ab1",
+  "counterfactual": "swap two matched verbatim passage spans in place; synthetic edit",
+  "continuous": "append natural previous question and its reference answer"
+}

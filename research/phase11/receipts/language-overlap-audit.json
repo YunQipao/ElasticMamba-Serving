@@ -1,0 +1,34 @@
+{
+  "language_training_streams": 5,
+  "language_training_tokens": 680198,
+  "scope": "Read-only execution-side exact token-window audit; no sample removal or endpoint changes; no pretraining contamination guarantee",
+  "fixtures": {
+    "primary": {
+      "sha256": "c1fef1d4d4884c542d994335736d1da01bb8a374634fb65b2297786328132d94",
+      "overlap_by_window_tokens": {
+        "16": {
+          "documents_with_any_exact_token_overlap": 0,
+          "total_documents": 640
+        },
+        "32": {
+          "documents_with_any_exact_token_overlap": 0,
+          "total_documents": 640
+        }
+      }
+    },
+    "secondary": {
+      "sha256": "c9b3fffcdbf29ef0c9c3a10802a812d31d7eb9bbd366da5537e2216f3deacab7",
+      "overlap_by_window_tokens": {
+        "16": {
+          "documents_with_any_exact_token_overlap": 0,
+          "total_documents": 256
+        },
+        "32": {
+          "documents_with_any_exact_token_overlap": 0,
+          "total_documents": 256
+        }
+      }
+    }
+  },
+  "language_bank_sha256": "ea0221cb0a4d63c3a75988ad50d55e65df4731b00e63b01f21603d328ffdf952"
+}

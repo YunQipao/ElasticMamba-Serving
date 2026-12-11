@@ -1,0 +1,126 @@
+{
+  "B-full96-10101-ordinary-2732": {
+    "counts": {
+      "language": {
+        "observations": 64,
+        "correct": null
+      },
+      "lambada": {
+        "observations": 192,
+        "correct": 107
+      }
+    },
+    "versus_original": {
+      "language": {
+        "all": {
+          "clusters": 23,
+          "mean": 0.003608522265429658,
+          "lo": -0.007716753815395246,
+          "hi": 0.01698803896489344
+        }
+      },
+      "lambada": {
+        "all": {
+          "clusters": 192,
+          "mean": -0.010416666666666666,
+          "lo": -0.057291666666666664,
+          "hi": 0.03125
+        }
+      }
+    },
+    "scope": "Historical diagnostic bank, not new language confirmation; six-contrast correction for three primary arms by two endpoints; language paired at source clusters, LAMBADA at document IDs."
+  },
+  "B-bass96-10101-ordinary-2732": {
+    "counts": {
+      "language": {
+        "observations": 64,
+        "correct": null
+      },
+      "lambada": {
+        "observations": 192,
+        "correct": 104
+      }
+    },
+    "versus_original": {
+      "language": {
+        "all": {
+          "clusters": 23,
+          "mean": 0.007523434979904101,
+          "lo": -0.00466348302681089,
+          "hi": 0.021133524979946056
+        }
+      },
+      "lambada": {
+        "all": {
+          "clusters": 192,
+          "mean": -0.026041666666666668,
+          "lo": -0.07291666666666667,
+          "hi": 0.015625
+        }
+      }
+    },
+    "scope": "Historical diagnostic bank, not new language confirmation; six-contrast correction for three primary arms by two endpoints; language paired at source clusters, LAMBADA at document IDs."
+  },
+  "B-native96-10101-ordinary-2732": {
+    "counts": {
+      "language": {
+        "observations": 64,
+        "correct": null
+      },
+      "lambada": {
+        "observations": 192,
+        "correct": 109
+      }
+    },
+    "versus_original": {
+      "language": {
+        "all": {
+          "clusters": 23,
+          "mean": 0.016214260617316057,
+          "lo": -0.0019926518273814292,
+          "hi": 0.03571717474123701
+        }
+      },
+      "lambada": {
+        "all": {
+          "clusters": 192,
+          "mean": 0.0,
+          "lo": -0.052083333333333336,
+          "hi": 0.052083333333333336
+        }
+      }
+    },
+    "scope": "Historical diagnostic bank, not new language confirmation; six-contrast correction for three primary arms by two endpoints; language paired at source clusters, LAMBADA at document IDs."
+  },
+  "original-full": {
+    "counts": {
+      "language": {
+        "observations": 64,
+        "correct": null
+      },
+      "lambada": {
+        "observations": 192,
+        "correct": 109
+      }
+    },
+    "versus_original": {
+      "language": {
+        "all": {
+          "clusters": 23,
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        }
+      },
+      "lambada": {
+        "all": {
+          "clusters": 192,
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        }
+      }
+    },
+    "scope": "Historical diagnostic bank, not new language confirmation; six-contrast correction for three primary arms by two endpoints; language paired at source clusters, LAMBADA at document IDs."
+  }
+}

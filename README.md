@@ -108,3 +108,11 @@ Phase 10 验证原生 State96/64 恢复、同字节非均匀秩及状态容量�
     python -m elasticmamba.phase10_prefix_efficiency --help
     python -m elasticmamba.phase10_stats --help
     python -m elasticmamba.phase10_figures --help
+
+## Phase 11 论文确认与功能保持
+
+[Phase 11 研究目录](research/phase11/)独立确认冻结的 370M 百万 Token State96 三臂。新 NQ/TriviaQA 各 320 个操作文档簇中，原生相对同训 BASS 的完整答案排序差为 −0.625 pp [−3.750,+2.500]、−0.938 pp [−4.062,+2.188]，两域均通过预设 −5 pp 门槛。相对适配 Full 的 TriviaQA 下界为 −5.625 pp，仍未确认非劣性；开放 EM 也不作全面等效主张。
+
+匹配训练遗忘、State64、强训练控制及检查点绑定资源复验分别记录。Tree Training 已覆盖普通共享状态路由，相关实现保留为附录。英文完整工作稿见 [paper/main.md](paper/main.md)，实际状态与范围以 [证据矩阵](research/phase11/PAPER_EVIDENCE_MATRIX.md) 为准。复现入口见 [RUNBOOK](research/phase11/RUNBOOK.md)。本分支不合并或覆盖历史研究分支。
+
+Phase11三轮90进程正式主矩阵通过原FP32、Graph、八文档概率与检查点绑定门禁。两个预指定b16形状相对同训BASS的Graph请求耗时降低12.03%和7.09%；活跃FP32缓存相对Full减少24.25%，同时披露较高的初始化及验证峰值。R05改善独立颜色召回，但QA及数字功能仍有取舍。来源审计及文章级敏感性不替换原冻结结果，详见[独立QA确认](research/phase11/INDEPENDENT_QA_CONFIRMATION.md)。

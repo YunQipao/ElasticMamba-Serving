@@ -1,0 +1,510 @@
+{
+  "jobs": {
+    "answer": {
+      "observed_process_wall_lower_s": 21685.243113279343,
+      "observed_process_wall_upper_s": 21709.542567014694,
+      "formal_child_wall_s": 0,
+      "formal_child_receipts": 0,
+      "observed_python_processes": 8,
+      "currently_observed_running": 0,
+      "interrupted_approximate": []
+    },
+    "answer-first": {
+      "observed_process_wall_lower_s": 0,
+      "observed_process_wall_upper_s": 0,
+      "formal_child_wall_s": 0,
+      "formal_child_receipts": 0,
+      "observed_python_processes": 0,
+      "currently_observed_running": 0,
+      "interrupted_approximate": [
+        {
+          "stage": "R0-full96",
+          "approximate_s": 170.19167709350586,
+          "scope": "status-file modification time, approximate only; not added to exact interval sum"
+        }
+      ]
+    },
+    "answer-second": {
+      "observed_process_wall_lower_s": 0,
+      "observed_process_wall_upper_s": 0,
+      "formal_child_wall_s": 0,
+      "formal_child_receipts": 0,
+      "observed_python_processes": 0,
+      "currently_observed_running": 0,
+      "interrupted_approximate": []
+    },
+    "answerfinal": {
+      "observed_process_wall_lower_s": 1382.0,
+      "observed_process_wall_upper_s": 1382.0,
+      "formal_child_wall_s": 0,
+      "formal_child_receipts": 0,
+      "observed_python_processes": 0,
+      "currently_observed_running": 0,
+      "interrupted_approximate": []
+    },
+    "baselines": {
+      "observed_process_wall_lower_s": 2086.441476583481,
+      "observed_process_wall_upper_s": 2087.6725554466248,
+      "formal_child_wall_s": 0,
+      "formal_child_receipts": 0,
+      "observed_python_processes": 37,
+      "currently_observed_running": 0,
+      "interrupted_approximate": []
+    },
+    "bindingpilot": {
+      "observed_process_wall_lower_s": 33.0,
+      "observed_process_wall_upper_s": 33.0,
+      "formal_child_wall_s": 0,
+      "formal_child_receipts": 0,
+      "observed_python_processes": 0,
+      "currently_observed_running": 0,
+      "interrupted_approximate": []
+    },
+    "cacheperf": {
+      "observed_process_wall_lower_s": 482.65336635056883,
+      "observed_process_wall_upper_s": 482.65336635056883,
+      "formal_child_wall_s": 482.65336635056883,
+      "formal_child_receipts": 12,
+      "observed_python_processes": 0,
+      "currently_observed_running": 0,
+      "interrupted_approximate": []
+    },
+    "capacity": {
+      "observed_process_wall_lower_s": 13297.104939222336,
+      "observed_process_wall_upper_s": 13319.582993745804,
+      "formal_child_wall_s": 0,
+      "formal_child_receipts": 0,
+      "observed_python_processes": 8,
+      "currently_observed_running": 0,
+      "interrupted_approximate": []
+    },
+    "core": {
+      "observed_process_wall_lower_s": 2253.0,
+      "observed_process_wall_upper_s": 2253.0,
+      "formal_child_wall_s": 0,
+      "formal_child_receipts": 0,
+      "observed_python_processes": 0,
+      "currently_observed_running": 0,
+      "interrupted_approximate": []
+    },
+    "envperf": {
+      "observed_process_wall_lower_s": 216.0,
+      "observed_process_wall_upper_s": 230.837788105011,
+      "formal_child_wall_s": 0,
+      "formal_child_receipts": 0,
+      "observed_python_processes": 9,
+      "currently_observed_running": 0,
+      "interrupted_approximate": []
+    },
+    "ghost": {
+      "observed_process_wall_lower_s": 2955.0,
+      "observed_process_wall_upper_s": 2955.0,
+      "formal_child_wall_s": 0,
+      "formal_child_receipts": 0,
+      "observed_python_processes": 0,
+      "currently_observed_running": 0,
+      "interrupted_approximate": []
+    },
+    "ghost-first": {
+      "observed_process_wall_lower_s": 0,
+      "observed_process_wall_upper_s": 0,
+      "formal_child_wall_s": 0,
+      "formal_child_receipts": 0,
+      "observed_python_processes": 0,
+      "currently_observed_running": 0,
+      "interrupted_approximate": [
+        {
+          "stage": "GHOST2_NATIVE96",
+          "approximate_s": 110.16879391670227,
+          "scope": "status-file modification time, approximate only; not added to exact interval sum"
+        }
+      ]
+    },
+    "ghostqa": {
+      "observed_process_wall_lower_s": 606.0,
+      "observed_process_wall_upper_s": 606.0,
+      "formal_child_wall_s": 0,
+      "formal_child_receipts": 0,
+      "observed_python_processes": 0,
+      "currently_observed_running": 0,
+      "interrupted_approximate": []
+    },
+    "perfproof": {
+      "observed_process_wall_lower_s": 7066.528940724209,
+      "observed_process_wall_upper_s": 7078.418623255566,
+      "formal_child_wall_s": 5396.278940724209,
+      "formal_child_receipts": 102,
+      "observed_python_processes": 110,
+      "currently_observed_running": 0,
+      "interrupted_approximate": []
+    },
+    "perfproof-first": {
+      "observed_process_wall_lower_s": 0,
+      "observed_process_wall_upper_s": 0,
+      "formal_child_wall_s": 0,
+      "formal_child_receipts": 0,
+      "observed_python_processes": 0,
+      "currently_observed_running": 0,
+      "interrupted_approximate": []
+    },
+    "perfproof-second": {
+      "observed_process_wall_lower_s": 0,
+      "observed_process_wall_upper_s": 0,
+      "formal_child_wall_s": 0,
+      "formal_child_receipts": 0,
+      "observed_python_processes": 0,
+      "currently_observed_running": 0,
+      "interrupted_approximate": []
+    },
+    "perfproof-third": {
+      "observed_process_wall_lower_s": 0,
+      "observed_process_wall_upper_s": 0,
+      "formal_child_wall_s": 0,
+      "formal_child_receipts": 0,
+      "observed_python_processes": 0,
+      "currently_observed_running": 0,
+      "interrupted_approximate": []
+    },
+    "qaeval": {
+      "observed_process_wall_lower_s": 2499.0,
+      "observed_process_wall_upper_s": 2511.8805096149445,
+      "formal_child_wall_s": 0,
+      "formal_child_receipts": 0,
+      "observed_python_processes": 2,
+      "currently_observed_running": 0,
+      "interrupted_approximate": []
+    },
+    "quant": {
+      "observed_process_wall_lower_s": 1673.0,
+      "observed_process_wall_upper_s": 1673.0,
+      "formal_child_wall_s": 0,
+      "formal_child_receipts": 0,
+      "observed_python_processes": 0,
+      "currently_observed_running": 0,
+      "interrupted_approximate": []
+    },
+    "quantcheck": {
+      "observed_process_wall_lower_s": 261.0,
+      "observed_process_wall_upper_s": 273.14215540885925,
+      "formal_child_wall_s": 0,
+      "formal_child_receipts": 0,
+      "observed_python_processes": 1,
+      "currently_observed_running": 0,
+      "interrupted_approximate": []
+    },
+    "recovery": {
+      "observed_process_wall_lower_s": 16905.200000047684,
+      "observed_process_wall_upper_s": 16920.17268228531,
+      "formal_child_wall_s": 0,
+      "formal_child_receipts": 0,
+      "observed_python_processes": 17,
+      "currently_observed_running": 0,
+      "interrupted_approximate": []
+    },
+    "recovery-first": {
+      "observed_process_wall_lower_s": 0,
+      "observed_process_wall_upper_s": 0,
+      "formal_child_wall_s": 0,
+      "formal_child_receipts": 0,
+      "observed_python_processes": 0,
+      "currently_observed_running": 0,
+      "interrupted_approximate": [
+        {
+          "stage": "A-full96",
+          "approximate_s": 377.1672830581665,
+          "scope": "status-file modification time, approximate only; not added to exact interval sum"
+        }
+      ]
+    },
+    "shared": {
+      "observed_process_wall_lower_s": 915.1500000953674,
+      "observed_process_wall_upper_s": 917.7066652774811,
+      "formal_child_wall_s": 0,
+      "formal_child_receipts": 0,
+      "observed_python_processes": 1,
+      "currently_observed_running": 0,
+      "interrupted_approximate": []
+    },
+    "shared-first": {
+      "observed_process_wall_lower_s": 0,
+      "observed_process_wall_upper_s": 0,
+      "formal_child_wall_s": 0,
+      "formal_child_receipts": 0,
+      "observed_python_processes": 0,
+      "currently_observed_running": 0,
+      "interrupted_approximate": []
+    },
+    "sharedstrong": {
+      "observed_process_wall_lower_s": 719.0,
+      "observed_process_wall_upper_s": 719.0,
+      "formal_child_wall_s": 0,
+      "formal_child_receipts": 0,
+      "observed_python_processes": 0,
+      "currently_observed_running": 0,
+      "interrupted_approximate": []
+    },
+    "softcompat": {
+      "observed_process_wall_lower_s": 1226.0199067434296,
+      "observed_process_wall_upper_s": 1226.0199067434296,
+      "formal_child_wall_s": 635.0199067434296,
+      "formal_child_receipts": 12,
+      "observed_python_processes": 0,
+      "currently_observed_running": 0,
+      "interrupted_approximate": []
+    },
+    "softperf": {
+      "observed_process_wall_lower_s": 20.0,
+      "observed_process_wall_upper_s": 20.0,
+      "formal_child_wall_s": 0,
+      "formal_child_receipts": 0,
+      "observed_python_processes": 0,
+      "currently_observed_running": 0,
+      "interrupted_approximate": []
+    }
+  },
+  "cumulative_observed_process_hours_lower": 21.18926159529067,
+  "cumulative_observed_process_hours_upper": 21.22184161479119,
+  "interrupted_approximate_hours_separate": 0.1826465983523263,
+  "scope": "Union of sequential per-job stage and Python subprocess clocks, excluding timeout parents and formal admission waits. Observer exits are bracketed by samples. Unobserved subprocesses are not reconstructed; interrupted approximations are separate. Process wall includes CPU and contention, is not exclusive GPU time, and is not summed as calendar wall.",
+  "experiment_execution_span": {
+    "first_recorded_start_utc": "2026-12-10T12:26:14+00:00",
+    "last_recorded_end_utc": "2026-12-11T01:15:21+00:00",
+    "hours": 12.81861111111111,
+    "scope": "Calendar span of logged experiment events including admission/dependency gaps; not process sum or exclusive GPU use; excludes earlier planning and later report writing."
+  },
+  "completion": {
+    "answer": {
+      "finished_marker": true,
+      "terminal_boundaries": [
+        "STOPPED_OPTIONAL_RANK64_ANSWER_EXPANSION_BUDGET",
+        "FINISHED_TRAINING_SCOPE"
+      ],
+      "nonzero_completed_stages": []
+    },
+    "answer-first": {
+      "finished_marker": false,
+      "terminal_boundaries": [
+        "STOPPED_CONCURRENT_ADMISSION_HEADROOM"
+      ],
+      "nonzero_completed_stages": []
+    },
+    "answer-second": {
+      "finished_marker": false,
+      "terminal_boundaries": [
+        "REPLACED_BEFORE_TRAINING_TEMPLATE_ISOLATION"
+      ],
+      "nonzero_completed_stages": []
+    },
+    "answerfinal": {
+      "finished_marker": true,
+      "terminal_boundaries": [],
+      "nonzero_completed_stages": []
+    },
+    "baselines": {
+      "finished_marker": true,
+      "terminal_boundaries": [],
+      "nonzero_completed_stages": []
+    },
+    "bindingpilot": {
+      "finished_marker": true,
+      "terminal_boundaries": [],
+      "nonzero_completed_stages": [
+        {
+          "stage": "binding-pilot",
+          "exit_code": 1
+        }
+      ]
+    },
+    "cacheperf": {
+      "finished_marker": true,
+      "terminal_boundaries": [],
+      "nonzero_completed_stages": []
+    },
+    "capacity": {
+      "finished_marker": true,
+      "terminal_boundaries": [],
+      "nonzero_completed_stages": []
+    },
+    "core": {
+      "finished_marker": true,
+      "terminal_boundaries": [
+        "PERFORMANCE_BLOCKED"
+      ],
+      "nonzero_completed_stages": []
+    },
+    "envperf": {
+      "finished_marker": true,
+      "terminal_boundaries": [],
+      "nonzero_completed_stages": []
+    },
+    "ghost": {
+      "finished_marker": true,
+      "terminal_boundaries": [],
+      "nonzero_completed_stages": []
+    },
+    "ghost-first": {
+      "finished_marker": false,
+      "terminal_boundaries": [
+        "STOPPED_PILOT_PADDING_COST"
+      ],
+      "nonzero_completed_stages": []
+    },
+    "ghostqa": {
+      "finished_marker": true,
+      "terminal_boundaries": [],
+      "nonzero_completed_stages": []
+    },
+    "perfproof": {
+      "finished_marker": true,
+      "terminal_boundaries": [],
+      "nonzero_completed_stages": []
+    },
+    "perfproof-first": {
+      "finished_marker": false,
+      "terminal_boundaries": [
+        "REPLACED_BEFORE_START_INPUT_BINDING_AND_MEMORY_ACCOUNTING"
+      ],
+      "nonzero_completed_stages": []
+    },
+    "perfproof-second": {
+      "finished_marker": false,
+      "terminal_boundaries": [
+        "REPLACED_BEFORE_START_PHYSICAL_QUALITY_BINDING"
+      ],
+      "nonzero_completed_stages": []
+    },
+    "perfproof-third": {
+      "finished_marker": true,
+      "terminal_boundaries": [
+        "STOPPED_WAITING_PREFLIGHT_RESOURCE_REPLAN"
+      ],
+      "nonzero_completed_stages": []
+    },
+    "qaeval": {
+      "finished_marker": true,
+      "terminal_boundaries": [],
+      "nonzero_completed_stages": []
+    },
+    "quant": {
+      "finished_marker": true,
+      "terminal_boundaries": [],
+      "nonzero_completed_stages": []
+    },
+    "quantcheck": {
+      "finished_marker": true,
+      "terminal_boundaries": [],
+      "nonzero_completed_stages": []
+    },
+    "recovery": {
+      "finished_marker": true,
+      "terminal_boundaries": [],
+      "nonzero_completed_stages": []
+    },
+    "recovery-first": {
+      "finished_marker": false,
+      "terminal_boundaries": [
+        "STOPPED_PILOT_PADDING_COST"
+      ],
+      "nonzero_completed_stages": []
+    },
+    "shared": {
+      "finished_marker": true,
+      "terminal_boundaries": [],
+      "nonzero_completed_stages": []
+    },
+    "shared-first": {
+      "finished_marker": false,
+      "terminal_boundaries": [
+        "STOPPED_PILOT_PADDING_COST"
+      ],
+      "nonzero_completed_stages": []
+    },
+    "sharedstrong": {
+      "finished_marker": true,
+      "terminal_boundaries": [],
+      "nonzero_completed_stages": []
+    },
+    "softcompat": {
+      "finished_marker": true,
+      "terminal_boundaries": [],
+      "nonzero_completed_stages": []
+    },
+    "softperf": {
+      "finished_marker": true,
+      "terminal_boundaries": [
+        "SOFTWARE_COMPATIBILITY_OR_NUMERIC_BLOCKED"
+      ],
+      "nonzero_completed_stages": [
+        {
+          "stage": "compatibility-preflight",
+          "exit_code": 1
+        }
+      ]
+    }
+  },
+  "whole_device_observation_summaries": {
+    "answer": {
+      "samples": 1076,
+      "observation_start_epoch": 1796916363.2236483,
+      "observation_end_epoch": 1796932609.081461,
+      "mean_total_device_used_MiB": 30041.846654275094,
+      "mean_total_device_utilization_pct": 99.75,
+      "mean_total_device_power_W": 214.7410966542751,
+      "scope": "total device observations including concurrent work; cannot attribute to a single process"
+    },
+    "core": {
+      "samples": 335,
+      "observation_start_epoch": 1796906299.4624681,
+      "observation_end_epoch": 1796911439.05818,
+      "mean_total_device_used_MiB": 26044.871641791044,
+      "mean_total_device_utilization_pct": 98.53134328358209,
+      "mean_total_device_power_W": 205.34758208955225,
+      "scope": "total device observations including concurrent work; cannot attribute to a single process"
+    },
+    "recovery": {
+      "samples": 1091,
+      "observation_start_epoch": 1796906299.5410454,
+      "observation_end_epoch": 1796922974.5406866,
+      "mean_total_device_used_MiB": 28321.07699358387,
+      "mean_total_device_utilization_pct": 99.41429880843263,
+      "mean_total_device_power_W": 216.62230064161318,
+      "scope": "total device observations including concurrent work; cannot attribute to a single process"
+    },
+    "shared": {
+      "samples": 2031,
+      "observation_start_epoch": 1796906299.6768248,
+      "observation_end_epoch": 1796937224.9123302,
+      "mean_total_device_used_MiB": 27310.408173313637,
+      "mean_total_device_utilization_pct": 96.82127031019202,
+      "mean_total_device_power_W": 208.6816986706056,
+      "scope": "total device observations including concurrent work; cannot attribute to a single process"
+    },
+    "ghost": {
+      "samples": 210,
+      "observation_start_epoch": 1796906299.6212995,
+      "observation_end_epoch": 1796909520.6682525,
+      "mean_total_device_used_MiB": 26493.0,
+      "mean_total_device_utilization_pct": 99.66190476190476,
+      "mean_total_device_power_W": 208.46842857142857,
+      "scope": "total device observations including concurrent work; cannot attribute to a single process"
+    },
+    "perfproof-third": {
+      "samples": 324,
+      "observation_start_epoch": 1796916363.3476481,
+      "observation_end_epoch": 1796921264.6941233,
+      "mean_total_device_used_MiB": 27061.932098765432,
+      "mean_total_device_utilization_pct": 99.72222222222223,
+      "mean_total_device_power_W": 229.6270061728395,
+      "scope": "total device observations including concurrent work; cannot attribute to a single process"
+    },
+    "capacity": {
+      "samples": 1969,
+      "observation_start_epoch": 1796906299.7407117,
+      "observation_end_epoch": 1796936289.8538375,
+      "mean_total_device_used_MiB": 27741.897409852718,
+      "mean_total_device_utilization_pct": 98.46622651091924,
+      "mean_total_device_power_W": 211.3778313864906,
+      "scope": "total device observations including concurrent work; cannot attribute to a single process"
+    }
+  }
+}

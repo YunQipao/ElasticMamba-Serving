@@ -1,0 +1,107 @@
+{
+  "scope": "Executed/conditional matrix; completion and failures recorded separately, not implied by inclusion",
+  "model": "state-spaces/mamba2-370m",
+  "precision": "FP32",
+  "train_scope": "selected B/C in_proj rows, depthwise Conv and bias",
+  "teacher": "frozen pretrained Full128",
+  "objective": {
+    "ce": 0.75,
+    "output_kd": 0.25,
+    "temperature": 1
+  },
+  "optimizer": {
+    "name": "AdamW",
+    "learning_rate": 0.0001,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "epsilon": 1e-08,
+    "weight_decay": 0.01,
+    "global_clip_norm": 1
+  },
+  "parameter_count_by_adaptation_budget": {
+    "96": 9483264,
+    "64": 6322176
+  },
+  "sequence_replay": {
+    "seed": 11101,
+    "steps": 680,
+    "supervised_positions": 263243,
+    "rank96_recipes": [
+      "A",
+      "B",
+      "P05",
+      "P10"
+    ],
+    "rank96_layouts": [
+      "native96",
+      "bass96",
+      "full96"
+    ],
+    "spectral_rank64_recipes": [
+      "B",
+      "P10"
+    ],
+    "spectral_rank64_layouts": [
+      "native64",
+      "bass64",
+      "full64"
+    ],
+    "ghost2_rank64_recipes": [
+      "B",
+      "P10"
+    ],
+    "ghost2_rank64_layouts": [
+      "native64"
+    ]
+  },
+  "capacity_extension": {
+    "seed": 11101,
+    "steps": 2732,
+    "supervised_positions": 1057624,
+    "recipes": [
+      "B",
+      "P10"
+    ],
+    "layouts": [
+      "native64",
+      "bass64",
+      "full64"
+    ],
+    "native_initializer": "GHOST2 statistic adaptation",
+    "starts_from_initialization": true,
+    "gate": "predeclared development recall +2pp and QA within -5pp; both matched arms promoted"
+  },
+  "answer_replay": {
+    "seed": 11103,
+    "steps": 680,
+    "supervised_positions": 263243,
+    "recipes": [
+      "R0",
+      "R05"
+    ],
+    "native_initializer": "GHOST2 statistic adaptation",
+    "dedicated_positions": 12750,
+    "microbatch": 8,
+    "teacher_microbatches": 2210,
+    "teacher_padded_input_positions": 4455360,
+    "gate": "Full calibration recall +2pp and development QA within -5pp",
+    "planned_layouts": [
+      "native96",
+      "bass96",
+      "full96",
+      "native64",
+      "bass64",
+      "full64"
+    ],
+    "executed_layouts": [
+      "full96",
+      "native96",
+      "bass96"
+    ],
+    "rank64_status": "UNTESTED: optional six-arm expansion omitted before training to reserve the bounded primary-confirmation budget"
+  },
+  "full_layout_alias_note": "full96/full64 retain physical state128 and name the matched adaptation budget",
+  "confirmation_not_used_for_promotion": true
+}

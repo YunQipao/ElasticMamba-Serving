@@ -1,0 +1,30 @@
+# Execution failures and interpretation
+
+These records distinguish implementation/resource issues from an algorithm failing an independently evaluated quality criterion. Raw machine logs and intermediate adapters remain private at their execution host.
+
+| Event | Actual evidence and action | Scientific interpretation |
+|---|---|---|
+| Initial sequence replay padded every language step to288 | Measured cost projection was excessive; only the owned pilot queues were stopped before completing an arm. A new source package uses the common P10-union envelope. | Superseded implementation; no claim about replay effectiveness. |
+| Concurrent admission checks raced at a process handoff | Free memory fell to1,728MiB. Stop only the newly launched answer-replay pilot and retain its partial output. Corrected admission uses25GiB, appropriate dependencies and the measured microbatch peak. | Resource-risk interruption; no learning-capacity result. |
+| Calibration inherited the final bank's template | Detected before answer-replay training/calibration outcomes. Replace the waiting package with separately frozen record/question/filler forms. | Pre-training data-isolation correction; final bank and thresholds unchanged. |
+| Initial formal timing window unavailable | The first core queue completed all three quality arms, then exhausted its bounded uncontended-window wait. | Scheduling BLOCKED; not a CUDA correctness failure. Final isolated-process reproduction is a separate frozen package. |
+| Official quantized language input was strided | In a15-token embedding test,10 embeddings differed; contiguous input exactly matched indexed dequantization. Preserve the first NLL as invalid and separately replay language with a contiguous boundary. | Evaluation-interface error, not evidence of quantization quality loss. QA inputs were already contiguous. |
+| Driver PIDs not visible in container proc | Direct NVML-PID attribution yielded empty records. A first replacement also counted timeout parents. Stop these read-only observers and use Python-only designated-process clocks plus explicit training/stage receipts. | Per-PID NVML attribution unavailable. Do not report exclusive GPU hours or count timeout parents twice. |
+| First compatible virtualenv missed the editable Mamba import | Fix the new environment's site registration and verify imports/versions; do not change the original runtime. | Independent interpreter-path check, with the same binary stack; not a second hardware/software-version result. |
+| Waiting resource packages replaced before execution | Retain all source/input/runner hashes. Final package adds physical probability binding, input fingerprints, allocator/driver memory distinctions and fixed development curves. | Orchestration replacements, no discarded timing or quality outcomes. |
+| An overly broad process inventory returned unrelated container startup configuration | Do not retain that output in the repository or delivery. Subsequent process diagnostics filter Python executables and this stage's module names before serialization. | Diagnostic scope correction; unrelated machine configuration is excluded from all research evidence and public artifacts. |
+| Shared-card physical-binding pilot exhausted CUDA memory | The bounded same-source pilot exits during short-Prefill Triton autotuning before reaching the document probability probe. The process exits and frees its allocation; existing training and quality work continue. | Resource failure, no numerical result. Do not repeat this heavier validation harness under the underestimated shared-card headroom; the isolated final preflight remains queued. |
+
+Legacy BF16, Nsight HBM/L2, and historical failed numerical configurations retain their previous status. They are not silently repaired or accepted under a new threshold. Missing experiments are UNTESTED; bounded environmental failures are BLOCKED; a scientific NO-GO is always tied to the tested recipe and claim.
+
+A budget-controller upload preflight found a zero-byte script: backgrounding the remote command list prevented the upload from receiving stdin. No control action or training interruption occurred. Preserve the empty attempt. The corrected controller is uploaded in a foreground step, verified by SHA256, and started separately.
+
+The budget-controller preflight additionally excludes GNU timeout parents from actual Python-child selection. The earlier CPU-only controller was replaced before any queue hold; training was untouched. Final controller source and SHA remain in the private orchestration ledger.
+
+A local final-test invocation named a nonexistent historical test module. Its two new checkpoint tests passed, while discovery reported that naming error. The corrected command uses the actual `tests.test_reference` and `tests.test_phase11_checkpoint` modules; all six tests pass. No implementation or threshold changed.
+
+The legacy same-binary interpreter repeat completes nine processes, all rejected by FP32 comparison before timing (native96 first-Prefill relativeL2 about8.60e−4, Top1 agreement1.0). The final frozen runner separately requests Triton IEEE precision. Preserve both scopes; a successful later run cannot retroactively accept the failed records.
+
+Strict shared-training first-gradient checks reject256/16 and1024/16 (relativeL2 about2.58e−5/4.76e−5), despite optimizer-close and allclose.2048/8 passes at1.49e−5. The original2e−5 threshold is unchanged; rejected shapes remain diagnostic for cost and are not promoted using Top1 or optimizer agreement. Separate per-layer-checkpoint controls follow.
+
+The first actual old-stack preflight exits1 because Mamba2.2.2 lacks the determinism utility imported by the inherited precision kernel. It reaches no numerical gate or performance table. A separately frozen import-only compatibility retry supports only the verified ordinary config-list branch and rejects unsupported deterministic mode; no old environment/source tree changes. One bounded retry is allowed, with further failures retained as BLOCKED.

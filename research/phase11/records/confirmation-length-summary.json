@@ -1,0 +1,26 @@
+{
+  "naturalquestions": {
+    "documents": 320,
+    "history_tokens_min_median_max": [
+      65,
+      147.5,
+      208
+    ],
+    "answer_tokens_min_max": [
+      1,
+      8
+    ]
+  },
+  "triviaqa": {
+    "documents": 320,
+    "history_tokens_min_median_max": [
+      154,
+      208.0,
+      208
+    ],
+    "answer_tokens_min_max": [
+      1,
+      6
+    ]
+  }
+}

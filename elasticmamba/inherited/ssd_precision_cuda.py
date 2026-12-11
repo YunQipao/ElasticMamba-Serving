@@ -8,7 +8,12 @@ import triton
 import triton.language as tl
 from packaging import version
 from mamba_ssm.ops.triton.softplus import softplus
-from mamba_ssm.utils.determinism import autotune_configs
+try:
+    from mamba_ssm.utils.determinism import autotune_configs
+except ModuleNotFoundError as error:
+    if error.name != 'mamba_ssm.utils.determinism':
+        raise
+    from .autotune_compat import legacy_autotune_configs as autotune_configs
 TRITON_22=version.parse(triton.__version__) >= version.parse('2.2.0')
 @triton.jit
 def _exp_fp32(x):

@@ -1,0 +1,2365 @@
+{
+  "conditions": {
+    "shared:256:2": {
+      "history": 256,
+      "branches": 2,
+      "source_sha256": "5007428eb19a1bca6b77988dead0bb906df18bb847fb200e540c38429361df91",
+      "context": {
+        "samples": 180,
+        "maximum_cuda_contexts": 1
+      },
+      "modes": {
+        "gradient_accumulation": {
+          "teacher_s_cached_once": 0.613135221414268,
+          "update_s": [
+            1.1482287934049964,
+            0.9707556832581758,
+            0.9325800342485309
+          ],
+          "median_update_s": 0.9707556832581758,
+          "peak_allocated_bytes": 6197955072,
+          "peak_reserved_bytes": 6352273408,
+          "warmup_loss": 2.240954101085663,
+          "losses": [
+            1.9881462454795837,
+            1.7727011442184448,
+            1.6065831184387207
+          ],
+          "max_parameter_diff_to_accumulation": 0.0,
+          "optimizer_update_close": true,
+          "accepted_training_cost": false,
+          "gate_scope": "original FP32 gradient and optimizer checks plus observed quiet window"
+        },
+        "shared_history": {
+          "teacher_s_cached_once": 0.21875013690441847,
+          "update_s": [
+            0.5335891749709845,
+            0.5411993926391006,
+            0.5339237628504634
+          ],
+          "median_update_s": 0.5339237628504634,
+          "peak_allocated_bytes": 6614307328,
+          "peak_reserved_bytes": 6887047168,
+          "warmup_loss": 2.2409517765045166,
+          "losses": [
+            1.9881467819213867,
+            1.772701621055603,
+            1.606579303741455
+          ],
+          "max_parameter_diff_to_accumulation": 3.201887011528015e-05,
+          "optimizer_update_close": true,
+          "accepted_training_cost": false,
+          "gate_scope": "original FP32 gradient and optimizer checks plus observed quiet window"
+        },
+        "checkpoint": {
+          "teacher_s_cached_once": 0.2255304493010044,
+          "update_s": [
+            0.8496154118329287,
+            0.7304782206192613,
+            0.7519321516156197
+          ],
+          "median_update_s": 0.7519321516156197,
+          "peak_allocated_bytes": 7388453376,
+          "peak_reserved_bytes": 7543455744,
+          "warmup_loss": 2.2409515380859375,
+          "losses": [
+            1.988147258758545,
+            1.7726998329162598,
+            1.6065757274627686
+          ],
+          "max_parameter_diff_to_accumulation": 5.284324288368225e-05,
+          "optimizer_update_close": true,
+          "accepted_training_cost": false,
+          "gate_scope": "original FP32 gradient and optimizer checks plus observed quiet window"
+        },
+        "independent": {
+          "teacher_s_cached_once": 0.22603764478117228,
+          "update_s": [
+            0.4790904652327299,
+            0.47578389570116997,
+            0.4635961791500449
+          ],
+          "median_update_s": 0.47578389570116997,
+          "peak_allocated_bytes": 7393146368,
+          "peak_reserved_bytes": 7541358592,
+          "warmup_loss": 2.2409515380859375,
+          "losses": [
+            1.988147258758545,
+            1.7726998329162598,
+            1.6065757274627686
+          ],
+          "max_parameter_diff_to_accumulation": 5.284324288368225e-05,
+          "optimizer_update_close": true,
+          "accepted_training_cost": false,
+          "gate_scope": "original FP32 gradient and optimizer checks plus observed quiet window"
+        }
+      },
+      "accepted_comparisons": {},
+      "effective_supervised_targets_per_update": 8,
+      "logical_unique_input_positions": 334,
+      "scope": "Student update timing with separately cached teacher, not full online-teacher training."
+    },
+    "shared:256:4": {
+      "history": 256,
+      "branches": 4,
+      "source_sha256": "5007428eb19a1bca6b77988dead0bb906df18bb847fb200e540c38429361df91",
+      "context": {
+        "samples": 180,
+        "maximum_cuda_contexts": 1
+      },
+      "modes": {
+        "gradient_accumulation": {
+          "teacher_s_cached_once": 0.6307111717760563,
+          "update_s": [
+            2.9763927944004536,
+            1.9069521967321634,
+            1.9025750877335668
+          ],
+          "median_update_s": 1.9069521967321634,
+          "peak_allocated_bytes": 6206409216,
+          "peak_reserved_bytes": 6352273408,
+          "warmup_loss": 2.494093120098114,
+          "losses": [
+            2.304663300514221,
+            2.1327096819877625,
+            1.9814874231815338
+          ],
+          "max_parameter_diff_to_accumulation": 0.0,
+          "optimizer_update_close": true,
+          "accepted_training_cost": false,
+          "gate_scope": "original FP32 gradient and optimizer checks plus observed quiet window"
+        },
+        "shared_history": {
+          "teacher_s_cached_once": 0.43582951091229916,
+          "update_s": [
+            0.542310306802392,
+            0.5301251411437988,
+            0.5343743339180946
+          ],
+          "median_update_s": 0.5343743339180946,
+          "peak_allocated_bytes": 7211227648,
+          "peak_reserved_bytes": 7507804160,
+          "warmup_loss": 2.494093418121338,
+          "losses": [
+            2.3046653270721436,
+            2.132707357406616,
+            1.9814890623092651
+          ],
+          "max_parameter_diff_to_accumulation": 5.571544170379639e-05,
+          "optimizer_update_close": true,
+          "accepted_training_cost": false,
+          "gate_scope": "original FP32 gradient and optimizer checks plus observed quiet window"
+        },
+        "checkpoint": {
+          "teacher_s_cached_once": 0.4391563180834055,
+          "update_s": [
+            0.8561416072770953,
+            0.7304030191153288,
+            0.7435043444857001
+          ],
+          "median_update_s": 0.7435043444857001,
+          "peak_allocated_bytes": 11398192640,
+          "peak_reserved_bytes": 11817451520,
+          "warmup_loss": 2.4940950870513916,
+          "losses": [
+            2.3046631813049316,
+            2.1327080726623535,
+            1.981491208076477
+          ],
+          "max_parameter_diff_to_accumulation": 5.4270029067993164e-05,
+          "optimizer_update_close": true,
+          "accepted_training_cost": false,
+          "gate_scope": "original FP32 gradient and optimizer checks plus observed quiet window"
+        },
+        "independent": {
+          "teacher_s_cached_once": 0.48039452265948057,
+          "update_s": [
+            0.5082287332043052,
+            0.4921536138281226,
+            0.49098370876163244
+          ],
+          "median_update_s": 0.4921536138281226,
+          "peak_allocated_bytes": 11402468864,
+          "peak_reserved_bytes": 11827937280,
+          "warmup_loss": 2.4940950870513916,
+          "losses": [
+            2.3046631813049316,
+            2.1327080726623535,
+            1.981491208076477
+          ],
+          "max_parameter_diff_to_accumulation": 5.4270029067993164e-05,
+          "optimizer_update_close": true,
+          "accepted_training_cost": false,
+          "gate_scope": "original FP32 gradient and optimizer checks plus observed quiet window"
+        }
+      },
+      "accepted_comparisons": {},
+      "effective_supervised_targets_per_update": 16,
+      "logical_unique_input_positions": 412,
+      "scope": "Student update timing with separately cached teacher, not full online-teacher training."
+    },
+    "shared:256:8": {
+      "history": 256,
+      "branches": 8,
+      "source_sha256": "5007428eb19a1bca6b77988dead0bb906df18bb847fb200e540c38429361df91",
+      "context": {
+        "samples": 180,
+        "maximum_cuda_contexts": 1
+      },
+      "modes": {
+        "gradient_accumulation": {
+          "teacher_s_cached_once": 0.8908134456723928,
+          "update_s": [
+            3.8210498755797744,
+            3.731595060788095,
+            3.7421990344300866
+          ],
+          "median_update_s": 3.7421990344300866,
+          "peak_allocated_bytes": 6203360256,
+          "peak_reserved_bytes": 6358564864,
+          "warmup_loss": 2.312009572982788,
+          "losses": [
+            2.1802397668361664,
+            2.0577300414443016,
+            1.945655733346939
+          ],
+          "max_parameter_diff_to_accumulation": 0.0,
+          "optimizer_update_close": true,
+          "accepted_training_cost": false,
+          "gate_scope": "original FP32 gradient and optimizer checks plus observed quiet window"
+        },
+        "shared_history": {
+          "teacher_s_cached_once": 0.9305118285119534,
+          "update_s": [
+            0.5377554856240749,
+            0.523366161622107,
+            0.5387807739898562
+          ],
+          "median_update_s": 0.5377554856240749,
+          "peak_allocated_bytes": 8329424384,
+          "peak_reserved_bytes": 8608808960,
+          "warmup_loss": 2.312009334564209,
+          "losses": [
+            2.180241107940674,
+            2.0577282905578613,
+            1.945655107498169
+          ],
+          "max_parameter_diff_to_accumulation": 3.9987266063690186e-05,
+          "optimizer_update_close": true,
+          "accepted_training_cost": false,
+          "gate_scope": "original FP32 gradient and optimizer checks plus observed quiet window"
+        },
+        "checkpoint": {
+          "teacher_s_cached_once": 0.9112859312444925,
+          "update_s": [
+            0.9505171710625291,
+            0.8664901023730636,
+            0.8811899852007627
+          ],
+          "median_update_s": 0.8811899852007627,
+          "peak_allocated_bytes": 18660639232,
+          "peak_reserved_bytes": 19830669312,
+          "warmup_loss": 2.3120086193084717,
+          "losses": [
+            2.180239200592041,
+            2.0577290058135986,
+            1.9456571340560913
+          ],
+          "max_parameter_diff_to_accumulation": 3.135949373245239e-05,
+          "optimizer_update_close": true,
+          "accepted_training_cost": false,
+          "gate_scope": "original FP32 gradient and optimizer checks plus observed quiet window"
+        },
+        "independent": {
+          "teacher_s_cached_once": 0.8997168568894267,
+          "update_s": [
+            0.6370640080422163,
+            0.6404851544648409,
+            0.6401561480015516
+          ],
+          "median_update_s": 0.6401561480015516,
+          "peak_allocated_bytes": 18658279936,
+          "peak_reserved_bytes": 19830669312,
+          "warmup_loss": 2.3120086193084717,
+          "losses": [
+            2.180239200592041,
+            2.0577290058135986,
+            1.9456571340560913
+          ],
+          "max_parameter_diff_to_accumulation": 3.135949373245239e-05,
+          "optimizer_update_close": true,
+          "accepted_training_cost": false,
+          "gate_scope": "original FP32 gradient and optimizer checks plus observed quiet window"
+        }
+      },
+      "accepted_comparisons": {},
+      "effective_supervised_targets_per_update": 32,
+      "logical_unique_input_positions": 568,
+      "scope": "Student update timing with separately cached teacher, not full online-teacher training."
+    },
+    "shared:256:16": {
+      "history": 256,
+      "branches": 16,
+      "source_sha256": "5007428eb19a1bca6b77988dead0bb906df18bb847fb200e540c38429361df91",
+      "context": {
+        "samples": 180,
+        "maximum_cuda_contexts": 1
+      },
+      "modes": {
+        "gradient_accumulation": {
+          "teacher_s_cached_once": 1.7632381580770016,
+          "update_s": [
+            7.540510452352464,
+            7.570158272050321,
+            7.567873922176659
+          ],
+          "median_update_s": 7.567873922176659,
+          "peak_allocated_bytes": 6214578688,
+          "peak_reserved_bytes": 6362759168,
+          "warmup_loss": 2.253345899283886,
+          "losses": [
+            2.1705072596669197,
+            2.0920325592160225,
+            2.0182718001306057
+          ],
+          "max_parameter_diff_to_accumulation": 0.0,
+          "optimizer_update_close": true,
+          "accepted_training_cost": false,
+          "gate_scope": "original FP32 gradient and optimizer checks plus observed quiet window"
+        },
+        "shared_history": {
+          "teacher_s_cached_once": 1.753668762743473,
+          "update_s": [
+            0.5532333869487047,
+            0.5347010511904955,
+            0.5295921983197331
+          ],
+          "median_update_s": 0.5347010511904955,
+          "peak_allocated_bytes": 10547925504,
+          "peak_reserved_bytes": 11217666048,
+          "warmup_loss": 2.2533469200134277,
+          "losses": [
+            2.1705079078674316,
+            2.092031478881836,
+            2.0182712078094482
+          ],
+          "max_parameter_diff_to_accumulation": 9.419349953532219e-05,
+          "optimizer_update_close": true,
+          "accepted_training_cost": false,
+          "gate_scope": "original FP32 gradient and optimizer checks plus observed quiet window"
+        },
+        "checkpoint": {
+          "teacher_s_cached_once": 1.768035621382296,
+          "update_s": [
+            1.4699963899329305,
+            1.3892580177634954,
+            1.390721688978374
+          ],
+          "median_update_s": 1.390721688978374,
+          "peak_allocated_bytes": 33651248640,
+          "peak_reserved_bytes": 36716937216,
+          "warmup_loss": 2.2533469200134277,
+          "losses": [
+            2.1705081462860107,
+            2.092031240463257,
+            2.018270254135132
+          ],
+          "max_parameter_diff_to_accumulation": 9.890738874673843e-05,
+          "optimizer_update_close": true,
+          "accepted_training_cost": false,
+          "gate_scope": "original FP32 gradient and optimizer checks plus observed quiet window"
+        },
+        "independent": {
+          "teacher_s_cached_once": 1.7677732538431883,
+          "update_s": [
+            1.0633093882352114,
+            1.0597147643566132,
+            1.0615575332194567
+          ],
+          "median_update_s": 1.0615575332194567,
+          "peak_allocated_bytes": 33650789888,
+          "peak_reserved_bytes": 36582719488,
+          "warmup_loss": 2.2533469200134277,
+          "losses": [
+            2.1705081462860107,
+            2.092031240463257,
+            2.018270254135132
+          ],
+          "max_parameter_diff_to_accumulation": 9.890738874673843e-05,
+          "optimizer_update_close": true,
+          "accepted_training_cost": false,
+          "gate_scope": "original FP32 gradient and optimizer checks plus observed quiet window"
+        }
+      },
+      "accepted_comparisons": {},
+      "effective_supervised_targets_per_update": 64,
+      "logical_unique_input_positions": 880,
+      "scope": "Student update timing with separately cached teacher, not full online-teacher training."
+    },
+    "shared:1024:2": {
+      "history": 1024,
+      "branches": 2,
+      "source_sha256": "5007428eb19a1bca6b77988dead0bb906df18bb847fb200e540c38429361df91",
+      "context": {
+        "samples": 180,
+        "maximum_cuda_contexts": 1
+      },
+      "modes": {
+        "gradient_accumulation": {
+          "teacher_s_cached_once": 0.6578698335215449,
+          "update_s": [
+            2.749080798588693,
+            2.8252570629119873,
+            2.7945415172725916
+          ],
+          "median_update_s": 2.7945415172725916,
+          "peak_allocated_bytes": 10679353344,
+          "peak_reserved_bytes": 11754536960,
+          "warmup_loss": 2.5856306552886963,
+          "losses": [
+            2.4225478172302246,
+            2.2699130177497864,
+            2.1277459859848022
+          ],
+          "max_parameter_diff_to_accumulation": 0.0,
+          "optimizer_update_close": true,
+          "accepted_training_cost": false,
+          "gate_scope": "original FP32 gradient and optimizer checks plus observed quiet window"
+        },
+        "shared_history": {
+          "teacher_s_cached_once": 0.6427459055557847,
+          "update_s": [
+            1.445489983074367,
+            1.447634756565094,
+            1.4890876021236181
+          ],
+          "median_update_s": 1.447634756565094,
+          "peak_allocated_bytes": 11460954112,
+          "peak_reserved_bytes": 12165578752,
+          "warmup_loss": 2.585634231567383,
+          "losses": [
+            2.4225549697875977,
+            2.269909381866455,
+            2.127746343612671
+          ],
+          "max_parameter_diff_to_accumulation": 8.338689804077148e-05,
+          "optimizer_update_close": true,
+          "accepted_training_cost": false,
+          "gate_scope": "original FP32 gradient and optimizer checks plus observed quiet window"
+        },
+        "checkpoint": {
+          "teacher_s_cached_once": 0.6434550834819674,
+          "update_s": [
+            2.3977810805663466,
+            2.3032756811007857,
+            2.2850398970767856
+          ],
+          "median_update_s": 2.3032756811007857,
+          "peak_allocated_bytes": 17466429440,
+          "peak_reserved_bytes": 17985175552,
+          "warmup_loss": 2.585636615753174,
+          "losses": [
+            2.422553539276123,
+            2.2699077129364014,
+            2.1277456283569336
+          ],
+          "max_parameter_diff_to_accumulation": 7.133185863494873e-05,
+          "optimizer_update_close": true,
+          "accepted_training_cost": false,
+          "gate_scope": "original FP32 gradient and optimizer checks plus observed quiet window"
+        },
+        "independent": {
+          "teacher_s_cached_once": 0.6463530762121081,
+          "update_s": [
+            1.5529148513451219,
+            1.3844074895605445,
+            1.373103678226471
+          ],
+          "median_update_s": 1.3844074895605445,
+          "peak_allocated_bytes": 17463385600,
+          "peak_reserved_bytes": 17966301184,
+          "warmup_loss": 2.585636615753174,
+          "losses": [
+            2.422553539276123,
+            2.2699077129364014,
+            2.1277456283569336
+          ],
+          "max_parameter_diff_to_accumulation": 7.133185863494873e-05,
+          "optimizer_update_close": true,
+          "accepted_training_cost": false,
+          "gate_scope": "original FP32 gradient and optimizer checks plus observed quiet window"
+        }
+      },
+      "accepted_comparisons": {},
+      "effective_supervised_targets_per_update": 8,
+      "logical_unique_input_positions": 1102,
+      "scope": "Student update timing with separately cached teacher, not full online-teacher training."
+    },
+    "shared:1024:4": {
+      "history": 1024,
+      "branches": 4,
+      "source_sha256": "5007428eb19a1bca6b77988dead0bb906df18bb847fb200e540c38429361df91",
+      "context": {
+        "samples": 180,
+        "maximum_cuda_contexts": 1
+      },
+      "modes": {
+        "gradient_accumulation": {
+          "teacher_s_cached_once": 1.2802230846136808,
+          "update_s": [
+            5.692071855068207,
+            5.625499612651765,
+            5.574987199157476
+          ],
+          "median_update_s": 5.625499612651765,
+          "peak_allocated_bytes": 10681926656,
+          "peak_reserved_bytes": 11754536960,
+          "warmup_loss": 2.607978105545044,
+          "losses": [
+            2.464290827512741,
+            2.3207604587078094,
+            2.185346394777298
+          ],
+          "max_parameter_diff_to_accumulation": 0.0,
+          "optimizer_update_close": true,
+          "accepted_training_cost": false,
+          "gate_scope": "original FP32 gradient and optimizer checks plus observed quiet window"
+        },
+        "shared_history": {
+          "teacher_s_cached_once": 1.2722382759675384,
+          "update_s": [
+            1.8249125620350242,
+            1.4173072259873152,
+            1.4319735411554575
+          ],
+          "median_update_s": 1.4319735411554575,
+          "peak_allocated_bytes": 12084783616,
+          "peak_reserved_bytes": 12404654080,
+          "warmup_loss": 2.6079769134521484,
+          "losses": [
+            2.4642910957336426,
+            2.3207614421844482,
+            2.185351610183716
+          ],
+          "max_parameter_diff_to_accumulation": 6.124377250671387e-05,
+          "optimizer_update_close": true,
+          "accepted_training_cost": false,
+          "gate_scope": "original FP32 gradient and optimizer checks plus observed quiet window"
+        },
+        "checkpoint": {
+          "teacher_s_cached_once": 1.2746074758470058,
+          "update_s": [
+            2.747109178453684,
+            2.5069735245779157,
+            2.5047533996403217
+          ],
+          "median_update_s": 2.5069735245779157,
+          "peak_allocated_bytes": 32262395392,
+          "peak_reserved_bytes": 32669433856,
+          "warmup_loss": 2.607976198196411,
+          "losses": [
+            2.4642934799194336,
+            2.32076096534729,
+            2.1853504180908203
+          ],
+          "max_parameter_diff_to_accumulation": 7.392466068267822e-05,
+          "optimizer_update_close": true,
+          "accepted_training_cost": false,
+          "gate_scope": "original FP32 gradient and optimizer checks plus observed quiet window"
+        },
+        "independent": {
+          "teacher_s_cached_once": 1.2915994310751557,
+          "update_s": [
+            1.738925109617412,
+            1.6864674389362335,
+            1.6868051392957568
+          ],
+          "median_update_s": 1.6868051392957568,
+          "peak_allocated_bytes": 32247501312,
+          "peak_reserved_bytes": 32625393664,
+          "warmup_loss": 2.607976198196411,
+          "losses": [
+            2.4642934799194336,
+            2.32076096534729,
+            2.1853504180908203
+          ],
+          "max_parameter_diff_to_accumulation": 7.392466068267822e-05,
+          "optimizer_update_close": true,
+          "accepted_training_cost": false,
+          "gate_scope": "original FP32 gradient and optimizer checks plus observed quiet window"
+        }
+      },
+      "accepted_comparisons": {},
+      "effective_supervised_targets_per_update": 16,
+      "logical_unique_input_positions": 1180,
+      "scope": "Student update timing with separately cached teacher, not full online-teacher training."
+    },
+    "shared:1024:8": {
+      "history": 1024,
+      "branches": 8,
+      "source_sha256": "5007428eb19a1bca6b77988dead0bb906df18bb847fb200e540c38429361df91",
+      "context": {
+        "samples": 180,
+        "maximum_cuda_contexts": 1
+      },
+      "modes": {
+        "gradient_accumulation": {
+          "teacher_s_cached_once": 2.550987560302019,
+          "update_s": [
+            11.305980975739658,
+            11.344084987416863,
+            11.487901162356138
+          ],
+          "median_update_s": 11.344084987416863,
+          "peak_allocated_bytes": 10685864960,
+          "peak_reserved_bytes": 11773411328,
+          "warmup_loss": 2.345355659723282,
+          "losses": [
+            2.2407252937555313,
+            2.1395623981952667,
+            2.04269602894783
+          ],
+          "max_parameter_diff_to_accumulation": 0.0,
+          "optimizer_update_close": true,
+          "accepted_training_cost": false,
+          "gate_scope": "original FP32 gradient and optimizer checks plus observed quiet window"
+        },
+        "shared_history": {
+          "teacher_s_cached_once": 2.5674791019409895,
+          "update_s": [
+            1.4096252508461475,
+            1.3976845797151327,
+            1.403873248025775
+          ],
+          "median_update_s": 1.403873248025775,
+          "peak_allocated_bytes": 13240518144,
+          "peak_reserved_bytes": 13524533248,
+          "warmup_loss": 2.3453595638275146,
+          "losses": [
+            2.2407233715057373,
+            2.139565944671631,
+            2.042696952819824
+          ],
+          "max_parameter_diff_to_accumulation": 3.8489699363708496e-05,
+          "optimizer_update_close": true,
+          "accepted_training_cost": false,
+          "gate_scope": "original FP32 gradient and optimizer checks plus observed quiet window"
+        },
+        "checkpoint": {
+          "oom": true,
+          "accepted_training_cost": false,
+          "gate_scope": "original FP32 gradient and optimizer checks plus observed quiet window"
+        },
+        "independent": {
+          "oom": true,
+          "accepted_training_cost": false,
+          "gate_scope": "original FP32 gradient and optimizer checks plus observed quiet window"
+        }
+      },
+      "accepted_comparisons": {},
+      "effective_supervised_targets_per_update": 32,
+      "logical_unique_input_positions": 1336,
+      "scope": "Student update timing with separately cached teacher, not full online-teacher training."
+    },
+    "shared:1024:16": {
+      "history": 1024,
+      "branches": 16,
+      "source_sha256": "5007428eb19a1bca6b77988dead0bb906df18bb847fb200e540c38429361df91",
+      "context": {
+        "samples": 180,
+        "maximum_cuda_contexts": 1
+      },
+      "modes": {
+        "gradient_accumulation": {
+          "teacher_s_cached_once": 5.137376415543258,
+          "update_s": [
+            22.845756108872592,
+            22.59005859401077,
+            22.611548095941544
+          ],
+          "median_update_s": 22.611548095941544,
+          "peak_allocated_bytes": 10688991232,
+          "peak_reserved_bytes": 11775508480,
+          "warmup_loss": 2.21737252548337,
+          "losses": [
+            2.11869303137064,
+            2.0291462391614914,
+            1.9487978741526604
+          ],
+          "max_parameter_diff_to_accumulation": 0.0,
+          "optimizer_update_close": true,
+          "accepted_training_cost": false,
+          "gate_scope": "original FP32 gradient and optimizer checks plus observed quiet window"
+        },
+        "shared_history": {
+          "teacher_s_cached_once": 5.026209022849798,
+          "update_s": [
+            1.5742487497627735,
+            1.4714760389178991,
+            1.4377655889838934
+          ],
+          "median_update_s": 1.4714760389178991,
+          "peak_allocated_bytes": 15373875200,
+          "peak_reserved_bytes": 16376659968,
+          "warmup_loss": 2.2173714637756348,
+          "losses": [
+            2.11869215965271,
+            2.0291454792022705,
+            1.9487981796264648
+          ],
+          "max_parameter_diff_to_accumulation": 0.00015961751341819763,
+          "optimizer_update_close": true,
+          "accepted_training_cost": false,
+          "gate_scope": "original FP32 gradient and optimizer checks plus observed quiet window"
+        },
+        "checkpoint": {
+          "oom": true,
+          "accepted_training_cost": false,
+          "gate_scope": "original FP32 gradient and optimizer checks plus observed quiet window"
+        },
+        "independent": {
+          "oom": true,
+          "accepted_training_cost": false,
+          "gate_scope": "original FP32 gradient and optimizer checks plus observed quiet window"
+        }
+      },
+      "accepted_comparisons": {},
+      "effective_supervised_targets_per_update": 64,
+      "logical_unique_input_positions": 1648,
+      "scope": "Student update timing with separately cached teacher, not full online-teacher training."
+    },
+    "shared:2048:2": {
+      "history": 2048,
+      "branches": 2,
+      "source_sha256": "5007428eb19a1bca6b77988dead0bb906df18bb847fb200e540c38429361df91",
+      "context": {
+        "samples": 180,
+        "maximum_cuda_contexts": 1
+      },
+      "modes": {
+        "gradient_accumulation": {
+          "teacher_s_cached_once": 1.2170957932248712,
+          "update_s": [
+            5.535491195507348,
+            5.186413642019033,
+            5.310196470469236
+          ],
+          "median_update_s": 5.310196470469236,
+          "peak_allocated_bytes": 16713582080,
+          "peak_reserved_bytes": 17861443584,
+          "warmup_loss": 3.231660544872284,
+          "losses": [
+            2.9624170064926147,
+            2.715965747833252,
+            2.496679663658142
+          ],
+          "max_parameter_diff_to_accumulation": 0.0,
+          "optimizer_update_close": true,
+          "accepted_training_cost": false,
+          "gate_scope": "original FP32 gradient and optimizer checks plus observed quiet window"
+        },
+        "shared_history": {
+          "teacher_s_cached_once": 1.189870954491198,
+          "update_s": [
+            2.7392421746626496,
+            2.6747770067304373,
+            2.772399492561817
+          ],
+          "median_update_s": 2.7392421746626496,
+          "peak_allocated_bytes": 17976000512,
+          "peak_reserved_bytes": 18494783488,
+          "warmup_loss": 3.231668472290039,
+          "losses": [
+            2.9624111652374268,
+            2.7159626483917236,
+            2.4966769218444824
+          ],
+          "max_parameter_diff_to_accumulation": 2.9966235160827637e-05,
+          "optimizer_update_close": true,
+          "accepted_training_cost": false,
+          "gate_scope": "original FP32 gradient and optimizer checks plus observed quiet window"
+        },
+        "checkpoint": {
+          "teacher_s_cached_once": 1.246756481938064,
+          "update_s": [
+            4.532687539234757,
+            4.417717381380498,
+            4.383529249578714
+          ],
+          "median_update_s": 4.417717381380498,
+          "peak_allocated_bytes": 30789677056,
+          "peak_reserved_bytes": 31419531264,
+          "warmup_loss": 3.23166561126709,
+          "losses": [
+            2.9624125957489014,
+            2.7159647941589355,
+            2.496676445007324
+          ],
+          "max_parameter_diff_to_accumulation": 6.0152728110551834e-05,
+          "optimizer_update_close": true,
+          "accepted_training_cost": false,
+          "gate_scope": "original FP32 gradient and optimizer checks plus observed quiet window"
+        },
+        "independent": {
+          "teacher_s_cached_once": 1.1865157689899206,
+          "update_s": [
+            2.790136478841305,
+            2.8004841450601816,
+            2.8982070330530405
+          ],
+          "median_update_s": 2.8004841450601816,
+          "peak_allocated_bytes": 30789749760,
+          "peak_reserved_bytes": 31432114176,
+          "warmup_loss": 3.23166561126709,
+          "losses": [
+            2.9624125957489014,
+            2.7159647941589355,
+            2.496676445007324
+          ],
+          "max_parameter_diff_to_accumulation": 6.0152728110551834e-05,
+          "optimizer_update_close": true,
+          "accepted_training_cost": false,
+          "gate_scope": "original FP32 gradient and optimizer checks plus observed quiet window"
+        }
+      },
+      "accepted_comparisons": {},
+      "effective_supervised_targets_per_update": 8,
+      "logical_unique_input_positions": 2126,
+      "scope": "Student update timing with separately cached teacher, not full online-teacher training."
+    },
+    "shared:2048:4": {
+      "history": 2048,
+      "branches": 4,
+      "source_sha256": "5007428eb19a1bca6b77988dead0bb906df18bb847fb200e540c38429361df91",
+      "context": {
+        "samples": 180,
+        "maximum_cuda_contexts": 1
+      },
+      "modes": {
+        "gradient_accumulation": {
+          "teacher_s_cached_once": 2.3902470227330923,
+          "update_s": [
+            10.481351789087057,
+            10.455802833661437,
+            10.446444043889642
+          ],
+          "median_update_s": 10.455802833661437,
+          "peak_allocated_bytes": 16716171776,
+          "peak_reserved_bytes": 17863540736,
+          "warmup_loss": 2.5652893483638763,
+          "losses": [
+            2.38639435172081,
+            2.21888267993927,
+            2.062777876853943
+          ],
+          "max_parameter_diff_to_accumulation": 0.0,
+          "optimizer_update_close": true,
+          "accepted_training_cost": false,
+          "gate_scope": "original FP32 gradient and optimizer checks plus observed quiet window"
+        },
+        "shared_history": {
+          "teacher_s_cached_once": 2.378229357302189,
+          "update_s": [
+            3.184620477259159,
+            2.614068601280451,
+            2.6633578576147556
+          ],
+          "median_update_s": 2.6633578576147556,
+          "peak_allocated_bytes": 18552547840,
+          "peak_reserved_bytes": 19065208832,
+          "warmup_loss": 2.565291404724121,
+          "losses": [
+            2.386395215988159,
+            2.2188827991485596,
+            2.0627760887145996
+          ],
+          "max_parameter_diff_to_accumulation": 2.110004425048828e-05,
+          "optimizer_update_close": true,
+          "accepted_training_cost": false,
+          "gate_scope": "original FP32 gradient and optimizer checks plus observed quiet window"
+        },
+        "checkpoint": {
+          "oom": true,
+          "accepted_training_cost": false,
+          "gate_scope": "original FP32 gradient and optimizer checks plus observed quiet window"
+        },
+        "independent": {
+          "oom": true,
+          "accepted_training_cost": false,
+          "gate_scope": "original FP32 gradient and optimizer checks plus observed quiet window"
+        }
+      },
+      "accepted_comparisons": {},
+      "effective_supervised_targets_per_update": 16,
+      "logical_unique_input_positions": 2204,
+      "scope": "Student update timing with separately cached teacher, not full online-teacher training."
+    },
+    "shared:2048:8": {
+      "history": 2048,
+      "branches": 8,
+      "source_sha256": "5007428eb19a1bca6b77988dead0bb906df18bb847fb200e540c38429361df91",
+      "context": {
+        "samples": 180,
+        "maximum_cuda_contexts": 1
+      },
+      "modes": {
+        "gradient_accumulation": {
+          "teacher_s_cached_once": 4.7758332043886185,
+          "update_s": [
+            21.135475617833436,
+            21.23994754999876,
+            21.1053984509781
+          ],
+          "median_update_s": 21.135475617833436,
+          "peak_allocated_bytes": 16719323648,
+          "peak_reserved_bytes": 17863540736,
+          "warmup_loss": 2.0432306975126266,
+          "losses": [
+            1.8649037312716246,
+            1.7353121154010296,
+            1.6229782802984118
+          ],
+          "max_parameter_diff_to_accumulation": 0.0,
+          "optimizer_update_close": true,
+          "accepted_training_cost": false,
+          "gate_scope": "original FP32 gradient and optimizer checks plus observed quiet window"
+        },
+        "shared_history": {
+          "teacher_s_cached_once": 4.8210448529571295,
+          "update_s": [
+            2.6391907557845116,
+            2.618075966835022,
+            2.686393399722874
+          ],
+          "median_update_s": 2.6391907557845116,
+          "peak_allocated_bytes": 19674551296,
+          "peak_reserved_bytes": 20189282304,
+          "warmup_loss": 2.04323410987854,
+          "losses": [
+            1.8649053573608398,
+            1.7353135347366333,
+            1.6229791641235352
+          ],
+          "max_parameter_diff_to_accumulation": 9.578932076692581e-05,
+          "optimizer_update_close": true,
+          "accepted_training_cost": false,
+          "gate_scope": "original FP32 gradient and optimizer checks plus observed quiet window"
+        },
+        "checkpoint": {
+          "oom": true,
+          "accepted_training_cost": false,
+          "gate_scope": "original FP32 gradient and optimizer checks plus observed quiet window"
+        },
+        "independent": {
+          "oom": true,
+          "accepted_training_cost": false,
+          "gate_scope": "original FP32 gradient and optimizer checks plus observed quiet window"
+        }
+      },
+      "accepted_comparisons": {},
+      "effective_supervised_targets_per_update": 32,
+      "logical_unique_input_positions": 2360,
+      "scope": "Student update timing with separately cached teacher, not full online-teacher training."
+    },
+    "shared:2048:16": {
+      "history": 2048,
+      "branches": 16,
+      "source_sha256": "5007428eb19a1bca6b77988dead0bb906df18bb847fb200e540c38429361df91",
+      "context": {
+        "samples": 180,
+        "maximum_cuda_contexts": 1
+      },
+      "modes": {
+        "gradient_accumulation": {
+          "teacher_s_cached_once": 9.648783606477082,
+          "update_s": [
+            42.750603292137384,
+            42.79776714462787,
+            43.0979428011924
+          ],
+          "median_update_s": 42.79776714462787,
+          "peak_allocated_bytes": 16725054976,
+          "peak_reserved_bytes": 17880317952,
+          "warmup_loss": 1.8860250785946846,
+          "losses": [
+            1.7789326459169388,
+            1.6961097288876772,
+            1.623229594901204
+          ],
+          "max_parameter_diff_to_accumulation": 0.0,
+          "optimizer_update_close": true,
+          "accepted_training_cost": false,
+          "gate_scope": "original FP32 gradient and optimizer checks plus observed quiet window"
+        },
+        "shared_history": {
+          "teacher_s_cached_once": 9.505182676017284,
+          "update_s": [
+            2.702156860381365,
+            2.6359179439023137,
+            2.7501214621588588
+          ],
+          "median_update_s": 2.702156860381365,
+          "peak_allocated_bytes": 21888288768,
+          "peak_reserved_bytes": 22781362176,
+          "warmup_loss": 1.8860255479812622,
+          "losses": [
+            1.7789345979690552,
+            1.6961088180541992,
+            1.6232309341430664
+          ],
+          "max_parameter_diff_to_accumulation": 0.00020460039377212524,
+          "optimizer_update_close": true,
+          "accepted_training_cost": false,
+          "gate_scope": "original FP32 gradient and optimizer checks plus observed quiet window"
+        },
+        "checkpoint": {
+          "oom": true,
+          "accepted_training_cost": false,
+          "gate_scope": "original FP32 gradient and optimizer checks plus observed quiet window"
+        },
+        "independent": {
+          "oom": true,
+          "accepted_training_cost": false,
+          "gate_scope": "original FP32 gradient and optimizer checks plus observed quiet window"
+        }
+      },
+      "accepted_comparisons": {},
+      "effective_supervised_targets_per_update": 64,
+      "logical_unique_input_positions": 2672,
+      "scope": "Student update timing with separately cached teacher, not full online-teacher training."
+    },
+    "sharedstrong:2048:8": {
+      "history": 2048,
+      "branches": 8,
+      "source_sha256": "286000222fe65578ff9c64ab14e35d7870554b36d0e46fca1886466baf7511e4",
+      "context": {
+        "samples": 95,
+        "query_errors": 0,
+        "maximum_cuda_contexts": 1,
+        "no_external_context_observed": true,
+        "sampled_device_memory_peak_MiB": 25119.0,
+        "mean_device_utilization_pct": 46.03157894736842,
+        "observed_process_s": 300.45846133492887,
+        "scope": "three-second whole-process device observations; per-mode allocator and student-update clocks are separate; not exact workspace attribution"
+      },
+      "modes": {
+        "gradient_accumulation": {
+          "teacher_s_cached_once": 5.007664516568184,
+          "update_s": [
+            21.217544708400965,
+            20.722591313533485,
+            20.875633579678833
+          ],
+          "median_update_s": 20.875633579678833,
+          "peak_allocated_bytes": 16718188544,
+          "peak_reserved_bytes": 17863540736,
+          "warmup_loss": 2.0432306975126266,
+          "losses": [
+            1.8649037312716246,
+            1.7353121154010296,
+            1.6229782802984118
+          ],
+          "cuda_contexts_before_after_timed_updates": [
+            1,
+            1
+          ],
+          "no_contention_at_boundaries": true,
+          "first_unclipped_gradient_comparison": {
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "allclose": true
+          },
+          "max_parameter_diff_to_accumulation": 0.0,
+          "optimizer_update_close": true,
+          "accepted_training_cost": true,
+          "gate_scope": "original FP32 gradient and optimizer checks plus observed quiet window"
+        },
+        "checkpoint_accumulation": {
+          "teacher_s_cached_once": 4.6507913917303085,
+          "update_s": [
+            33.4785167472437,
+            33.48411366343498,
+            33.33539351541549
+          ],
+          "median_update_s": 33.4785167472437,
+          "peak_allocated_bytes": 4336281600,
+          "peak_reserved_bytes": 4664066048,
+          "warmup_loss": 2.0432306975126266,
+          "losses": [
+            1.8649037312716246,
+            1.7353121154010296,
+            1.6229782802984118
+          ],
+          "cuda_contexts_before_after_timed_updates": [
+            1,
+            1
+          ],
+          "no_contention_at_boundaries": true,
+          "first_unclipped_gradient_comparison": {
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "allclose": true
+          },
+          "max_parameter_diff_to_accumulation": 0.0,
+          "optimizer_update_close": true,
+          "accepted_training_cost": true,
+          "gate_scope": "original FP32 gradient and optimizer checks plus observed quiet window"
+        },
+        "layer_checkpoint": {
+          "teacher_s_cached_once": 4.800933875143528,
+          "update_s": [
+            6.593877374194562,
+            6.696456479839981,
+            6.526428874582052
+          ],
+          "median_update_s": 6.593877374194562,
+          "peak_allocated_bytes": 8945169408,
+          "peak_reserved_bytes": 9556721664,
+          "warmup_loss": 2.0432381629943848,
+          "losses": [
+            1.8649063110351562,
+            1.7353127002716064,
+            1.6229794025421143
+          ],
+          "cuda_contexts_before_after_timed_updates": [
+            1,
+            1
+          ],
+          "no_contention_at_boundaries": true,
+          "first_unclipped_gradient_comparison": {
+            "max_abs": 3.1739473342895508e-06,
+            "relative_l2": 8.295263506257771e-06,
+            "allclose": true
+          },
+          "max_parameter_diff_to_accumulation": 8.539354894310236e-05,
+          "optimizer_update_close": true,
+          "accepted_training_cost": true,
+          "gate_scope": "original FP32 gradient and optimizer checks plus observed quiet window"
+        },
+        "shared_history": {
+          "teacher_s_cached_once": 4.861466312780976,
+          "update_s": [
+            2.61412884388119,
+            2.6808451088145375,
+            2.7910758312791586
+          ],
+          "median_update_s": 2.6808451088145375,
+          "peak_allocated_bytes": 19673353216,
+          "peak_reserved_bytes": 20187185152,
+          "warmup_loss": 2.04323410987854,
+          "losses": [
+            1.8649053573608398,
+            1.7353135347366333,
+            1.6229791641235352
+          ],
+          "cuda_contexts_before_after_timed_updates": [
+            1,
+            1
+          ],
+          "no_contention_at_boundaries": true,
+          "first_unclipped_gradient_comparison": {
+            "max_abs": 8.046627044677734e-06,
+            "relative_l2": 1.485880039875544e-05,
+            "allclose": true
+          },
+          "max_parameter_diff_to_accumulation": 9.578932076692581e-05,
+          "optimizer_update_close": true,
+          "accepted_training_cost": true,
+          "gate_scope": "original FP32 gradient and optimizer checks plus observed quiet window"
+        },
+        "checkpoint": {
+          "oom": true,
+          "cuda_contexts_on_oom": 1,
+          "accepted_training_cost": false,
+          "gate_scope": "original FP32 gradient and optimizer checks plus observed quiet window"
+        },
+        "independent": {
+          "oom": true,
+          "cuda_contexts_on_oom": 1,
+          "accepted_training_cost": false,
+          "gate_scope": "original FP32 gradient and optimizer checks plus observed quiet window"
+        }
+      },
+      "accepted_comparisons": {
+        "gradient_accumulation": {
+          "student_update_time_reduction": 0.871580179898148,
+          "peak_allocated_reduction": -0.17676344923508958
+        },
+        "checkpoint_accumulation": {
+          "student_update_time_reduction": 0.9199234204712713,
+          "peak_allocated_reduction": -3.5369178090279005
+        },
+        "layer_checkpoint": {
+          "student_update_time_reduction": 0.5934341880080837,
+          "peak_allocated_reduction": -1.1993270690217877
+        }
+      },
+      "effective_supervised_targets_per_update": 32,
+      "logical_unique_input_positions": 2360,
+      "scope": "Student update timing with separately cached teacher, not full online-teacher training."
+    },
+    "sharedstrong:256:16": {
+      "history": 256,
+      "branches": 16,
+      "source_sha256": "6f8ede8cecb08a04106f897a02f119169461484d1142770258ea39cfcc8c3b4f",
+      "context": {
+        "samples": 132,
+        "query_errors": 0,
+        "maximum_cuda_contexts": 1,
+        "no_external_context_observed": true,
+        "sampled_device_memory_peak_MiB": 35457.0,
+        "mean_device_utilization_pct": 41.81060606060606,
+        "observed_process_s": 417.64895156864077,
+        "scope": "three-second whole-process device observations; per-mode allocator and student-update clocks are separate; not exact workspace attribution"
+      },
+      "modes": {
+        "gradient_accumulation": {
+          "teacher_s_cached_once": 2.1298115588724613,
+          "update_s": [
+            7.431820746511221,
+            7.6479344284161925,
+            7.399651509709656
+          ],
+          "median_update_s": 7.431820746511221,
+          "peak_allocated_bytes": 6209395712,
+          "peak_reserved_bytes": 6366953472,
+          "warmup_loss": 2.253345899283886,
+          "losses": [
+            2.1705072596669197,
+            2.0920325592160225,
+            2.0182718001306057
+          ],
+          "cuda_contexts_before_after_timed_updates": [
+            1,
+            1
+          ],
+          "no_contention_at_boundaries": true,
+          "first_unclipped_gradient_comparison": {
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "allclose": true
+          },
+          "max_parameter_diff_to_accumulation": 0.0,
+          "optimizer_update_close": true,
+          "accepted_training_cost": true,
+          "gate_scope": "original FP32 gradient and optimizer checks plus observed quiet window"
+        },
+        "checkpoint_accumulation": {
+          "teacher_s_cached_once": 1.686862826347351,
+          "update_s": [
+            12.374144677072763,
+            12.332836346700788,
+            12.334717788733542
+          ],
+          "median_update_s": 12.334717788733542,
+          "peak_allocated_bytes": 3708251136,
+          "peak_reserved_bytes": 3942645760,
+          "warmup_loss": 2.253345899283886,
+          "losses": [
+            2.1705072596669197,
+            2.0920325592160225,
+            2.0182718001306057
+          ],
+          "cuda_contexts_before_after_timed_updates": [
+            1,
+            1
+          ],
+          "no_contention_at_boundaries": true,
+          "first_unclipped_gradient_comparison": {
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "allclose": true
+          },
+          "max_parameter_diff_to_accumulation": 0.0,
+          "optimizer_update_close": true,
+          "accepted_training_cost": true,
+          "gate_scope": "original FP32 gradient and optimizer checks plus observed quiet window"
+        },
+        "layer_checkpoint": {
+          "teacher_s_cached_once": 1.6824039183557034,
+          "update_s": [
+            1.3425297513604164,
+            1.4237636597827077,
+            1.3333764038980007
+          ],
+          "median_update_s": 1.3425297513604164,
+          "peak_allocated_bytes": 4496305664,
+          "peak_reserved_bytes": 4991221760,
+          "warmup_loss": 2.2533469200134277,
+          "losses": [
+            2.1705081462860107,
+            2.092031240463257,
+            2.018270254135132
+          ],
+          "cuda_contexts_before_after_timed_updates": [
+            1,
+            1
+          ],
+          "no_contention_at_boundaries": true,
+          "first_unclipped_gradient_comparison": {
+            "max_abs": 2.3506581783294678e-06,
+            "relative_l2": 2.6248236131007905e-05,
+            "allclose": true
+          },
+          "max_parameter_diff_to_accumulation": 9.890738874673843e-05,
+          "optimizer_update_close": true,
+          "accepted_training_cost": false,
+          "gate_scope": "original FP32 gradient and optimizer checks plus observed quiet window"
+        },
+        "shared_history": {
+          "teacher_s_cached_once": 1.6876079868525267,
+          "update_s": [
+            0.5558340381830931,
+            0.5302940756082535,
+            0.5228564785793424
+          ],
+          "median_update_s": 0.5302940756082535,
+          "peak_allocated_bytes": 10547925504,
+          "peak_reserved_bytes": 11217666048,
+          "warmup_loss": 2.2533469200134277,
+          "losses": [
+            2.1705079078674316,
+            2.092031478881836,
+            2.0182712078094482
+          ],
+          "cuda_contexts_before_after_timed_updates": [
+            1,
+            1
+          ],
+          "no_contention_at_boundaries": true,
+          "first_unclipped_gradient_comparison": {
+            "max_abs": 2.171844244003296e-06,
+            "relative_l2": 2.5805320082979105e-05,
+            "allclose": true
+          },
+          "max_parameter_diff_to_accumulation": 9.419349953532219e-05,
+          "optimizer_update_close": true,
+          "accepted_training_cost": false,
+          "gate_scope": "original FP32 gradient and optimizer checks plus observed quiet window"
+        },
+        "checkpoint": {
+          "teacher_s_cached_once": 1.68899664003402,
+          "update_s": [
+            1.5901100253686309,
+            1.391821974888444,
+            1.4387918962165713
+          ],
+          "median_update_s": 1.4387918962165713,
+          "peak_allocated_bytes": 33651248640,
+          "peak_reserved_bytes": 36633051136,
+          "warmup_loss": 2.2533469200134277,
+          "losses": [
+            2.1705081462860107,
+            2.092031240463257,
+            2.018270254135132
+          ],
+          "cuda_contexts_before_after_timed_updates": [
+            1,
+            1
+          ],
+          "no_contention_at_boundaries": true,
+          "first_unclipped_gradient_comparison": {
+            "max_abs": 2.3506581783294678e-06,
+            "relative_l2": 2.6248236131007905e-05,
+            "allclose": true
+          },
+          "max_parameter_diff_to_accumulation": 9.890738874673843e-05,
+          "optimizer_update_close": true,
+          "accepted_training_cost": false,
+          "gate_scope": "original FP32 gradient and optimizer checks plus observed quiet window"
+        },
+        "independent": {
+          "teacher_s_cached_once": 1.68136281426996,
+          "update_s": [
+            1.0700336704030633,
+            1.1229526391252875,
+            1.0609766263514757
+          ],
+          "median_update_s": 1.0700336704030633,
+          "peak_allocated_bytes": 33650925056,
+          "peak_reserved_bytes": 36605788160,
+          "warmup_loss": 2.2533469200134277,
+          "losses": [
+            2.1705081462860107,
+            2.092031240463257,
+            2.018270254135132
+          ],
+          "cuda_contexts_before_after_timed_updates": [
+            1,
+            1
+          ],
+          "no_contention_at_boundaries": true,
+          "first_unclipped_gradient_comparison": {
+            "max_abs": 2.3506581783294678e-06,
+            "relative_l2": 2.6248236131007905e-05,
+            "allclose": true
+          },
+          "max_parameter_diff_to_accumulation": 9.890738874673843e-05,
+          "optimizer_update_close": true,
+          "accepted_training_cost": false,
+          "gate_scope": "original FP32 gradient and optimizer checks plus observed quiet window"
+        }
+      },
+      "accepted_comparisons": {},
+      "effective_supervised_targets_per_update": 64,
+      "logical_unique_input_positions": 880,
+      "scope": "Student update timing with separately cached teacher, not full online-teacher training."
+    },
+    "sharedstrong:1024:16": {
+      "history": 1024,
+      "branches": 16,
+      "source_sha256": "6f8ede8cecb08a04106f897a02f119169461484d1142770258ea39cfcc8c3b4f",
+      "context": {
+        "samples": 132,
+        "query_errors": 0,
+        "maximum_cuda_contexts": 1,
+        "no_external_context_observed": true,
+        "sampled_device_memory_peak_MiB": 35457.0,
+        "mean_device_utilization_pct": 41.81060606060606,
+        "observed_process_s": 417.64895156864077,
+        "scope": "three-second whole-process device observations; per-mode allocator and student-update clocks are separate; not exact workspace attribution"
+      },
+      "modes": {
+        "gradient_accumulation": {
+          "teacher_s_cached_once": 5.098404053598642,
+          "update_s": [
+            22.39335953257978,
+            22.31013608444482,
+            22.365194109268486
+          ],
+          "median_update_s": 22.365194109268486,
+          "peak_allocated_bytes": 10688991744,
+          "peak_reserved_bytes": 11775508480,
+          "warmup_loss": 2.21737252548337,
+          "losses": [
+            2.11869303137064,
+            2.0291462391614914,
+            1.9487978741526604
+          ],
+          "cuda_contexts_before_after_timed_updates": [
+            1,
+            1
+          ],
+          "no_contention_at_boundaries": true,
+          "first_unclipped_gradient_comparison": {
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "allclose": true
+          },
+          "max_parameter_diff_to_accumulation": 0.0,
+          "optimizer_update_close": true,
+          "accepted_training_cost": true,
+          "gate_scope": "original FP32 gradient and optimizer checks plus observed quiet window"
+        },
+        "checkpoint_accumulation": {
+          "teacher_s_cached_once": 4.963553205132484,
+          "update_s": [
+            35.73107216600329,
+            35.67529649473727,
+            35.553379936143756
+          ],
+          "median_update_s": 35.67529649473727,
+          "peak_allocated_bytes": 3974924288,
+          "peak_reserved_bytes": 4408213504,
+          "warmup_loss": 2.21737252548337,
+          "losses": [
+            2.11869303137064,
+            2.0291462391614914,
+            1.9487978741526604
+          ],
+          "cuda_contexts_before_after_timed_updates": [
+            1,
+            1
+          ],
+          "no_contention_at_boundaries": true,
+          "first_unclipped_gradient_comparison": {
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "allclose": true
+          },
+          "max_parameter_diff_to_accumulation": 0.0,
+          "optimizer_update_close": true,
+          "accepted_training_cost": true,
+          "gate_scope": "original FP32 gradient and optimizer checks plus observed quiet window"
+        },
+        "layer_checkpoint": {
+          "teacher_s_cached_once": 5.010420294478536,
+          "update_s": [
+            5.088116575963795,
+            5.112463129684329,
+            5.114754126407206
+          ],
+          "median_update_s": 5.112463129684329,
+          "peak_allocated_bytes": 9067335168,
+          "peak_reserved_bytes": 9858711552,
+          "warmup_loss": 2.2173714637756348,
+          "losses": [
+            2.11869215965271,
+            2.0291450023651123,
+            1.9487982988357544
+          ],
+          "cuda_contexts_before_after_timed_updates": [
+            1,
+            1
+          ],
+          "no_contention_at_boundaries": true,
+          "first_unclipped_gradient_comparison": {
+            "max_abs": 5.28339296579361e-06,
+            "relative_l2": 4.788163968626329e-05,
+            "allclose": true
+          },
+          "max_parameter_diff_to_accumulation": 0.00016099587082862854,
+          "optimizer_update_close": true,
+          "accepted_training_cost": false,
+          "gate_scope": "original FP32 gradient and optimizer checks plus observed quiet window"
+        },
+        "shared_history": {
+          "teacher_s_cached_once": 4.913270693272352,
+          "update_s": [
+            1.430612008087337,
+            1.4590690191835165,
+            1.4513435801491141
+          ],
+          "median_update_s": 1.4513435801491141,
+          "peak_allocated_bytes": 15373875200,
+          "peak_reserved_bytes": 16376659968,
+          "warmup_loss": 2.2173714637756348,
+          "losses": [
+            2.11869215965271,
+            2.0291454792022705,
+            1.9487981796264648
+          ],
+          "cuda_contexts_before_after_timed_updates": [
+            1,
+            1
+          ],
+          "no_contention_at_boundaries": true,
+          "first_unclipped_gradient_comparison": {
+            "max_abs": 5.5693089962005615e-06,
+            "relative_l2": 4.75581329388614e-05,
+            "allclose": true
+          },
+          "max_parameter_diff_to_accumulation": 0.00015961751341819763,
+          "optimizer_update_close": true,
+          "accepted_training_cost": false,
+          "gate_scope": "original FP32 gradient and optimizer checks plus observed quiet window"
+        },
+        "checkpoint": {
+          "oom": true,
+          "cuda_contexts_on_oom": 1,
+          "accepted_training_cost": false,
+          "gate_scope": "original FP32 gradient and optimizer checks plus observed quiet window"
+        },
+        "independent": {
+          "oom": true,
+          "cuda_contexts_on_oom": 1,
+          "accepted_training_cost": false,
+          "gate_scope": "original FP32 gradient and optimizer checks plus observed quiet window"
+        }
+      },
+      "accepted_comparisons": {},
+      "effective_supervised_targets_per_update": 64,
+      "logical_unique_input_positions": 1648,
+      "scope": "Student update timing with separately cached teacher, not full online-teacher training."
+    }
+  },
+  "gradient_diagnostics": {
+    "shared-gradients-long": [
+      {
+        "history": 2048,
+        "branches": 8,
+        "documents_per_batch": 1,
+        "gradient_accumulation": {
+          "teacher_s_cached_once": 5.263281098566949,
+          "update_s": [
+            21.77256221882999,
+            21.40290404483676,
+            21.50015605147928
+          ],
+          "median_update_s": 21.50015605147928,
+          "peak_allocated_bytes": 16718188032,
+          "peak_reserved_bytes": 17863540736,
+          "warmup_loss": 2.0432306975126266,
+          "losses": [
+            1.8649037312716246,
+            1.7353121154010296,
+            1.6229782802984118
+          ],
+          "cuda_contexts_before_after_timed_updates": [
+            1,
+            1
+          ],
+          "no_contention_at_boundaries": true,
+          "first_unclipped_gradient_comparison": {
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "allclose": true
+          },
+          "max_parameter_diff_to_accumulation": 0.0,
+          "optimizer_update_close": true
+        },
+        "last_mode": "gradient_accumulation"
+      },
+      {
+        "history": 2048,
+        "branches": 8,
+        "documents_per_batch": 1,
+        "gradient_accumulation": {
+          "teacher_s_cached_once": 5.263281098566949,
+          "update_s": [
+            21.77256221882999,
+            21.40290404483676,
+            21.50015605147928
+          ],
+          "median_update_s": 21.50015605147928,
+          "peak_allocated_bytes": 16718188032,
+          "peak_reserved_bytes": 17863540736,
+          "warmup_loss": 2.0432306975126266,
+          "losses": [
+            1.8649037312716246,
+            1.7353121154010296,
+            1.6229782802984118
+          ],
+          "cuda_contexts_before_after_timed_updates": [
+            1,
+            1
+          ],
+          "no_contention_at_boundaries": true,
+          "first_unclipped_gradient_comparison": {
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "allclose": true
+          },
+          "max_parameter_diff_to_accumulation": 0.0,
+          "optimizer_update_close": true
+        },
+        "shared_history": {
+          "teacher_s_cached_once": 4.846153837628663,
+          "update_s": [
+            2.654628463089466,
+            2.7330905161798,
+            2.8526837043464184
+          ],
+          "median_update_s": 2.7330905161798,
+          "peak_allocated_bytes": 19673353216,
+          "peak_reserved_bytes": 20187185152,
+          "warmup_loss": 2.04323410987854,
+          "losses": [
+            1.8649053573608398,
+            1.7353135347366333,
+            1.6229791641235352
+          ],
+          "cuda_contexts_before_after_timed_updates": [
+            1,
+            1
+          ],
+          "no_contention_at_boundaries": true,
+          "first_unclipped_gradient_comparison": {
+            "max_abs": 8.046627044677734e-06,
+            "relative_l2": 1.485880039875544e-05,
+            "allclose": true
+          },
+          "max_parameter_diff_to_accumulation": 9.578932076692581e-05,
+          "optimizer_update_close": true
+        },
+        "last_mode": "shared_history"
+      },
+      {
+        "history": 2048,
+        "branches": 8,
+        "documents_per_batch": 1,
+        "gradient_accumulation": {
+          "teacher_s_cached_once": 5.263281098566949,
+          "update_s": [
+            21.77256221882999,
+            21.40290404483676,
+            21.50015605147928
+          ],
+          "median_update_s": 21.50015605147928,
+          "peak_allocated_bytes": 16718188032,
+          "peak_reserved_bytes": 17863540736,
+          "warmup_loss": 2.0432306975126266,
+          "losses": [
+            1.8649037312716246,
+            1.7353121154010296,
+            1.6229782802984118
+          ],
+          "cuda_contexts_before_after_timed_updates": [
+            1,
+            1
+          ],
+          "no_contention_at_boundaries": true,
+          "first_unclipped_gradient_comparison": {
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "allclose": true
+          },
+          "max_parameter_diff_to_accumulation": 0.0,
+          "optimizer_update_close": true
+        },
+        "shared_history": {
+          "teacher_s_cached_once": 4.846153837628663,
+          "update_s": [
+            2.654628463089466,
+            2.7330905161798,
+            2.8526837043464184
+          ],
+          "median_update_s": 2.7330905161798,
+          "peak_allocated_bytes": 19673353216,
+          "peak_reserved_bytes": 20187185152,
+          "warmup_loss": 2.04323410987854,
+          "losses": [
+            1.8649053573608398,
+            1.7353135347366333,
+            1.6229791641235352
+          ],
+          "cuda_contexts_before_after_timed_updates": [
+            1,
+            1
+          ],
+          "no_contention_at_boundaries": true,
+          "first_unclipped_gradient_comparison": {
+            "max_abs": 8.046627044677734e-06,
+            "relative_l2": 1.485880039875544e-05,
+            "allclose": true
+          },
+          "max_parameter_diff_to_accumulation": 9.578932076692581e-05,
+          "optimizer_update_close": true
+        },
+        "checkpoint": {
+          "oom": true,
+          "cuda_contexts_on_oom": 1
+        },
+        "last_mode": "checkpoint"
+      },
+      {
+        "history": 2048,
+        "branches": 8,
+        "documents_per_batch": 1,
+        "gradient_accumulation": {
+          "teacher_s_cached_once": 5.263281098566949,
+          "update_s": [
+            21.77256221882999,
+            21.40290404483676,
+            21.50015605147928
+          ],
+          "median_update_s": 21.50015605147928,
+          "peak_allocated_bytes": 16718188032,
+          "peak_reserved_bytes": 17863540736,
+          "warmup_loss": 2.0432306975126266,
+          "losses": [
+            1.8649037312716246,
+            1.7353121154010296,
+            1.6229782802984118
+          ],
+          "cuda_contexts_before_after_timed_updates": [
+            1,
+            1
+          ],
+          "no_contention_at_boundaries": true,
+          "first_unclipped_gradient_comparison": {
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "allclose": true
+          },
+          "max_parameter_diff_to_accumulation": 0.0,
+          "optimizer_update_close": true
+        },
+        "shared_history": {
+          "teacher_s_cached_once": 4.846153837628663,
+          "update_s": [
+            2.654628463089466,
+            2.7330905161798,
+            2.8526837043464184
+          ],
+          "median_update_s": 2.7330905161798,
+          "peak_allocated_bytes": 19673353216,
+          "peak_reserved_bytes": 20187185152,
+          "warmup_loss": 2.04323410987854,
+          "losses": [
+            1.8649053573608398,
+            1.7353135347366333,
+            1.6229791641235352
+          ],
+          "cuda_contexts_before_after_timed_updates": [
+            1,
+            1
+          ],
+          "no_contention_at_boundaries": true,
+          "first_unclipped_gradient_comparison": {
+            "max_abs": 8.046627044677734e-06,
+            "relative_l2": 1.485880039875544e-05,
+            "allclose": true
+          },
+          "max_parameter_diff_to_accumulation": 9.578932076692581e-05,
+          "optimizer_update_close": true
+        },
+        "checkpoint": {
+          "oom": true,
+          "cuda_contexts_on_oom": 1
+        },
+        "independent": {
+          "oom": true,
+          "cuda_contexts_on_oom": 1
+        },
+        "last_mode": "independent"
+      }
+    ],
+    "shared-gradients": [
+      {
+        "history": 256,
+        "branches": 16,
+        "documents_per_batch": 1,
+        "gradient_accumulation": {
+          "teacher_s_cached_once": 2.126068253070116,
+          "update_s": [
+            7.43547283206135,
+            7.517494752071798,
+            7.3860901072621346
+          ],
+          "median_update_s": 7.43547283206135,
+          "peak_allocated_bytes": 6209395200,
+          "peak_reserved_bytes": 6366953472,
+          "warmup_loss": 2.253345899283886,
+          "losses": [
+            2.1705072596669197,
+            2.0920325592160225,
+            2.0182718001306057
+          ],
+          "cuda_contexts_before_after_timed_updates": [
+            1,
+            1
+          ],
+          "no_contention_at_boundaries": true,
+          "first_unclipped_gradient_comparison": {
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "allclose": true
+          },
+          "max_parameter_diff_to_accumulation": 0.0,
+          "optimizer_update_close": true
+        },
+        "last_mode": "gradient_accumulation"
+      },
+      {
+        "history": 256,
+        "branches": 16,
+        "documents_per_batch": 1,
+        "gradient_accumulation": {
+          "teacher_s_cached_once": 2.126068253070116,
+          "update_s": [
+            7.43547283206135,
+            7.517494752071798,
+            7.3860901072621346
+          ],
+          "median_update_s": 7.43547283206135,
+          "peak_allocated_bytes": 6209395200,
+          "peak_reserved_bytes": 6366953472,
+          "warmup_loss": 2.253345899283886,
+          "losses": [
+            2.1705072596669197,
+            2.0920325592160225,
+            2.0182718001306057
+          ],
+          "cuda_contexts_before_after_timed_updates": [
+            1,
+            1
+          ],
+          "no_contention_at_boundaries": true,
+          "first_unclipped_gradient_comparison": {
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "allclose": true
+          },
+          "max_parameter_diff_to_accumulation": 0.0,
+          "optimizer_update_close": true
+        },
+        "shared_history": {
+          "teacher_s_cached_once": 1.7234562737867236,
+          "update_s": [
+            0.5707691507413983,
+            0.545432398095727,
+            0.5466227745637298
+          ],
+          "median_update_s": 0.5466227745637298,
+          "peak_allocated_bytes": 10547925504,
+          "peak_reserved_bytes": 11217666048,
+          "warmup_loss": 2.2533469200134277,
+          "losses": [
+            2.1705079078674316,
+            2.092031478881836,
+            2.0182712078094482
+          ],
+          "cuda_contexts_before_after_timed_updates": [
+            1,
+            1
+          ],
+          "no_contention_at_boundaries": true,
+          "first_unclipped_gradient_comparison": {
+            "max_abs": 2.171844244003296e-06,
+            "relative_l2": 2.5805320082979105e-05,
+            "allclose": true
+          },
+          "max_parameter_diff_to_accumulation": 9.419349953532219e-05,
+          "optimizer_update_close": true
+        },
+        "last_mode": "shared_history"
+      },
+      {
+        "history": 256,
+        "branches": 16,
+        "documents_per_batch": 1,
+        "gradient_accumulation": {
+          "teacher_s_cached_once": 2.126068253070116,
+          "update_s": [
+            7.43547283206135,
+            7.517494752071798,
+            7.3860901072621346
+          ],
+          "median_update_s": 7.43547283206135,
+          "peak_allocated_bytes": 6209395200,
+          "peak_reserved_bytes": 6366953472,
+          "warmup_loss": 2.253345899283886,
+          "losses": [
+            2.1705072596669197,
+            2.0920325592160225,
+            2.0182718001306057
+          ],
+          "cuda_contexts_before_after_timed_updates": [
+            1,
+            1
+          ],
+          "no_contention_at_boundaries": true,
+          "first_unclipped_gradient_comparison": {
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "allclose": true
+          },
+          "max_parameter_diff_to_accumulation": 0.0,
+          "optimizer_update_close": true
+        },
+        "shared_history": {
+          "teacher_s_cached_once": 1.7234562737867236,
+          "update_s": [
+            0.5707691507413983,
+            0.545432398095727,
+            0.5466227745637298
+          ],
+          "median_update_s": 0.5466227745637298,
+          "peak_allocated_bytes": 10547925504,
+          "peak_reserved_bytes": 11217666048,
+          "warmup_loss": 2.2533469200134277,
+          "losses": [
+            2.1705079078674316,
+            2.092031478881836,
+            2.0182712078094482
+          ],
+          "cuda_contexts_before_after_timed_updates": [
+            1,
+            1
+          ],
+          "no_contention_at_boundaries": true,
+          "first_unclipped_gradient_comparison": {
+            "max_abs": 2.171844244003296e-06,
+            "relative_l2": 2.5805320082979105e-05,
+            "allclose": true
+          },
+          "max_parameter_diff_to_accumulation": 9.419349953532219e-05,
+          "optimizer_update_close": true
+        },
+        "checkpoint": {
+          "teacher_s_cached_once": 1.7505820095539093,
+          "update_s": [
+            1.4833804182708263,
+            1.3926840890198946,
+            1.4353478159755468
+          ],
+          "median_update_s": 1.4353478159755468,
+          "peak_allocated_bytes": 33651248640,
+          "peak_reserved_bytes": 36633051136,
+          "warmup_loss": 2.2533469200134277,
+          "losses": [
+            2.1705081462860107,
+            2.092031240463257,
+            2.018270254135132
+          ],
+          "cuda_contexts_before_after_timed_updates": [
+            1,
+            1
+          ],
+          "no_contention_at_boundaries": true,
+          "first_unclipped_gradient_comparison": {
+            "max_abs": 2.3506581783294678e-06,
+            "relative_l2": 2.6248236131007905e-05,
+            "allclose": true
+          },
+          "max_parameter_diff_to_accumulation": 9.890738874673843e-05,
+          "optimizer_update_close": true
+        },
+        "last_mode": "checkpoint"
+      },
+      {
+        "history": 256,
+        "branches": 16,
+        "documents_per_batch": 1,
+        "gradient_accumulation": {
+          "teacher_s_cached_once": 2.126068253070116,
+          "update_s": [
+            7.43547283206135,
+            7.517494752071798,
+            7.3860901072621346
+          ],
+          "median_update_s": 7.43547283206135,
+          "peak_allocated_bytes": 6209395200,
+          "peak_reserved_bytes": 6366953472,
+          "warmup_loss": 2.253345899283886,
+          "losses": [
+            2.1705072596669197,
+            2.0920325592160225,
+            2.0182718001306057
+          ],
+          "cuda_contexts_before_after_timed_updates": [
+            1,
+            1
+          ],
+          "no_contention_at_boundaries": true,
+          "first_unclipped_gradient_comparison": {
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "allclose": true
+          },
+          "max_parameter_diff_to_accumulation": 0.0,
+          "optimizer_update_close": true
+        },
+        "shared_history": {
+          "teacher_s_cached_once": 1.7234562737867236,
+          "update_s": [
+            0.5707691507413983,
+            0.545432398095727,
+            0.5466227745637298
+          ],
+          "median_update_s": 0.5466227745637298,
+          "peak_allocated_bytes": 10547925504,
+          "peak_reserved_bytes": 11217666048,
+          "warmup_loss": 2.2533469200134277,
+          "losses": [
+            2.1705079078674316,
+            2.092031478881836,
+            2.0182712078094482
+          ],
+          "cuda_contexts_before_after_timed_updates": [
+            1,
+            1
+          ],
+          "no_contention_at_boundaries": true,
+          "first_unclipped_gradient_comparison": {
+            "max_abs": 2.171844244003296e-06,
+            "relative_l2": 2.5805320082979105e-05,
+            "allclose": true
+          },
+          "max_parameter_diff_to_accumulation": 9.419349953532219e-05,
+          "optimizer_update_close": true
+        },
+        "checkpoint": {
+          "teacher_s_cached_once": 1.7505820095539093,
+          "update_s": [
+            1.4833804182708263,
+            1.3926840890198946,
+            1.4353478159755468
+          ],
+          "median_update_s": 1.4353478159755468,
+          "peak_allocated_bytes": 33651248640,
+          "peak_reserved_bytes": 36633051136,
+          "warmup_loss": 2.2533469200134277,
+          "losses": [
+            2.1705081462860107,
+            2.092031240463257,
+            2.018270254135132
+          ],
+          "cuda_contexts_before_after_timed_updates": [
+            1,
+            1
+          ],
+          "no_contention_at_boundaries": true,
+          "first_unclipped_gradient_comparison": {
+            "max_abs": 2.3506581783294678e-06,
+            "relative_l2": 2.6248236131007905e-05,
+            "allclose": true
+          },
+          "max_parameter_diff_to_accumulation": 9.890738874673843e-05,
+          "optimizer_update_close": true
+        },
+        "independent": {
+          "teacher_s_cached_once": 1.7497501466423273,
+          "update_s": [
+            1.0699853263795376,
+            1.0617560166865587,
+            1.062938435934484
+          ],
+          "median_update_s": 1.062938435934484,
+          "peak_allocated_bytes": 33650925056,
+          "peak_reserved_bytes": 36605788160,
+          "warmup_loss": 2.2533469200134277,
+          "losses": [
+            2.1705081462860107,
+            2.092031240463257,
+            2.018270254135132
+          ],
+          "cuda_contexts_before_after_timed_updates": [
+            1,
+            1
+          ],
+          "no_contention_at_boundaries": true,
+          "first_unclipped_gradient_comparison": {
+            "max_abs": 2.3506581783294678e-06,
+            "relative_l2": 2.6248236131007905e-05,
+            "allclose": true
+          },
+          "max_parameter_diff_to_accumulation": 9.890738874673843e-05,
+          "optimizer_update_close": true
+        },
+        "last_mode": "independent"
+      },
+      {
+        "history": 1024,
+        "branches": 16,
+        "documents_per_batch": 1,
+        "gradient_accumulation": {
+          "teacher_s_cached_once": 5.114196944050491,
+          "update_s": [
+            22.37649920489639,
+            22.437615483999252,
+            22.231313473545015
+          ],
+          "median_update_s": 22.37649920489639,
+          "peak_allocated_bytes": 10688991232,
+          "peak_reserved_bytes": 11775508480,
+          "warmup_loss": 2.21737252548337,
+          "losses": [
+            2.11869303137064,
+            2.0291462391614914,
+            1.9487978741526604
+          ],
+          "cuda_contexts_before_after_timed_updates": [
+            1,
+            1
+          ],
+          "no_contention_at_boundaries": true,
+          "first_unclipped_gradient_comparison": {
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "allclose": true
+          },
+          "max_parameter_diff_to_accumulation": 0.0,
+          "optimizer_update_close": true
+        },
+        "last_mode": "gradient_accumulation"
+      },
+      {
+        "history": 1024,
+        "branches": 16,
+        "documents_per_batch": 1,
+        "gradient_accumulation": {
+          "teacher_s_cached_once": 5.114196944050491,
+          "update_s": [
+            22.37649920489639,
+            22.437615483999252,
+            22.231313473545015
+          ],
+          "median_update_s": 22.37649920489639,
+          "peak_allocated_bytes": 10688991232,
+          "peak_reserved_bytes": 11775508480,
+          "warmup_loss": 2.21737252548337,
+          "losses": [
+            2.11869303137064,
+            2.0291462391614914,
+            1.9487978741526604
+          ],
+          "cuda_contexts_before_after_timed_updates": [
+            1,
+            1
+          ],
+          "no_contention_at_boundaries": true,
+          "first_unclipped_gradient_comparison": {
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "allclose": true
+          },
+          "max_parameter_diff_to_accumulation": 0.0,
+          "optimizer_update_close": true
+        },
+        "shared_history": {
+          "teacher_s_cached_once": 5.135551641695201,
+          "update_s": [
+            1.4274599561467767,
+            1.3959019193425775,
+            1.4084829799830914
+          ],
+          "median_update_s": 1.4084829799830914,
+          "peak_allocated_bytes": 15373875200,
+          "peak_reserved_bytes": 16376659968,
+          "warmup_loss": 2.2173714637756348,
+          "losses": [
+            2.11869215965271,
+            2.0291454792022705,
+            1.9487981796264648
+          ],
+          "cuda_contexts_before_after_timed_updates": [
+            1,
+            1
+          ],
+          "no_contention_at_boundaries": true,
+          "first_unclipped_gradient_comparison": {
+            "max_abs": 5.5693089962005615e-06,
+            "relative_l2": 4.75581329388614e-05,
+            "allclose": true
+          },
+          "max_parameter_diff_to_accumulation": 0.00015961751341819763,
+          "optimizer_update_close": true
+        },
+        "last_mode": "shared_history"
+      },
+      {
+        "history": 1024,
+        "branches": 16,
+        "documents_per_batch": 1,
+        "gradient_accumulation": {
+          "teacher_s_cached_once": 5.114196944050491,
+          "update_s": [
+            22.37649920489639,
+            22.437615483999252,
+            22.231313473545015
+          ],
+          "median_update_s": 22.37649920489639,
+          "peak_allocated_bytes": 10688991232,
+          "peak_reserved_bytes": 11775508480,
+          "warmup_loss": 2.21737252548337,
+          "losses": [
+            2.11869303137064,
+            2.0291462391614914,
+            1.9487978741526604
+          ],
+          "cuda_contexts_before_after_timed_updates": [
+            1,
+            1
+          ],
+          "no_contention_at_boundaries": true,
+          "first_unclipped_gradient_comparison": {
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "allclose": true
+          },
+          "max_parameter_diff_to_accumulation": 0.0,
+          "optimizer_update_close": true
+        },
+        "shared_history": {
+          "teacher_s_cached_once": 5.135551641695201,
+          "update_s": [
+            1.4274599561467767,
+            1.3959019193425775,
+            1.4084829799830914
+          ],
+          "median_update_s": 1.4084829799830914,
+          "peak_allocated_bytes": 15373875200,
+          "peak_reserved_bytes": 16376659968,
+          "warmup_loss": 2.2173714637756348,
+          "losses": [
+            2.11869215965271,
+            2.0291454792022705,
+            1.9487981796264648
+          ],
+          "cuda_contexts_before_after_timed_updates": [
+            1,
+            1
+          ],
+          "no_contention_at_boundaries": true,
+          "first_unclipped_gradient_comparison": {
+            "max_abs": 5.5693089962005615e-06,
+            "relative_l2": 4.75581329388614e-05,
+            "allclose": true
+          },
+          "max_parameter_diff_to_accumulation": 0.00015961751341819763,
+          "optimizer_update_close": true
+        },
+        "checkpoint": {
+          "oom": true,
+          "cuda_contexts_on_oom": 1
+        },
+        "last_mode": "checkpoint"
+      },
+      {
+        "history": 1024,
+        "branches": 16,
+        "documents_per_batch": 1,
+        "gradient_accumulation": {
+          "teacher_s_cached_once": 5.114196944050491,
+          "update_s": [
+            22.37649920489639,
+            22.437615483999252,
+            22.231313473545015
+          ],
+          "median_update_s": 22.37649920489639,
+          "peak_allocated_bytes": 10688991232,
+          "peak_reserved_bytes": 11775508480,
+          "warmup_loss": 2.21737252548337,
+          "losses": [
+            2.11869303137064,
+            2.0291462391614914,
+            1.9487978741526604
+          ],
+          "cuda_contexts_before_after_timed_updates": [
+            1,
+            1
+          ],
+          "no_contention_at_boundaries": true,
+          "first_unclipped_gradient_comparison": {
+            "max_abs": 0.0,
+            "relative_l2": 0.0,
+            "allclose": true
+          },
+          "max_parameter_diff_to_accumulation": 0.0,
+          "optimizer_update_close": true
+        },
+        "shared_history": {
+          "teacher_s_cached_once": 5.135551641695201,
+          "update_s": [
+            1.4274599561467767,
+            1.3959019193425775,
+            1.4084829799830914
+          ],
+          "median_update_s": 1.4084829799830914,
+          "peak_allocated_bytes": 15373875200,
+          "peak_reserved_bytes": 16376659968,
+          "warmup_loss": 2.2173714637756348,
+          "losses": [
+            2.11869215965271,
+            2.0291454792022705,
+            1.9487981796264648
+          ],
+          "cuda_contexts_before_after_timed_updates": [
+            1,
+            1
+          ],
+          "no_contention_at_boundaries": true,
+          "first_unclipped_gradient_comparison": {
+            "max_abs": 5.5693089962005615e-06,
+            "relative_l2": 4.75581329388614e-05,
+            "allclose": true
+          },
+          "max_parameter_diff_to_accumulation": 0.00015961751341819763,
+          "optimizer_update_close": true
+        },
+        "checkpoint": {
+          "oom": true,
+          "cuda_contexts_on_oom": 1
+        },
+        "independent": {
+          "oom": true,
+          "cuda_contexts_on_oom": 1
+        },
+        "last_mode": "independent"
+      }
+    ]
+  },
+  "scope": "Measured reference implementation, not official Tree Training reproduction. Three repeated updates within a process are not independent process replications. A tested branch bound is not the hardware capacity maximum."
+}

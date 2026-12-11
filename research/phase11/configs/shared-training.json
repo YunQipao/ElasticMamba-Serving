@@ -1,0 +1,51 @@
+{
+  "scope": "Mechanism-level adaptation, not official Tree Training reproduction",
+  "model": "state-spaces/mamba2-370m",
+  "history_lengths": [
+    256,
+    1024,
+    2048
+  ],
+  "futures": [
+    2,
+    4,
+    8,
+    16
+  ],
+  "main_modes": [
+    "gradient_accumulation",
+    "shared_history",
+    "checkpoint",
+    "independent"
+  ],
+  "strong_checkpoint_conditions": [
+    {
+      "history": 256,
+      "futures": 16
+    },
+    {
+      "history": 1024,
+      "futures": 16
+    },
+    {
+      "history": 2048,
+      "futures": 8
+    }
+  ],
+  "strong_modes": [
+    "gradient_accumulation",
+    "checkpoint_accumulation",
+    "layer_checkpoint",
+    "shared_history",
+    "checkpoint",
+    "independent"
+  ],
+  "warmup_updates": 1,
+  "timed_updates": 3,
+  "targets_per_future": 4,
+  "future_input_positions": 39,
+  "teacher_targets_cached": true,
+  "teacher_time_separate": true,
+  "largest_tested_condition_is_not_capacity_maximum": true,
+  "gradient_and_optimizer_gates_required": true
+}

@@ -1,0 +1,42 @@
+{
+  "dataset": "google-research-datasets/natural_questions",
+  "revision": "c11cb5837bb3f8e7000d7047b878ac39f6a48e07",
+  "files": [
+    {
+      "filename": "0000.parquet",
+      "size": 193231423,
+      "url": "https://huggingface.co/datasets/google-research-datasets/natural_questions/resolve/c11cb5837bb3f8e7000d7047b878ac39f6a48e07/default/validation/0000.parquet"
+    },
+    {
+      "filename": "0001.parquet",
+      "size": 185358345,
+      "url": "https://huggingface.co/datasets/google-research-datasets/natural_questions/resolve/c11cb5837bb3f8e7000d7047b878ac39f6a48e07/default/validation/0001.parquet"
+    },
+    {
+      "filename": "0002.parquet",
+      "size": 188512970,
+      "url": "https://huggingface.co/datasets/google-research-datasets/natural_questions/resolve/c11cb5837bb3f8e7000d7047b878ac39f6a48e07/default/validation/0002.parquet"
+    },
+    {
+      "filename": "0003.parquet",
+      "size": 190204207,
+      "url": "https://huggingface.co/datasets/google-research-datasets/natural_questions/resolve/c11cb5837bb3f8e7000d7047b878ac39f6a48e07/default/validation/0003.parquet"
+    },
+    {
+      "filename": "0004.parquet",
+      "size": 195713724,
+      "url": "https://huggingface.co/datasets/google-research-datasets/natural_questions/resolve/c11cb5837bb3f8e7000d7047b878ac39f6a48e07/default/validation/0004.parquet"
+    },
+    {
+      "filename": "0005.parquet",
+      "size": 190264679,
+      "url": "https://huggingface.co/datasets/google-research-datasets/natural_questions/resolve/c11cb5837bb3f8e7000d7047b878ac39f6a48e07/default/validation/0005.parquet"
+    },
+    {
+      "filename": "0006.parquet",
+      "size": 195203006,
+      "url": "https://huggingface.co/datasets/google-research-datasets/natural_questions/resolve/c11cb5837bb3f8e7000d7047b878ac39f6a48e07/default/validation/0006.parquet"
+    }
+  ],
+  "scope": "Public pinned file metadata only; reader downloads selected metadata columns rather than full Parquet/HTML."
+}

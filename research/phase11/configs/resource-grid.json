@@ -1,0 +1,103 @@
+{
+  "scope": "Frozen primary checkpoint-bound model-execution grid; completion recorded separately",
+  "precision": "FP32",
+  "request_shapes": [
+    {
+      "prefill": 128,
+      "decode": 128
+    },
+    {
+      "prefill": 512,
+      "decode": 64
+    }
+  ],
+  "batches": [
+    1,
+    16,
+    32
+  ],
+  "independent_rounds": 3,
+  "layouts": [
+    "native96",
+    "bass96",
+    "full96",
+    "nativeFull",
+    "fixedSPAR"
+  ],
+  "timing_modes": [
+    "eager",
+    "eager_prefill_graph_decode"
+  ],
+  "formal_processes": 90,
+  "ghost2_secondary": {
+    "request": {
+      "prefill": 512,
+      "decode": 64,
+      "batch": 16
+    },
+    "independent_rounds": 3,
+    "layouts": [
+      "ghost96",
+      "bass96",
+      "full96",
+      "nativeFull"
+    ],
+    "formal_processes": 12
+  },
+  "software_version_repeat": {
+    "torch": "2.4.0+cu121",
+    "cuda": "12.1",
+    "request": {
+      "prefill": 512,
+      "decode": 64,
+      "batch": 16
+    },
+    "independent_rounds": 3,
+    "layouts": [
+      "native96",
+      "bass96",
+      "full96",
+      "nativeFull"
+    ],
+    "hardware_change": false
+  },
+  "quality_binding": "exact checkpoint SHA, quality SHA, eight fixed documents full-answer probabilities, required asset fingerprints",
+  "quiet_window": "two-second driver context observations, at most one retry for contention, preserve all attempts",
+  "tokenization_sampling_networking_included": false,
+  "quality_history_scope": "short local articles; timed lengths do not extend verified task scope",
+  "expected_assets": "../receipts/asset-inputs.json",
+  "principal_replication_conditions": [
+    {
+      "prefill": 128,
+      "decode": 128,
+      "batch": 16,
+      "mode": "graph"
+    },
+    {
+      "prefill": 512,
+      "decode": 64,
+      "batch": 16,
+      "mode": "graph"
+    }
+  ],
+  "practical_resource_criterion": {
+    "reference": "matched optimized BASS96",
+    "round_paired_median_request_reduction_at_least": 0.05,
+    "all_three_round_reductions_positive": true,
+    "scope": "condition-specific practical criterion, not statistical confidence interval; report all conditions"
+  },
+  "active_cache_budget_probe": {
+    "bytes": 1073741824,
+    "prefill": 512,
+    "decode": 64,
+    "independent_rounds": 3,
+    "batch_by_layout": {
+      "native96": 27,
+      "bass96": 27,
+      "full96": 20,
+      "nativeFull": 20
+    },
+    "scope": "actual active Conv+SSM only; all other storage reported outside; not whole-GPU capacity or service goodput",
+    "source": "byte-identical frozen numerical archive used by primary formal grid"
+  }
+}

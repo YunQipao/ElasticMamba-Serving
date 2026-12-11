@@ -1,0 +1,113 @@
+{
+  "metadata": {
+    "dataset": "google-research-datasets/natural_questions",
+    "revision": "c11cb5837bb3f8e7000d7047b878ac39f6a48e07",
+    "split": "validation",
+    "only_columns": [
+      "id",
+      "question.text",
+      "document.url",
+      "document.title"
+    ],
+    "records": 7830,
+    "files": [
+      {
+        "file": "0000.parquet",
+        "url": "https://huggingface.co/datasets/google-research-datasets/natural_questions/resolve/c11cb5837bb3f8e7000d7047b878ac39f6a48e07/default/validation/0000.parquet",
+        "rows": 1119,
+        "range_bytes": 188039,
+        "range_requests": 9,
+        "selected_column_json_sha256": "d62b3e06e219fd2ca82b17362302791cfc62244d4168bd3aa987a8af719390aa"
+      },
+      {
+        "file": "0001.parquet",
+        "url": "https://huggingface.co/datasets/google-research-datasets/natural_questions/resolve/c11cb5837bb3f8e7000d7047b878ac39f6a48e07/default/validation/0001.parquet",
+        "rows": 1119,
+        "range_bytes": 188617,
+        "range_requests": 9,
+        "selected_column_json_sha256": "1fc567e1560108917efe0ecc5948e90248cab6fd3c4a91b1809d41872f99e223"
+      },
+      {
+        "file": "0002.parquet",
+        "url": "https://huggingface.co/datasets/google-research-datasets/natural_questions/resolve/c11cb5837bb3f8e7000d7047b878ac39f6a48e07/default/validation/0002.parquet",
+        "rows": 1119,
+        "range_bytes": 188364,
+        "range_requests": 9,
+        "selected_column_json_sha256": "599dd2af4810c4b222390074e878c9981716d112e8f946b6b700adb6c9717495"
+      },
+      {
+        "file": "0003.parquet",
+        "url": "https://huggingface.co/datasets/google-research-datasets/natural_questions/resolve/c11cb5837bb3f8e7000d7047b878ac39f6a48e07/default/validation/0003.parquet",
+        "rows": 1119,
+        "range_bytes": 187553,
+        "range_requests": 9,
+        "selected_column_json_sha256": "3e55dd5c7d2f13a4124f7813708dd8d9a7ee142eb962c1876c2cd4e7484f930b"
+      },
+      {
+        "file": "0004.parquet",
+        "url": "https://huggingface.co/datasets/google-research-datasets/natural_questions/resolve/c11cb5837bb3f8e7000d7047b878ac39f6a48e07/default/validation/0004.parquet",
+        "rows": 1118,
+        "range_bytes": 188658,
+        "range_requests": 9,
+        "selected_column_json_sha256": "6ab53177c94e60141d3cb2a84e1563ccd6cb226e4adaa180fe81adae89e50f57"
+      },
+      {
+        "file": "0005.parquet",
+        "url": "https://huggingface.co/datasets/google-research-datasets/natural_questions/resolve/c11cb5837bb3f8e7000d7047b878ac39f6a48e07/default/validation/0005.parquet",
+        "rows": 1118,
+        "range_bytes": 188336,
+        "range_requests": 9,
+        "selected_column_json_sha256": "14700330ec0dce1d1616282de076f0d69578a04426ebf71745872d658ec84bbc"
+      },
+      {
+        "file": "0006.parquet",
+        "url": "https://huggingface.co/datasets/google-research-datasets/natural_questions/resolve/c11cb5837bb3f8e7000d7047b878ac39f6a48e07/default/validation/0006.parquet",
+        "rows": 1118,
+        "range_bytes": 187053,
+        "range_requests": 9,
+        "selected_column_json_sha256": "45fc1e4a5b87d112d94aeb78e9dab6c9b7c0acdc99ece7007e2bd81f6c9fe26c"
+      }
+    ],
+    "wall_s": 35.495055542,
+    "scope": "Public metadata columns only via bounded HTTP ranges; no full article download or model-score selection; selected-column hashes are not full-parquet hashes"
+  },
+  "squad_source": {
+    "source": "https://rajpurkar.github.io/SQuAD-explorer/dataset/train-v1.1.json",
+    "sha256": "3527663986b8295af4f7fcdff1ba1ff3f72d07d61a20f487cb238a6ef92fd955",
+    "bytes": 30288272,
+    "loaded": true,
+    "matched_training_titles": 338
+  },
+  "overlap": {
+    "prior_nq_cases": 352,
+    "prior_nq_mapped_cases": 351,
+    "prior_nq_unique_articles": 350,
+    "training_squad_clusters": 338,
+    "matched_squad_titles": 338,
+    "cohorts": {
+      "primary": {
+        "cases": 320,
+        "mapped_cases": 320,
+        "unique_articles": 315,
+        "prior_evaluation_article_overlap": 7,
+        "explicit_squad_training_title_overlap": 4,
+        "articles_excluding_both": 305,
+        "cases_excluding_both": 310
+      },
+      "secondary": {
+        "cases": 128,
+        "mapped_cases": 128,
+        "unique_articles": 126,
+        "prior_evaluation_article_overlap": 1,
+        "explicit_squad_training_title_overlap": 0,
+        "articles_excluding_both": 125,
+        "cases_excluding_both": 127
+      }
+    },
+    "scope": "Post-hoc source metadata audit only; no samples, scores or frozen gates altered. Canonical Wikipedia URL/title joins are not redirect resolution or pretraining contamination guarantees."
+  },
+  "join": "Unicode NFKC, HTML unescape, casefold and nonword removal on questions; require exactly one canonical URL/title. Canonical article removes URL revision query, decodes title, normalizes underscores/spaces and NFC. This does not resolve redirects. All 320 primary and 128 secondary NQ cases map uniquely.",
+  "training_scope": "Only explicit 338 SQuAD training article titles and 350 mapped prior NQ evaluation articles; not language-bank semantics, NewsQA cross-source article equivalence, pretraining contamination or all Wikipedia redirects.",
+  "trivia_scope": "Existing source suffix IDs remain operational clusters; multiple snippets can occur in one record, and underlying page identity across suffix IDs is not certified.",
+  "decisions": "No frozen samples, scores, thresholds or original primary clustering changed. Additional sensitivity is explicitly post-hoc."
+}

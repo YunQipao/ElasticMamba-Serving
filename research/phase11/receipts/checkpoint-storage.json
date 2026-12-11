@@ -1,0 +1,29 @@
+{
+  "scope": "Read-only execution-side file stat and SHA256; training artifacts are not retained deployment adapters; no weights transferred",
+  "artifacts": [
+    {
+      "family": "primary",
+      "checkpoint": "B-bass96-10101-ordinary-2732.pt",
+      "serialized_adapter_bytes": 37979920,
+      "sha256": "759e2d1caf4c34b1f1672ba2eeeb6366faca9820e6b2f83bd606274793c57286"
+    },
+    {
+      "family": "primary",
+      "checkpoint": "B-full96-10101-ordinary-2732.pt",
+      "serialized_adapter_bytes": 37979920,
+      "sha256": "b6a95f42829d02b201198488bde7ac988a026b15fee98e37a9bfc0ac3c96bfcf"
+    },
+    {
+      "family": "primary",
+      "checkpoint": "B-native96-10101-ordinary-2732.pt",
+      "serialized_adapter_bytes": 37980218,
+      "sha256": "25a42f809f8ce6b7b156913526495bfdad6e3a195b78bfba280231dece11e91c"
+    },
+    {
+      "family": "ghost",
+      "checkpoint": "B-native96-10101-ordinary-2732.pt",
+      "serialized_adapter_bytes": 37980218,
+      "sha256": "54e51629ed123c42e8d5327bf4b8e86be0c97ee688ac794e630cdc31d68236b2"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "parent": "a5146e0c0bcd846aaf54eef3c401b1668f28997f",
+  "model": "state-spaces/mamba2-370m",
+  "primary_arms": {
+    "native96": "25a42f809f8ce6b7b156913526495bfdad6e3a195b78bfba280231dece11e91c",
+    "bass96": "759e2d1caf4c34b1f1672ba2eeeb6366faca9820e6b2f83bd606274793c57286",
+    "adapted_full128": "b6a95f42829d02b201198488bde7ac988a026b15fee98e37a9bfc0ac3c96bfcf"
+  },
+  "domains": [
+    "natural_questions",
+    "triviaqa"
+  ],
+  "operational_clusters_per_domain": 320,
+  "article_token_cap": 208,
+  "ranking": "mean complete-answer token log probability",
+  "candidates": 4,
+  "same_document_foils": true,
+  "primary_family_comparisons": 4,
+  "family_alpha": 0.05,
+  "noninferiority_margin_pp": -5,
+  "bootstrap_unit": "frozen document/passage cluster",
+  "open_generation_clusters_per_domain": 128,
+  "open_generation_role": "secondary",
+  "nq_underlying_article_ids_available": false,
+  "data_receipt": "../receipts/confirmation-data.json",
+  "selection_on_new_model_outputs": false
+}

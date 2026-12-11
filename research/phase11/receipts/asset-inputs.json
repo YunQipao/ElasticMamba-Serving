@@ -1,0 +1,31 @@
+{
+  "pretrained_weights": {
+    "sha256": "a8b7f4790e02abc88301118b8559014a2d47222582289c93eeeab034ee8ca15d",
+    "bytes": 736859474
+  },
+  "config": {
+    "sha256": "8578c7e2641ad9917128bb1a2d8d894cce9ff25eff345a681e2989be3b81af1f",
+    "bytes": 331
+  },
+  "basis": {
+    "sha256": "daa824dd854b8be251b66a2376544a02010b17db0013abace6f04c3853edad39",
+    "bytes": 3214321
+  },
+  "packed_source": {
+    "sha256": "f9d051941f8f03f08c7e03580eca83a8b7c555e17feaf795ea315339182b6b8a",
+    "bytes": 9249
+  },
+  "plans": {
+    "sha256": "bbb3bf316c309403ffc0b31aa32a5c07c7cd815cc874e7da5b9fc6eddf580262",
+    "bytes": 1033
+  },
+  "ghost2_order_96": {
+    "sha256": "58fd90472959ff3febc7b6c9a10709bdd85b27c87d072ad69b1e9bcd5ec7b9a8",
+    "bytes": 144715
+  },
+  "ghost2_order_64": {
+    "sha256": "288eced22211ac5704635ce930904019fe4b494ac1b6d02259c36327c77ec10a",
+    "bytes": 144795
+  },
+  "scope": "Read-only execution-side fingerprints; pretrained weight hash matches the inherited Phase10 lock; no assets transferred"
+}

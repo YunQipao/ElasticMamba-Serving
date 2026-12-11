@@ -1,0 +1,23 @@
+{
+  "scope": "Byte-identical 680-step prefix artifacts across separate screening and from-initialization million-position executions, before new QA outcomes; no private weights transferred",
+  "arms": {
+    "B": {
+      "step": 680,
+      "supervised": 263243,
+      "same_schedule_sha256": true,
+      "same_checkpoint_sha256": true,
+      "same_counts": true,
+      "checkpoint_sha256": "335697f925ecb1530ab87197dfa5a96ba8dc1a7437fb7c08926d11df0bbfeb38",
+      "schedule_sha256": "473669fcd93f3c5278231678e76a3b302d177899e95b4d9cd92052ee4ef9a24d"
+    },
+    "P10": {
+      "step": 680,
+      "supervised": 263243,
+      "same_schedule_sha256": true,
+      "same_checkpoint_sha256": true,
+      "same_counts": true,
+      "checkpoint_sha256": "0ed4ed89d183229272854b163c82b4e1106a9a12d2ff7e577779fd26e318bb5a",
+      "schedule_sha256": "ca8b391e9e8870da7ee4136a6d700f14cd673360a51b0df8e5ec05f195d35d83"
+    }
+  }
+}

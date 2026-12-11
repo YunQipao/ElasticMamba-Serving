@@ -1,0 +1,289 @@
+{
+  "parent": "a5146e0c0bcd846aaf54eef3c401b1668f28997f",
+  "model": "state-spaces/mamba2-370m",
+  "inherited_sources": "../phase10/SOURCE_LEDGER.json",
+  "phase10_checkpoint_budget": 1057624,
+  "precision": "FP32",
+  "replay_seed": 11101,
+  "replay_rows": "synthetic train namespace, 128 token suffixes, distinct final family IDs",
+  "replay_proportions_680_steps": {
+    "P05": {
+      "supervised": 263243,
+      "replay_sequence_tokens": 12928
+    },
+    "P10": {
+      "supervised": 263243,
+      "replay_sequence_tokens": 27008
+    }
+  },
+  "serialization": "numeric derived results only. Raw prompts, checkpoints and machine logs retained at execution host.",
+  "preflight": "First full-padding pilot stopped for budget projection. No completed arm, raw events retained.",
+  "frozen_packages": {
+    "core": {
+      "src.tar.gz": "b9a2f3f899714aaa59567cf2ad07c8323ac9d8f69a9721b9a4d3a7a996b62330",
+      "inputs.tar.gz": "6b009b4f69c207323a31a74406ab3804338aad4cd61287379d0a15367dd3656c",
+      "runner": "34a33c33ed7944132ceaa5f455d652d3d8543566f3f19ac2d6b0d00385207235"
+    },
+    "recovery": {
+      "src.tar.gz": "2b00135b1b542fd14c8cb6faaa1b78581f42056d2a446b5e85557d21566b3aba",
+      "inputs.tar.gz": "bc6449a517a68bcd892d3462c279c3ccc34225c220d100e6bcdc5f36540c9488",
+      "runner": "928bb613123534b8f23970edd86158dd4628b41e0c362b417970a773f29e0a02"
+    },
+    "ghost": {
+      "src.tar.gz": "2b00135b1b542fd14c8cb6faaa1b78581f42056d2a446b5e85557d21566b3aba",
+      "inputs.tar.gz": "bc6449a517a68bcd892d3462c279c3ccc34225c220d100e6bcdc5f36540c9488",
+      "runner": "ff6aec70a6929de1425c857371992371a219a618e648a99a5aefeee6c7d1ba21"
+    },
+    "shared": {
+      "src.tar.gz": "fe915dcd48f7dabc6819b54d018bb81bd2b11e9a7b764a43e5dd23adf7f29867",
+      "inputs.tar.gz": "b313e011a659df97c58dc36f594e161723cad0536c8c76d82266a4fc68c8008f",
+      "runner": "dde3551ac634dbadada2a22c3e21e13e13a86a9601491dcbdb0a6c4523b288a5"
+    },
+    "capacity": {
+      "src.tar.gz": "a70a5a4b2db780a1452ad57a8ee1553c05bf848f5afea78acfc4b1929a2a9863",
+      "inputs.tar.gz": "03c2d9bba98e149ffb34f8ef672401c3a7248aa8e188ca2f969f387e270d800a",
+      "runner": "65975792498c111fa8801ac091b319f016be8b2894ef0e2eeb722a9066fb1b06"
+    },
+    "envperf": {
+      "src.tar.gz": "f56491ee973bbc3c6a12062ebeaa4c9e8a725aa7fb06a4a77df497697353991c",
+      "inputs.tar.gz": "88c941566d370e6810398173e8b85690ef3776b1cef387be64bef789e6b9591f",
+      "runner": "2438d7a831e24da8972214bfdbe57ff97f9358c2a42e8236a08f81e706f2845a"
+    },
+    "recovery-first": {
+      "src.tar.gz": "d70ed5dee9caedcb4e7248b4ba08ef9bb15c1dab92bbd5134219f8a51e9a477a",
+      "inputs.tar.gz": "11b88fe59065d5f8d294a8ed469222e6903629d24bb6038be402c7699e9796fc",
+      "runner": "f9b875e5c6cf64821d29ba5a425e12f8fb7fe1b7ff3bcfb321c80161e7e3ec0f"
+    },
+    "ghost-first": {
+      "src.tar.gz": "22745015f5401dc65db662b111f9209c370d5cd176573558e5db42af0b0c5e6b",
+      "inputs.tar.gz": "173d3c1cef104633b754f542cdcfa3752429c739827fd3d3e0de12f03868ceff",
+      "runner": "ff6aec70a6929de1425c857371992371a219a618e648a99a5aefeee6c7d1ba21"
+    },
+    "shared-first": {
+      "src.tar.gz": "91fb5bfbefabfe55c21d2544f934840037475a38ac5b7bfd9e1439e8d6bd63cc",
+      "inputs.tar.gz": "3ae68fc289d2f05e600675f758ec645946737356657d541ecef25cba5302e5a0",
+      "runner": "dde3551ac634dbadada2a22c3e21e13e13a86a9601491dcbdb0a6c4523b288a5"
+    },
+    "answer-first": {
+      "src.tar.gz": "4908da51488110fcda0a607e6441ba7bcd0edcea2cd1a2c13c7cad2566d4b8d5",
+      "inputs.tar.gz": "07dab22fad6a22e992968685a082dd2f3a238e9e69ece09fe516783a26215c29",
+      "runner": "2191d58f09d28b2ae8e5a93900e33e7f9497d225df79515e83f2cbb53abe836f"
+    },
+    "answer": {
+      "src.tar.gz": "8d2f29d5e01ffbbaca353de61f7ccd8797002657e720bfa278d80ecd148629ab",
+      "inputs.tar.gz": "19447b3cb1dd9a2c74d22e33b5df7a254346cb3ff7922245f3ad59adb295e66e",
+      "runner": "32a8173de635e803919ed5ce19e0cd45c4372ee86a18f4eb71fa20fd45c34cdb"
+    },
+    "baselines": {
+      "src.tar.gz": "88ebc212909babd217b828cf89896d85f3eef8b26c9b441d799a0a58ba7a6928",
+      "inputs.tar.gz": "ec68f42a9a5d42f750106b733e2ea25d18144f604eb743399b4e4b94aa3acf11",
+      "runner": "0a476561ef6eeb982599ce5dd21f98724b8372002861e89f166060db4df1d2a5"
+    },
+    "ghostqa": {
+      "src.tar.gz": "9fc7d8a8d8ae91014169f4e4e9ceda8bc625a830adcab351af4011bbc61d9b61",
+      "inputs.tar.gz": "372da541faec9d8aaeb20655831ac0a5622fbf12a2a79cee7dade5211b1e25ff",
+      "runner": "8e79956f704ead972f569b9d5d52626fd8812b9d16c7c5902d147ff77ead46e2"
+    },
+    "qaeval": {
+      "src.tar.gz": "5b087034d400222b432da2c439fb9b240f0ac6d50ebafffe1d53167049a9c331",
+      "inputs.tar.gz": "71c52d3ce71ce6056f6470d99e62eb223e9b71337b8b03bdfc787b447a938365",
+      "runner": "9ae1029fbc82956cb993255b0e7220118e27ae29c01e6a544a8ffc5e33b5374a"
+    },
+    "quant": {
+      "src.tar.gz": "9bc07c58382f775fdb7015b0561c93f2fa37cafe735b6307a875ff90eb331afe",
+      "inputs.tar.gz": "2e936d2e77acc31575e26e6340cc14d0ef50431e5163d363a0ab1b345d004ec3",
+      "runner": "369496b1dc66cd5631069feb452d70ae70cfcafc061fd5591a3e5aec27250675"
+    },
+    "perfproof-first": {
+      "src.tar.gz": "e321227eafc3911c03492bff35b6fd668d552136199ab1140c2cff4be89297bb",
+      "inputs.tar.gz": "5cc432873251cb603e04bb5aa7955451e7317ce3b46b80a4b418e36cea22c015",
+      "runner": "914ec5a620dcfdbfae50a485e4f4a92a2f8a9fdbe837bd22a6f86130f00621a3"
+    },
+    "perfproof": {
+      "src.tar.gz": "7a790b2f261a3860b122075bcce881ebc233cad9c7277b881ac4fdb790d82406",
+      "inputs.tar.gz": "ba30bb01daa224267bee4dbd7feefe675ecabc684189e7de39ed5e0cfef26a47",
+      "runner": "d489b5431a19297b0095240263d684ae88ea92e677665e40ae27ba4559bc3899"
+    },
+    "answer-second": {
+      "src.tar.gz": "93565e413895b8b3ac811fea9977ab8d44725f5a69241a833c3604cf9723757c",
+      "inputs.tar.gz": "19447b3cb1dd9a2c74d22e33b5df7a254346cb3ff7922245f3ad59adb295e66e",
+      "runner": "32a8173de635e803919ed5ce19e0cd45c4372ee86a18f4eb71fa20fd45c34cdb"
+    },
+    "quantcheck": {
+      "src.tar.gz": "ab565683ab83fbd41b89cb862892e70704569905bb59512e0304543f12644e90",
+      "inputs.tar.gz": "13d5361f5dba808ef42f14a589e0e37b68e8257ff235f71f532e6a6ac216a184",
+      "runner": "db8e5836d18140c7198e0b3a05e94dcb9997d4f4c08c52e892af74b161d2cbfd"
+    },
+    "perfproof-second": {
+      "src.tar.gz": "edd0e42f54ed4413ec5cee5889ff7e86dd7392766905d79a4e67539010ca8961",
+      "inputs.tar.gz": "ba30bb01daa224267bee4dbd7feefe675ecabc684189e7de39ed5e0cfef26a47",
+      "runner": "24f87b420c8995c708dfe54c53cb2933efe184ed329449e112395c3464737740"
+    },
+    "perfproof-third": {
+      "src.tar.gz": "7a790b2f261a3860b122075bcce881ebc233cad9c7277b881ac4fdb790d82406",
+      "inputs.tar.gz": "ba30bb01daa224267bee4dbd7feefe675ecabc684189e7de39ed5e0cfef26a47",
+      "runner": "d4cdfcc33cd5b5907a01f64b85940befe26dd9ef828d925f0379e71cd284b8b0"
+    },
+    "bindingpilot": {
+      "src.tar.gz": "7a790b2f261a3860b122075bcce881ebc233cad9c7277b881ac4fdb790d82406",
+      "inputs.tar.gz": "ba30bb01daa224267bee4dbd7feefe675ecabc684189e7de39ed5e0cfef26a47",
+      "runner": "1b73e025891c3af26ec92e596098859feb1fabda60588636851cbb590118e9d5"
+    },
+    "softperf": {
+      "src.tar.gz": "7a790b2f261a3860b122075bcce881ebc233cad9c7277b881ac4fdb790d82406",
+      "inputs.tar.gz": "1b65e98c5e7597995fc001f08e3fa8d9ce83699b6a11740ffffe4bc26f42e423",
+      "runner": "b81cdc1cdb1f899dd91e5da6008c32d1215c2fc580f72abab5ae7fcf1054676e"
+    },
+    "sharedstrong": {
+      "src.tar.gz": "3d42752933b6f3c3ca523ccbdfd9a97e71db2fe3c9b29be4cab7169cacb62524",
+      "inputs.tar.gz": "abd36973eeaec94e051ab7c724346dfadbe96a4ddaaa21b16ed9e150719f002f",
+      "runner": "a3deaf559219ebdffe2d9d36bc9a21451b19f5e4081a90570c3c1bafffecaaae"
+    },
+    "answerfinal": {
+      "src.tar.gz": "d57b45707fff6b4d5fa2241803917809b90cac024711a8f9b45e964ceb9b2580",
+      "inputs.tar.gz": "40e477adfe6a5542772db22b1e7c335de2f3d1929da0b5ec739da58b17e12e33",
+      "runner": "f43b6e28f76cb55b5b9501a39825a5ddf8ae6db56cc18b4076730b26a802059e"
+    },
+    "cacheperf": {
+      "src.tar.gz": "7a790b2f261a3860b122075bcce881ebc233cad9c7277b881ac4fdb790d82406",
+      "inputs.tar.gz": "c6b9a0630fb738cdc987cff13212a2202b226c2daf4c44f29886884c523b1c7c",
+      "runner": "cf6df203a754ea79ecdf1f7f0f7e8029b2305f8d75ea8dcaf1274c85364783e2"
+    },
+    "softcompat": {
+      "src.tar.gz": "a7b8147e564cf8035ddf3783c6c536cc5f1e5a3d28ce6f32ba54fba7217605b0",
+      "inputs.tar.gz": "30fec95b3791b215d715edaa12844dc589af2566a187bfba4a1dfe20c38fe076",
+      "runner": "47d2bc897edf206e2658d58c034144c6703853a6cc91049e7e4d3f59b7867c28"
+    }
+  },
+  "replay_query_answer_positions_680_steps": {
+    "P05": 101,
+    "P10": 211
+  },
+  "benchmark_manifest_sha256": "7e41b0134606c8548d8b16431568deeeae08a7e9c8914eb0f2c654146d0724da",
+  "primary_checkpoints": {
+    "native96": "25a42f809f8ce6b7b156913526495bfdad6e3a195b78bfba280231dece11e91c",
+    "bass96": "759e2d1caf4c34b1f1672ba2eeeb6366faca9820e6b2f83bd606274793c57286",
+    "adapted_full128": "b6a95f42829d02b201198488bde7ac988a026b15fee98e37a9bfc0ac3c96bfcf"
+  },
+  "new_code_lineage": {
+    "phase11_benchmark.py": "Phase10 benchmark compiler, new salt and cumulative exclusions",
+    "phase11_recovery.py": "Phase9 Schedule/train, Phase10 Models; new sequence-replay sampler",
+    "phase11_recall.py": "Phase10 fresh-family bank structure, new seed and namespace",
+    "phase11_calibration.py": "Phase11 recall, separate calibration seed/fact/template namespace",
+    "phase11_packed.py": "Phase10 packed, Native Full API execution and unique storage accounting",
+    "phase11_shared.py": "Phase10 history probe, Phase9 differentiable cache fork, established Tree Training mechanism; new accumulation/checkpoint controls",
+    "phase11_answer_replay.py": "Phase9 Task/pack/Schedule, ordinary CE/KD with cost-matched microbatch replay",
+    "phase11_quant_reference.py": "Official Quamba public checkpoint and unchanged isolated runtime; project positioned evaluation wrapper",
+    "phase11_stats.py": "Phase9 paired cluster statistics and Phase10 resource summaries",
+    "phase11_recovery_stats.py": "Phase9 paired QA statistics, new family-cluster recall and process accounting",
+    "phase11_figures.py": "New visualization of verified aggregate results",
+    "phase11_formal.py": "Independent subprocess wrapper with quiet-window context and sampled VRAM receipts",
+    "phase11_quant_contiguity.py": "Bounded official embedding interface diagnosis and corrected language-only evaluation",
+    "phase11_resource_stats.py": "Checkpoint/quality/physical-probe bound process comparisons, rejected windows retained",
+    "phase11_telemetry.py": "Read-only Python-only whitelisted process clocks; no PID or machine paths serialized",
+    "phase11_costs.py": "Analysis-only union of stage and subprocess clocks; exact formal-child durations; waits and duplicate parents excluded",
+    "phase11_data_overlap.py": "Aggregate-only exact token-window audit equivalent to the execution-side inline audit"
+  },
+  "answer_replay": {
+    "seed": 11103,
+    "supervised": 263243,
+    "answer_positions": 12750,
+    "fraction": 0.04843433633562906,
+    "microbatch_corrected": 8,
+    "expected_teacher_forwards": 2210,
+    "training_seed_role": "single matched seed; generalization uncertainty is not reduced by treating it as independent documents"
+  },
+  "official_quantized_reference": {
+    "model": "ut-enyac/quamba2-370m-w8a8",
+    "revision": "92fe1bb9e283ab39c24440f3d0edb1109ccf3387",
+    "checkpoint_sha256": "d312c538b729c052fd9e67baf30351df2e243a6ce4ad55d3e3cdc437abcd2ca6",
+    "license": "https://huggingface.co/ut-enyac/quamba2-370m-w8a8/blob/92fe1bb9e283ab39c24440f3d0edb1109ccf3387/license.txt",
+    "scope": "unmatched pretrained quantized Full secondary reference"
+  },
+  "checkpoint_storage_receipt": "receipts/checkpoint-storage.json",
+  "execution_accounting": "Python GPU-designated child process clocks, stage clocks, and training metadata; shared-device utilization is not per-job exclusive GPU time.",
+  "benchmark_length_receipt": "records/confirmation-length-summary.json",
+  "quantized_language_correction": "records/quantized-language-correction.json",
+  "primary_aggregate_record": "records/independent-qa-summary.json",
+  "language_overlap_audit": "receipts/language-overlap-audit.json",
+  "physical_preflight_resource_correction": "Actual concurrent CUDA OOM; unchanged runtime source; replacement waiting orchestration requires quiet preflight and preserves independent quality work after gate failure.",
+  "asset_input_receipt": "receipts/asset-inputs.json",
+  "source_cluster_schema_receipt": "receipts/source-cluster-schema.json",
+  "training_data_count_receipt": "receipts/training-data-counts.json",
+  "planning_process_hour_ceiling_after_pilot": 28,
+  "admission_guard_script_sha256": "d8c0bf0a9b9406d0d57bc040f06ee79a2a10c5af20d14fb20bd88a765304aed7",
+  "admission_guard_scope": "External scheduling controller only; idle shared-performance queue resumes automatically after owned answer/capacity queues finish; no GPU training paused.",
+  "critical_current_runtime_source_sha256": {
+    "elasticmamba/phase11_packed.py": "fce6fc175f16789cbf2e53cb828c7617627d0336bb73dbc4cb54d2ef97622078",
+    "elasticmamba/phase11_formal.py": "4d0f2902d7fb7592126484560ddebb65392e9e041336abe194d12ac9b5ac964b",
+    "elasticmamba/cuda_screen.py": "c5040af2c0b45658a3a7727c391ae697e2bdd68dd71799cb75eb4f9a5ca9ded8"
+  },
+  "orchestration_control_sha256": {
+    "idle_shared_admission_guard": "d8c0bf0a9b9406d0d57bc040f06ee79a2a10c5af20d14fb20bd88a765304aed7",
+    "final_answer_budget_guard": "fa8626f1baa4e4c4b525bd9e35b9033c7b4768751b8785fb3357999856fc7336"
+  },
+  "answer_rank64_budget_status": "UNTESTED before training; optional six-arm R0/R05 scope removed to reserve primary confirmation; rank96 supplement and rank64 B/P10 million-position matched controls retained",
+  "formal_measurement_scope": "Seeded random teacher-forced execution; Eager Prefill plus Eager/Graph Decode; three independent processes, observed ranges rather than confidence intervals",
+  "operational_clustering": "Frozen NQ passage-prefix proxies and TriviaQA document IDs. Post-hoc NQ metadata join finds315 primary articles, including10 identified prior-evaluation/explicit-QA-training overlaps; additional equal-article and305-article overlap-excluded sensitivities preserve original results.",
+  "software_repeat": "Existing Torch2.4/CUDA12.1 stack on same GPU, separate numerical/Graph/timing gates; no second-hardware claim",
+  "process_planning_ceiling_hours": 28,
+  "posthoc_article_metadata": {
+    "release": "google-research-datasets/natural_questions",
+    "revision": "c11cb5837bb3f8e7000d7047b878ac39f6a48e07",
+    "primary_questions": 320,
+    "mapped_articles": 315,
+    "identified_prior_eval_or_explicit_QA_training_articles": 10,
+    "additional_source_excluded_articles": 305,
+    "receipt": "receipts/article-source-audit.json",
+    "scope": "Post-hoc provenance sensitivity; frozen primary unchanged; redirects and pretraining overlap unverified"
+  },
+  "legacy_interface_compatibility": {
+    "original_failure": "Mamba2.2.2 lacks mamba_ssm.utils.determinism; preflight exits before numeric evaluation",
+    "fallback_scope": "Identity configuration list only when deterministic mode is disabled; unsupported deterministic mode raises; no arithmetic edits",
+    "source_sha256": {
+      "elasticmamba/inherited/autotune_compat.py": "1b01a7e1624f2824d137d621f8ac28e47061dbcf5b25eaf4149be951618b5396",
+      "elasticmamba/inherited/ssd_precision_cuda.py": "df02b0c56752f890eda5f1242bd4b01c2d7d00ccc7cb6707fc3770e2bad56e87"
+    },
+    "upstream_semantics": "Inspected installed state-spaces/mamba2.3.2.post1 autotune_configs and use_deterministic_mode; ordinary branch returns configs unchanged",
+    "frozen_retry": "softcompat; after cacheperf; one15-minute preflight, no iterative repair"
+  },
+  "final_analysis_source_sha256": {
+    "elasticmamba/phase11_answer_replay.py": "05dbcb72c4bdd1f3ac6d867ccdc38fbb51adcfa3d793999e10658157b8ce3d9a",
+    "elasticmamba/phase11_article_provenance.py": "4f4847a3ce9215fe773f2e4067f966345a38b11ddc1e9076a90af9a7c635cc02",
+    "elasticmamba/phase11_article_sensitivity.py": "0aa54fe23d8e82587d58cc71322d227a3129096a95464e6f85fcdf48abdf2427",
+    "elasticmamba/phase11_benchmark.py": "15f8c148d700185ea8424150d07f6b734335745291786e106f57c0cf453a00b8",
+    "elasticmamba/phase11_calibration.py": "9b727c884fcd0f1afeb22f8e3e9058279ba08f052c8ccbf23f997f049c9f72b9",
+    "elasticmamba/phase11_costs.py": "41d6dd45b84a3961aeb70907de15e59ea96b433a075152b2c3989688cc1f7340",
+    "elasticmamba/phase11_data_overlap.py": "bf1acf344a6b95bcbd6b24587e0c74464109b6b45bbc08c41f68d352fd3a57c7",
+    "elasticmamba/phase11_figures.py": "dcba45ac4283af6123893e98ac10e43d6237a88f1cf92dd7e0d3bc8760c9c044",
+    "elasticmamba/phase11_formal.py": "4d0f2902d7fb7592126484560ddebb65392e9e041336abe194d12ac9b5ac964b",
+    "elasticmamba/phase11_nq_metadata.py": "38b7913caaf52792bb52eeff8681785f05379bde30d56cede0b2a9401d18dd57",
+    "elasticmamba/phase11_packed.py": "fce6fc175f16789cbf2e53cb828c7617627d0336bb73dbc4cb54d2ef97622078",
+    "elasticmamba/phase11_quant_contiguity.py": "b96077e3ee0d24515fcd32bc0f6ab6b4dd90c9e012b715f030dd1df137ff04ee",
+    "elasticmamba/phase11_quant_reference.py": "9b103e565ac8698846bed364b02a8d3d078ab2b7cd50455da87ce519f8013115",
+    "elasticmamba/phase11_recall.py": "04f98349d4a2bbf63d89a06cc4f49963cad0ebdb83022e3f4bc23c7e4e4ebded",
+    "elasticmamba/phase11_recovery.py": "8648e4f869108e22f4e8a23aca21f8704cffd2613b83628f5f85f215d031d79c",
+    "elasticmamba/phase11_recovery_stats.py": "6439f42bf786940a1fe1f66ca9e8e9c752a84689efa06d9fd474af6d4b4165bc",
+    "elasticmamba/phase11_replay_sensitivity.py": "56fdd592c428c0c640a96a939cb990e2bd62a5c50d176e97779361b8a56fef7c",
+    "elasticmamba/phase11_resource_stats.py": "a165fe8a87e1710c97016cfe9683fdfae84646e6ac53dfb1c3d27505b86263ca",
+    "elasticmamba/phase11_shared.py": "ff6651f2e15b56b8ba45e0a638d6d1c86df615b7e06b66f5f08c1d265adc6202",
+    "elasticmamba/phase11_shared_stats.py": "4c51adf7cd69f777d835ee6bd561ee3e0f2afd68798aa162005c002793013f95",
+    "elasticmamba/phase11_stats.py": "029d3dbc9b49e3d260339fb2e02ff322c77bd91caeb513aca8193e20d656ba6d",
+    "elasticmamba/phase11_telemetry.py": "ba50a6859459485190ecb38483def13f21ef8a470a6c0e03c34578f4a0f23b16"
+  },
+  "final_counts": {
+    "saved_recovery_trajectories": 33,
+    "checkpointed_supervised_positions": 14247686,
+    "accepted_independent_formal_processes": 126,
+    "verified_numeric_snapshot_files": 580,
+    "source_numeric_files_rechecked": 519,
+    "cpu_tests_passed": 8
+  },
+  "delivery_policy": "Local research/phase11 commit and SHA-verified approved public-tree synchronization only; no push, merge, new repository or restricted archive transfer.",
+  "environment_receipts": {
+    "primary": "receipts/primary-runtime.json",
+    "older_stack_final": "receipts/software-version-result.json",
+    "historical_preflight": "receipts/second-stack-preflight.json",
+    "scope": "Historical PENDING preflight is preserved; final result is the accepted import-only port with4.912 percent Graph gain, below5 percent."
+  }
+}

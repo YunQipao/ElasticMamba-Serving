@@ -1,0 +1,29 @@
+{
+  "export_files": 580,
+  "export_manifest_sha256": "868be16c5c02c30624e3cb9482689086cf601a9df209603ed916cd2dd6dcca8f",
+  "every_export_file_sha256_verified_on_mac": true,
+  "actual_numeric_source_files_reverified": 519,
+  "source_files_changed_on_second_check": 0,
+  "accepted_formal_processes": {
+    "perfproof": 102,
+    "cacheperf": 12,
+    "softcompat": 12
+  },
+  "cpu_tests": {
+    "passed": 8,
+    "commands": [
+      "python -m unittest tests.test_reference tests.test_phase11_checkpoint tests.test_phase11_autotune_compat"
+    ],
+    "negative_controls": [
+      "detached early SSM block rejected",
+      "unsupported deterministic legacy-autotune mode rejected"
+    ]
+  },
+  "real_data_invariants": [
+    "unique checkpoint/quality/assets per three-process condition",
+    "actual cache reservation and next-batch exclusion",
+    "token throughput/latency denominators consistent",
+    "33 saved training trajectories and within-recipe schedule/count/parameter parity"
+  ],
+  "privacy_scope": "Aggregate reports and source only in Git; per-case numeric evidence stays in private delivery; no weights, adapters, raw text, keys, machine logs or connection details."
+}

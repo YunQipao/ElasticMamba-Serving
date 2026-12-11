@@ -1,0 +1,27 @@
+{
+  "original_old_stack_attempt": "BLOCKED before numeric evaluation: missing mamba_ssm.utils.determinism",
+  "compatibility_port": {
+    "python": "3.12.3",
+    "torch": "2.4.0+cu121",
+    "cuda_runtime": "12.1",
+    "triton": "3.0.0",
+    "mamba_ssm": "2.2.2",
+    "causal_conv1d": "1.4.0",
+    "scope": "existing older stack with one frozen import-only compatibility wrapper, same GPU and exact checkpoints; no environment modification"
+  },
+  "accepted_processes": 12,
+  "request_reduction_native_vs_bass": {
+    "request_reduction_fraction": {
+      "median": 0.04912155199286761,
+      "min": 0.048980282463977565,
+      "max": 0.04919331832108731
+    },
+    "practical_5percent_repeatability_pass": false,
+    "native_checkpoint_sha256": "25a42f809f8ce6b7b156913526495bfdad6e3a195b78bfba280231dece11e91c",
+    "reference_checkpoint_sha256": "759e2d1caf4c34b1f1672ba2eeeb6366faca9820e6b2f83bd606274793c57286",
+    "scope": "round-paired independent processes; positive means lower request latency; observed process range"
+  },
+  "preflight_wall_s": 591,
+  "second_hardware": "UNCONFIRMED",
+  "scope": "Same A100; guarded import-only source port; exact frozen checkpoints and unchanged gates; no old environment edit"
+}
