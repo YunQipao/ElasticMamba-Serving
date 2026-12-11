@@ -1,0 +1,61 @@
+{
+  "ranking": {
+    "B-bass96-10101-ordinary-2732": {
+      "naturalquestions": {
+        "variance": 0.049960937500000004,
+        "n80_true_zero": 275,
+        "n80_true_minus2pp": 763
+      },
+      "triviaqa": {
+        "variance": 0.046787109375,
+        "n80_true_zero": 258,
+        "n80_true_minus2pp": 715
+      }
+    },
+    "B-full96-10101-ordinary-2732": {
+      "naturalquestions": {
+        "variance": 0.056093750000000005,
+        "n80_true_zero": 309,
+        "n80_true_minus2pp": 857
+      },
+      "triviaqa": {
+        "variance": 0.049375,
+        "n80_true_zero": 272,
+        "n80_true_minus2pp": 754
+      }
+    }
+  },
+  "alpha": 0.004166666666666667,
+  "target_n_per_domain": 320,
+  "open_em_note": "Use paired original variance when available;320/domain is secondary and cannot automatically confirm a5pp open margin. TriviaQA-Wikipedia is a changed subdomain, so historical web variance is planning only.",
+  "open_em": {
+    "bass96": {
+      "naturalquestions": {
+        "n_historical": 128,
+        "variance": 0.124755859375,
+        "n80_true_zero": 686,
+        "n80_true_minus2pp": 1905
+      },
+      "triviaqa": {
+        "n_historical": 128,
+        "variance": 0.08587646484375,
+        "n80_true_zero": 473,
+        "n80_true_minus2pp": 1312
+      }
+    },
+    "full96": {
+      "naturalquestions": {
+        "n_historical": 128,
+        "variance": 0.07025146484375,
+        "n80_true_zero": 387,
+        "n80_true_minus2pp": 1073
+      },
+      "triviaqa": {
+        "n_historical": 128,
+        "variance": 0.0615234375,
+        "n80_true_zero": 339,
+        "n80_true_minus2pp": 940
+      }
+    }
+  }
+}

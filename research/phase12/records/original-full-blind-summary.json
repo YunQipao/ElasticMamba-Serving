@@ -1,0 +1,37 @@
+{
+  "arms": {
+    "naturalquestions": {
+      "correct_rank": 0.66875,
+      "no_article_rank": 0.4875,
+      "open_em": 0.1,
+      "context_benefit": {
+        "n": 320,
+        "mean": 0.18125,
+        "lo": 0.11875,
+        "hi": 0.24375,
+        "alpha": 0.025,
+        "resamples": 100000,
+        "unit": "canonical source article, one fixed question per article"
+      },
+      "reference_history_rank": 0.64375
+    },
+    "triviaqa": {
+      "correct_rank": 0.775,
+      "no_article_rank": 0.753125,
+      "open_em": 0.203125,
+      "context_benefit": {
+        "n": 320,
+        "mean": 0.021875,
+        "lo": -0.025,
+        "hi": 0.06875,
+        "alpha": 0.025,
+        "resamples": 100000,
+        "unit": "canonical source article, one fixed question per article"
+      },
+      "reference_history_rank": 0.74375
+    }
+  },
+  "fixture_sha256": "a950abfafdcc6d78712cad3681f965a3f83e72718e901be880dce974957a0874",
+  "scope": "Descriptive originalFull baseline; primary ranking NI and task thresholds unchanged. Context removal changes the input trajectory; not an isolated state-causal intervention.",
+  "cohort_status": "INITIAL_SOURCE_INTEGRITY_FAILED: one historical validation article; diagnostic only; preserved original metrics"
+}

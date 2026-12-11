@@ -1,0 +1,20 @@
+{
+  "language_training_streams": 5,
+  "language_training_tokens": 680198,
+  "fixtures": {
+    "phase12": {
+      "sha256": "a950abfafdcc6d78712cad3681f965a3f83e72718e901be880dce974957a0874",
+      "overlap_by_window_tokens": {
+        "16": {
+          "documents_with_any_exact_token_overlap": 0,
+          "total_documents": 640
+        },
+        "32": {
+          "documents_with_any_exact_token_overlap": 0,
+          "total_documents": 640
+        }
+      }
+    }
+  },
+  "scope": "Literal token windows only; no sample removal, model selection or pretraining-contamination guarantee"
+}

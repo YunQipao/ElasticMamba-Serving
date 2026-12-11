@@ -1,0 +1,1587 @@
+{
+  "designated_process_intervals": [
+    {
+      "stage": "capability",
+      "arm": "128",
+      "start_utc": "2026-12-11T09:53:30Z",
+      "end_utc": "2026-12-11T09:54:46Z",
+      "process_wall_s": 76.0,
+      "termination": "normal"
+    },
+    {
+      "stage": "capability",
+      "arm": "256",
+      "start_utc": "2026-12-11T09:54:46Z",
+      "end_utc": "2026-12-11T09:56:38Z",
+      "process_wall_s": 112.0,
+      "termination": "normal"
+    },
+    {
+      "stage": "capability",
+      "arm": "512",
+      "start_utc": "2026-12-11T09:56:38Z",
+      "end_utc": "2026-12-11T09:59:41Z",
+      "process_wall_s": 183.0,
+      "termination": "normal"
+    },
+    {
+      "stage": "diagnosis",
+      "arm": "whole_process",
+      "start_utc": "2026-12-11T09:35:56Z",
+      "end_utc": "2026-12-11T09:37:45Z",
+      "process_wall_s": 109.0,
+      "termination": "finished"
+    },
+    {
+      "stage": "diagnosis-admitted",
+      "arm": "whole_process",
+      "start_utc": "2026-12-11T13:20:09Z",
+      "end_utc": "2026-12-11T13:24:53Z",
+      "process_wall_s": 284.0,
+      "termination": "finished"
+    },
+    {
+      "stage": "main",
+      "arm": "whole_process",
+      "start_utc": "2026-12-11T09:31:45Z",
+      "end_utc": "2026-12-11T12:53:47Z",
+      "process_wall_s": 12122.0,
+      "termination": "finished"
+    },
+    {
+      "stage": "memory",
+      "arm": "confirmation/original",
+      "start_utc": "2026-12-11T10:13:11Z",
+      "end_utc": "2026-12-11T10:19:53Z",
+      "process_wall_s": 402.0,
+      "termination": "normal"
+    },
+    {
+      "stage": "memory",
+      "arm": "confirmation/historical-R0-full96-11103-680",
+      "start_utc": "2026-12-11T10:19:54Z",
+      "end_utc": "2026-12-11T10:23:03Z",
+      "process_wall_s": 189.0,
+      "termination": "normal"
+    },
+    {
+      "stage": "memory-balanced",
+      "arm": "confirmation/original",
+      "start_utc": "2026-12-11T12:53:53Z",
+      "end_utc": "2026-12-11T13:01:11Z",
+      "process_wall_s": 438.0,
+      "termination": "normal"
+    },
+    {
+      "stage": "memory-balanced",
+      "arm": "confirmation/historical-R05-full96-11103-680",
+      "start_utc": "2026-12-11T13:01:11Z",
+      "end_utc": "2026-12-11T13:04:56Z",
+      "process_wall_s": 225.0,
+      "termination": "normal"
+    },
+    {
+      "stage": "memory-balanced",
+      "arm": "confirmation/historical-R05-native96-11103-680",
+      "start_utc": "2026-12-11T13:04:57Z",
+      "end_utc": "2026-12-11T13:08:34Z",
+      "process_wall_s": 217.0,
+      "termination": "normal"
+    },
+    {
+      "stage": "memory-balanced",
+      "arm": "confirmation/historical-R05-bass96-11103-680",
+      "start_utc": "2026-12-11T13:08:34Z",
+      "end_utc": "2026-12-11T13:12:10Z",
+      "process_wall_s": 216.0,
+      "termination": "normal"
+    },
+    {
+      "stage": "memory-balanced",
+      "arm": "confirmation/P10-native64-11101-ordinary-2732",
+      "start_utc": "2026-12-11T13:12:10Z",
+      "end_utc": "2026-12-11T13:15:37Z",
+      "process_wall_s": 207.0,
+      "termination": "normal"
+    },
+    {
+      "stage": "memory-balanced",
+      "arm": "confirmation/P10-bass64-11101-ordinary-2732",
+      "start_utc": "2026-12-11T13:15:37Z",
+      "end_utc": "2026-12-11T13:19:12Z",
+      "process_wall_s": 215.0,
+      "termination": "normal"
+    },
+    {
+      "stage": "memory-balanced",
+      "arm": "confirmation/P10-full64-11101-ordinary-2732",
+      "start_utc": "2026-12-11T13:19:12Z",
+      "end_utc": "2026-12-11T13:24:12Z",
+      "process_wall_s": 300.0,
+      "termination": "normal"
+    },
+    {
+      "stage": "memory-balanced",
+      "arm": "confirmation/B-native64-11101-ordinary-2732",
+      "start_utc": "2026-12-11T13:24:12Z",
+      "end_utc": "2026-12-11T13:27:51Z",
+      "process_wall_s": 219.0,
+      "termination": "normal"
+    },
+    {
+      "stage": "memory-balanced",
+      "arm": "confirmation/B-native96-12101-2732",
+      "start_utc": "2026-12-11T13:27:51Z",
+      "end_utc": "2026-12-11T13:31:45Z",
+      "process_wall_s": 234.0,
+      "termination": "normal"
+    },
+    {
+      "stage": "memory-balanced",
+      "arm": "confirmation/B-bass96-12101-2732",
+      "start_utc": "2026-12-11T13:31:46Z",
+      "end_utc": "2026-12-11T13:37:43Z",
+      "process_wall_s": 357.0,
+      "termination": "normal"
+    },
+    {
+      "stage": "quality",
+      "arm": "original",
+      "start_utc": "2026-12-11T10:02:23Z",
+      "end_utc": "2026-12-11T10:41:45Z",
+      "process_wall_s": 2362.0,
+      "termination": "normal"
+    },
+    {
+      "stage": "quality",
+      "arm": "old-native",
+      "start_utc": "2026-12-11T10:41:45Z",
+      "end_utc": "2026-12-11T11:09:28.745281Z",
+      "process_wall_s": 1663.7452812194824,
+      "termination": "owned_source_integrity_stop",
+      "scope": "through recorded stop request; final context cleanup not individually timed"
+    },
+    {
+      "stage": "quality-reviewed",
+      "arm": "original",
+      "start_utc": "2026-12-11T11:17:21Z",
+      "end_utc": "2026-12-11T11:55:39Z",
+      "process_wall_s": 2298.0,
+      "termination": "normal"
+    },
+    {
+      "stage": "quality-reviewed",
+      "arm": "old-native",
+      "start_utc": "2026-12-11T11:55:39Z",
+      "end_utc": "2026-12-11T12:29:11.489697Z",
+      "process_wall_s": 2012.4896969795227,
+      "termination": "owned_source_integrity_stop",
+      "scope": "through recorded stop request; final context cleanup not individually timed"
+    },
+    {
+      "stage": "replay",
+      "arm": "full96 R0",
+      "start_utc": "2026-12-11T09:41:21Z",
+      "end_utc": "2026-12-11T10:19:04Z",
+      "process_wall_s": 2263.0,
+      "termination": "normal"
+    },
+    {
+      "stage": "replay-balanced",
+      "arm": "full96 R0",
+      "start_utc": "2026-12-11T10:39:20Z",
+      "end_utc": "2026-12-11T11:19:34Z",
+      "process_wall_s": 2414.0,
+      "termination": "normal"
+    },
+    {
+      "stage": "replay-balanced",
+      "arm": "full96 BAL",
+      "start_utc": "2026-12-11T11:19:34Z",
+      "end_utc": "2026-12-11T12:03:47Z",
+      "process_wall_s": 2653.0,
+      "termination": "normal"
+    },
+    {
+      "stage": "replay-balanced",
+      "arm": "native96 R0",
+      "start_utc": "2026-12-11T12:03:47Z",
+      "end_utc": "2026-12-11T12:41:23Z",
+      "process_wall_s": 2256.0,
+      "termination": "normal"
+    },
+    {
+      "stage": "replay-balanced",
+      "arm": "native96 BAL",
+      "start_utc": "2026-12-11T12:41:23Z",
+      "end_utc": "2026-12-11T13:10:08Z",
+      "process_wall_s": 1725.0,
+      "termination": "normal"
+    },
+    {
+      "stage": "replay-resume",
+      "arm": "full96 BAL",
+      "start_utc": "2026-12-11T10:21:15Z",
+      "end_utc": "2026-12-11T10:38:38Z",
+      "process_wall_s": 1043.0,
+      "termination": "exit_143"
+    }
+  ],
+  "cumulative_designated_process_hours": 10.220898605055279,
+  "stage_process_hours": {
+    "capability": 0.10305555555555555,
+    "diagnosis": 0.03027777777777778,
+    "diagnosis-admitted": 0.07888888888888888,
+    "main": 3.3672222222222223,
+    "memory": 0.16416666666666666,
+    "memory-balanced": 0.73,
+    "quality": 1.118262578116523,
+    "quality-reviewed": 1.1973582491609784,
+    "replay": 0.6286111111111111,
+    "replay-balanced": 2.513333333333333,
+    "replay-resume": 0.2897222222222222
+  },
+  "nonformal_observed_wall_span_hours": 4.099444444444444,
+  "unfinished_intervals": [
+    {
+      "stage": "memory-balanced",
+      "arm": "confirmation/B-bass96e128-12101-2732",
+      "start_utc": "2026-12-11T13:37:43Z",
+      "status": "UNFINISHED_OR_UNRECORDED_END"
+    },
+    {
+      "stage": "quality-source-validated",
+      "arm": "original",
+      "start_utc": "2026-12-11T13:30:51Z",
+      "status": "UNFINISHED_OR_UNRECORDED_END"
+    },
+    {
+      "stage": "replay-balanced",
+      "arm": "bass96 R0",
+      "start_utc": "2026-12-11T13:10:09Z",
+      "status": "UNFINISHED_OR_UNRECORDED_END"
+    }
+  ],
+  "highest_saved_training_counters": [
+    {
+      "stage": "main",
+      "recipe": "B",
+      "layout": "bass96",
+      "seed": 12101,
+      "step": 2732,
+      "counts": {
+        "shared_language": 1049088,
+        "actual_input_tokens": 1499896,
+        "supervised": 1057624,
+        "padded_teacher_tokens": 1835904,
+        "teacher_forwards": 2732,
+        "squad:qa": 3072,
+        "squad:continuation": 2732,
+        "squad:reconstruction": 2732
+      },
+      "teacher_s": 603.433731646277,
+      "wall_s": 2913.582067786716,
+      "trainable_parameters": 9483264,
+      "peak_training_bytes": 11447989760,
+      "curve": [
+        [
+          128,
+          1.3852401971817017
+        ],
+        [
+          256,
+          1.1966452598571777
+        ],
+        [
+          384,
+          1.4742443561553955
+        ],
+        [
+          512,
+          1.3701977729797363
+        ],
+        [
+          640,
+          1.2395302057266235
+        ],
+        [
+          768,
+          0.8090152740478516
+        ],
+        [
+          896,
+          1.4663431644439697
+        ],
+        [
+          1024,
+          2.0612869262695312
+        ],
+        [
+          1152,
+          0.5373947620391846
+        ],
+        [
+          1280,
+          0.7991766333580017
+        ],
+        [
+          1408,
+          1.8885047435760498
+        ],
+        [
+          1536,
+          0.6270477771759033
+        ],
+        [
+          1664,
+          0.6090261340141296
+        ],
+        [
+          1792,
+          1.4644166231155396
+        ],
+        [
+          1920,
+          1.1165822744369507
+        ],
+        [
+          2048,
+          1.1390141248703003
+        ],
+        [
+          2176,
+          1.0966423749923706
+        ],
+        [
+          2304,
+          1.241016149520874
+        ],
+        [
+          2432,
+          1.1478044986724854
+        ],
+        [
+          2560,
+          0.810282826423645
+        ],
+        [
+          2688,
+          0.7437017560005188
+        ],
+        [
+          2732,
+          1.0346674919128418
+        ]
+      ],
+      "schedule_sha256": "fd7bc1e9cc1a000959a06a326d842225af9d300e3aa54005fcf7648605c36fce",
+      "checkpoint_sha256": "925ede6401ff0bb1af8a510faee20108a878f99cca8b3e57e28ad1f8580fdb96",
+      "time_budget_reference_s": 1547.0118906497955,
+      "time_budget_note": "process wall including teacher/CPU/contention; not exclusive GPU compute"
+    },
+    {
+      "stage": "main",
+      "recipe": "B",
+      "layout": "bass96e128",
+      "seed": 12101,
+      "step": 2732,
+      "counts": {
+        "shared_language": 1049088,
+        "actual_input_tokens": 1499896,
+        "supervised": 1057624,
+        "padded_teacher_tokens": 1835904,
+        "teacher_forwards": 2732,
+        "squad:qa": 3072,
+        "squad:continuation": 2732,
+        "squad:reconstruction": 2732
+      },
+      "teacher_s": 609.7311185784638,
+      "wall_s": 2928.3740918412805,
+      "trainable_parameters": 12644352,
+      "peak_training_bytes": 12359453184,
+      "curve": [
+        [
+          128,
+          1.3391838073730469
+        ],
+        [
+          256,
+          1.145041584968567
+        ],
+        [
+          384,
+          1.4662445783615112
+        ],
+        [
+          512,
+          1.3543362617492676
+        ],
+        [
+          640,
+          1.2379028797149658
+        ],
+        [
+          768,
+          0.8164038062095642
+        ],
+        [
+          896,
+          1.4337162971496582
+        ],
+        [
+          1024,
+          1.9750525951385498
+        ],
+        [
+          1152,
+          0.5097399950027466
+        ],
+        [
+          1280,
+          0.8148895502090454
+        ],
+        [
+          1408,
+          1.8433523178100586
+        ],
+        [
+          1536,
+          0.6202256679534912
+        ],
+        [
+          1664,
+          0.6358978152275085
+        ],
+        [
+          1792,
+          1.4104665517807007
+        ],
+        [
+          1920,
+          1.1168581247329712
+        ],
+        [
+          2048,
+          1.0899269580841064
+        ],
+        [
+          2176,
+          0.9680732488632202
+        ],
+        [
+          2304,
+          1.2622743844985962
+        ],
+        [
+          2432,
+          1.1425809860229492
+        ],
+        [
+          2560,
+          0.8194035291671753
+        ],
+        [
+          2688,
+          0.8303117752075195
+        ],
+        [
+          2732,
+          0.946258008480072
+        ]
+      ],
+      "schedule_sha256": "fd7bc1e9cc1a000959a06a326d842225af9d300e3aa54005fcf7648605c36fce",
+      "checkpoint_sha256": "cbf49b0c40541b8e5eba9c2a39cfb500b01bda5118fdbae083c95b64172957b0",
+      "time_budget_reference_s": 1547.0118906497955,
+      "time_budget_note": "process wall including teacher/CPU/contention; not exclusive GPU compute"
+    },
+    {
+      "stage": "main",
+      "recipe": "B",
+      "layout": "full128",
+      "seed": 12101,
+      "step": 2732,
+      "counts": {
+        "shared_language": 1049088,
+        "actual_input_tokens": 1499896,
+        "supervised": 1057624,
+        "padded_teacher_tokens": 1835904,
+        "teacher_forwards": 2732,
+        "squad:qa": 3072,
+        "squad:continuation": 2732,
+        "squad:reconstruction": 2732
+      },
+      "teacher_s": 434.3422425566241,
+      "wall_s": 2073.4326720153913,
+      "trainable_parameters": 12644352,
+      "peak_training_bytes": 12562864128,
+      "curve": [
+        [
+          128,
+          1.2151328325271606
+        ],
+        [
+          256,
+          1.1771883964538574
+        ],
+        [
+          384,
+          1.4419182538986206
+        ],
+        [
+          512,
+          1.3184059858322144
+        ],
+        [
+          640,
+          1.284247875213623
+        ],
+        [
+          768,
+          0.7412598133087158
+        ],
+        [
+          896,
+          1.2710589170455933
+        ],
+        [
+          1024,
+          2.0185070037841797
+        ],
+        [
+          1152,
+          0.506438672542572
+        ],
+        [
+          1280,
+          0.755260705947876
+        ],
+        [
+          1408,
+          1.7968639135360718
+        ],
+        [
+          1536,
+          0.5886425971984863
+        ],
+        [
+          1664,
+          0.6035948395729065
+        ],
+        [
+          1792,
+          1.415421724319458
+        ],
+        [
+          1920,
+          1.0863147974014282
+        ],
+        [
+          2048,
+          1.1111079454421997
+        ],
+        [
+          2176,
+          0.9812512993812561
+        ],
+        [
+          2304,
+          1.1943278312683105
+        ],
+        [
+          2432,
+          1.1531057357788086
+        ],
+        [
+          2560,
+          0.8100594282150269
+        ],
+        [
+          2688,
+          0.7287371158599854
+        ],
+        [
+          2732,
+          0.8800862431526184
+        ]
+      ],
+      "schedule_sha256": "fd7bc1e9cc1a000959a06a326d842225af9d300e3aa54005fcf7648605c36fce",
+      "checkpoint_sha256": "bff9d447b02a3a79738f4500d18394f4ff0fc2db99e0cb29910d6d451d1180be",
+      "time_budget_reference_s": 1547.0118906497955,
+      "time_budget_note": "process wall including teacher/CPU/contention; not exclusive GPU compute"
+    },
+    {
+      "stage": "main",
+      "recipe": "B",
+      "layout": "full96",
+      "seed": 12101,
+      "step": 2732,
+      "counts": {
+        "shared_language": 1049088,
+        "actual_input_tokens": 1499896,
+        "supervised": 1057624,
+        "padded_teacher_tokens": 1835904,
+        "teacher_forwards": 2732,
+        "squad:qa": 3072,
+        "squad:continuation": 2732,
+        "squad:reconstruction": 2732
+      },
+      "teacher_s": 551.6958561893553,
+      "wall_s": 2645.4749315921217,
+      "trainable_parameters": 9483264,
+      "peak_training_bytes": 11657775616,
+      "curve": [
+        [
+          128,
+          1.2847135066986084
+        ],
+        [
+          256,
+          1.1979926824569702
+        ],
+        [
+          384,
+          1.455451250076294
+        ],
+        [
+          512,
+          1.330617070198059
+        ],
+        [
+          640,
+          1.2892251014709473
+        ],
+        [
+          768,
+          0.7415064573287964
+        ],
+        [
+          896,
+          1.329358696937561
+        ],
+        [
+          1024,
+          2.087191104888916
+        ],
+        [
+          1152,
+          0.5103070735931396
+        ],
+        [
+          1280,
+          0.791250467300415
+        ],
+        [
+          1408,
+          1.8517398834228516
+        ],
+        [
+          1536,
+          0.6058753728866577
+        ],
+        [
+          1664,
+          0.5798301100730896
+        ],
+        [
+          1792,
+          1.4651778936386108
+        ],
+        [
+          1920,
+          1.0939671993255615
+        ],
+        [
+          2048,
+          1.1105910539627075
+        ],
+        [
+          2176,
+          1.0777839422225952
+        ],
+        [
+          2304,
+          1.2398855686187744
+        ],
+        [
+          2432,
+          1.1550986766815186
+        ],
+        [
+          2560,
+          0.7877899408340454
+        ],
+        [
+          2688,
+          0.7348372936248779
+        ],
+        [
+          2732,
+          0.9099015593528748
+        ]
+      ],
+      "schedule_sha256": "fd7bc1e9cc1a000959a06a326d842225af9d300e3aa54005fcf7648605c36fce",
+      "checkpoint_sha256": "692dcb6f94793e69159d1393c8a61883aef34be4ad54f3fdaf77e24758687117",
+      "time_budget_reference_s": 1547.0118906497955,
+      "time_budget_note": "process wall including teacher/CPU/contention; not exclusive GPU compute"
+    },
+    {
+      "stage": "main",
+      "recipe": "B",
+      "layout": "native96",
+      "seed": 12101,
+      "step": 2732,
+      "counts": {
+        "shared_language": 1049088,
+        "actual_input_tokens": 1499896,
+        "supervised": 1057624,
+        "padded_teacher_tokens": 1835904,
+        "teacher_forwards": 2732,
+        "squad:qa": 3072,
+        "squad:continuation": 2732,
+        "squad:reconstruction": 2732
+      },
+      "teacher_s": 326.07429840415716,
+      "wall_s": 1547.0118906497955,
+      "trainable_parameters": 9483264,
+      "peak_training_bytes": 11994473984,
+      "curve": [
+        [
+          128,
+          1.3228908777236938
+        ],
+        [
+          256,
+          1.3508446216583252
+        ],
+        [
+          384,
+          1.504339575767517
+        ],
+        [
+          512,
+          1.334285855293274
+        ],
+        [
+          640,
+          1.2955492734909058
+        ],
+        [
+          768,
+          0.7533099055290222
+        ],
+        [
+          896,
+          1.442607045173645
+        ],
+        [
+          1024,
+          2.1844515800476074
+        ],
+        [
+          1152,
+          0.5249909162521362
+        ],
+        [
+          1280,
+          0.7653714418411255
+        ],
+        [
+          1408,
+          1.7603065967559814
+        ],
+        [
+          1536,
+          0.5919531583786011
+        ],
+        [
+          1664,
+          0.5828374624252319
+        ],
+        [
+          1792,
+          1.571478009223938
+        ],
+        [
+          1920,
+          1.0844656229019165
+        ],
+        [
+          2048,
+          1.1113853454589844
+        ],
+        [
+          2176,
+          1.0289570093154907
+        ],
+        [
+          2304,
+          1.1934748888015747
+        ],
+        [
+          2432,
+          1.18770432472229
+        ],
+        [
+          2560,
+          0.8157692551612854
+        ],
+        [
+          2688,
+          0.847442626953125
+        ],
+        [
+          2732,
+          1.0494517087936401
+        ]
+      ],
+      "schedule_sha256": "fd7bc1e9cc1a000959a06a326d842225af9d300e3aa54005fcf7648605c36fce",
+      "checkpoint_sha256": "97c4c8455525bbc4e9ca7305746d4f4917480c773750769484e1a8099eda323d",
+      "time_budget_reference_s": null,
+      "time_budget_note": "process wall including teacher/CPU/contention; not exclusive GPU compute"
+    },
+    {
+      "stage": "replay",
+      "recipe": "BAL",
+      "layout": "full96",
+      "seed": 12103,
+      "step": 84,
+      "objective": "balanced-multitoken-replay",
+      "counts": {
+        "supervised": 32517,
+        "shared_language": 30681,
+        "padded_teacher_tokens": 198716,
+        "teacher_forwards": 336,
+        "actual_input_tokens": 174388,
+        "retention:number": 525,
+        "retention:relation": 525,
+        "retention:color": 525,
+        "squad:qa": 93,
+        "squad:continuation": 84,
+        "squad:reconstruction": 84
+      },
+      "curve": [
+        [
+          64,
+          2.4168190956115723
+        ]
+      ],
+      "microbatch": 4,
+      "wall_s": 349.8314833333716,
+      "teacher_s": 73.38950334582478,
+      "trainable_parameters": 9483264,
+      "peak_training_bytes": 10035484160,
+      "schedule_sha256": "ab35079ae7b6cec800a2bec13cc7845dab38a4e091edd216b37d9c162df0d67d",
+      "checkpoint_sha256": "6eaae8dce6ec61f2117f9242d6b86a9b7fad854709e77fd38c70f08d6ff58362"
+    },
+    {
+      "stage": "replay",
+      "recipe": "R0",
+      "layout": "full96",
+      "seed": 12103,
+      "step": 680,
+      "objective": "balanced-multitoken-replay",
+      "counts": {
+        "supervised": 263243,
+        "shared_language": 248370,
+        "padded_teacher_tokens": 1605404,
+        "teacher_forwards": 2720,
+        "actual_input_tokens": 1412199,
+        "matched_language:answer": 12750,
+        "squad:qa": 763,
+        "squad:continuation": 680,
+        "squad:reconstruction": 680
+      },
+      "curve": [
+        [
+          64,
+          2.477461338043213
+        ],
+        [
+          128,
+          1.474147915840149
+        ],
+        [
+          192,
+          1.5128799676895142
+        ],
+        [
+          256,
+          0.9221372604370117
+        ],
+        [
+          320,
+          1.0662339925765991
+        ],
+        [
+          384,
+          1.1414515972137451
+        ],
+        [
+          448,
+          0.6971476674079895
+        ],
+        [
+          512,
+          1.3550679683685303
+        ],
+        [
+          576,
+          1.3490968942642212
+        ],
+        [
+          640,
+          1.1709861755371094
+        ],
+        [
+          680,
+          0.808117151260376
+        ]
+      ],
+      "microbatch": 4,
+      "wall_s": 2255.5810316605493,
+      "teacher_s": 466.67512519005686,
+      "trainable_parameters": 9483264,
+      "peak_training_bytes": 10145261568,
+      "schedule_sha256": "2ddfd0aa7b8bc01adce7204ff03f57be96d946018bfc1953672b6bc0bc72a391",
+      "checkpoint_sha256": "3546944401ef034fba276349760b4687fc31ffdaf4071f9a36262e67eed854cf"
+    },
+    {
+      "stage": "replay-balanced",
+      "recipe": "BAL",
+      "layout": "full96",
+      "seed": 12107,
+      "memory_seed": 12057,
+      "memory_label_load_orthogonal": true,
+      "step": 680,
+      "objective": "balanced-multitoken-replay",
+      "counts": {
+        "supervised": 263243,
+        "shared_language": 248370,
+        "padded_teacher_tokens": 1606658,
+        "teacher_forwards": 2720,
+        "actual_input_tokens": 1409654,
+        "retention:number": 4250,
+        "retention:relation": 4250,
+        "retention:color": 4250,
+        "squad:qa": 763,
+        "squad:continuation": 680,
+        "squad:reconstruction": 680
+      },
+      "curve": [
+        [
+          64,
+          1.987713098526001
+        ],
+        [
+          128,
+          1.7361903190612793
+        ],
+        [
+          192,
+          0.951606273651123
+        ],
+        [
+          256,
+          1.2997188568115234
+        ],
+        [
+          320,
+          1.4720737934112549
+        ],
+        [
+          384,
+          1.4812666177749634
+        ],
+        [
+          448,
+          1.5446473360061646
+        ],
+        [
+          512,
+          1.1143466234207153
+        ],
+        [
+          576,
+          1.191291332244873
+        ],
+        [
+          640,
+          1.117126703262329
+        ],
+        [
+          680,
+          0.6268603801727295
+        ]
+      ],
+      "microbatch": 4,
+      "wall_s": 2643.957100431435,
+      "teacher_s": 552.3207071516663,
+      "trainable_parameters": 9483264,
+      "peak_training_bytes": 10142447616,
+      "schedule_sha256": "0ae8d9276138686e5c69ff5bbf342c2d33134164e1ac7ea645acf8520165c83d",
+      "checkpoint_sha256": "be11ba3cbc3889491f17efc24bad79aace814daf93dac8b79cd75962fc68d90b"
+    },
+    {
+      "stage": "replay-balanced",
+      "recipe": "BAL",
+      "layout": "native96",
+      "seed": 12107,
+      "memory_seed": 12057,
+      "memory_label_load_orthogonal": true,
+      "step": 680,
+      "objective": "balanced-multitoken-replay",
+      "counts": {
+        "supervised": 263243,
+        "shared_language": 248370,
+        "padded_teacher_tokens": 1606658,
+        "teacher_forwards": 2720,
+        "actual_input_tokens": 1409654,
+        "retention:number": 4250,
+        "retention:relation": 4250,
+        "retention:color": 4250,
+        "squad:qa": 763,
+        "squad:continuation": 680,
+        "squad:reconstruction": 680
+      },
+      "curve": [
+        [
+          64,
+          2.0341145992279053
+        ],
+        [
+          128,
+          1.7903203964233398
+        ],
+        [
+          192,
+          0.9666882157325745
+        ],
+        [
+          256,
+          1.346806287765503
+        ],
+        [
+          320,
+          1.3684862852096558
+        ],
+        [
+          384,
+          1.498463749885559
+        ],
+        [
+          448,
+          1.6133800745010376
+        ],
+        [
+          512,
+          1.1197359561920166
+        ],
+        [
+          576,
+          1.1633648872375488
+        ],
+        [
+          640,
+          1.1499333381652832
+        ],
+        [
+          680,
+          0.6453351378440857
+        ]
+      ],
+      "microbatch": 4,
+      "wall_s": 1717.5766763743013,
+      "teacher_s": 359.5278829978779,
+      "trainable_parameters": 9483264,
+      "peak_training_bytes": 9803559936,
+      "schedule_sha256": "0ae8d9276138686e5c69ff5bbf342c2d33134164e1ac7ea645acf8520165c83d",
+      "checkpoint_sha256": "a3af047af2681376f0738d07fe46ff6bdfd63f049af546bdf48766c69c3dfeff"
+    },
+    {
+      "stage": "replay-balanced",
+      "recipe": "R0",
+      "layout": "bass96",
+      "seed": 12107,
+      "memory_seed": 12057,
+      "memory_label_load_orthogonal": true,
+      "step": 84,
+      "objective": "balanced-multitoken-replay",
+      "counts": {
+        "supervised": 32517,
+        "shared_language": 30681,
+        "padded_teacher_tokens": 199222,
+        "teacher_forwards": 336,
+        "actual_input_tokens": 175742,
+        "matched_language:answer": 1575,
+        "squad:qa": 93,
+        "squad:continuation": 84,
+        "squad:reconstruction": 84
+      },
+      "curve": [
+        [
+          64,
+          2.175577402114868
+        ]
+      ],
+      "microbatch": 4,
+      "wall_s": 215.15139377396554,
+      "teacher_s": 44.34306389465928,
+      "trainable_parameters": 9483264,
+      "peak_training_bytes": 9875710464,
+      "schedule_sha256": "309eda699a7c4acaf68b7957c1e7c4e1c6aa287fc2de6e4f6b9aa906b3d0450d",
+      "checkpoint_sha256": "d5a47e969bdf1f2951a7d917b66d6f3a63d99862dd498acea2c446fd3464d4a6"
+    },
+    {
+      "stage": "replay-balanced",
+      "recipe": "R0",
+      "layout": "full96",
+      "seed": 12107,
+      "memory_seed": 12057,
+      "memory_label_load_orthogonal": true,
+      "step": 680,
+      "objective": "balanced-multitoken-replay",
+      "counts": {
+        "supervised": 263243,
+        "shared_language": 248370,
+        "padded_teacher_tokens": 1606658,
+        "teacher_forwards": 2720,
+        "actual_input_tokens": 1409654,
+        "matched_language:answer": 12750,
+        "squad:qa": 763,
+        "squad:continuation": 680,
+        "squad:reconstruction": 680
+      },
+      "curve": [
+        [
+          64,
+          2.065964460372925
+        ],
+        [
+          128,
+          1.762314796447754
+        ],
+        [
+          192,
+          0.9596065282821655
+        ],
+        [
+          256,
+          1.3182237148284912
+        ],
+        [
+          320,
+          1.4514727592468262
+        ],
+        [
+          384,
+          1.4328502416610718
+        ],
+        [
+          448,
+          1.5455634593963623
+        ],
+        [
+          512,
+          1.11739182472229
+        ],
+        [
+          576,
+          1.1731480360031128
+        ],
+        [
+          640,
+          1.1330769062042236
+        ],
+        [
+          680,
+          0.6433892250061035
+        ]
+      ],
+      "microbatch": 4,
+      "wall_s": 2405.7124199941754,
+      "teacher_s": 500.88053480908275,
+      "trainable_parameters": 9483264,
+      "peak_training_bytes": 10142447616,
+      "schedule_sha256": "ae0ce935e7547674f356790077d2971067ede4be03884f4e2150c672f736539f",
+      "checkpoint_sha256": "5fbaaa9aeeccb45875415e1d1917cb04975a92a15ebf73b44eaba69abcf9693d"
+    },
+    {
+      "stage": "replay-balanced",
+      "recipe": "R0",
+      "layout": "native96",
+      "seed": 12107,
+      "memory_seed": 12057,
+      "memory_label_load_orthogonal": true,
+      "step": 680,
+      "objective": "balanced-multitoken-replay",
+      "counts": {
+        "supervised": 263243,
+        "shared_language": 248370,
+        "padded_teacher_tokens": 1606658,
+        "teacher_forwards": 2720,
+        "actual_input_tokens": 1409654,
+        "matched_language:answer": 12750,
+        "squad:qa": 763,
+        "squad:continuation": 680,
+        "squad:reconstruction": 680
+      },
+      "curve": [
+        [
+          64,
+          2.1177563667297363
+        ],
+        [
+          128,
+          1.796849250793457
+        ],
+        [
+          192,
+          0.9834803342819214
+        ],
+        [
+          256,
+          1.3802963495254517
+        ],
+        [
+          320,
+          1.3312288522720337
+        ],
+        [
+          384,
+          1.4897288084030151
+        ],
+        [
+          448,
+          1.6195693016052246
+        ],
+        [
+          512,
+          1.1167055368423462
+        ],
+        [
+          576,
+          1.1416112184524536
+        ],
+        [
+          640,
+          1.163317084312439
+        ],
+        [
+          680,
+          0.6543142199516296
+        ]
+      ],
+      "microbatch": 4,
+      "wall_s": 2245.897482790053,
+      "teacher_s": 475.79744879808277,
+      "trainable_parameters": 9483264,
+      "peak_training_bytes": 9803559936,
+      "schedule_sha256": "ae0ce935e7547674f356790077d2971067ede4be03884f4e2150c672f736539f",
+      "checkpoint_sha256": "9f4744289c9a2066bb757b393b8f40b28e1cced1e0cf61728301f1fdf0a91a0c"
+    }
+  ],
+  "secondary_native_wall_prefixes": [
+    {
+      "stage": "main",
+      "recipe": "B",
+      "layout": "bass96",
+      "seed": 12101,
+      "step": 1434,
+      "counts": {
+        "shared_language": 550912,
+        "actual_input_tokens": 788507,
+        "supervised": 555385,
+        "padded_teacher_tokens": 963328,
+        "teacher_forwards": 1434,
+        "squad:qa": 1609,
+        "squad:continuation": 1432,
+        "squad:reconstruction": 1432
+      },
+      "teacher_s": 320.7238242030144,
+      "wall_s": 1547.6327509293333,
+      "trainable_parameters": 9483264,
+      "peak_training_bytes": 11447989760,
+      "curve": [
+        [
+          128,
+          1.3852401971817017
+        ],
+        [
+          256,
+          1.1966452598571777
+        ],
+        [
+          384,
+          1.4742443561553955
+        ],
+        [
+          512,
+          1.3701977729797363
+        ],
+        [
+          640,
+          1.2395302057266235
+        ],
+        [
+          768,
+          0.8090152740478516
+        ],
+        [
+          896,
+          1.4663431644439697
+        ],
+        [
+          1024,
+          2.0612869262695312
+        ],
+        [
+          1152,
+          0.5373947620391846
+        ],
+        [
+          1280,
+          0.7991766333580017
+        ],
+        [
+          1408,
+          1.8885047435760498
+        ]
+      ],
+      "schedule_sha256": "7e6b5ec722521aa89b43525110aac8679672b0ce48ef3ab7b4dbfc186790b571",
+      "checkpoint_sha256": "2ea41cb33ff8b850af618a39c1da357d8fc6c6eab19e1dc8ead4f68244c32357",
+      "time_budget_reference_s": 1547.0118906497955,
+      "time_budget_note": "process wall including teacher/CPU/contention; not exclusive GPU compute"
+    },
+    {
+      "stage": "main",
+      "recipe": "B",
+      "layout": "bass96e128",
+      "seed": 12101,
+      "step": 1436,
+      "counts": {
+        "shared_language": 551424,
+        "actual_input_tokens": 789731,
+        "supervised": 555910,
+        "padded_teacher_tokens": 964992,
+        "teacher_forwards": 1436,
+        "squad:qa": 1614,
+        "squad:continuation": 1436,
+        "squad:reconstruction": 1436
+      },
+      "teacher_s": 322.3712626853958,
+      "wall_s": 1548.6376951960847,
+      "trainable_parameters": 12644352,
+      "peak_training_bytes": 12359453184,
+      "curve": [
+        [
+          128,
+          1.3391838073730469
+        ],
+        [
+          256,
+          1.145041584968567
+        ],
+        [
+          384,
+          1.4662445783615112
+        ],
+        [
+          512,
+          1.3543362617492676
+        ],
+        [
+          640,
+          1.2379028797149658
+        ],
+        [
+          768,
+          0.8164038062095642
+        ],
+        [
+          896,
+          1.4337162971496582
+        ],
+        [
+          1024,
+          1.9750525951385498
+        ],
+        [
+          1152,
+          0.5097399950027466
+        ],
+        [
+          1280,
+          0.8148895502090454
+        ],
+        [
+          1408,
+          1.8433523178100586
+        ]
+      ],
+      "schedule_sha256": "2179b73df9d2a5cfe56f0266afa4e95ef124d9dfcde2c16714b29402a75c41a5",
+      "checkpoint_sha256": "0e2dabc0a53b6c733ab1dfa3fd2c36de6e99a44f33434eb1a04ea162ee9eb144",
+      "time_budget_reference_s": 1547.0118906497955,
+      "time_budget_note": "process wall including teacher/CPU/contention; not exclusive GPU compute"
+    },
+    {
+      "stage": "main",
+      "recipe": "B",
+      "layout": "full128",
+      "seed": 12101,
+      "step": 1961,
+      "counts": {
+        "shared_language": 753152,
+        "actual_input_tokens": 1076625,
+        "supervised": 759275,
+        "padded_teacher_tokens": 1317632,
+        "teacher_forwards": 1961,
+        "squad:qa": 2203,
+        "squad:continuation": 1960,
+        "squad:reconstruction": 1960
+      },
+      "teacher_s": 323.92947069276124,
+      "wall_s": 1547.160348508507,
+      "trainable_parameters": 12644352,
+      "peak_training_bytes": 12562864128,
+      "curve": [
+        [
+          128,
+          1.2151328325271606
+        ],
+        [
+          256,
+          1.1771883964538574
+        ],
+        [
+          384,
+          1.4419182538986206
+        ],
+        [
+          512,
+          1.3184059858322144
+        ],
+        [
+          640,
+          1.284247875213623
+        ],
+        [
+          768,
+          0.7412598133087158
+        ],
+        [
+          896,
+          1.2710589170455933
+        ],
+        [
+          1024,
+          2.0185070037841797
+        ],
+        [
+          1152,
+          0.506438672542572
+        ],
+        [
+          1280,
+          0.755260705947876
+        ],
+        [
+          1408,
+          1.7968639135360718
+        ],
+        [
+          1536,
+          0.5886425971984863
+        ],
+        [
+          1664,
+          0.6035948395729065
+        ],
+        [
+          1792,
+          1.415421724319458
+        ],
+        [
+          1920,
+          1.0863147974014282
+        ]
+      ],
+      "schedule_sha256": "22b3e059c0eb22e63464d3de4d8a829eb0ad5b1a8490a0760003b220f0747f6d",
+      "checkpoint_sha256": "7a0634ed85d188acb342bfc94444f634104cc853e29377ba3f0ce4904b8e5a05",
+      "time_budget_reference_s": 1547.0118906497955,
+      "time_budget_note": "process wall including teacher/CPU/contention; not exclusive GPU compute"
+    },
+    {
+      "stage": "main",
+      "recipe": "B",
+      "layout": "full96",
+      "seed": 12101,
+      "step": 1532,
+      "counts": {
+        "shared_language": 588288,
+        "actual_input_tokens": 842250,
+        "supervised": 593074,
+        "padded_teacher_tokens": 1029504,
+        "teacher_forwards": 1532,
+        "squad:qa": 1722,
+        "squad:continuation": 1532,
+        "squad:reconstruction": 1532
+      },
+      "teacher_s": 322.88769672065973,
+      "wall_s": 1547.999679075554,
+      "trainable_parameters": 9483264,
+      "peak_training_bytes": 11657775616,
+      "curve": [
+        [
+          128,
+          1.2847135066986084
+        ],
+        [
+          256,
+          1.1979926824569702
+        ],
+        [
+          384,
+          1.455451250076294
+        ],
+        [
+          512,
+          1.330617070198059
+        ],
+        [
+          640,
+          1.2892251014709473
+        ],
+        [
+          768,
+          0.7415064573287964
+        ],
+        [
+          896,
+          1.329358696937561
+        ],
+        [
+          1024,
+          2.087191104888916
+        ],
+        [
+          1152,
+          0.5103070735931396
+        ],
+        [
+          1280,
+          0.791250467300415
+        ],
+        [
+          1408,
+          1.8517398834228516
+        ]
+      ],
+      "schedule_sha256": "7dd6137500142a7690ba828ca71969abe67d26e2c167e22c3837ad770456545e",
+      "checkpoint_sha256": "c4a85955e580af563daf6b15d5f2d10d180989ab3d822998996c916b43ad4e7b",
+      "time_budget_reference_s": 1547.0118906497955,
+      "time_budget_note": "process wall including teacher/CPU/contention; not exclusive GPU compute"
+    }
+  ],
+  "accounting_scope": "Do not sum checkpoints or teacher component times. Prefix/counter snapshots are not extra training processes. Saved partial-run counters are lower bounds after their saved update; complete interrupted process intervals are counted. CPU-only source preparation/admission waits and closed unstarted queues have zero designated GPU-process charge. Designated process wall is neither GPU busy time nor exclusive-GPU hours; simultaneous processes are intentionally counted separately. Nonformal span excludes formal processes lacking absolute timestamps; full elapsed delivery span is reported separately.",
+  "snapshot_utc": "2026-12-11T13:39:13Z",
+  "status": "LOWER_BOUND_AT_LAST_VERIFIED_EXPORT; live jobs not finally collected"
+}

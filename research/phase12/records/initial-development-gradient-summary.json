@@ -1,0 +1,187 @@
+{
+  "status": "development diagnosis; reconstruction excluded for semantic-control error, corrected follow-up separate",
+  "arms": {
+    "native": {
+      "checkpoint_sha256": "25a42f809f8ce6b7b156913526495bfdad6e3a195b78bfba280231dece11e91c",
+      "families": 16,
+      "trainable_parameters": 9483264,
+      "pairs": {
+        "qa|color": {
+          "all": {
+            "median_cosine": 0.008970019367008458,
+            "negative_bundles": 6,
+            "mean_cosine": 0.02024351182969086
+          },
+          "BC": {
+            "median_cosine": 0.012303967150579527,
+            "negative_bundles": 6,
+            "mean_cosine": 0.015863936172247774
+          },
+          "Conv": {
+            "median_cosine": 0.01189412353145744,
+            "negative_bundles": 5,
+            "mean_cosine": 0.023586040826550934
+          },
+          "QA_update": {
+            "mean_loss_change": -1.1507421731948853e-05,
+            "increased_loss_bundles": 6
+          }
+        },
+        "qa|number": {
+          "all": {
+            "median_cosine": 0.007141462408203177,
+            "negative_bundles": 7,
+            "mean_cosine": 0.0039788978179741835
+          },
+          "BC": {
+            "median_cosine": 0.012279164453817094,
+            "negative_bundles": 5,
+            "mean_cosine": 0.008465294551534611
+          },
+          "Conv": {
+            "median_cosine": 0.0069599199020782855,
+            "negative_bundles": 5,
+            "mean_cosine": 0.00017423120223059767
+          },
+          "QA_update": {
+            "mean_loss_change": -2.1401792764663696e-06,
+            "increased_loss_bundles": 7
+          }
+        },
+        "qa|relation": {
+          "all": {
+            "median_cosine": 0.019533378297159898,
+            "negative_bundles": 5,
+            "mean_cosine": 0.020177079524228966
+          },
+          "BC": {
+            "median_cosine": 0.015976227490100033,
+            "negative_bundles": 5,
+            "mean_cosine": 0.017854663096240814
+          },
+          "Conv": {
+            "median_cosine": 0.023910205261360146,
+            "negative_bundles": 5,
+            "mean_cosine": 0.022173649108855963
+          },
+          "QA_update": {
+            "mean_loss_change": -2.0895153284072876e-05,
+            "increased_loss_bundles": 5
+          }
+        },
+        "qa|continuation": {
+          "all": {
+            "median_cosine": -0.010860309908133688,
+            "negative_bundles": 10,
+            "mean_cosine": -0.00830510102481136
+          },
+          "BC": {
+            "median_cosine": -0.012491754979664767,
+            "negative_bundles": 11,
+            "mean_cosine": -0.004313394094918972
+          },
+          "Conv": {
+            "median_cosine": -0.006652780775476014,
+            "negative_bundles": 11,
+            "mean_cosine": -0.012116958257253152
+          },
+          "QA_update": {
+            "mean_loss_change": -2.7194619178771973e-07,
+            "increased_loss_bundles": 9
+          }
+        }
+      }
+    },
+    "full": {
+      "checkpoint_sha256": "b6a95f42829d02b201198488bde7ac988a026b15fee98e37a9bfc0ac3c96bfcf",
+      "families": 16,
+      "trainable_parameters": 9483264,
+      "pairs": {
+        "qa|color": {
+          "all": {
+            "median_cosine": 0.010824379623592182,
+            "negative_bundles": 5,
+            "mean_cosine": 0.03127294639446669
+          },
+          "BC": {
+            "median_cosine": 0.0065482921346908625,
+            "negative_bundles": 7,
+            "mean_cosine": 0.018479815772625207
+          },
+          "Conv": {
+            "median_cosine": 0.03254344361324357,
+            "negative_bundles": 5,
+            "mean_cosine": 0.04129028697308495
+          },
+          "QA_update": {
+            "mean_loss_change": -1.726113259792328e-05,
+            "increased_loss_bundles": 5
+          }
+        },
+        "qa|number": {
+          "all": {
+            "median_cosine": 0.015149327193385735,
+            "negative_bundles": 6,
+            "mean_cosine": 0.020216092666789875
+          },
+          "BC": {
+            "median_cosine": 0.014191025147133243,
+            "negative_bundles": 4,
+            "mean_cosine": 0.013780855685281949
+          },
+          "Conv": {
+            "median_cosine": 0.017172243065683213,
+            "negative_bundles": 5,
+            "mean_cosine": 0.025611496787766853
+          },
+          "QA_update": {
+            "mean_loss_change": -1.2006610631942749e-05,
+            "increased_loss_bundles": 6
+          }
+        },
+        "qa|relation": {
+          "all": {
+            "median_cosine": 0.03200781526135264,
+            "negative_bundles": 4,
+            "mean_cosine": 0.0405447175922421
+          },
+          "BC": {
+            "median_cosine": 0.024128023971031528,
+            "negative_bundles": 3,
+            "mean_cosine": 0.024866017367197592
+          },
+          "Conv": {
+            "median_cosine": 0.033261515129607164,
+            "negative_bundles": 3,
+            "mean_cosine": 0.052366802272472104
+          },
+          "QA_update": {
+            "mean_loss_change": -3.779307007789612e-05,
+            "increased_loss_bundles": 4
+          }
+        },
+        "qa|continuation": {
+          "all": {
+            "median_cosine": -0.0023396440940003094,
+            "negative_bundles": 11,
+            "mean_cosine": -0.006458444738231887
+          },
+          "BC": {
+            "median_cosine": -0.008818174242712778,
+            "negative_bundles": 10,
+            "mean_cosine": -0.002457657212505456
+          },
+          "Conv": {
+            "median_cosine": -0.007890124076746349,
+            "negative_bundles": 9,
+            "mean_cosine": -0.00959544584934548
+          },
+          "QA_update": {
+            "mean_loss_change": -1.3187527656555176e-06,
+            "increased_loss_bundles": 12
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "nq_placeholder_cases_recovered": 1,
+  "squad_percent_encoded_titles_recovered": 9,
+  "corrected_known_articles": 10,
+  "development_article_overlap": 0,
+  "blind_article_overlap": 0,
+  "frozen_cohort_or_scores_changed": false,
+  "rules": [
+    "Question normalization removes underscores as blank placeholders",
+    "URL percent decoding precedes Unicode NFC and underscore-to-space title normalization",
+    "Canonical main-namespace page ID follows all returned normalization and redirect edges"
+  ],
+  "scope": "Pre-analysis source-integrity audit; source mapping and raw public API receipts archived privately, no outcome-driven sample replacement",
+  "api_receipt_sha256": "c178f0c90543f0ffcd45203ad98ef4bc4c63524378c114cc8d99bfed380c3013"
+}

@@ -20,3 +20,7 @@
 
 - Yin, Wangsong et al. 2025. *Elastic On-Device LLM Service*. MobiCom. [Original](https://arxiv.org/abs/2409.09071)
 - Shukla, Abhinav, Sai Vemprala, Aditya Kusupati and Ashish Kapoor. 2024. *MatMamba: A Matryoshka State Space Model*. [Original](https://arxiv.org/abs/2410.06718)
+
+- Li, Zhizhong and Derek Hoiem. *Learning without Forgetting*. ECCV2016; revised2017. [Original](https://arxiv.org/abs/1606.09282)
+- Yu, Tianhe, Saurabh Kumar, Abhishek Gupta, Sergey Levine, Karol Hausman and Chelsea Finn. 2020. *Gradient Surgery for Multi-Task Learning*. NeurIPS. [Original](https://arxiv.org/abs/2001.06782)
+- Yen, Howard, Tianyu Gao, Minmin Hou, Ke Ding, Daniel Fleischer, Peter Izsak, Moshe Wasserblat and Danqi Chen. 2025. *HELMET: How to Evaluate Long-Context Language Models Effectively and Thoroughly*. ICLR. [Original](https://arxiv.org/abs/2410.02694)

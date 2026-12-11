@@ -1,0 +1,294 @@
+{
+  "base_commit": "481b1566f8cd89e795f6c757be2d3aa419db4403",
+  "entries": [
+    {
+      "stage": "capability",
+      "frozen_package": "phase12-capability-0b01ec34b91b1876",
+      "sha256": {
+        "src.tar.gz": "98af6fb2f0a5e2a68204be4565bb4105b2d6d5862daa62cec0b0b5989ef9113b",
+        "inputs.tar.gz": "acef078eff35acc97ca2f6109bf33705553642ccaa5db896d896a368bd81396a",
+        "runner": "0aae3ff3257b6346ec05095ac231a81f870b644bcc1ade7e5846686c282a6561"
+      },
+      "scope": "Immutable source/input/runner package; raw inputs remain outsideGit; upload does not imply successful execution"
+    },
+    {
+      "stage": "curves",
+      "frozen_package": "phase12-curves-79960faebca92c88",
+      "sha256": {
+        "src.tar.gz": "f2a79534f73144389b419dad7648238d04cb39a8d7c80246e4603c1b4a517aa0",
+        "inputs.tar.gz": "dae24b19fa3cbb66a03cd073821d385e4c919fd7ec661dbccbe70b30a0c29038",
+        "runner": "af9c46015a04b38206ca0ff79736dc422262f483faf7f9b4312a18720dcc3cea"
+      },
+      "scope": "Immutable source/input/runner package; raw inputs remain outsideGit; upload does not imply successful execution"
+    },
+    {
+      "stage": "curves-unique",
+      "frozen_package": "phase12-curves-unique-f06b22a973ce960d",
+      "sha256": {
+        "src.tar.gz": "760ed375816b53eb4d4181c72ac5b24aa8c0a77be288552228d6a953d76db437",
+        "inputs.tar.gz": "df36094df94a057b1fe4f8a438da1855a5f1be14e581927b11acda1d86ee1878",
+        "runner": "af9c46015a04b38206ca0ff79736dc422262f483faf7f9b4312a18720dcc3cea"
+      },
+      "scope": "Immutable source/input/runner package; raw inputs remain outsideGit; upload does not imply successful execution"
+    },
+    {
+      "stage": "diagnosis",
+      "frozen_package": "phase12-diagnosis-fab777b7d41f5dde",
+      "sha256": {
+        "src.tar.gz": "1f0d1a649788b5fdd4909eee46f24a7a021d07525f091e8ca4e882902aa9bc7d",
+        "inputs.tar.gz": "7404300208248a0b7d064b223f3c074fbe767212f92cc6d782910a22abf9d156",
+        "runner": "7446fdc34e259dd82895e508c299db26eeb4e428a4a1706bd702826973106a7f"
+      },
+      "scope": "Immutable source/input/runner package; raw inputs remain outsideGit; upload does not imply successful execution"
+    },
+    {
+      "stage": "diagnosis-admitted",
+      "frozen_package": "phase12-diagnosis-admitted-e46a063f3a2b3b98",
+      "sha256": {
+        "src.tar.gz": "2519d9eb61e73424af0ef57ea673b0102732915953fa9dd99baea85a27d88fe1",
+        "inputs.tar.gz": "4b8b613152f81aeb0cfa124ee1d02a9c2bd71689668f62c058e4de0e1ce9b2c1",
+        "runner": "f400f25e1722ed4dc3b48a9813e9bfe9e4364c250098d3f0124a810649170b14"
+      },
+      "scope": "Immutable source/input/runner package; raw inputs remain outsideGit; upload does not imply successful execution"
+    },
+    {
+      "stage": "diagnosis-corrected",
+      "frozen_package": "phase12-diagnosis-corrected-2e339ce928073089",
+      "sha256": {
+        "src.tar.gz": "e5645966b164069acc20e5f67eac037e3e464791e1b1864029b68864e248da66",
+        "inputs.tar.gz": "f1142f455909a01e0f83d8bb78d0dcfb6cf6a43eba519ef9ee7e5ae70819e77b",
+        "runner": "7446fdc34e259dd82895e508c299db26eeb4e428a4a1706bd702826973106a7f"
+      },
+      "scope": "Immutable source/input/runner package; raw inputs remain outsideGit; upload does not imply successful execution"
+    },
+    {
+      "stage": "diagnosis-deferred",
+      "frozen_package": "phase12-diagnosis-deferred-a3440fd2a6fa3eb5",
+      "sha256": {
+        "src.tar.gz": "6fa4c71480440a701ffd41aa3b3371ff6d96bba504f2455ce3eb2f4ac6077fb0",
+        "inputs.tar.gz": "48696578324f1e1be08d3e0c3c640f4a7f350a952faa697e2cfe95250069e717",
+        "runner": "945192dab2bc13150f0ac9cec0e6a021eccbd34367df7815780ac7840f8677d7"
+      },
+      "scope": "Immutable source/input/runner package; raw inputs remain outsideGit; upload does not imply successful execution"
+    },
+    {
+      "stage": "diagnosis-final",
+      "frozen_package": "phase12-diagnosis-final-a60fa255a2820edd",
+      "sha256": {
+        "src.tar.gz": "6b3c8535bf217e30d85a62ed1971c229091035765e0f533cdaf0c726eb15a392",
+        "inputs.tar.gz": "b1f8c62111bd6a0603afde4d0260ef6225d87de839407fc66c9338632c94affd",
+        "runner": "d385e477bdd5e34ae6fc017046d48d15a349ec697e466b23008d1d990941e96e"
+      },
+      "scope": "Immutable source/input/runner package; raw inputs remain outsideGit; upload does not imply successful execution"
+    },
+    {
+      "stage": "diagnosis-reviewed",
+      "frozen_package": "phase12-diagnosis-reviewed-2e763c3de07140e8",
+      "sha256": {
+        "src.tar.gz": "86f4240495edd25f757884a38dcdbd311a0c0e531a21a725c8a728b1add2539f",
+        "inputs.tar.gz": "afb15e218c4868095140bdecb6e690bd72743b8e45e00d1ad16a3e52ce57486e",
+        "runner": "d385e477bdd5e34ae6fc017046d48d15a349ec697e466b23008d1d990941e96e"
+      },
+      "scope": "Immutable source/input/runner package; raw inputs remain outsideGit; upload does not imply successful execution"
+    },
+    {
+      "stage": "main",
+      "frozen_package": "phase12-main-6f5f1c1239cedd65",
+      "sha256": {
+        "src.tar.gz": "d157205cfaded7d277d8a30c104ccf2d14b165badf81b9a133a4f46630f180b5",
+        "runner": "ce939422ee0cd0091e776833354b0e35837940188c43ac022df7500de00c2201"
+      },
+      "scope": "Immutable source/input/runner package; raw inputs remain outsideGit; upload does not imply successful execution"
+    },
+    {
+      "stage": "memory",
+      "frozen_package": "phase12-memory-d383b8124f33a609",
+      "sha256": {
+        "src.tar.gz": "9cf7618fb43a7dbffc915460f6de71f9b9c1e195e18574e6a7f8778988b5138a",
+        "inputs.tar.gz": "61e07d5cebc3cdd4dc9ba4cafbb9cd54e43c860d0826f6138764791c91c5e218",
+        "runner": "36cadeec1cbb29e24c8ce0e9cc4766b028d3fae711e0beceff751923e3bb4187"
+      },
+      "scope": "Immutable source/input/runner package; raw inputs remain outsideGit; upload does not imply successful execution"
+    },
+    {
+      "stage": "memory-balanced",
+      "frozen_package": "phase12-memory-balanced-6a92a09b6da8305d",
+      "sha256": {
+        "src.tar.gz": "00275b656f5300053e5525e00af736caeb0cce7c653dbf6902bfd1cd62367d0d",
+        "inputs.tar.gz": "6bb00d6e885cab6a1392eed8b159846cb17e03fa9b8e3c0b76529af70a274a75",
+        "runner": "0897fb386151d03007a10832abb7a042302c78a0e374ceb32f91b0291a7f34e8"
+      },
+      "scope": "Immutable source/input/runner package; raw inputs remain outsideGit; upload does not imply successful execution"
+    },
+    {
+      "stage": "memory64",
+      "frozen_package": "phase12-memory64-13c6f38c868a5179",
+      "sha256": {
+        "src.tar.gz": "5eb6c6a787a30bd167a2c434c04f3d8217cc600d9e2b14f23223c5aa88a80d74",
+        "inputs.tar.gz": "a9410ea9c3ed486fbdfb4ff50d9f19ed0ea32871da27e2f29d4c29c0c0f3f273",
+        "runner": "364123589d61906d2aa5469c5654268880e9180ef6a6afb3e07bedece708703f"
+      },
+      "scope": "Immutable source/input/runner package; raw inputs remain outsideGit; upload does not imply successful execution"
+    },
+    {
+      "stage": "orthogonal-memory",
+      "frozen_package": "phase12-orthogonal-memory-f45c3b195c14ee9f",
+      "sha256": {
+        "src.tar.gz": "01aea6ccde56d8994a5635b13218dc294393f7c6d3d07f4fe4cd30913d0a04e4",
+        "inputs.tar.gz": "1e7853d8407b9a7a40f870d5ffc0b07c905ed35b90f30e0b8f9dde27e61f925c",
+        "runner": "1f19c9b025b74542aed982d008f2df7d75d8067fdebe98ae6d148543ed6776d4"
+      },
+      "scope": "Immutable source/input/runner package; raw inputs remain outsideGit; upload does not imply successful execution"
+    },
+    {
+      "stage": "performance",
+      "frozen_package": "phase12-performance-17d5302989ab297f",
+      "sha256": {
+        "src.tar.gz": "272893852e7acbe7185cfdcdb11b019a82e8e3c1e1877d4d5fdf7da915f0416a",
+        "inputs.tar.gz": "2ae3063cf23fd0601b63a2c4e5bf557ce20fc17945614ee24ac63e90b707fe37",
+        "runner": "cbc94b6e0f4d55b82fc453d564a449c2adfde917278a99cc2c6ff6df9a47699e"
+      },
+      "scope": "Immutable source/input/runner package; raw inputs remain outsideGit; upload does not imply successful execution"
+    },
+    {
+      "stage": "performance-final",
+      "frozen_package": "phase12-performance-final-0c160f994320552e",
+      "sha256": {
+        "src.tar.gz": "7f166abc5513f81b383061b785da69cba9c33c2b8138838f82ab190a93d056a5",
+        "inputs.tar.gz": "40a30e4cf15a138f249f17862952073d57cd334686ee44c248239f4b08900f5f",
+        "runner": "fd2730f460c7e62b0e8179bcdee33bb7d21cb4b1c7b99760bde953ad9e180dac"
+      },
+      "scope": "Immutable source/input/runner package; raw inputs remain outsideGit; upload does not imply successful execution"
+    },
+    {
+      "stage": "performance-ready",
+      "frozen_package": "phase12-performance-ready-6c37951b847d733f",
+      "sha256": {
+        "src.tar.gz": "d5e386ceb829ed5e85acb18106d5cde991d04e08f9799fb4d9221a63716d3b9d",
+        "inputs.tar.gz": "66365b78ed0ee76943937518d312f5453771ca7bb031f3562b550c0c3d255e9f",
+        "runner": "a42ef2d077d26cd42c7f4ad033b30d229da06f4e8e015fac18b2a5fb1af22b10"
+      },
+      "scope": "Immutable source/input/runner package; raw inputs remain outsideGit; upload does not imply successful execution"
+    },
+    {
+      "stage": "performance-reviewed",
+      "frozen_package": "phase12-performance-reviewed-3cd9a2652cddb1c1",
+      "sha256": {
+        "src.tar.gz": "fc64a5fe03e077041c639487ea11f293d47b6163d620ef76b575690e96c09df9",
+        "inputs.tar.gz": "3b4cf7afb1d205392112491e9c5277157c8d214a81ee7b4b6e0a3bc630f0e64b",
+        "runner": "a42ef2d077d26cd42c7f4ad033b30d229da06f4e8e015fac18b2a5fb1af22b10"
+      },
+      "scope": "Immutable source/input/runner package; raw inputs remain outsideGit; upload does not imply successful execution"
+    },
+    {
+      "stage": "quality",
+      "frozen_package": "phase12-quality-fba7a5d68f8201ae",
+      "sha256": {
+        "src.tar.gz": "21f1b998f2e584e3f467d562ac7e863cbfc71aa38596f992e3b00ee0ad3ef83e",
+        "inputs.tar.gz": "930628c20099200868324b2f10fc1cccc46c7013c4e8ed3ef919baaadfad4057",
+        "runner": "7af317772a83410f06b78655b3d2f6a2a2a3b8f6cf71dcc3647a41cf59bfea28"
+      },
+      "scope": "Immutable source/input/runner package; raw inputs remain outsideGit; upload does not imply successful execution"
+    },
+    {
+      "stage": "quality-reviewed",
+      "frozen_package": "phase12-quality-reviewed-7fda5cdaea2abbac",
+      "sha256": {
+        "src.tar.gz": "2467f163c2918e23a700101c89f5e8c6fc4597d585cd9008ac318b99c520eccc",
+        "inputs.tar.gz": "b0d4d9f1a2065d7002d052f12a3b8d6fb5d53fb541d898b6a2fe177d47eee86f",
+        "runner": "7af317772a83410f06b78655b3d2f6a2a2a3b8f6cf71dcc3647a41cf59bfea28"
+      },
+      "scope": "Immutable source/input/runner package; raw inputs remain outsideGit; upload does not imply successful execution"
+    },
+    {
+      "stage": "quality-source-validated",
+      "frozen_package": "phase12-quality-source-validated-2ef0dac2e4f947e1",
+      "sha256": {
+        "src.tar.gz": "90b3210e5e111647a3771fd775a3cbc141b8b69a72f591b4bc733c9f2519b2fe",
+        "inputs.tar.gz": "e5749622ea2f58adce3524c2ed749033a373bdccae599cd1f420256cc8025ab6",
+        "runner": "7af317772a83410f06b78655b3d2f6a2a2a3b8f6cf71dcc3647a41cf59bfea28"
+      },
+      "scope": "Immutable source/input/runner package; raw inputs remain outsideGit; upload does not imply successful execution"
+    },
+    {
+      "stage": "replay",
+      "frozen_package": "phase12-replay-65aaa75d57abd9b7",
+      "sha256": {
+        "src.tar.gz": "cb5a179ee1e12dd6bb3f4c66c3b2b6c674aba4d2e6e40b367bbbbd6f762d0f4e",
+        "inputs.tar.gz": "17939e8e80c827b8c7f74cfeb2d6e34928e9a7c27e964bb7c86930f59302744c",
+        "runner": "e77de7309810fc1bbdcd665857d85112ccd8b4744b554a1276420774f8ef2d75"
+      },
+      "scope": "Immutable source/input/runner package; raw inputs remain outsideGit; upload does not imply successful execution"
+    },
+    {
+      "stage": "replay-balanced",
+      "frozen_package": "phase12-replay-balanced-a827e175fdcd21d1",
+      "sha256": {
+        "src.tar.gz": "2a129a98450547a5300ba0ffd7c061b9b3cbce9ea5dd885514c297ce885a863c",
+        "inputs.tar.gz": "64bd35fd3155cf9448cf4ecc41577f7fa76c9d06da1504753ceb4dcc1f519754",
+        "runner": "30147a1bfe78152c1dd7af80f4b0605b570adbe9b6c28692831b2a9f561b27c8"
+      },
+      "scope": "Immutable source/input/runner package; raw inputs remain outsideGit; upload does not imply successful execution"
+    },
+    {
+      "stage": "replay-resume",
+      "frozen_package": "phase12-replay-resume-3ed228af4416bea9",
+      "sha256": {
+        "src.tar.gz": "be7a22f12e5eab08053db25173e8e6ddae98164f58ca294d3c65cda788d2d548",
+        "inputs.tar.gz": "3da3e3ff06fa5fc4c469eedb08b36dccd895fe59680b8fa0c06cfd0c6d934052",
+        "runner": "e717421be6679385516f05cb9cfa8f0752d4fffe661f42946fdac750b842fd34"
+      },
+      "scope": "Immutable source/input/runner package; raw inputs remain outsideGit; upload does not imply successful execution"
+    },
+    {
+      "stage": "replayqa",
+      "frozen_package": "phase12-replayqa-6713a6928cac8602",
+      "sha256": {
+        "src.tar.gz": "295eaf713dc0298b8fb23f5fc6dcc01d872a7bff7e02e56ddad5359ebed421f5",
+        "inputs.tar.gz": "66b54baa4069607b089851d785d263c490d527f6dc1cf8560abd3509e341c83b",
+        "runner": "0ed1a13c3a2062c33c304ba6a16b4286a8c3351488abba5da44fdef3ed6f01a4"
+      },
+      "scope": "Immutable source/input/runner package; raw inputs remain outsideGit; upload does not imply successful execution"
+    },
+    {
+      "stage": "replayqa-balanced",
+      "frozen_package": "phase12-replayqa-balanced-a4ae1cb382193598",
+      "sha256": {
+        "src.tar.gz": "a6bc0d959c0ffd6b40623ff71ec909ae03be41bf802abf6fecfda7a8b9e75d7f",
+        "inputs.tar.gz": "1c708f71799a0439b4774b0d915406b0cc1b4be0bfb78cb79091e8c6106c0c00",
+        "runner": "6f68b43e85a64460c40e354d95fa52b7184f7995a2a69869882789b901b1a21b"
+      },
+      "scope": "Immutable source/input/runner package; raw inputs remain outsideGit; upload does not imply successful execution"
+    },
+    {
+      "stage": "replayqa-reviewed",
+      "frozen_package": "phase12-replayqa-reviewed-8f79d4e94ea11546",
+      "sha256": {
+        "src.tar.gz": "987af72d91f21f89f82f18a0b879867ea4c10500063a08e65a5b7a72f4c2b761",
+        "inputs.tar.gz": "8d0b1478897f57f61e537c8dab720f0597dde56b65076757548aa5da7290be69",
+        "runner": "6f68b43e85a64460c40e354d95fa52b7184f7995a2a69869882789b901b1a21b"
+      },
+      "scope": "Immutable source/input/runner package; raw inputs remain outsideGit; upload does not imply successful execution"
+    },
+    {
+      "stage": "source-audit-complete",
+      "frozen_package": "phase12-source-audit-complete-017f08ed510816f8",
+      "sha256": {
+        "src.tar.gz": "fdad52c2c9cf31f03c4cd8dd3b3084b2e45ff7e4bc80f286e33a7e92488f04b8",
+        "inputs.tar.gz": "334f318755d8fbf61feb59887d445162352e8a43996a6f85c948201115f3b80b",
+        "runner": "cc10e62a9b941aace6e16255fa0ee312f6800b363c19d70b9c7149cc33e6ba76"
+      },
+      "scope": "Immutable source/input/runner package; raw inputs remain outsideGit; upload does not imply successful execution"
+    },
+    {
+      "stage": "source-audit-validated",
+      "frozen_package": "phase12-source-audit-validated-deafcad937af2e97",
+      "sha256": {
+        "src.tar.gz": "e89f8ac73f393a39aebe6f8cb1f861568c8982a5b1abbc879735e7e47f61cce1",
+        "inputs.tar.gz": "7a588b7ecfcc9f02a9436aeaad0e2d53f056ad15f664b30f7736073ed78b3000",
+        "runner": "cc10e62a9b941aace6e16255fa0ee312f6800b363c19d70b9c7149cc33e6ba76"
+      },
+      "scope": "Immutable source/input/runner package; raw inputs remain outsideGit; upload does not imply successful execution"
+    }
+  ]
+}

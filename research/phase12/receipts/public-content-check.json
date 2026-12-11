@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "scanned_files": 81,
+  "connection_or_secret_findings": 0,
+  "private_binary_findings": 0,
+  "raw_data_or_weights_included": false,
+  "scope": "Explicit new-file allowlist plus textual checks; existing historical repository is unchanged outside authorized documentation. All raw source text, numeric per-case private exports, adapters, machine logs and transfer helpers stay outsideGit."
+}

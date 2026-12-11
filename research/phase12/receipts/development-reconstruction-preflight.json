@@ -1,0 +1,13 @@
+{
+  "development_articles": 32,
+  "literal_unique_cue_pass": 32,
+  "old_middle_unique": 26,
+  "token_shift_min_median_max": [
+    0,
+    0.0,
+    23
+  ],
+  "model_scores_used": false,
+  "selection": "nearest-to-middle eligible unique literal eight-token cue",
+  "checkpoint_selection_changed": false
+}

@@ -1,0 +1,59 @@
+{
+  "fixture_sha256": "463070b2be993de5b72958d409c0154f610f9f461aff8b5acabeccbdd08d7fe6",
+  "quality_file_sha256": "74a71975f16344ef47d557aea472e4b1423e308bc9c39b55d40abd17abb87719",
+  "cohort_status": "SECOND_VERSION_SOURCE_COVERAGE_INCOMPLETE: QuAC/CoQA release article exclusions missing; diagnostic only",
+  "sources": {
+    "naturalquestions": {
+      "rank_correct": 0.66875,
+      "first_correct": 0.584375,
+      "open_em": 0.1,
+      "open_f1": 0.21152647699522698,
+      "articles": 320,
+      "no_article_rank": 0.4875,
+      "unrelated_rank": 0.484375,
+      "reference_history_rank": 0.64375,
+      "counterfactual_both_success": {
+        "n": 315,
+        "mean": 0.15555555555555556,
+        "lo95": 0.11428571428571428,
+        "hi95": 0.2
+      },
+      "context_minus_absent": {
+        "n": 320,
+        "mean": 0.18125,
+        "lo": 0.11875,
+        "hi": 0.246875,
+        "alpha": 0.025,
+        "resamples": 100000,
+        "unit": "canonical source article, one fixed question per article"
+      }
+    },
+    "triviaqa": {
+      "rank_correct": 0.771875,
+      "first_correct": 0.70625,
+      "open_em": 0.203125,
+      "open_f1": 0.3312400793650794,
+      "articles": 320,
+      "no_article_rank": 0.75,
+      "unrelated_rank": 0.71875,
+      "reference_history_rank": 0.740625,
+      "counterfactual_both_success": {
+        "n": 318,
+        "mean": 0.16352201257861634,
+        "lo95": 0.12578616352201258,
+        "hi95": 0.20754716981132076
+      },
+      "context_minus_absent": {
+        "n": 320,
+        "mean": 0.021875,
+        "lo": -0.025,
+        "hi": 0.06875,
+        "alpha": 0.025,
+        "resamples": 100000,
+        "unit": "canonical source article, one fixed question per article"
+      }
+    }
+  },
+  "scoring_batch": 16,
+  "quality_wall_s": 2290.483431178145
+}

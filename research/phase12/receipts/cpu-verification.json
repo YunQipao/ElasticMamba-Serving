@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "tests": 17,
+  "command": "python -m unittest discover -s tests -p test_*.py -q",
+  "runtime": "Python3.9 / Torch2.8 CPU FP32",
+  "source_sha256": {
+    "tests/test_phase12_baselines.py": "3b5c9cc851cfe57170b92f7af7b8fb623a48e282ec810e9a11988162ee643974",
+    "elasticmamba/phase12_curves.py": "be465beb9ee50a17b667a12403623251f815d70331a4fdac775bfd44d707ebdc",
+    "elasticmamba/phase12_memory_stats.py": "be2b57e3c95304f96e19275f34519523e05e28490636e482df5b3d47e4574ebd",
+    "elasticmamba/phase12_resource_stats.py": "1a9034382130d26f1ff66a82f738d2acd1cc931c7ebcb6a4eeb487c093f53fe3",
+    "elasticmamba/phase12_stats.py": "d151066790125a40584b8a80b7fcf97d9e4fe817539704fe107c5e38111f68ce"
+  },
+  "scope": "Full unittest discovery after objective-gradient and checkpoint-binding checks; FP32 CUDA acceptance remains separate",
+  "figure_reproduction": "Both generated PNGs reproduce byte-identically from public aggregate inputs"
+}

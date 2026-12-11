@@ -1,0 +1,78 @@
+{
+  "fixture_sha256": "a950abfafdcc6d78712cad3681f965a3f83e72718e901be880dce974957a0874",
+  "sources": {
+    "naturalquestions": {
+      "articles": 320,
+      "canonical_unique": 320,
+      "history_tokens_min_median_max": [
+        65,
+        198.5,
+        512
+      ],
+      "answer_tokens": {
+        "2": 74,
+        "1": 95,
+        "3": 65,
+        "4": 44,
+        "5": 14,
+        "7": 10,
+        "8": 7,
+        "6": 11
+      },
+      "matched_target_positions": 320,
+      "realized_answer_fraction_quartiles": [
+        0.01953125,
+        0.1546875,
+        0.3427734375,
+        0.6467950994318181,
+        1.0
+      ],
+      "conditions": {
+        "correct": 320,
+        "none": 320,
+        "unrelated": 320,
+        "far": 320,
+        "counterfactual": 315,
+        "reference_history": 320
+      }
+    },
+    "triviaqa": {
+      "articles": 320,
+      "canonical_unique": 320,
+      "history_tokens_min_median_max": [
+        110,
+        512.0,
+        512
+      ],
+      "answer_tokens": {
+        "2": 103,
+        "3": 76,
+        "4": 42,
+        "1": 89,
+        "5": 8,
+        "6": 2
+      },
+      "matched_target_positions": 320,
+      "realized_answer_fraction_quartiles": [
+        0.0078125,
+        0.07421875,
+        0.2216796875,
+        0.5078125,
+        0.96875
+      ],
+      "conditions": {
+        "correct": 320,
+        "none": 320,
+        "unrelated": 320,
+        "far": 320,
+        "counterfactual": 318,
+        "reference_history": 320
+      }
+    }
+  },
+  "identity_overlap_dev_blind": 0,
+  "selection_used_compressed_scores": false,
+  "position_scope": "release span guided random desired10\u201390% slot, boundary-clamped; realized positions reported rather than claiming a uniform distribution",
+  "trivia_domain": "Original RC Wikipedia single evidence, not MRQA web",
+  "cohort_status": "INITIAL_SOURCE_INTEGRITY_FAILED; one article replaced by source identity audit; retained for history only"
+}

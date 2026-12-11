@@ -1,0 +1,16 @@
+{
+  "base_commit": "481b1566f8cd89e795f6c757be2d3aa419db4403",
+  "working_branch": "research/phase12",
+  "historical_refs_unchanged": true,
+  "refs": {
+    "refs/heads/main": "e36413245cb914cb9b726e7e513eea3f538f41dc",
+    "refs/heads/research/phase10": "a5146e0c0bcd846aaf54eef3c401b1668f28997f",
+    "refs/heads/research/phase11": "481b1566f8cd89e795f6c757be2d3aa419db4403",
+    "refs/heads/research/phase5": "f5017f4fa4bcab3572dda1cb59e2056d80641046",
+    "refs/heads/research/phase6": "dd3c2b35384d749c6e027d4428d32a69efbebb08",
+    "refs/heads/research/phase7": "d59ece9bd9cfbaed99dfda4ce1b048ab7e979d9f",
+    "refs/heads/research/phase8": "63e439aaf62cd9cdec7574296177137eeb5d3e85",
+    "refs/heads/research/phase9": "d6f947d78e3beac74668bc81a8e4e5b1bb146406"
+  },
+  "scope": "No merge, rebase, force update or remote publication"
+}

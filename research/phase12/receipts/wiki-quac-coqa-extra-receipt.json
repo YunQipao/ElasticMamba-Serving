@@ -1,0 +1,8 @@
+{
+  "requested": 672,
+  "resolved": 643,
+  "missing": 29,
+  "redirect_records": 25,
+  "mapping_sha256": "730ec059848d2281b941b8166285bc4cff4f81212011e281478966e74b466d76",
+  "scope": "Snapshot of selected live API responses; archive all responses and verify before use"
+}

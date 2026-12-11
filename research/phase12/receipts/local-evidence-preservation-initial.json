@@ -1,0 +1,7 @@
+{
+  "archive_sha256": "ba5e47059fa8e0677668e4e4824f501425677eb3a9b086921a9d06e5ed9a6620",
+  "files": 403,
+  "bytes": 1325086720,
+  "verified_each_member": true,
+  "scope": "Local-only preservation of new source preparation, initial and reviewed fixtures; no server archive transfer, no weights/adapters, no Git inclusion"
+}

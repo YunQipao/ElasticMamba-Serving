@@ -1,0 +1,9 @@
+{
+  "requested": 17190,
+  "resolved": 17114,
+  "missing": 76,
+  "redirect_records": 1581,
+  "requests": 344,
+  "mapping_sha256": "5039ceede799833f588ac620f24f2b850b130e23fe6cb34aaf93e003e6c227e7",
+  "method": "MediaWiki query redirects=1 and canonical main-namespace page ID; retrieved 2026-12-11; selected mapping archived, not a complete Wiki dump"
+}

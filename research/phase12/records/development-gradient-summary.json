@@ -1,0 +1,393 @@
+{
+  "models": {
+    "native": {
+      "layout": "native96",
+      "checkpoint_sha256": "25a42f809f8ce6b7b156913526495bfdad6e3a195b78bfba280231dece11e91c",
+      "independent_development_bundles": 16,
+      "tasks": {
+        "color": {
+          "median_cosine": 0.01324157379862503,
+          "negative_bundles": 6,
+          "median_ce_change_after_qa_step": -1.1563301086425781e-05,
+          "adverse_ce_bundles": 6,
+          "groups": {
+            "BC": {
+              "cosine": 0.014094382694303229,
+              "left_norm": 3.6342256658432808,
+              "right_norm": 4.846306393894079
+            },
+            "Conv": {
+              "cosine": 0.017887911778300493,
+              "left_norm": 4.180554699438954,
+              "right_norm": 5.561348720685685
+            }
+          }
+        },
+        "number": {
+          "median_cosine": 0.00011363792484273501,
+          "negative_bundles": 8,
+          "median_ce_change_after_qa_step": -1.3113021850585938e-06,
+          "adverse_ce_bundles": 8,
+          "groups": {
+            "BC": {
+              "cosine": 0.003683647380016064,
+              "left_norm": 3.6342256658432808,
+              "right_norm": 6.502415361005164
+            },
+            "Conv": {
+              "cosine": -0.007191696263718161,
+              "left_norm": 4.180554699438954,
+              "right_norm": 6.369255923740386
+            }
+          }
+        },
+        "relation": {
+          "median_cosine": 0.02840454028885983,
+          "negative_bundles": 4,
+          "median_ce_change_after_qa_step": -3.165006637573242e-05,
+          "adverse_ce_bundles": 4,
+          "groups": {
+            "BC": {
+              "cosine": 0.01804627897938477,
+              "left_norm": 3.6342256658432808,
+              "right_norm": 8.520143435716001
+            },
+            "Conv": {
+              "cosine": 0.026550194848845535,
+              "left_norm": 4.180554699438954,
+              "right_norm": 9.361883236016453
+            }
+          }
+        },
+        "continuation": {
+          "median_cosine": -0.010860309908133688,
+          "negative_bundles": 10,
+          "median_ce_change_after_qa_step": 6.467103958129883e-06,
+          "adverse_ce_bundles": 9,
+          "groups": {
+            "BC": {
+              "cosine": -0.012491754979664767,
+              "left_norm": 3.6342256658432808,
+              "right_norm": 3.4123271102095343
+            },
+            "Conv": {
+              "cosine": -0.006652780775476014,
+              "left_norm": 4.180554699438954,
+              "right_norm": 3.669552604355411
+            }
+          }
+        },
+        "reconstruction": {
+          "median_cosine": 0.013562436035646048,
+          "negative_bundles": 6,
+          "median_ce_change_after_qa_step": -4.403293132781982e-06,
+          "adverse_ce_bundles": 6,
+          "groups": {
+            "BC": {
+              "cosine": 0.0073323621203861275,
+              "left_norm": 3.6342256658432808,
+              "right_norm": 3.655902912807731
+            },
+            "Conv": {
+              "cosine": 0.02798548404869202,
+              "left_norm": 4.180554699438954,
+              "right_norm": 4.639939329342165
+            }
+          }
+        }
+      }
+    },
+    "full": {
+      "layout": "full96",
+      "checkpoint_sha256": "b6a95f42829d02b201198488bde7ac988a026b15fee98e37a9bfc0ac3c96bfcf",
+      "independent_development_bundles": 16,
+      "tasks": {
+        "color": {
+          "median_cosine": 0.01326726142748526,
+          "negative_bundles": 6,
+          "median_ce_change_after_qa_step": -1.3619661331176758e-05,
+          "adverse_ce_bundles": 7,
+          "groups": {
+            "BC": {
+              "cosine": 0.008885822544770283,
+              "left_norm": 3.278920223188135,
+              "right_norm": 5.175360469309612
+            },
+            "Conv": {
+              "cosine": 0.01501664973198652,
+              "left_norm": 3.95711975103014,
+              "right_norm": 6.08618326131515
+            }
+          }
+        },
+        "number": {
+          "median_cosine": -0.004752873889452555,
+          "negative_bundles": 9,
+          "median_ce_change_after_qa_step": 3.0994415283203125e-06,
+          "adverse_ce_bundles": 8,
+          "groups": {
+            "BC": {
+              "cosine": 0.0003360661820351633,
+              "left_norm": 3.278920223188135,
+              "right_norm": 5.3491577527067316
+            },
+            "Conv": {
+              "cosine": -0.00444830061709554,
+              "left_norm": 3.95711975103014,
+              "right_norm": 5.429134371513603
+            }
+          }
+        },
+        "relation": {
+          "median_cosine": 0.030699403935062035,
+          "negative_bundles": 3,
+          "median_ce_change_after_qa_step": -3.510713577270508e-05,
+          "adverse_ce_bundles": 3,
+          "groups": {
+            "BC": {
+              "cosine": 0.019777337640081567,
+              "left_norm": 3.278920223188135,
+              "right_norm": 9.311354136401889
+            },
+            "Conv": {
+              "cosine": 0.0368415371154021,
+              "left_norm": 3.95711975103014,
+              "right_norm": 10.383527652155546
+            }
+          }
+        },
+        "continuation": {
+          "median_cosine": -0.0023396440940003094,
+          "negative_bundles": 11,
+          "median_ce_change_after_qa_step": 3.4570693969726562e-06,
+          "adverse_ce_bundles": 12,
+          "groups": {
+            "BC": {
+              "cosine": -0.008818174242712778,
+              "left_norm": 3.278920223188135,
+              "right_norm": 3.1353424585477074
+            },
+            "Conv": {
+              "cosine": -0.007890124076746349,
+              "left_norm": 3.95711975103014,
+              "right_norm": 3.3556160137498074
+            }
+          }
+        },
+        "reconstruction": {
+          "median_cosine": 0.023911820154901606,
+          "negative_bundles": 4,
+          "median_ce_change_after_qa_step": -1.1801719665527344e-05,
+          "adverse_ce_bundles": 5,
+          "groups": {
+            "BC": {
+              "cosine": 0.020051475105226327,
+              "left_norm": 3.278920223188135,
+              "right_norm": 4.602633818390029
+            },
+            "Conv": {
+              "cosine": 0.02726774098103178,
+              "left_norm": 3.95711975103014,
+              "right_norm": 5.682856292487494
+            }
+          }
+        }
+      }
+    },
+    "native_second": {
+      "layout": "native96",
+      "checkpoint_sha256": "97c4c8455525bbc4e9ca7305746d4f4917480c773750769484e1a8099eda323d",
+      "independent_development_bundles": 16,
+      "tasks": {
+        "color": {
+          "median_cosine": 0.004463909982856069,
+          "negative_bundles": 7,
+          "median_ce_change_after_qa_step": -3.874301910400391e-06,
+          "adverse_ce_bundles": 7,
+          "groups": {
+            "BC": {
+              "cosine": 0.004378725753657228,
+              "left_norm": 3.715826487153117,
+              "right_norm": 4.895247117919544
+            },
+            "Conv": {
+              "cosine": 0.00781512763220741,
+              "left_norm": 4.140737822121725,
+              "right_norm": 5.267713965462465
+            }
+          }
+        },
+        "number": {
+          "median_cosine": 0.009797289011231372,
+          "negative_bundles": 6,
+          "median_ce_change_after_qa_step": -1.0192394256591797e-05,
+          "adverse_ce_bundles": 6,
+          "groups": {
+            "BC": {
+              "cosine": -0.0012286882277427443,
+              "left_norm": 3.715826487153117,
+              "right_norm": 5.9947273267608665
+            },
+            "Conv": {
+              "cosine": 0.014766970112320962,
+              "left_norm": 4.140737822121725,
+              "right_norm": 6.393325964310934
+            }
+          }
+        },
+        "relation": {
+          "median_cosine": 0.04690670271643199,
+          "negative_bundles": 4,
+          "median_ce_change_after_qa_step": -6.282329559326172e-05,
+          "adverse_ce_bundles": 4,
+          "groups": {
+            "BC": {
+              "cosine": 0.022360483008004806,
+              "left_norm": 3.715826487153117,
+              "right_norm": 9.97913006477638
+            },
+            "Conv": {
+              "cosine": 0.06024357833824585,
+              "left_norm": 4.140737822121725,
+              "right_norm": 10.477112651656247
+            }
+          }
+        },
+        "continuation": {
+          "median_cosine": -0.014223444429905937,
+          "negative_bundles": 12,
+          "median_ce_change_after_qa_step": 6.079673767089844e-06,
+          "adverse_ce_bundles": 13,
+          "groups": {
+            "BC": {
+              "cosine": -0.018290348597190025,
+              "left_norm": 3.715826487153117,
+              "right_norm": 3.5234807013530594
+            },
+            "Conv": {
+              "cosine": -0.018725307840974013,
+              "left_norm": 4.140737822121725,
+              "right_norm": 3.5574758262964945
+            }
+          }
+        },
+        "reconstruction": {
+          "median_cosine": 0.02352390638128176,
+          "negative_bundles": 6,
+          "median_ce_change_after_qa_step": -6.973743438720703e-06,
+          "adverse_ce_bundles": 6,
+          "groups": {
+            "BC": {
+              "cosine": 0.006152164537752502,
+              "left_norm": 3.715826487153117,
+              "right_norm": 4.024794368238672
+            },
+            "Conv": {
+              "cosine": 0.036271052709761706,
+              "left_norm": 4.140737822121725,
+              "right_norm": 4.321351788359973
+            }
+          }
+        }
+      }
+    },
+    "full_second": {
+      "layout": "full96",
+      "checkpoint_sha256": "692dcb6f94793e69159d1393c8a61883aef34be4ad54f3fdaf77e24758687117",
+      "independent_development_bundles": 16,
+      "tasks": {
+        "color": {
+          "median_cosine": 0.016951749754431897,
+          "negative_bundles": 6,
+          "median_ce_change_after_qa_step": -1.430511474609375e-05,
+          "adverse_ce_bundles": 6,
+          "groups": {
+            "BC": {
+              "cosine": 0.015555161709911832,
+              "left_norm": 3.4525729384249866,
+              "right_norm": 5.66192293533498
+            },
+            "Conv": {
+              "cosine": 0.022976166074207778,
+              "left_norm": 3.890359737661708,
+              "right_norm": 6.453734981507332
+            }
+          }
+        },
+        "number": {
+          "median_cosine": 0.01037309088128736,
+          "negative_bundles": 5,
+          "median_ce_change_after_qa_step": -6.794929504394531e-06,
+          "adverse_ce_bundles": 5,
+          "groups": {
+            "BC": {
+              "cosine": -0.0015622442769688634,
+              "left_norm": 3.4525729384249866,
+              "right_norm": 5.257076521868413
+            },
+            "Conv": {
+              "cosine": 0.019732333710782424,
+              "left_norm": 3.890359737661708,
+              "right_norm": 5.201920457089298
+            }
+          }
+        },
+        "relation": {
+          "median_cosine": 0.043205376475822885,
+          "negative_bundles": 3,
+          "median_ce_change_after_qa_step": -6.961822509765625e-05,
+          "adverse_ce_bundles": 3,
+          "groups": {
+            "BC": {
+              "cosine": 0.02541036424827447,
+              "left_norm": 3.4525729384249866,
+              "right_norm": 9.83875261762694
+            },
+            "Conv": {
+              "cosine": 0.04510271021190508,
+              "left_norm": 3.890359737661708,
+              "right_norm": 10.906047399423077
+            }
+          }
+        },
+        "continuation": {
+          "median_cosine": -0.005366973472758158,
+          "negative_bundles": 9,
+          "median_ce_change_after_qa_step": -2.384185791015625e-07,
+          "adverse_ce_bundles": 7,
+          "groups": {
+            "BC": {
+              "cosine": -0.009398790039604706,
+              "left_norm": 3.4525729384249866,
+              "right_norm": 3.4178400652082486
+            },
+            "Conv": {
+              "cosine": -0.005129722913838537,
+              "left_norm": 3.890359737661708,
+              "right_norm": 3.403412898236084
+            }
+          }
+        },
+        "reconstruction": {
+          "median_cosine": 0.011569110839671333,
+          "negative_bundles": 6,
+          "median_ce_change_after_qa_step": -4.06801700592041e-06,
+          "adverse_ce_bundles": 7,
+          "groups": {
+            "BC": {
+              "cosine": 0.0018590889531652157,
+              "left_norm": 3.4525729384249866,
+              "right_norm": 5.211273106445673
+            },
+            "Conv": {
+              "cosine": 0.0072762454610780175,
+              "left_norm": 3.890359737661708,
+              "right_norm": 6.371160910669538
+            }
+          }
+        }
+      }
+    }
+  },
+  "scope": "CE-only local probes; same16 development bundles across two seeds, not64 independent samples. Tiny normalized QA steps restored per bundle. Not an actual CE/KD optimizer-update or a capacity theorem."
+}

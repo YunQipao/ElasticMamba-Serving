@@ -1,0 +1,43 @@
+{
+  "fixture_sha256": "9313d0cbd32ba167004599482e58948210308dc74e90fb8a63915fbaf606a68b",
+  "historical_bank_sha256": "ea0221cb0a4d63c3a75988ad50d55e65df4731b00e63b01f21603d328ffdf952",
+  "read_only": true,
+  "widths": {
+    "16": {
+      "unique_historical_token_streams": 14571,
+      "historical_tokens_in_unique_streams": 1731050,
+      "stream_counts_by_root_field_before_deduplication": {
+        "squad_train": 8450,
+        "synth_train": 5376,
+        "language_train": 5,
+        "language_eval": 64,
+        "language_discovery": 19,
+        "prompts": 1056,
+        "lambada": 192
+      },
+      "scope": "Every >=16-integer token stream in the inherited data bank plus complete LAMBADA prefix+answer; literal windows only, not semantic/pretraining decontamination",
+      "matched_articles_by_split": {
+        "development": 0,
+        "blind": 0
+      }
+    },
+    "32": {
+      "unique_historical_token_streams": 14571,
+      "historical_tokens_in_unique_streams": 1731050,
+      "stream_counts_by_root_field_before_deduplication": {
+        "squad_train": 8450,
+        "synth_train": 5376,
+        "language_train": 5,
+        "language_eval": 64,
+        "language_discovery": 19,
+        "prompts": 1056,
+        "lambada": 192
+      },
+      "scope": "Every >=16-integer token stream in the inherited data bank plus complete LAMBADA prefix+answer; literal windows only, not semantic/pretraining decontamination",
+      "matched_articles_by_split": {
+        "development": 0,
+        "blind": 0
+      }
+    }
+  }
+}

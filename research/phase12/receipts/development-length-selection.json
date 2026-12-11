@@ -1,0 +1,56 @@
+{
+  "lengths": {
+    "128": {
+      "sources": {
+        "naturalquestions": {
+          "n": 32,
+          "rank_accuracy": 0.75,
+          "corrected_wilson_lower": 0.5169427150558774,
+          "eligible": true
+        },
+        "triviaqa": {
+          "n": 32,
+          "rank_accuracy": 0.78125,
+          "corrected_wilson_lower": 0.5491900291338938,
+          "eligible": true
+        }
+      },
+      "quality_sha256": "feb55f68efe36465200698907c9dc2465af3ba11b8c53233bdb5ba8606685b70"
+    },
+    "256": {
+      "sources": {
+        "naturalquestions": {
+          "n": 32,
+          "rank_accuracy": 0.6875,
+          "corrected_wilson_lower": 0.45524485242158264,
+          "eligible": true
+        },
+        "triviaqa": {
+          "n": 32,
+          "rank_accuracy": 0.6875,
+          "corrected_wilson_lower": 0.45524485242158264,
+          "eligible": true
+        }
+      },
+      "quality_sha256": "72d9b83d19469b1b0a244e1d04a4a6765a3c4cc452d945d7ebf007cfde22be69"
+    },
+    "512": {
+      "sources": {
+        "naturalquestions": {
+          "n": 32,
+          "rank_accuracy": 0.71875,
+          "corrected_wilson_lower": 0.485654793167999,
+          "eligible": true
+        },
+        "triviaqa": {
+          "n": 32,
+          "rank_accuracy": 0.78125,
+          "corrected_wilson_lower": 0.5491900291338938,
+          "eligible": true
+        }
+      },
+      "quality_sha256": "91a091d60b974e190511316e6272e0b8e89a85f6091765f39d8bcc007dd286e6"
+    }
+  },
+  "selected_length": 512
+}

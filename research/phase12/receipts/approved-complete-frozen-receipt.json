@@ -1,0 +1,10 @@
+{
+  "fixture_sha256": "9313d0cbd32ba167004599482e58948210308dc74e90fb8a63915fbaf606a68b",
+  "secondary_sha256": "73561140549577fec1cda035dddf550f8814a10008e51a11c201e5e253626f83",
+  "secondary_articles": 128,
+  "secondary_replacements_from_fixed_source_reserve": {
+    "triviaqa": 2
+  },
+  "development_objects_unchanged": true,
+  "selection_used_model_results": false
+}

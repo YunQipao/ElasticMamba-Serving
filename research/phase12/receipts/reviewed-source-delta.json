@@ -1,0 +1,17 @@
+{
+  "development": {
+    "retained_cases": 64,
+    "removed": 0,
+    "added": 0,
+    "primary_inputs_changed_for_retained": 0
+  },
+  "blind": {
+    "retained_cases": 639,
+    "removed": 1,
+    "added": 1,
+    "primary_inputs_changed_for_retained": 0
+  },
+  "new_fixture_sha256": "463070b2be993de5b72958d409c0154f610f9f461aff8b5acabeccbdd08d7fe6",
+  "known_article_overlap": 0,
+  "cohort_selection_basis": "Source identity only; deterministic next eligible hash, not model outcomes"
+}

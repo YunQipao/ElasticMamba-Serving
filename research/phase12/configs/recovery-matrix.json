@@ -1,0 +1,47 @@
+{
+  "status_scope": "Prospective conditions; receipts distinguish completed, interrupted and untested",
+  "primary_replication": {
+    "seed": 12101,
+    "steps": 2732,
+    "recipe": "B",
+    "layouts": ["native96", "bass96", "full96", "bass96e128", "full128"],
+    "teacher": "frozen pretrained Full128",
+    "scope": "B/C input-projection rows, Conv and bias",
+    "selected96_parameters": 9483264,
+    "all128_parameters_expected": 12644352,
+    "objective": {"ce": 0.75, "output_kd": 0.25, "temperature": 1},
+    "time_budget_snapshot": "First update reaching native process-wall budget; contention-qualified, not exclusive GPU compute"
+  },
+  "balanced_replay_final": {
+    "seed": 12107,
+    "training_fact_seed": 12057,
+    "development_fact_seed": 12037,
+    "confirmation_fact_seed": 12047,
+    "steps": 680,
+    "supervised_positions": 263243,
+    "layouts": ["full96", "native96", "bass96"],
+    "recipes": ["R0", "BAL"],
+    "initializer": "frozen GHOST2 statistic adaptation",
+    "scope": "selected96 B/C projection, Conv and bias",
+    "parameters": 9483264,
+    "replace_positions_per_language_step": 25,
+    "microbatch": 4,
+    "padding": "actual maximum input length within microbatch; R0/BAL same envelope",
+    "teacher": "frozen pretrained Full128",
+    "objective": {"ce": 0.75, "output_kd": 0.25, "temperature": 1},
+    "label_load_orthogonal": true,
+    "same_data_cost_R0_control": true,
+    "automatic_1M_or_4M": false
+  },
+  "superseded_biased_pilot": {
+    "seed": 12103,
+    "training_fact_seed": 12007,
+    "completed": ["R0-full96-680"],
+    "interrupted": ["BAL-full96-after84"],
+    "unstarted": ["R0-native96", "BAL-native96", "R0-bass96", "BAL-bass96"],
+    "reason": "Known load-label correlation, retain all evidence and count cost; no scientific capacity conclusion"
+  },
+  "optimizer": {"name": "AdamW", "lr": 0.0001, "betas": [0.9, 0.999], "eps": 1e-8, "weight_decay": 0.01, "global_clip": 1},
+  "state64": "Existing GHOST2 P10 1M checkpoint validation; no automatic new64 replay",
+  "precision": "FP32 reference; existing precision-corrected FP32 CUDA executor separately gated"
+}

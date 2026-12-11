@@ -1,0 +1,64 @@
+{
+  "primary": {
+    "layouts": [
+      "new-native96",
+      "new-bass96-all128-rows",
+      "new-full128-matched96-rows-packed",
+      "new-full128-matched96-rows-nativeAPI",
+      "P10-native64",
+      "P10-bass64",
+      "P10-full128-matched64-rows-packed",
+      "P10-full128-matched64-rows-nativeAPI"
+    ],
+    "batch": 16,
+    "prefill_decode": [
+      [
+        128,
+        128
+      ],
+      [
+        512,
+        64
+      ]
+    ],
+    "independent_rounds": 3,
+    "processes": 48
+  },
+  "secondary_screens": {
+    "layouts": [
+      "new-native96",
+      "new-bass96-all128-rows",
+      "P10-native64",
+      "P10-bass64"
+    ],
+    "batch": [
+      1,
+      32
+    ],
+    "prefill_decode": [
+      [
+        512,
+        64
+      ]
+    ],
+    "rounds": 1,
+    "scope": "single process, no replicated speed-advantage claim"
+  },
+  "extra_scope_controls": [
+    "new-bass96-matched-rows",
+    "new-full128-all-rows"
+  ],
+  "active_budget_bytes": 1073741824,
+  "active_budget_batches": {
+    "native96": 27,
+    "bass96": 27,
+    "native64": 40,
+    "bass64": 39,
+    "full128": 20
+  },
+  "secondary_budget_rounds": 1,
+  "cold_request_policy": "first real eager request before numerical prefill validation; persistent compiler cache shared",
+  "older_90_processes": "inherited unchanged; not rerun or pooled across sources",
+  "correctness_gate": "unchanged allclose and relativeL2, full Conv/SSM, quality8document probability and Graph",
+  "practical_graph_gate": "principal native-versus-corresponding BASS: median paired reduction>=5%, positive in all three rounds"
+}

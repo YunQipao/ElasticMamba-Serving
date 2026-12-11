@@ -1,0 +1,33 @@
+{
+  "revision": "bd67746ffd85804fdc6b2ec5b00222ea26f8117e",
+  "files": [
+    {
+      "file": "rc/validation/0000.parquet",
+      "rows": 4486,
+      "range_bytes": 2638197,
+      "range_requests": 41,
+      "sha256": "ecc4a04cbfcd0508538da260cc7b0447652bcb650184a12a4c630e272f954154"
+    },
+    {
+      "file": "rc/validation/0001.parquet",
+      "rows": 4486,
+      "range_bytes": 2731034,
+      "range_requests": 41,
+      "sha256": "db91381db666837ab3bd32868485e65570e2e90f44f20467c74957a90cc5a89c"
+    },
+    {
+      "file": "rc/validation/0002.parquet",
+      "rows": 4486,
+      "range_bytes": 1061461,
+      "range_requests": 41,
+      "sha256": "ef7cb19b781727a9a3a821f4c87c7c0b43a9008f5fa463336c67c8446f5109fa"
+    },
+    {
+      "file": "rc/validation/0003.parquet",
+      "rows": 4486,
+      "range_bytes": 589390,
+      "range_requests": 41,
+      "sha256": "8ad880ce40c0bdc3b8a934d8234278aac144562d0985880f90af957408f53733"
+    }
+  ]
+}

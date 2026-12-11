@@ -1,0 +1,40 @@
+{
+  "fixture_sha256": "df59562a470f89ce1e44ec93115338bffffa5a8329763435b158010d4cefb014",
+  "split_changes": {
+    "development": {
+      "retained": 64,
+      "removed": 0,
+      "added": 0,
+      "changed_primary_inputs_in_retained": 0,
+      "removed_by_source": {},
+      "changed_controls_in_retained": {
+        "unrelated": 0,
+        "far": 0,
+        "counterfactual": 0,
+        "reference_history": 0
+      }
+    },
+    "blind": {
+      "retained": 631,
+      "removed": 9,
+      "added": 9,
+      "changed_primary_inputs_in_retained": 1,
+      "removed_by_source": {
+        "triviaqa": 8,
+        "naturalquestions": 1
+      },
+      "changed_controls_in_retained": {
+        "unrelated": 18,
+        "far": 1,
+        "counterfactual": 1,
+        "reference_history": 1
+      }
+    }
+  },
+  "excluded_articles": 3092,
+  "known_article_overlap": 0,
+  "development_blind_article_overlap": 0,
+  "selection_basis": "Full historical source identities/content/questions; no model outcomes",
+  "old_new_blind_article_ids_retained": 630,
+  "old_new_blind_article_ids_replaced": 10
+}

@@ -1,0 +1,7 @@
+{
+  "records": 14933,
+  "unresolved_pages_excluded": 29,
+  "sha256": "db85320ad87ebc6859c7414f1a3d34ecb3bfe34fcd0d40056fe2d908d5ea75bf",
+  "provenance_sha256": "09f0cc7a6fcfaaf476a5b80bb1fef3e9934b73826629c9b6bb5796b70991cc33",
+  "source": "Original TriviaQA RC validation, individual Wikipedia evidence pages; not MRQA web"
+}

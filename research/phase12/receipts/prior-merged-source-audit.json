@@ -1,0 +1,12 @@
+{
+  "development": {
+    "prior_merge_question_id_overlap": 0,
+    "prior_merge_normalized_question_overlap": 0,
+    "prior_merge_16word_content_overlap": 0
+  },
+  "blind": {
+    "prior_merge_question_id_overlap": 0,
+    "prior_merge_normalized_question_overlap": 0,
+    "prior_merge_16word_content_overlap": 0
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "seed": 12047,
+  "families": 384,
+  "endpoints": {
+    "color:far": {
+      "n": 128,
+      "first": 0.40625,
+      "last": 0.375,
+      "majority_uniform_tie_expectation": 0.41796875
+    },
+    "color:near": {
+      "n": 128,
+      "first": 0.40625,
+      "last": 0.375,
+      "majority_uniform_tie_expectation": 0.41796875
+    },
+    "number:far": {
+      "n": 128,
+      "first": 0.4453125,
+      "last": 0.328125,
+      "majority_uniform_tie_expectation": 0.4765625
+    },
+    "number:near": {
+      "n": 128,
+      "first": 0.4453125,
+      "last": 0.328125,
+      "majority_uniform_tie_expectation": 0.4765625
+    },
+    "relation:far": {
+      "n": 128,
+      "first": 0.4453125,
+      "last": 0.3984375,
+      "majority_uniform_tie_expectation": 0.494140625
+    },
+    "relation:near": {
+      "n": 128,
+      "first": 0.4453125,
+      "last": 0.3984375,
+      "majority_uniform_tie_expectation": 0.494140625
+    }
+  },
+  "scope": "Question-agnostic baselines computed from history only; expected uniform random tie resolution. Gold used only for evaluation. Same families repeated at near/far, not independent units. They do not alter frozen 25%-chance, quality or statistical gates."
+}

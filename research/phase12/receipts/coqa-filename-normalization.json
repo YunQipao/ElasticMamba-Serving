@@ -1,0 +1,7 @@
+{
+  "parsed_repeated_title_hash_filenames": 27,
+  "metadata_titles_found_in_official_squad": 27,
+  "story_shingle_support": 27,
+  "parser": "Exact repeated title followed by >=32 hexadecimal characters, optional.txt; URL-unquote only during canonical normalization",
+  "uses_model_scores": false
+}

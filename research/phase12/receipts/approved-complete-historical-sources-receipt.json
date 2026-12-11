@@ -1,0 +1,69 @@
+{
+  "prior_sources": {
+    "squad_train": {
+      "published_unique_wikipedia_titles": 442,
+      "resolved_unique_articles": 442,
+      "unresolved_titles": 0,
+      "scope": "Complete published SQuAD article-title exclusion; existing question/text exclusions retained"
+    },
+    "squad_dev": {
+      "published_unique_wikipedia_titles": 48,
+      "resolved_unique_articles": 48,
+      "unresolved_titles": 0,
+      "scope": "Complete published SQuAD article-title exclusion; existing question/text exclusions retained"
+    },
+    "quac_validation": {
+      "published_unique_wikipedia_titles": 721,
+      "resolved_unique_articles": 721,
+      "unresolved_titles": 0,
+      "contexts": 2000,
+      "questions": 7354,
+      "scope": "Whole published validation release excluded conservatively, not a claim that every item was evaluated historically"
+    },
+    "coqa_official_validation": {
+      "published_unique_wikipedia_titles": 100,
+      "resolved_unique_articles": 100,
+      "unresolved_titles": 0,
+      "contexts": 500,
+      "questions": 7983,
+      "scope": "Whole published validation release excluded conservatively, not a claim that every item was evaluated historically"
+    },
+    "coqa_additional_local_variant_1": {
+      "published_unique_wikipedia_titles": 100,
+      "resolved_unique_articles": 100,
+      "unresolved_titles": 0,
+      "contexts": 1000,
+      "questions": 7983,
+      "scope": "Additional local variant: conservative exclusion only, not new benchmark ground truth"
+    }
+  },
+  "base_provenance_sha256": "9c54ca8bdaf6ce4bc356e8bf0636d475999fa2c0e68d4b11fabb6d2d0e2a0cf8",
+  "final_provenance_sha256": "c01f9ca6301e1534f33a6c713a9ae3aa70687d9e2e1d89db747bf724fa3c4bdf",
+  "excluded_articles_before": 2311,
+  "excluded_articles_after": 3095,
+  "full_text_shingles": 1349241,
+  "additional_prior_questions": 20443,
+  "historical_source_input_sha256": {
+    "quac": "09e622916280ba04c9352acb1bc5bbe80f11a2598f6f34e934c51d9e6570f378",
+    "coqa_0": "dfa367a9733ce53222918d0231d9b3bedc2b8ee831a2845f62dfc70701f2540a",
+    "coqa_1": "5f3be0f5045a0ef0812d5132103038c18c8bf882a5bff89dfb6ee031a4e20813"
+  },
+  "squad_release_sha256": {
+    "train": "3527663986b8295af4f7fcdff1ba1ff3f72d07d61a20f487cb238a6ef92fd955",
+    "dev": "95aa6a52d5d6a735563366753ca50492a658031da74f301ac5238b03966972c9"
+  },
+  "canonical_mapping_sha256": [
+    "5039ceede799833f588ac620f24f2b850b130e23fe6cb34aaf93e003e6c227e7",
+    "5961f98e67d2fe4e9c69d7e6372d92f9297d10459d82a6adac30e5473710b365",
+    "730ec059848d2281b941b8166285bc4cff4f81212011e281478966e74b466d76",
+    "da547804e63481d0e34c446895aae4f59d4ae2b767a193062dd1bdb49b965d85"
+  ],
+  "literal_token_integrity_exclusion": {
+    "overlap_report_sha256": "0d83c7970b38aac3396e2f3c81a70f063176f745ea025547628ac79a169b08cb",
+    "candidate_fixture_sha256": "df59562a470f89ce1e44ec93115338bffffa5a8329763435b158010d4cefb014",
+    "conservative_token_window_articles_excluded": 1,
+    "selection_used_model_scores": false
+  },
+  "selection_used_model_outcomes": false,
+  "scope": "Public release identity/full-text exclusion supplement; no raw historical private archive transfer"
+}

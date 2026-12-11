@@ -1,0 +1,7 @@
+{
+  "matching_rule": "Unicode NFKC, HTML-unescape, casefold, remove all non-word characters AND underscores (blank placeholders)",
+  "legacy_missing_NQ_cases_recovered": 1,
+  "canonical_article_already_excluded": false,
+  "blind_article_overlap": 0,
+  "test_samples_or_scores_changed": false
+}

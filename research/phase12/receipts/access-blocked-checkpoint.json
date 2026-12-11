@@ -1,0 +1,30 @@
+{
+  "observed_utc": "2026-12-11T14:23:47.617225+00:00",
+  "status": "ACCESS_BLOCKED; PHASE12_NOT_COMPLETE",
+  "last_verified_numeric_export_utc": "2026-12-11T13:39:13Z",
+  "endpoint_checks": {
+    "direct": "address/routing failure",
+    "authorized_relay": "relay reachable; destination TCP/SSH timeout",
+    "retry_policy": "bounded checks stopped; wait for access restoration"
+  },
+  "last_verified_remote_status": {
+    "second_seed_primary": "5/5 final training arms complete",
+    "balanced_replay": "4/6 final training arms complete; fifth started",
+    "memory_confirmation": "partial complete numeric records",
+    "article_quality": "sole admitted13-checkpoint queue started; no final arm yet collected"
+  },
+  "unstarted_after_access_failure": [
+    "bounded actual CE/KD objective probe",
+    "final secondary replay-QA queue",
+    "new exact-checkpoint formal performance subset",
+    "development curve closeout"
+  ],
+  "actions_not_taken": [
+    "no restart of status-unknown experiment",
+    "no signal to external process",
+    "no private archive transfer",
+    "no push or merge"
+  ],
+  "delivery_status": "earlier approved frozen input/source packages verified at upload; final closeout delivery and SHA receipt BLOCKED",
+  "scope": "Access failure is not numerical failure, insufficient GPU memory or scientific NO-GO. Remote jobs may have progressed after last verified snapshot; do not label them finished, failed or stopped without checking."
+}

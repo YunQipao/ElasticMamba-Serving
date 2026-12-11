@@ -1,0 +1,9 @@
+{
+  "original_sha256": "7faa25dc3063b122715242f7258017801e3be97bee217ddccaf278949d0954ac",
+  "augmented_sha256": "463070b2be993de5b72958d409c0154f610f9f461aff8b5acabeccbdd08d7fe6",
+  "secondary_reference_history_counts": {
+    "development": 64,
+    "blind": 640
+  },
+  "primary_ids_choices_correct_histories_unchanged": true
+}

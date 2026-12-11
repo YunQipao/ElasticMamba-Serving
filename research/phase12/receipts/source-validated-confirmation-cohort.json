@@ -1,0 +1,85 @@
+{
+  "fixture_sha256": "9313d0cbd32ba167004599482e58948210308dc74e90fb8a63915fbaf606a68b",
+  "cohort_status": "SOURCE_VALIDATED_FINAL_ONLY",
+  "identity_overlap_dev_blind": 0,
+  "selection_used_compressed_scores": false,
+  "sources": {
+    "naturalquestions": {
+      "articles": 320,
+      "canonical_unique": 320,
+      "history_tokens_min_median_max": [
+        65,
+        198.5,
+        512
+      ],
+      "answer_tokens": {
+        "2": 74,
+        "1": 95,
+        "3": 66,
+        "4": 44,
+        "5": 14,
+        "7": 10,
+        "8": 7,
+        "6": 10
+      },
+      "matched_complete_target_tokens": 320,
+      "case_insensitive_gold_text_found": 320,
+      "gold_text_exact_case_matches": 320,
+      "case_insensitive_first_match_position_quartiles": [
+        0.0078125,
+        0.14454536217485547,
+        0.3274694991438356,
+        0.6409801136363636,
+        1.0
+      ],
+      "conditions": {
+        "correct": 320,
+        "none": 320,
+        "unrelated": 320,
+        "far": 320,
+        "counterfactual": 315,
+        "reference_history": 320
+      },
+      "all_candidates_equal_token_length": 320,
+      "all_first_candidate_tokens_distinct": 320
+    },
+    "triviaqa": {
+      "articles": 320,
+      "canonical_unique": 320,
+      "history_tokens_min_median_max": [
+        110,
+        512.0,
+        512
+      ],
+      "answer_tokens": {
+        "2": 102,
+        "3": 74,
+        "4": 42,
+        "1": 92,
+        "5": 8,
+        "6": 2
+      },
+      "matched_complete_target_tokens": 202,
+      "case_insensitive_gold_text_found": 320,
+      "gold_text_exact_case_matches": 212,
+      "case_insensitive_first_match_position_quartiles": [
+        0.0078125,
+        0.060546875,
+        0.203125,
+        0.49462890625,
+        0.96875
+      ],
+      "conditions": {
+        "correct": 320,
+        "none": 320,
+        "unrelated": 320,
+        "far": 320,
+        "counterfactual": 317,
+        "reference_history": 320
+      },
+      "all_candidates_equal_token_length": 320,
+      "all_first_candidate_tokens_distinct": 320
+    }
+  },
+  "position_scope": "Realized first matching complete-answer text; deterministic requested positions are boundary-clamped, not uniformly random empirical positions. Canonical candidate casing and preceding whitespace can differ from source text; no automatic exact-match equivalence."
+}
