@@ -1,0 +1,34 @@
+{
+  "checkpoint_sha256": {
+    "fresh": "76264f60178e1b07f10e750953bd6836a431d39e935600a9027b5d058bc0429a",
+    "cold": "41e23328a1eebf5ad2b6a5483a14093ce13fbdf93f2b0911c2fdd35162866eee",
+    "warm": "41e23328a1eebf5ad2b6a5483a14093ce13fbdf93f2b0911c2fdd35162866eee"
+  },
+  "same_schedule": true,
+  "same_targets": true,
+  "comparisons": {
+    "cold__minus__fresh": {
+      "global_parameter_distance": {
+        "max_abs": 1.2544915080070496e-06,
+        "relative_l2": 1.0378189591663518e-07,
+        "allclose": true
+      },
+      "all_parameter_gates_pass": true,
+      "maximum_parameter_absolute_error": 1.2544915080070496e-06,
+      "maximum_parameter_relative_l2": 1.5218632179182425e-07,
+      "bitwise_all_parameters_equal": false
+    },
+    "warm__minus__fresh": {
+      "global_parameter_distance": {
+        "max_abs": 1.2544915080070496e-06,
+        "relative_l2": 1.0378189591663518e-07,
+        "allclose": true
+      },
+      "all_parameter_gates_pass": true,
+      "maximum_parameter_absolute_error": 1.2544915080070496e-06,
+      "maximum_parameter_relative_l2": 1.5218632179182425e-07,
+      "bitwise_all_parameters_equal": false
+    }
+  },
+  "scope": "CPU-only adapted-parameter trajectory comparison after fixed84 updates; not a new task-quality or inference-performance run. Fresh/cached teacher numerical equivalence is tolerance-based, not assumed bitwise."
+}

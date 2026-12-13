@@ -1,0 +1,120 @@
+{
+  "base_commit": "4edb30a8ea4d5c2ee72ee4c3e71b68daf54bfa02",
+  "entries": [
+    {
+      "stage": "cache-audit",
+      "frozen_package": "phase13-cache-audit-b85a28b9f126221b",
+      "sha256": {
+        "src.tar.gz": "a65869e43affc4914c43986cf2c86a7fd37e615b795289a437cae607b54779f9",
+        "inputs.tar.gz": "fb7dbc820e0eec78b0f08ee52248763e8b310d5bd1100479b788aefe40156897",
+        "runner": "ba8918fc2f6090e5091541cbd49019c06816642b357c728335fc3e6dc886e151"
+      },
+      "critical_gpu_source_sha256": {
+        "phase5_reference.py": "82450424a05fe9de2a435457007c72e487dfee7d01ae980a1ea6b3f7dad0487d",
+        "inherited/scan_precision.py": "9553ca510b7df6b2797feb5b59fc5f91b23f2dd5add20c126fe8472307186db7",
+        "phase9_native.py": "26d1aae57a14068ec454298c3b580f035e7304727187d1981696af9e0c304ef0",
+        "phase9_data.py": "11b10b911a1b0a10d8494ba1fe8ba3f57e7280454575baf5d993411154827ad9",
+        "phase9_eval.py": "84293466867f96d44c12363ea526cc6a87e1e9bc5fa73ec45250e10a2d4ea952",
+        "phase7_native_language.py": "5103330566f8b25de1c31e54694eb46c160dcdbf889430cae61d263aa064f24b",
+        "checkpoint_gate.py": "cc1ec3b43cc6a0b40bdc1ad655e3bf3d7880adad3c44a79bd2075dbad56480bf"
+      },
+      "scope": "Immutable package verified locally; successful execution is a separate receipt. Private fixture/runner contents are not exported."
+    },
+    {
+      "stage": "confirmation",
+      "frozen_package": "phase13-confirmation-44ad227bc55cab99",
+      "sha256": {
+        "src.tar.gz": "98bc2762d64a50b80b6b17369df874c46a675afe78d8aaee0f74805232557aca",
+        "inputs.tar.gz": "26f78cc8b8d8b3ee1054d67cafb14aeb24fa86dd023452525a489316e5090ad4",
+        "runner": "4f7284495b1d3b446b0011f86cb26bbf60d51b0f4c85498f89dd09b9596d06fa"
+      },
+      "critical_gpu_source_sha256": {
+        "phase5_reference.py": "82450424a05fe9de2a435457007c72e487dfee7d01ae980a1ea6b3f7dad0487d",
+        "inherited/scan_precision.py": "9553ca510b7df6b2797feb5b59fc5f91b23f2dd5add20c126fe8472307186db7",
+        "phase9_native.py": "26d1aae57a14068ec454298c3b580f035e7304727187d1981696af9e0c304ef0",
+        "phase9_data.py": "11b10b911a1b0a10d8494ba1fe8ba3f57e7280454575baf5d993411154827ad9",
+        "phase9_eval.py": "84293466867f96d44c12363ea526cc6a87e1e9bc5fa73ec45250e10a2d4ea952",
+        "phase7_native_language.py": "5103330566f8b25de1c31e54694eb46c160dcdbf889430cae61d263aa064f24b",
+        "checkpoint_gate.py": "cc1ec3b43cc6a0b40bdc1ad655e3bf3d7880adad3c44a79bd2075dbad56480bf"
+      },
+      "scope": "Immutable package verified locally; successful execution is a separate receipt. Private fixture/runner contents are not exported."
+    },
+    {
+      "stage": "cost-probe",
+      "frozen_package": "phase13-cost-probe-2e4d0f4df7fc0fff",
+      "sha256": {
+        "src.tar.gz": "2f5849e6bab3213ac23836c4042b18b80df539751dd0460992e8552cf2e51b24",
+        "inputs.tar.gz": "9a0719ded233793f55b84728e26c6a3ae10ecda65becd7addaa71e33e680bbea",
+        "runner": "03687287dc00cfd55636582698e8109c439c47ce346e059e9763d99c0f133116"
+      },
+      "critical_gpu_source_sha256": {
+        "phase5_reference.py": "82450424a05fe9de2a435457007c72e487dfee7d01ae980a1ea6b3f7dad0487d",
+        "inherited/scan_precision.py": "9553ca510b7df6b2797feb5b59fc5f91b23f2dd5add20c126fe8472307186db7",
+        "phase9_native.py": "26d1aae57a14068ec454298c3b580f035e7304727187d1981696af9e0c304ef0",
+        "phase9_data.py": "11b10b911a1b0a10d8494ba1fe8ba3f57e7280454575baf5d993411154827ad9",
+        "phase9_eval.py": "84293466867f96d44c12363ea526cc6a87e1e9bc5fa73ec45250e10a2d4ea952",
+        "phase7_native_language.py": "5103330566f8b25de1c31e54694eb46c160dcdbf889430cae61d263aa064f24b",
+        "checkpoint_gate.py": "cc1ec3b43cc6a0b40bdc1ad655e3bf3d7880adad3c44a79bd2075dbad56480bf"
+      },
+      "scope": "Immutable package verified locally; successful execution is a separate receipt. Private fixture/runner contents are not exported."
+    },
+    {
+      "stage": "development",
+      "frozen_package": "phase13-development-9c0d3cd51dcfeb02",
+      "sha256": {
+        "src.tar.gz": "97eb064230ad78377a673978a3b3e088aca5712668b6c4a4dbf5f9ec3b6e9056",
+        "inputs.tar.gz": "a3a2e6da35f2da9bd6b139a4f350d34ff3eceaa89031e53581d21a7c128dddd2",
+        "runner": "c3b7ba85dc49c646486a9429b4c2e771a8f8a363bd70629d0bf51384522c491c"
+      },
+      "critical_gpu_source_sha256": {
+        "phase5_reference.py": "82450424a05fe9de2a435457007c72e487dfee7d01ae980a1ea6b3f7dad0487d",
+        "inherited/scan_precision.py": "9553ca510b7df6b2797feb5b59fc5f91b23f2dd5add20c126fe8472307186db7",
+        "phase9_native.py": "26d1aae57a14068ec454298c3b580f035e7304727187d1981696af9e0c304ef0",
+        "phase9_data.py": "11b10b911a1b0a10d8494ba1fe8ba3f57e7280454575baf5d993411154827ad9",
+        "phase9_eval.py": "84293466867f96d44c12363ea526cc6a87e1e9bc5fa73ec45250e10a2d4ea952",
+        "phase7_native_language.py": "5103330566f8b25de1c31e54694eb46c160dcdbf889430cae61d263aa064f24b",
+        "checkpoint_gate.py": "cc1ec3b43cc6a0b40bdc1ad655e3bf3d7880adad3c44a79bd2075dbad56480bf"
+      },
+      "scope": "Immutable package verified locally; successful execution is a separate receipt. Private fixture/runner contents are not exported."
+    },
+    {
+      "stage": "replay-quality",
+      "frozen_package": "phase13-replay-quality-0726b135d272a293",
+      "sha256": {
+        "src.tar.gz": "77ac58ecc9d4bcfdf3168fda425c23ef368fe471dd8c274467b8611a71ddff86",
+        "inputs.tar.gz": "6d2f01d7545faf3614ad652d86d5cca0c291ca94c8a3ba0d275dfbc91f1c26db",
+        "runner": "6c35441d6fbd5ac0de34f444c9442e55ebbddb626109cc9f0a35f51747724c03"
+      },
+      "critical_gpu_source_sha256": {
+        "phase5_reference.py": "82450424a05fe9de2a435457007c72e487dfee7d01ae980a1ea6b3f7dad0487d",
+        "inherited/scan_precision.py": "9553ca510b7df6b2797feb5b59fc5f91b23f2dd5add20c126fe8472307186db7",
+        "phase9_native.py": "26d1aae57a14068ec454298c3b580f035e7304727187d1981696af9e0c304ef0",
+        "phase9_data.py": "11b10b911a1b0a10d8494ba1fe8ba3f57e7280454575baf5d993411154827ad9",
+        "phase9_eval.py": "84293466867f96d44c12363ea526cc6a87e1e9bc5fa73ec45250e10a2d4ea952",
+        "phase7_native_language.py": "5103330566f8b25de1c31e54694eb46c160dcdbf889430cae61d263aa064f24b",
+        "checkpoint_gate.py": "cc1ec3b43cc6a0b40bdc1ad655e3bf3d7880adad3c44a79bd2075dbad56480bf"
+      },
+      "scope": "Immutable package verified locally; successful execution is a separate receipt. Private fixture/runner contents are not exported."
+    },
+    {
+      "stage": "training",
+      "frozen_package": "phase13-training-bd59417c463dd67a",
+      "sha256": {
+        "src.tar.gz": "9244b4dde4703739b288c628748228b4ac661028ab2603ee4b873afcc13f3585",
+        "inputs.tar.gz": "1131c868e8bd4cc5f27940086aaa9e4d7c7f66446d68d3d0aabff970db4d6184",
+        "runner": "0ea110c67db7cc6bfe88f48cf7fcf0e4522c3dd320653c4f4d88960efc1e2e11"
+      },
+      "critical_gpu_source_sha256": {
+        "phase5_reference.py": "82450424a05fe9de2a435457007c72e487dfee7d01ae980a1ea6b3f7dad0487d",
+        "inherited/scan_precision.py": "9553ca510b7df6b2797feb5b59fc5f91b23f2dd5add20c126fe8472307186db7",
+        "phase9_native.py": "26d1aae57a14068ec454298c3b580f035e7304727187d1981696af9e0c304ef0",
+        "phase9_data.py": "11b10b911a1b0a10d8494ba1fe8ba3f57e7280454575baf5d993411154827ad9",
+        "phase9_eval.py": "84293466867f96d44c12363ea526cc6a87e1e9bc5fa73ec45250e10a2d4ea952",
+        "phase7_native_language.py": "5103330566f8b25de1c31e54694eb46c160dcdbf889430cae61d263aa064f24b",
+        "checkpoint_gate.py": "cc1ec3b43cc6a0b40bdc1ad655e3bf3d7880adad3c44a79bd2075dbad56480bf"
+      },
+      "scope": "Immutable package verified locally; successful execution is a separate receipt. Private fixture/runner contents are not exported."
+    }
+  ],
+  "scope": "Six separate non-overwriting execution packages. Replay v2 adds a resource-only fresh-teacher mode in cost-probe; v1 training trees remain immutable. All seven critical inherited GPU files are identical."
+}

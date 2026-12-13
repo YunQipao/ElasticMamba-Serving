@@ -1,0 +1,2178 @@
+{
+  "interpolation": {
+    "arms": {
+      "a000": {
+        "layout": "native96",
+        "checkpoint_sha256": "0a4d1f2997e1647b74d51e73aafc362004607e38b395bc30e86478650175f37f",
+        "fixture_sha256": "473d5f4ba165a352cc15a14186949105bb4a9e30891f1346259dd64ae9a39c56",
+        "order_sha256": "58fd90472959ff3febc7b6c9a10709bdd85b27c87d072ad69b1e9bcd5ec7b9a8",
+        "memory_families": 768,
+        "memory_seed": 13027,
+        "merge_gate_pass": true,
+        "qa": {
+          "naturalquestions": {
+            "rank_correct": {
+              "n": 128,
+              "mean": 0.7890625
+            },
+            "open_em": {
+              "n": 128,
+              "mean": 0.15625
+            },
+            "open_f1": {
+              "n": 128,
+              "mean": 0.30067991648874004
+            },
+            "continuation_nll": {
+              "n": 128,
+              "mean": 1.3894853445144748
+            },
+            "context_controls": {
+              "none": 0.5234375,
+              "unrelated": 0.4765625,
+              "counterfactual": 0.28,
+              "correct_minus_none_point": 0.265625
+            }
+          },
+          "triviaqa": {
+            "rank_correct": {
+              "n": 128,
+              "mean": 0.7890625
+            },
+            "open_em": {
+              "n": 128,
+              "mean": 0.359375
+            },
+            "open_f1": {
+              "n": 128,
+              "mean": 0.4257628872863248
+            },
+            "continuation_nll": {
+              "n": 128,
+              "mean": 2.8077308255976563
+            },
+            "context_controls": {
+              "none": 0.8046875,
+              "unrelated": 0.703125,
+              "counterfactual": 0.23622047244094488,
+              "correct_minus_none_point": -0.015625
+            }
+          }
+        },
+        "memory": {
+          "color:near": {
+            "n": 256,
+            "mean": 0.48828125
+          },
+          "color:far": {
+            "n": 256,
+            "mean": 0.46875
+          },
+          "number:near": {
+            "n": 256,
+            "mean": 0.44140625
+          },
+          "number:far": {
+            "n": 256,
+            "mean": 0.421875
+          },
+          "relation:near": {
+            "n": 256,
+            "mean": 0.40234375
+          },
+          "relation:far": {
+            "n": 256,
+            "mean": 0.4140625
+          }
+        },
+        "source_numeric_sha256": "b503dcbcc1d3078742a51a967703e40915654a89ae9afa75fc6c942034871745",
+        "wall_s": 646.7867139112204,
+        "peak_allocated_bytes": 2955378688
+      },
+      "a075": {
+        "layout": "native96",
+        "checkpoint_sha256": "1a85b4b70bfd0a81e1ec06688cfabe2b8045b13a8b96a4b40fb3506f081503d6",
+        "fixture_sha256": "473d5f4ba165a352cc15a14186949105bb4a9e30891f1346259dd64ae9a39c56",
+        "order_sha256": "58fd90472959ff3febc7b6c9a10709bdd85b27c87d072ad69b1e9bcd5ec7b9a8",
+        "memory_families": 768,
+        "memory_seed": 13027,
+        "merge_gate_pass": true,
+        "qa": {
+          "naturalquestions": {
+            "rank_correct": {
+              "n": 128,
+              "mean": 0.7578125
+            },
+            "open_em": {
+              "n": 128,
+              "mean": 0.1328125
+            },
+            "open_f1": {
+              "n": 128,
+              "mean": 0.30131108041264293
+            },
+            "continuation_nll": {
+              "n": 128,
+              "mean": 1.4510346232632085
+            },
+            "context_controls": {
+              "none": 0.5234375,
+              "unrelated": 0.4921875,
+              "counterfactual": 0.288,
+              "correct_minus_none_point": 0.234375
+            }
+          },
+          "triviaqa": {
+            "rank_correct": {
+              "n": 128,
+              "mean": 0.7890625
+            },
+            "open_em": {
+              "n": 128,
+              "mean": 0.3671875
+            },
+            "open_f1": {
+              "n": 128,
+              "mean": 0.43277046304390054
+            },
+            "continuation_nll": {
+              "n": 128,
+              "mean": 2.8068646153683887
+            },
+            "context_controls": {
+              "none": 0.8203125,
+              "unrelated": 0.7109375,
+              "counterfactual": 0.23622047244094488,
+              "correct_minus_none_point": -0.03125
+            }
+          }
+        },
+        "memory": {
+          "color:near": {
+            "n": 256,
+            "mean": 0.55078125
+          },
+          "color:far": {
+            "n": 256,
+            "mean": 0.56640625
+          },
+          "number:near": {
+            "n": 256,
+            "mean": 0.51953125
+          },
+          "number:far": {
+            "n": 256,
+            "mean": 0.48046875
+          },
+          "relation:near": {
+            "n": 256,
+            "mean": 0.55078125
+          },
+          "relation:far": {
+            "n": 256,
+            "mean": 0.53125
+          }
+        },
+        "source_numeric_sha256": "7a722a377adc940ad591c3ec794b0633067c649b3b3cc33c9bf164c04cc3da25",
+        "wall_s": 647.0374024864286,
+        "peak_allocated_bytes": 2955378688
+      },
+      "a100": {
+        "layout": "native96",
+        "checkpoint_sha256": "4751472cafab6db1af6a12365f9c4613896f03dfda3c29ca26098474cd8f785c",
+        "fixture_sha256": "473d5f4ba165a352cc15a14186949105bb4a9e30891f1346259dd64ae9a39c56",
+        "order_sha256": "58fd90472959ff3febc7b6c9a10709bdd85b27c87d072ad69b1e9bcd5ec7b9a8",
+        "memory_families": 768,
+        "memory_seed": 13027,
+        "merge_gate_pass": true,
+        "qa": {
+          "naturalquestions": {
+            "rank_correct": {
+              "n": 128,
+              "mean": 0.7578125
+            },
+            "open_em": {
+              "n": 128,
+              "mean": 0.140625
+            },
+            "open_f1": {
+              "n": 128,
+              "mean": 0.3062620972777223
+            },
+            "continuation_nll": {
+              "n": 128,
+              "mean": 1.4926826524547123
+            },
+            "context_controls": {
+              "none": 0.5234375,
+              "unrelated": 0.484375,
+              "counterfactual": 0.288,
+              "correct_minus_none_point": 0.234375
+            }
+          },
+          "triviaqa": {
+            "rank_correct": {
+              "n": 128,
+              "mean": 0.78125
+            },
+            "open_em": {
+              "n": 128,
+              "mean": 0.3671875
+            },
+            "open_f1": {
+              "n": 128,
+              "mean": 0.43277046304390054
+            },
+            "continuation_nll": {
+              "n": 128,
+              "mean": 2.806588192883882
+            },
+            "context_controls": {
+              "none": 0.8203125,
+              "unrelated": 0.703125,
+              "counterfactual": 0.23622047244094488,
+              "correct_minus_none_point": -0.0390625
+            }
+          }
+        },
+        "memory": {
+          "color:near": {
+            "n": 256,
+            "mean": 0.62109375
+          },
+          "color:far": {
+            "n": 256,
+            "mean": 0.62109375
+          },
+          "number:near": {
+            "n": 256,
+            "mean": 0.56640625
+          },
+          "number:far": {
+            "n": 256,
+            "mean": 0.5859375
+          },
+          "relation:near": {
+            "n": 256,
+            "mean": 0.6171875
+          },
+          "relation:far": {
+            "n": 256,
+            "mean": 0.64453125
+          }
+        },
+        "source_numeric_sha256": "1e86849e6a9b5e23d8f481957325b3a6c863d20ee0e6f735ea8aa0aa7c235fc8",
+        "wall_s": 659.2626169277355,
+        "peak_allocated_bytes": 2955378688
+      },
+      "original": {
+        "layout": "full",
+        "checkpoint_sha256": null,
+        "fixture_sha256": "473d5f4ba165a352cc15a14186949105bb4a9e30891f1346259dd64ae9a39c56",
+        "order_sha256": "58fd90472959ff3febc7b6c9a10709bdd85b27c87d072ad69b1e9bcd5ec7b9a8",
+        "memory_families": 768,
+        "memory_seed": 13027,
+        "merge_gate_pass": null,
+        "qa": {
+          "naturalquestions": {
+            "rank_correct": {
+              "n": 128,
+              "mean": 0.7109375
+            },
+            "open_em": {
+              "n": 128,
+              "mean": 0.0625
+            },
+            "open_f1": {
+              "n": 128,
+              "mean": 0.1903767188693659
+            },
+            "continuation_nll": {
+              "n": 128,
+              "mean": 1.5451902957726986
+            },
+            "context_controls": {
+              "none": 0.484375,
+              "unrelated": 0.484375,
+              "counterfactual": 0.264,
+              "correct_minus_none_point": 0.2265625
+            }
+          },
+          "triviaqa": {
+            "rank_correct": {
+              "n": 128,
+              "mean": 0.8046875
+            },
+            "open_em": {
+              "n": 128,
+              "mean": 0.1875
+            },
+            "open_f1": {
+              "n": 128,
+              "mean": 0.29600373584748585
+            },
+            "continuation_nll": {
+              "n": 128,
+              "mean": 2.778018422553268
+            },
+            "context_controls": {
+              "none": 0.7734375,
+              "unrelated": 0.7109375,
+              "counterfactual": 0.1732283464566929,
+              "correct_minus_none_point": 0.03125
+            }
+          }
+        },
+        "memory": {
+          "color:near": {
+            "n": 256,
+            "mean": 0.44921875
+          },
+          "color:far": {
+            "n": 256,
+            "mean": 0.48046875
+          },
+          "number:near": {
+            "n": 256,
+            "mean": 0.41015625
+          },
+          "number:far": {
+            "n": 256,
+            "mean": 0.40234375
+          },
+          "relation:near": {
+            "n": 256,
+            "mean": 0.38671875
+          },
+          "relation:far": {
+            "n": 256,
+            "mean": 0.421875
+          }
+        },
+        "source_numeric_sha256": "09ea8815be51baadbd39d6903a24714e661389e2dd17dc29017aaec4dac8c211",
+        "wall_s": 646.1618374381214,
+        "peak_allocated_bytes": 2108686336
+      }
+    },
+    "contrasts": {
+      "a075__minus__a000": {
+        "qa": {
+          "naturalquestions": {
+            "n": 128,
+            "mean": -0.03125,
+            "lo": -0.0859375,
+            "hi": 0.0,
+            "alpha": 0.003125,
+            "resamples": 100000,
+            "paired_outcomes": {
+              "retained_correct": 97,
+              "new_error": 4,
+              "new_correct": 0
+            },
+            "noninferior_5pp": false
+          },
+          "triviaqa": {
+            "n": 128,
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0,
+            "alpha": 0.003125,
+            "resamples": 100000,
+            "paired_outcomes": {
+              "retained_correct": 101,
+              "new_error": 0,
+              "new_correct": 0
+            },
+            "noninferior_5pp": true
+          }
+        },
+        "memory": {
+          "color:near": {
+            "n": 256,
+            "mean": 0.0625,
+            "lo": -0.01171875,
+            "hi": 0.13671875,
+            "alpha": 0.003125,
+            "resamples": 100000,
+            "paired_outcomes": {
+              "retained_correct": 112,
+              "new_error": 13,
+              "new_correct": 29
+            },
+            "noninferior_5pp": true
+          },
+          "color:far": {
+            "n": 256,
+            "mean": 0.09765625,
+            "lo": 0.02734375,
+            "hi": 0.171875,
+            "alpha": 0.003125,
+            "resamples": 100000,
+            "paired_outcomes": {
+              "retained_correct": 112,
+              "new_error": 8,
+              "new_correct": 33
+            },
+            "noninferior_5pp": true
+          },
+          "number:near": {
+            "n": 256,
+            "mean": 0.078125,
+            "lo": 0.01171875,
+            "hi": 0.1484375,
+            "alpha": 0.003125,
+            "resamples": 100000,
+            "paired_outcomes": {
+              "retained_correct": 105,
+              "new_error": 8,
+              "new_correct": 28
+            },
+            "noninferior_5pp": true
+          },
+          "number:far": {
+            "n": 256,
+            "mean": 0.05859375,
+            "lo": 0.01171875,
+            "hi": 0.109375,
+            "alpha": 0.003125,
+            "resamples": 100000,
+            "paired_outcomes": {
+              "retained_correct": 106,
+              "new_error": 2,
+              "new_correct": 17
+            },
+            "noninferior_5pp": true
+          },
+          "relation:near": {
+            "n": 256,
+            "mean": 0.1484375,
+            "lo": 0.078125,
+            "hi": 0.22265625,
+            "alpha": 0.003125,
+            "resamples": 100000,
+            "paired_outcomes": {
+              "retained_correct": 99,
+              "new_error": 4,
+              "new_correct": 42
+            },
+            "noninferior_5pp": true
+          },
+          "relation:far": {
+            "n": 256,
+            "mean": 0.1171875,
+            "lo": 0.0546875,
+            "hi": 0.1875,
+            "alpha": 0.003125,
+            "resamples": 100000,
+            "paired_outcomes": {
+              "retained_correct": 103,
+              "new_error": 3,
+              "new_correct": 33
+            },
+            "noninferior_5pp": true
+          }
+        },
+        "secondary": {
+          "naturalquestions": {
+            "open_em": {
+              "n": 128,
+              "mean": -0.0234375,
+              "lo": -0.0703125,
+              "hi": 0.0,
+              "alpha": 0.003125,
+              "resamples": 100000,
+              "paired_outcomes": {
+                "retained_correct": 17,
+                "new_error": 3,
+                "new_correct": 0
+              }
+            },
+            "open_f1": {
+              "n": 128,
+              "mean": 0.0006311639239028922,
+              "lo": -0.0375090948651596,
+              "hi": 0.02986111111111111,
+              "alpha": 0.003125,
+              "resamples": 100000
+            },
+            "continuation_nll": {
+              "n": 128,
+              "mean": 0.06154927874873419,
+              "lo": 0.053704661016822294,
+              "hi": 0.06940788819514458,
+              "alpha": 0.003125,
+              "resamples": 100000
+            }
+          },
+          "triviaqa": {
+            "open_em": {
+              "n": 128,
+              "mean": 0.0078125,
+              "lo": -0.03125,
+              "hi": 0.0546875,
+              "alpha": 0.003125,
+              "resamples": 100000,
+              "paired_outcomes": {
+                "retained_correct": 45,
+                "new_error": 1,
+                "new_correct": 2
+              }
+            },
+            "open_f1": {
+              "n": 128,
+              "mean": 0.0070075757575757585,
+              "lo": -0.030539772727272728,
+              "hi": 0.05314316258285833,
+              "alpha": 0.003125,
+              "resamples": 100000
+            },
+            "continuation_nll": {
+              "n": 128,
+              "mean": -0.0008662102292674805,
+              "lo": -0.0033761036729122573,
+              "hi": 0.001599155013555176,
+              "alpha": 0.003125,
+              "resamples": 100000
+            }
+          }
+        },
+        "scope": "Binary main endpoints paired by independent article or fact family. Near/far are not pooled as extra units. Open/F1/continuation secondary; empirical zero widths do not establish population equality."
+      },
+      "a075__minus__a100": {
+        "qa": {
+          "naturalquestions": {
+            "n": 128,
+            "mean": 0.0,
+            "lo": -0.046875,
+            "hi": 0.046875,
+            "alpha": 0.003125,
+            "resamples": 100000,
+            "paired_outcomes": {
+              "retained_correct": 95,
+              "new_error": 2,
+              "new_correct": 2
+            },
+            "noninferior_5pp": true
+          },
+          "triviaqa": {
+            "n": 128,
+            "mean": 0.0078125,
+            "lo": 0.0,
+            "hi": 0.0390625,
+            "alpha": 0.003125,
+            "resamples": 100000,
+            "paired_outcomes": {
+              "retained_correct": 100,
+              "new_error": 0,
+              "new_correct": 1
+            },
+            "noninferior_5pp": true
+          }
+        },
+        "memory": {
+          "color:near": {
+            "n": 256,
+            "mean": -0.0703125,
+            "lo": -0.12109375,
+            "hi": -0.02734375,
+            "alpha": 0.003125,
+            "resamples": 100000,
+            "paired_outcomes": {
+              "retained_correct": 141,
+              "new_error": 18,
+              "new_correct": 0
+            },
+            "noninferior_5pp": false
+          },
+          "color:far": {
+            "n": 256,
+            "mean": -0.0546875,
+            "lo": -0.1015625,
+            "hi": -0.01953125,
+            "alpha": 0.003125,
+            "resamples": 100000,
+            "paired_outcomes": {
+              "retained_correct": 145,
+              "new_error": 14,
+              "new_correct": 0
+            },
+            "noninferior_5pp": false
+          },
+          "number:near": {
+            "n": 256,
+            "mean": -0.046875,
+            "lo": -0.10546875,
+            "hi": 0.0078125,
+            "alpha": 0.003125,
+            "resamples": 100000,
+            "paired_outcomes": {
+              "retained_correct": 127,
+              "new_error": 18,
+              "new_correct": 6
+            },
+            "noninferior_5pp": false
+          },
+          "number:far": {
+            "n": 256,
+            "mean": -0.10546875,
+            "lo": -0.171875,
+            "hi": -0.04296875,
+            "alpha": 0.003125,
+            "resamples": 100000,
+            "paired_outcomes": {
+              "retained_correct": 120,
+              "new_error": 30,
+              "new_correct": 3
+            },
+            "noninferior_5pp": false
+          },
+          "relation:near": {
+            "n": 256,
+            "mean": -0.06640625,
+            "lo": -0.125,
+            "hi": -0.015625,
+            "alpha": 0.003125,
+            "resamples": 100000,
+            "paired_outcomes": {
+              "retained_correct": 138,
+              "new_error": 20,
+              "new_correct": 3
+            },
+            "noninferior_5pp": false
+          },
+          "relation:far": {
+            "n": 256,
+            "mean": -0.11328125,
+            "lo": -0.18359375,
+            "hi": -0.05078125,
+            "alpha": 0.003125,
+            "resamples": 100000,
+            "paired_outcomes": {
+              "retained_correct": 133,
+              "new_error": 32,
+              "new_correct": 3
+            },
+            "noninferior_5pp": false
+          }
+        },
+        "secondary": {
+          "naturalquestions": {
+            "open_em": {
+              "n": 128,
+              "mean": -0.0078125,
+              "lo": -0.0390625,
+              "hi": 0.0,
+              "alpha": 0.003125,
+              "resamples": 100000,
+              "paired_outcomes": {
+                "retained_correct": 17,
+                "new_error": 1,
+                "new_correct": 0
+              }
+            },
+            "open_f1": {
+              "n": 128,
+              "mean": -0.004951016865079364,
+              "lo": -0.04674404083736359,
+              "hi": 0.028205605158730163,
+              "alpha": 0.003125,
+              "resamples": 100000
+            },
+            "continuation_nll": {
+              "n": 128,
+              "mean": -0.041648029191503615,
+              "lo": -0.04563071398070712,
+              "hi": -0.0373862951818516,
+              "alpha": 0.003125,
+              "resamples": 100000
+            }
+          },
+          "triviaqa": {
+            "open_em": {
+              "n": 128,
+              "mean": 0.0,
+              "lo": 0.0,
+              "hi": 0.0,
+              "alpha": 0.003125,
+              "resamples": 100000,
+              "paired_outcomes": {
+                "retained_correct": 47,
+                "new_error": 0,
+                "new_correct": 0
+              }
+            },
+            "open_f1": {
+              "n": 128,
+              "mean": 0.0,
+              "lo": 0.0,
+              "hi": 0.0,
+              "alpha": 0.003125,
+              "resamples": 100000
+            },
+            "continuation_nll": {
+              "n": 128,
+              "mean": 0.000276422484506632,
+              "lo": -0.0006422566514520366,
+              "hi": 0.0011833528775748818,
+              "alpha": 0.003125,
+              "resamples": 100000
+            }
+          }
+        },
+        "scope": "Binary main endpoints paired by independent article or fact family. Near/far are not pooled as extra units. Open/F1/continuation secondary; empirical zero widths do not establish population equality."
+      }
+    }
+  },
+  "efficient_replay": {
+    "arms": {
+      "DEFICIT-bass96": {
+        "layout": "bass96",
+        "checkpoint_sha256": "67aa4f599c1c5463dcd0aa65efc48c85fe74bd30b76462cea2aeeaad1c7adb73",
+        "fixture_sha256": "473d5f4ba165a352cc15a14186949105bb4a9e30891f1346259dd64ae9a39c56",
+        "order_sha256": "58fd90472959ff3febc7b6c9a10709bdd85b27c87d072ad69b1e9bcd5ec7b9a8",
+        "memory_families": 768,
+        "memory_seed": 13027,
+        "merge_gate_pass": true,
+        "qa": {
+          "naturalquestions": {
+            "rank_correct": {
+              "n": 128,
+              "mean": 0.765625
+            },
+            "open_em": {
+              "n": 128,
+              "mean": 0.1640625
+            },
+            "open_f1": {
+              "n": 128,
+              "mean": 0.3399630100801976
+            },
+            "continuation_nll": {
+              "n": 128,
+              "mean": 1.4937294733125355
+            },
+            "context_controls": {
+              "none": 0.53125,
+              "unrelated": 0.5078125,
+              "counterfactual": 0.256,
+              "correct_minus_none_point": 0.234375
+            }
+          },
+          "triviaqa": {
+            "rank_correct": {
+              "n": 128,
+              "mean": 0.796875
+            },
+            "open_em": {
+              "n": 128,
+              "mean": 0.3515625
+            },
+            "open_f1": {
+              "n": 128,
+              "mean": 0.440329071969697
+            },
+            "continuation_nll": {
+              "n": 128,
+              "mean": 2.807524077600266
+            },
+            "context_controls": {
+              "none": 0.8046875,
+              "unrelated": 0.7578125,
+              "counterfactual": 0.25984251968503935,
+              "correct_minus_none_point": -0.0078125
+            }
+          }
+        },
+        "memory": {
+          "color:near": {
+            "n": 256,
+            "mean": 0.58203125
+          },
+          "color:far": {
+            "n": 256,
+            "mean": 0.56640625
+          },
+          "number:near": {
+            "n": 256,
+            "mean": 0.5546875
+          },
+          "number:far": {
+            "n": 256,
+            "mean": 0.5234375
+          },
+          "relation:near": {
+            "n": 256,
+            "mean": 0.5
+          },
+          "relation:far": {
+            "n": 256,
+            "mean": 0.48828125
+          }
+        },
+        "source_numeric_sha256": "374bd178a91b883bbeb42129397b7ca147afc904cfbe82dc54616d462a6c0d33",
+        "wall_s": 329.34512143954635,
+        "peak_allocated_bytes": 3021324288
+      },
+      "DEFICIT-full96": {
+        "layout": "full96",
+        "checkpoint_sha256": "f336d92bf0fee9750a33ce4e1efcc2e9ef27549cdbfb699202218f5ab3999413",
+        "fixture_sha256": "473d5f4ba165a352cc15a14186949105bb4a9e30891f1346259dd64ae9a39c56",
+        "order_sha256": "58fd90472959ff3febc7b6c9a10709bdd85b27c87d072ad69b1e9bcd5ec7b9a8",
+        "memory_families": 768,
+        "memory_seed": 13027,
+        "merge_gate_pass": true,
+        "qa": {
+          "naturalquestions": {
+            "rank_correct": {
+              "n": 128,
+              "mean": 0.78125
+            },
+            "open_em": {
+              "n": 128,
+              "mean": 0.1484375
+            },
+            "open_f1": {
+              "n": 128,
+              "mean": 0.31976784066627817
+            },
+            "continuation_nll": {
+              "n": 128,
+              "mean": 1.432998003373291
+            },
+            "context_controls": {
+              "none": 0.5234375,
+              "unrelated": 0.5,
+              "counterfactual": 0.264,
+              "correct_minus_none_point": 0.2578125
+            }
+          },
+          "triviaqa": {
+            "rank_correct": {
+              "n": 128,
+              "mean": 0.7890625
+            },
+            "open_em": {
+              "n": 128,
+              "mean": 0.359375
+            },
+            "open_f1": {
+              "n": 128,
+              "mean": 0.42333575712481963
+            },
+            "continuation_nll": {
+              "n": 128,
+              "mean": 2.7868864624636616
+            },
+            "context_controls": {
+              "none": 0.8125,
+              "unrelated": 0.7265625,
+              "counterfactual": 0.23622047244094488,
+              "correct_minus_none_point": -0.0234375
+            }
+          }
+        },
+        "memory": {
+          "color:near": {
+            "n": 256,
+            "mean": 0.62109375
+          },
+          "color:far": {
+            "n": 256,
+            "mean": 0.5859375
+          },
+          "number:near": {
+            "n": 256,
+            "mean": 0.55859375
+          },
+          "number:far": {
+            "n": 256,
+            "mean": 0.52734375
+          },
+          "relation:near": {
+            "n": 256,
+            "mean": 0.5234375
+          },
+          "relation:far": {
+            "n": 256,
+            "mean": 0.51171875
+          }
+        },
+        "source_numeric_sha256": "d0032c1f2bcebf14eac6021893e2ca816bd06fdc545e925409ca2cfc1dac93f9",
+        "wall_s": 699.2120783152059,
+        "peak_allocated_bytes": 3016867840
+      },
+      "DEFICIT-native96": {
+        "layout": "native96",
+        "checkpoint_sha256": "d1df7afac287d2a7d3118f7d19edab370d8f817a2e6d78ba1b8df1205b459636",
+        "fixture_sha256": "473d5f4ba165a352cc15a14186949105bb4a9e30891f1346259dd64ae9a39c56",
+        "order_sha256": "58fd90472959ff3febc7b6c9a10709bdd85b27c87d072ad69b1e9bcd5ec7b9a8",
+        "memory_families": 768,
+        "memory_seed": 13027,
+        "merge_gate_pass": true,
+        "qa": {
+          "naturalquestions": {
+            "rank_correct": {
+              "n": 128,
+              "mean": 0.765625
+            },
+            "open_em": {
+              "n": 128,
+              "mean": 0.15625
+            },
+            "open_f1": {
+              "n": 128,
+              "mean": 0.3203270470848596
+            },
+            "continuation_nll": {
+              "n": 128,
+              "mean": 1.412465409092587
+            },
+            "context_controls": {
+              "none": 0.5234375,
+              "unrelated": 0.4765625,
+              "counterfactual": 0.272,
+              "correct_minus_none_point": 0.2421875
+            }
+          },
+          "triviaqa": {
+            "rank_correct": {
+              "n": 128,
+              "mean": 0.7890625
+            },
+            "open_em": {
+              "n": 128,
+              "mean": 0.34375
+            },
+            "open_f1": {
+              "n": 128,
+              "mean": 0.41892497693278946
+            },
+            "continuation_nll": {
+              "n": 128,
+              "mean": 2.810996709320642
+            },
+            "context_controls": {
+              "none": 0.7890625,
+              "unrelated": 0.703125,
+              "counterfactual": 0.25196850393700787,
+              "correct_minus_none_point": 0.0
+            }
+          }
+        },
+        "memory": {
+          "color:near": {
+            "n": 256,
+            "mean": 0.59375
+          },
+          "color:far": {
+            "n": 256,
+            "mean": 0.5859375
+          },
+          "number:near": {
+            "n": 256,
+            "mean": 0.625
+          },
+          "number:far": {
+            "n": 256,
+            "mean": 0.609375
+          },
+          "relation:near": {
+            "n": 256,
+            "mean": 0.546875
+          },
+          "relation:far": {
+            "n": 256,
+            "mean": 0.54296875
+          }
+        },
+        "source_numeric_sha256": "b5ae6644aaa7aa8786441d513437262a368906c32cc8f00fe663bf98882cc254",
+        "wall_s": 657.3907168507576,
+        "peak_allocated_bytes": 2955378688
+      },
+      "RANDOM-bass96": {
+        "layout": "bass96",
+        "checkpoint_sha256": "2bffcd1e7ca89a630be688fed92d7e02096bce56f7f2c79dd1e225c010cc3248",
+        "fixture_sha256": "473d5f4ba165a352cc15a14186949105bb4a9e30891f1346259dd64ae9a39c56",
+        "order_sha256": "58fd90472959ff3febc7b6c9a10709bdd85b27c87d072ad69b1e9bcd5ec7b9a8",
+        "memory_families": 768,
+        "memory_seed": 13027,
+        "merge_gate_pass": true,
+        "qa": {
+          "naturalquestions": {
+            "rank_correct": {
+              "n": 128,
+              "mean": 0.765625
+            },
+            "open_em": {
+              "n": 128,
+              "mean": 0.1640625
+            },
+            "open_f1": {
+              "n": 128,
+              "mean": 0.3399630100801976
+            },
+            "continuation_nll": {
+              "n": 128,
+              "mean": 1.493027318176213
+            },
+            "context_controls": {
+              "none": 0.53125,
+              "unrelated": 0.5,
+              "counterfactual": 0.256,
+              "correct_minus_none_point": 0.234375
+            }
+          },
+          "triviaqa": {
+            "rank_correct": {
+              "n": 128,
+              "mean": 0.796875
+            },
+            "open_em": {
+              "n": 128,
+              "mean": 0.3515625
+            },
+            "open_f1": {
+              "n": 128,
+              "mean": 0.440329071969697
+            },
+            "continuation_nll": {
+              "n": 128,
+              "mean": 2.807459509887903
+            },
+            "context_controls": {
+              "none": 0.8046875,
+              "unrelated": 0.7578125,
+              "counterfactual": 0.25984251968503935,
+              "correct_minus_none_point": -0.0078125
+            }
+          }
+        },
+        "memory": {
+          "color:near": {
+            "n": 256,
+            "mean": 0.58984375
+          },
+          "color:far": {
+            "n": 256,
+            "mean": 0.546875
+          },
+          "number:near": {
+            "n": 256,
+            "mean": 0.5546875
+          },
+          "number:far": {
+            "n": 256,
+            "mean": 0.53125
+          },
+          "relation:near": {
+            "n": 256,
+            "mean": 0.49609375
+          },
+          "relation:far": {
+            "n": 256,
+            "mean": 0.50390625
+          }
+        },
+        "source_numeric_sha256": "d0a82d3d1fa2844fe6f956031e3aedb593980526257607a41650f1f1277a30f2",
+        "wall_s": 668.3040210222825,
+        "peak_allocated_bytes": 3021324288
+      },
+      "RANDOM-full96": {
+        "layout": "full96",
+        "checkpoint_sha256": "fe329ebe590b741d74b3df85bf69c3a2772a21b7e7db5ad482a0d08324755f0c",
+        "fixture_sha256": "473d5f4ba165a352cc15a14186949105bb4a9e30891f1346259dd64ae9a39c56",
+        "order_sha256": "58fd90472959ff3febc7b6c9a10709bdd85b27c87d072ad69b1e9bcd5ec7b9a8",
+        "memory_families": 768,
+        "memory_seed": 13027,
+        "merge_gate_pass": true,
+        "qa": {
+          "naturalquestions": {
+            "rank_correct": {
+              "n": 128,
+              "mean": 0.7734375
+            },
+            "open_em": {
+              "n": 128,
+              "mean": 0.1484375
+            },
+            "open_f1": {
+              "n": 128,
+              "mean": 0.31976784066627817
+            },
+            "continuation_nll": {
+              "n": 128,
+              "mean": 1.42874030104632
+            },
+            "context_controls": {
+              "none": 0.5234375,
+              "unrelated": 0.5,
+              "counterfactual": 0.256,
+              "correct_minus_none_point": 0.25
+            }
+          },
+          "triviaqa": {
+            "rank_correct": {
+              "n": 128,
+              "mean": 0.7890625
+            },
+            "open_em": {
+              "n": 128,
+              "mean": 0.3515625
+            },
+            "open_f1": {
+              "n": 128,
+              "mean": 0.4225545071248197
+            },
+            "continuation_nll": {
+              "n": 128,
+              "mean": 2.7867860005949243
+            },
+            "context_controls": {
+              "none": 0.8203125,
+              "unrelated": 0.734375,
+              "counterfactual": 0.2440944881889764,
+              "correct_minus_none_point": -0.03125
+            }
+          }
+        },
+        "memory": {
+          "color:near": {
+            "n": 256,
+            "mean": 0.60546875
+          },
+          "color:far": {
+            "n": 256,
+            "mean": 0.5859375
+          },
+          "number:near": {
+            "n": 256,
+            "mean": 0.5546875
+          },
+          "number:far": {
+            "n": 256,
+            "mean": 0.546875
+          },
+          "relation:near": {
+            "n": 256,
+            "mean": 0.5390625
+          },
+          "relation:far": {
+            "n": 256,
+            "mean": 0.5390625
+          }
+        },
+        "source_numeric_sha256": "838cebd3f5e740f276797be897c4a748eda958a7ad3a38913ed09825b5e6dd9d",
+        "wall_s": 701.2739936951548,
+        "peak_allocated_bytes": 3016867840
+      },
+      "RANDOM-native96": {
+        "layout": "native96",
+        "checkpoint_sha256": "977eb3447492741ff1bb8519ec8581e5854504df19640dfd42de0e1e39f36849",
+        "fixture_sha256": "473d5f4ba165a352cc15a14186949105bb4a9e30891f1346259dd64ae9a39c56",
+        "order_sha256": "58fd90472959ff3febc7b6c9a10709bdd85b27c87d072ad69b1e9bcd5ec7b9a8",
+        "memory_families": 768,
+        "memory_seed": 13027,
+        "merge_gate_pass": true,
+        "qa": {
+          "naturalquestions": {
+            "rank_correct": {
+              "n": 128,
+              "mean": 0.765625
+            },
+            "open_em": {
+              "n": 128,
+              "mean": 0.15625
+            },
+            "open_f1": {
+              "n": 128,
+              "mean": 0.3144676720848596
+            },
+            "continuation_nll": {
+              "n": 128,
+              "mean": 1.4134327293026445
+            },
+            "context_controls": {
+              "none": 0.5234375,
+              "unrelated": 0.4765625,
+              "counterfactual": 0.272,
+              "correct_minus_none_point": 0.2421875
+            }
+          },
+          "triviaqa": {
+            "rank_correct": {
+              "n": 128,
+              "mean": 0.796875
+            },
+            "open_em": {
+              "n": 128,
+              "mean": 0.34375
+            },
+            "open_f1": {
+              "n": 128,
+              "mean": 0.4203572685994561
+            },
+            "continuation_nll": {
+              "n": 128,
+              "mean": 2.8108957102409704
+            },
+            "context_controls": {
+              "none": 0.7890625,
+              "unrelated": 0.703125,
+              "counterfactual": 0.2440944881889764,
+              "correct_minus_none_point": 0.0078125
+            }
+          }
+        },
+        "memory": {
+          "color:near": {
+            "n": 256,
+            "mean": 0.59765625
+          },
+          "color:far": {
+            "n": 256,
+            "mean": 0.58984375
+          },
+          "number:near": {
+            "n": 256,
+            "mean": 0.625
+          },
+          "number:far": {
+            "n": 256,
+            "mean": 0.6171875
+          },
+          "relation:near": {
+            "n": 256,
+            "mean": 0.5546875
+          },
+          "relation:far": {
+            "n": 256,
+            "mean": 0.546875
+          }
+        },
+        "source_numeric_sha256": "879b3b327949c4561cae34113aee09c1f81ac5afddeae854feca2c9db978b229",
+        "wall_s": 643.7722220132127,
+        "peak_allocated_bytes": 2955378688
+      }
+    },
+    "contrasts": {
+      "DEFICIT-native96__minus__RANDOM-native96": {
+        "qa": {
+          "naturalquestions": {
+            "n": 128,
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0,
+            "alpha": 0.0020833333333333333,
+            "resamples": 100000,
+            "paired_outcomes": {
+              "retained_correct": 98,
+              "new_error": 0,
+              "new_correct": 0
+            },
+            "noninferior_5pp": true
+          },
+          "triviaqa": {
+            "n": 128,
+            "mean": -0.0078125,
+            "lo": -0.0390625,
+            "hi": 0.0,
+            "alpha": 0.0020833333333333333,
+            "resamples": 100000,
+            "paired_outcomes": {
+              "retained_correct": 101,
+              "new_error": 1,
+              "new_correct": 0
+            },
+            "noninferior_5pp": true
+          }
+        },
+        "memory": {
+          "color:near": {
+            "n": 256,
+            "mean": -0.00390625,
+            "lo": -0.03125,
+            "hi": 0.0234375,
+            "alpha": 0.0020833333333333333,
+            "resamples": 100000,
+            "paired_outcomes": {
+              "retained_correct": 150,
+              "new_error": 3,
+              "new_correct": 2
+            },
+            "noninferior_5pp": true
+          },
+          "color:far": {
+            "n": 256,
+            "mean": -0.00390625,
+            "lo": -0.03125,
+            "hi": 0.0234375,
+            "alpha": 0.0020833333333333333,
+            "resamples": 100000,
+            "paired_outcomes": {
+              "retained_correct": 148,
+              "new_error": 3,
+              "new_correct": 2
+            },
+            "noninferior_5pp": true
+          },
+          "number:near": {
+            "n": 256,
+            "mean": 0.0,
+            "lo": -0.03125,
+            "hi": 0.03125,
+            "alpha": 0.0020833333333333333,
+            "resamples": 100000,
+            "paired_outcomes": {
+              "retained_correct": 157,
+              "new_error": 3,
+              "new_correct": 3
+            },
+            "noninferior_5pp": true
+          },
+          "number:far": {
+            "n": 256,
+            "mean": -0.0078125,
+            "lo": -0.04296875,
+            "hi": 0.02734375,
+            "alpha": 0.0020833333333333333,
+            "resamples": 100000,
+            "paired_outcomes": {
+              "retained_correct": 153,
+              "new_error": 5,
+              "new_correct": 3
+            },
+            "noninferior_5pp": true
+          },
+          "relation:near": {
+            "n": 256,
+            "mean": -0.0078125,
+            "lo": -0.0390625,
+            "hi": 0.01953125,
+            "alpha": 0.0020833333333333333,
+            "resamples": 100000,
+            "paired_outcomes": {
+              "retained_correct": 138,
+              "new_error": 4,
+              "new_correct": 2
+            },
+            "noninferior_5pp": true
+          },
+          "relation:far": {
+            "n": 256,
+            "mean": -0.00390625,
+            "lo": -0.02734375,
+            "hi": 0.015625,
+            "alpha": 0.0020833333333333333,
+            "resamples": 100000,
+            "paired_outcomes": {
+              "retained_correct": 138,
+              "new_error": 2,
+              "new_correct": 1
+            },
+            "noninferior_5pp": true
+          }
+        },
+        "secondary": {
+          "naturalquestions": {
+            "open_em": {
+              "n": 128,
+              "mean": 0.0,
+              "lo": 0.0,
+              "hi": 0.0,
+              "alpha": 0.004166666666666667,
+              "resamples": 100000,
+              "paired_outcomes": {
+                "retained_correct": 20,
+                "new_error": 0,
+                "new_correct": 0
+              }
+            },
+            "open_f1": {
+              "n": 128,
+              "mean": 0.005859375,
+              "lo": 0.0,
+              "hi": 0.029296875,
+              "alpha": 0.004166666666666667,
+              "resamples": 100000
+            },
+            "continuation_nll": {
+              "n": 128,
+              "mean": -0.0009673202100573043,
+              "lo": -0.0014264816562462154,
+              "hi": -0.0005099598857056112,
+              "alpha": 0.008333333333333333,
+              "resamples": 100000
+            }
+          },
+          "triviaqa": {
+            "open_em": {
+              "n": 128,
+              "mean": 0.0,
+              "lo": -0.03125,
+              "hi": 0.03125,
+              "alpha": 0.004166666666666667,
+              "resamples": 100000,
+              "paired_outcomes": {
+                "retained_correct": 43,
+                "new_error": 1,
+                "new_correct": 1
+              }
+            },
+            "open_f1": {
+              "n": 128,
+              "mean": -0.0014322916666666663,
+              "lo": -0.020833333333333332,
+              "hi": 0.01171875,
+              "alpha": 0.004166666666666667,
+              "resamples": 100000
+            },
+            "continuation_nll": {
+              "n": 128,
+              "mean": 0.00010099907967173801,
+              "lo": -0.0003622333049007333,
+              "hi": 0.0005634294941398778,
+              "alpha": 0.008333333333333333,
+              "resamples": 100000
+            }
+          }
+        },
+        "scope": "Binary main endpoints paired by independent article or fact family. Near/far are not pooled as extra units. Open/F1/continuation secondary; empirical zero widths do not establish population equality."
+      },
+      "DEFICIT-bass96__minus__RANDOM-bass96": {
+        "qa": {
+          "naturalquestions": {
+            "n": 128,
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0,
+            "alpha": 0.0020833333333333333,
+            "resamples": 100000,
+            "paired_outcomes": {
+              "retained_correct": 98,
+              "new_error": 0,
+              "new_correct": 0
+            },
+            "noninferior_5pp": true
+          },
+          "triviaqa": {
+            "n": 128,
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0,
+            "alpha": 0.0020833333333333333,
+            "resamples": 100000,
+            "paired_outcomes": {
+              "retained_correct": 102,
+              "new_error": 0,
+              "new_correct": 0
+            },
+            "noninferior_5pp": true
+          }
+        },
+        "memory": {
+          "color:near": {
+            "n": 256,
+            "mean": -0.0078125,
+            "lo": -0.03515625,
+            "hi": 0.015625,
+            "alpha": 0.0020833333333333333,
+            "resamples": 100000,
+            "paired_outcomes": {
+              "retained_correct": 148,
+              "new_error": 3,
+              "new_correct": 1
+            },
+            "noninferior_5pp": true
+          },
+          "color:far": {
+            "n": 256,
+            "mean": 0.01953125,
+            "lo": -0.0078125,
+            "hi": 0.0546875,
+            "alpha": 0.0020833333333333333,
+            "resamples": 100000,
+            "paired_outcomes": {
+              "retained_correct": 139,
+              "new_error": 1,
+              "new_correct": 6
+            },
+            "noninferior_5pp": true
+          },
+          "number:near": {
+            "n": 256,
+            "mean": 0.0,
+            "lo": -0.03125,
+            "hi": 0.03125,
+            "alpha": 0.0020833333333333333,
+            "resamples": 100000,
+            "paired_outcomes": {
+              "retained_correct": 139,
+              "new_error": 3,
+              "new_correct": 3
+            },
+            "noninferior_5pp": true
+          },
+          "number:far": {
+            "n": 256,
+            "mean": -0.0078125,
+            "lo": -0.02734375,
+            "hi": 0.0,
+            "alpha": 0.0020833333333333333,
+            "resamples": 100000,
+            "paired_outcomes": {
+              "retained_correct": 134,
+              "new_error": 2,
+              "new_correct": 0
+            },
+            "noninferior_5pp": true
+          },
+          "relation:near": {
+            "n": 256,
+            "mean": 0.00390625,
+            "lo": -0.0390625,
+            "hi": 0.046875,
+            "alpha": 0.0020833333333333333,
+            "resamples": 100000,
+            "paired_outcomes": {
+              "retained_correct": 121,
+              "new_error": 6,
+              "new_correct": 7
+            },
+            "noninferior_5pp": true
+          },
+          "relation:far": {
+            "n": 256,
+            "mean": -0.015625,
+            "lo": -0.05859375,
+            "hi": 0.0234375,
+            "alpha": 0.0020833333333333333,
+            "resamples": 100000,
+            "paired_outcomes": {
+              "retained_correct": 121,
+              "new_error": 8,
+              "new_correct": 4
+            },
+            "noninferior_5pp": false
+          }
+        },
+        "secondary": {
+          "naturalquestions": {
+            "open_em": {
+              "n": 128,
+              "mean": 0.0,
+              "lo": 0.0,
+              "hi": 0.0,
+              "alpha": 0.004166666666666667,
+              "resamples": 100000,
+              "paired_outcomes": {
+                "retained_correct": 21,
+                "new_error": 0,
+                "new_correct": 0
+              }
+            },
+            "open_f1": {
+              "n": 128,
+              "mean": 0.0,
+              "lo": 0.0,
+              "hi": 0.0,
+              "alpha": 0.004166666666666667,
+              "resamples": 100000
+            },
+            "continuation_nll": {
+              "n": 128,
+              "mean": 0.0007021551363223391,
+              "lo": 0.0002769837724303742,
+              "hi": 0.0011207358465817503,
+              "alpha": 0.008333333333333333,
+              "resamples": 100000
+            }
+          },
+          "triviaqa": {
+            "open_em": {
+              "n": 128,
+              "mean": 0.0,
+              "lo": 0.0,
+              "hi": 0.0,
+              "alpha": 0.004166666666666667,
+              "resamples": 100000,
+              "paired_outcomes": {
+                "retained_correct": 45,
+                "new_error": 0,
+                "new_correct": 0
+              }
+            },
+            "open_f1": {
+              "n": 128,
+              "mean": 0.0,
+              "lo": 0.0,
+              "hi": 0.0,
+              "alpha": 0.004166666666666667,
+              "resamples": 100000
+            },
+            "continuation_nll": {
+              "n": 128,
+              "mean": 6.456771236289585e-05,
+              "lo": -0.00032800325069300704,
+              "hi": 0.0004483109059641936,
+              "alpha": 0.008333333333333333,
+              "resamples": 100000
+            }
+          }
+        },
+        "scope": "Binary main endpoints paired by independent article or fact family. Near/far are not pooled as extra units. Open/F1/continuation secondary; empirical zero widths do not establish population equality."
+      },
+      "DEFICIT-full96__minus__RANDOM-full96": {
+        "qa": {
+          "naturalquestions": {
+            "n": 128,
+            "mean": 0.0078125,
+            "lo": 0.0,
+            "hi": 0.0390625,
+            "alpha": 0.0020833333333333333,
+            "resamples": 100000,
+            "paired_outcomes": {
+              "retained_correct": 99,
+              "new_error": 0,
+              "new_correct": 1
+            },
+            "noninferior_5pp": true
+          },
+          "triviaqa": {
+            "n": 128,
+            "mean": 0.0,
+            "lo": 0.0,
+            "hi": 0.0,
+            "alpha": 0.0020833333333333333,
+            "resamples": 100000,
+            "paired_outcomes": {
+              "retained_correct": 101,
+              "new_error": 0,
+              "new_correct": 0
+            },
+            "noninferior_5pp": true
+          }
+        },
+        "memory": {
+          "color:near": {
+            "n": 256,
+            "mean": 0.015625,
+            "lo": -0.02734375,
+            "hi": 0.0625,
+            "alpha": 0.0020833333333333333,
+            "resamples": 100000,
+            "paired_outcomes": {
+              "retained_correct": 150,
+              "new_error": 5,
+              "new_correct": 9
+            },
+            "noninferior_5pp": true
+          },
+          "color:far": {
+            "n": 256,
+            "mean": 0.0,
+            "lo": -0.03515625,
+            "hi": 0.03515625,
+            "alpha": 0.0020833333333333333,
+            "resamples": 100000,
+            "paired_outcomes": {
+              "retained_correct": 146,
+              "new_error": 4,
+              "new_correct": 4
+            },
+            "noninferior_5pp": true
+          },
+          "number:near": {
+            "n": 256,
+            "mean": 0.00390625,
+            "lo": -0.02734375,
+            "hi": 0.03515625,
+            "alpha": 0.0020833333333333333,
+            "resamples": 100000,
+            "paired_outcomes": {
+              "retained_correct": 139,
+              "new_error": 3,
+              "new_correct": 4
+            },
+            "noninferior_5pp": true
+          },
+          "number:far": {
+            "n": 256,
+            "mean": -0.01953125,
+            "lo": -0.05078125,
+            "hi": 0.0,
+            "alpha": 0.0020833333333333333,
+            "resamples": 100000,
+            "paired_outcomes": {
+              "retained_correct": 135,
+              "new_error": 5,
+              "new_correct": 0
+            },
+            "noninferior_5pp": false
+          },
+          "relation:near": {
+            "n": 256,
+            "mean": -0.015625,
+            "lo": -0.06640625,
+            "hi": 0.03515625,
+            "alpha": 0.0020833333333333333,
+            "resamples": 100000,
+            "paired_outcomes": {
+              "retained_correct": 127,
+              "new_error": 11,
+              "new_correct": 7
+            },
+            "noninferior_5pp": false
+          },
+          "relation:far": {
+            "n": 256,
+            "mean": -0.02734375,
+            "lo": -0.07421875,
+            "hi": 0.015625,
+            "alpha": 0.0020833333333333333,
+            "resamples": 100000,
+            "paired_outcomes": {
+              "retained_correct": 128,
+              "new_error": 10,
+              "new_correct": 3
+            },
+            "noninferior_5pp": false
+          }
+        },
+        "secondary": {
+          "naturalquestions": {
+            "open_em": {
+              "n": 128,
+              "mean": 0.0,
+              "lo": 0.0,
+              "hi": 0.0,
+              "alpha": 0.004166666666666667,
+              "resamples": 100000,
+              "paired_outcomes": {
+                "retained_correct": 19,
+                "new_error": 0,
+                "new_correct": 0
+              }
+            },
+            "open_f1": {
+              "n": 128,
+              "mean": 0.0,
+              "lo": 0.0,
+              "hi": 0.0,
+              "alpha": 0.004166666666666667,
+              "resamples": 100000
+            },
+            "continuation_nll": {
+              "n": 128,
+              "mean": 0.004257702326970753,
+              "lo": 0.003163364185472407,
+              "hi": 0.005379654086544613,
+              "alpha": 0.008333333333333333,
+              "resamples": 100000
+            }
+          },
+          "triviaqa": {
+            "open_em": {
+              "n": 128,
+              "mean": 0.0078125,
+              "lo": 0.0,
+              "hi": 0.0390625,
+              "alpha": 0.004166666666666667,
+              "resamples": 100000,
+              "paired_outcomes": {
+                "retained_correct": 45,
+                "new_error": 0,
+                "new_correct": 1
+              }
+            },
+            "open_f1": {
+              "n": 128,
+              "mean": 0.0007812499999999998,
+              "lo": -0.015625,
+              "hi": 0.01953125,
+              "alpha": 0.004166666666666667,
+              "resamples": 100000
+            },
+            "continuation_nll": {
+              "n": 128,
+              "mean": 0.00010046186873751946,
+              "lo": -0.0003577161099896358,
+              "hi": 0.0005535691101178632,
+              "alpha": 0.008333333333333333,
+              "resamples": 100000
+            }
+          }
+        },
+        "scope": "Binary main endpoints paired by independent article or fact family. Near/far are not pooled as extra units. Open/F1/continuation secondary; empirical zero widths do not establish population equality."
+      }
+    },
+    "large_pool_reference": {
+      "RANDOM-native96__minus__P12BAL": {
+        "qa": {
+          "naturalquestions": {
+            "n": 128,
+            "mean": 0.0078125,
+            "lo": -0.0625,
+            "hi": 0.078125,
+            "alpha": 0.003125,
+            "resamples": 100000,
+            "paired_outcomes": {
+              "retained_correct": 93,
+              "new_error": 4,
+              "new_correct": 5
+            },
+            "noninferior_5pp": false
+          },
+          "triviaqa": {
+            "n": 128,
+            "mean": 0.015625,
+            "lo": 0.0,
+            "hi": 0.0546875,
+            "alpha": 0.003125,
+            "resamples": 100000,
+            "paired_outcomes": {
+              "retained_correct": 100,
+              "new_error": 0,
+              "new_correct": 2
+            },
+            "noninferior_5pp": true
+          }
+        },
+        "memory": {
+          "color:near": {
+            "n": 256,
+            "mean": -0.0234375,
+            "lo": -0.1015625,
+            "hi": 0.0546875,
+            "alpha": 0.003125,
+            "resamples": 100000,
+            "paired_outcomes": {
+              "retained_correct": 133,
+              "new_error": 26,
+              "new_correct": 20
+            },
+            "noninferior_5pp": false
+          },
+          "color:far": {
+            "n": 256,
+            "mean": -0.03125,
+            "lo": -0.11328125,
+            "hi": 0.05078125,
+            "alpha": 0.003125,
+            "resamples": 100000,
+            "paired_outcomes": {
+              "retained_correct": 130,
+              "new_error": 29,
+              "new_correct": 21
+            },
+            "noninferior_5pp": false
+          },
+          "number:near": {
+            "n": 256,
+            "mean": 0.05859375,
+            "lo": -0.01953125,
+            "hi": 0.13671875,
+            "alpha": 0.003125,
+            "resamples": 100000,
+            "paired_outcomes": {
+              "retained_correct": 130,
+              "new_error": 15,
+              "new_correct": 30
+            },
+            "noninferior_5pp": true
+          },
+          "number:far": {
+            "n": 256,
+            "mean": 0.03125,
+            "lo": -0.0390625,
+            "hi": 0.1015625,
+            "alpha": 0.003125,
+            "resamples": 100000,
+            "paired_outcomes": {
+              "retained_correct": 136,
+              "new_error": 14,
+              "new_correct": 22
+            },
+            "noninferior_5pp": true
+          },
+          "relation:near": {
+            "n": 256,
+            "mean": -0.0625,
+            "lo": -0.1484375,
+            "hi": 0.01953125,
+            "alpha": 0.003125,
+            "resamples": 100000,
+            "paired_outcomes": {
+              "retained_correct": 123,
+              "new_error": 35,
+              "new_correct": 19
+            },
+            "noninferior_5pp": false
+          },
+          "relation:far": {
+            "n": 256,
+            "mean": -0.09765625,
+            "lo": -0.17578125,
+            "hi": -0.0234375,
+            "alpha": 0.003125,
+            "resamples": 100000,
+            "paired_outcomes": {
+              "retained_correct": 130,
+              "new_error": 35,
+              "new_correct": 10
+            },
+            "noninferior_5pp": false
+          }
+        },
+        "secondary": {
+          "naturalquestions": {
+            "open_em": {
+              "n": 128,
+              "mean": 0.015625,
+              "lo": -0.046875,
+              "hi": 0.0859375,
+              "alpha": 0.003125,
+              "resamples": 100000,
+              "paired_outcomes": {
+                "retained_correct": 15,
+                "new_error": 3,
+                "new_correct": 5
+              }
+            },
+            "open_f1": {
+              "n": 128,
+              "mean": 0.008205574807137307,
+              "lo": -0.06834519555558373,
+              "hi": 0.0837565927995612,
+              "alpha": 0.003125,
+              "resamples": 100000
+            },
+            "continuation_nll": {
+              "n": 128,
+              "mean": -0.07924992315206797,
+              "lo": -0.09626198584613858,
+              "hi": -0.06276444067981464,
+              "alpha": 0.003125,
+              "resamples": 100000
+            }
+          },
+          "triviaqa": {
+            "open_em": {
+              "n": 128,
+              "mean": -0.0234375,
+              "lo": -0.1015625,
+              "hi": 0.0546875,
+              "alpha": 0.003125,
+              "resamples": 100000,
+              "paired_outcomes": {
+                "retained_correct": 40,
+                "new_error": 7,
+                "new_correct": 4
+              }
+            },
+            "open_f1": {
+              "n": 128,
+              "mean": -0.012413194444444445,
+              "lo": -0.0851888699001736,
+              "hi": 0.057747531467013384,
+              "alpha": 0.003125,
+              "resamples": 100000
+            },
+            "continuation_nll": {
+              "n": 128,
+              "mean": 0.004307517357088407,
+              "lo": -0.006857662270747453,
+              "hi": 0.015264058168187135,
+              "alpha": 0.003125,
+              "resamples": 100000
+            }
+          }
+        },
+        "scope": "Binary main endpoints paired by independent article or fact family. Near/far are not pooled as extra units. Open/F1/continuation secondary; empirical zero widths do not establish population equality."
+      },
+      "DEFICIT-native96__minus__P12BAL": {
+        "qa": {
+          "naturalquestions": {
+            "n": 128,
+            "mean": 0.0078125,
+            "lo": -0.0625,
+            "hi": 0.078125,
+            "alpha": 0.003125,
+            "resamples": 100000,
+            "paired_outcomes": {
+              "retained_correct": 93,
+              "new_error": 4,
+              "new_correct": 5
+            },
+            "noninferior_5pp": false
+          },
+          "triviaqa": {
+            "n": 128,
+            "mean": 0.0078125,
+            "lo": -0.03125,
+            "hi": 0.0546875,
+            "alpha": 0.003125,
+            "resamples": 100000,
+            "paired_outcomes": {
+              "retained_correct": 99,
+              "new_error": 1,
+              "new_correct": 2
+            },
+            "noninferior_5pp": true
+          }
+        },
+        "memory": {
+          "color:near": {
+            "n": 256,
+            "mean": -0.02734375,
+            "lo": -0.109375,
+            "hi": 0.0546875,
+            "alpha": 0.003125,
+            "resamples": 100000,
+            "paired_outcomes": {
+              "retained_correct": 131,
+              "new_error": 28,
+              "new_correct": 21
+            },
+            "noninferior_5pp": false
+          },
+          "color:far": {
+            "n": 256,
+            "mean": -0.03515625,
+            "lo": -0.1171875,
+            "hi": 0.046875,
+            "alpha": 0.003125,
+            "resamples": 100000,
+            "paired_outcomes": {
+              "retained_correct": 130,
+              "new_error": 29,
+              "new_correct": 20
+            },
+            "noninferior_5pp": false
+          },
+          "number:near": {
+            "n": 256,
+            "mean": 0.05859375,
+            "lo": -0.01953125,
+            "hi": 0.13671875,
+            "alpha": 0.003125,
+            "resamples": 100000,
+            "paired_outcomes": {
+              "retained_correct": 129,
+              "new_error": 16,
+              "new_correct": 31
+            },
+            "noninferior_5pp": true
+          },
+          "number:far": {
+            "n": 256,
+            "mean": 0.0234375,
+            "lo": -0.04296875,
+            "hi": 0.08984375,
+            "alpha": 0.003125,
+            "resamples": 100000,
+            "paired_outcomes": {
+              "retained_correct": 136,
+              "new_error": 14,
+              "new_correct": 20
+            },
+            "noninferior_5pp": true
+          },
+          "relation:near": {
+            "n": 256,
+            "mean": -0.0703125,
+            "lo": -0.15234375,
+            "hi": 0.01171875,
+            "alpha": 0.003125,
+            "resamples": 100000,
+            "paired_outcomes": {
+              "retained_correct": 124,
+              "new_error": 34,
+              "new_correct": 16
+            },
+            "noninferior_5pp": false
+          },
+          "relation:far": {
+            "n": 256,
+            "mean": -0.1015625,
+            "lo": -0.1796875,
+            "hi": -0.02734375,
+            "alpha": 0.003125,
+            "resamples": 100000,
+            "paired_outcomes": {
+              "retained_correct": 130,
+              "new_error": 35,
+              "new_correct": 9
+            },
+            "noninferior_5pp": false
+          }
+        },
+        "secondary": {
+          "naturalquestions": {
+            "open_em": {
+              "n": 128,
+              "mean": 0.015625,
+              "lo": -0.046875,
+              "hi": 0.0859375,
+              "alpha": 0.003125,
+              "resamples": 100000,
+              "paired_outcomes": {
+                "retained_correct": 15,
+                "new_error": 3,
+                "new_correct": 5
+              }
+            },
+            "open_f1": {
+              "n": 128,
+              "mean": 0.014064949807137307,
+              "lo": -0.0638769988895111,
+              "hi": 0.09205906171329732,
+              "alpha": 0.003125,
+              "resamples": 100000
+            },
+            "continuation_nll": {
+              "n": 128,
+              "mean": -0.08021724336212527,
+              "lo": -0.09749781717086907,
+              "hi": -0.06332700602631666,
+              "alpha": 0.003125,
+              "resamples": 100000
+            }
+          },
+          "triviaqa": {
+            "open_em": {
+              "n": 128,
+              "mean": -0.0234375,
+              "lo": -0.1015625,
+              "hi": 0.0546875,
+              "alpha": 0.003125,
+              "resamples": 100000,
+              "paired_outcomes": {
+                "retained_correct": 40,
+                "new_error": 7,
+                "new_correct": 4
+              }
+            },
+            "open_f1": {
+              "n": 128,
+              "mean": -0.013845486111111112,
+              "lo": -0.08623053656684027,
+              "hi": 0.051909722222222225,
+              "alpha": 0.003125,
+              "resamples": 100000
+            },
+            "continuation_nll": {
+              "n": 128,
+              "mean": 0.004408516436760145,
+              "lo": -0.006749076284479253,
+              "hi": 0.015086751689185721,
+              "alpha": 0.003125,
+              "resamples": 100000
+            }
+          }
+        },
+        "scope": "Binary main endpoints paired by independent article or fact family. Near/far are not pooled as extra units. Open/F1/continuation secondary; empirical zero widths do not establish population equality."
+      }
+    }
+  },
+  "scope": "Phase13 supplementary confirmation, never repairs or selects Phase12 primary endpoints. Frozen .75 selection and680 training endpoints only. No new full-model-equivalence claim."
+}

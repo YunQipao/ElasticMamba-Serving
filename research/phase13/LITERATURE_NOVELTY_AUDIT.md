@@ -1,0 +1,28 @@
+# Phase13 literature and mechanism audit
+
+Checked primary papers, version pages and available author code on2026-12-12. This stage is an empirical comparison plus bounded baseline exploration. No new pruning, rotation, KD, replay, interpolation or shared-prefix algorithm is claimed.
+
+| Work / checked version | Mechanism relevant here | Consequence for this study |
+|---|---|---|
+|[GHOST, ICML2026](https://proceedings.mlr.press/v306/menezes26a.html); arXiv2602.11408v1; author repo|Forward-only output-aware state-coordinate selection and truncation|Native physical slicing is prior art. LocalGHOST2-statistic and historical spectral initializers retain mechanism-adaptation labels. No complete-author-suite reproduction claim.|
+|[BASS/SPAR, v2,2026-11-08](https://arxiv.org/html/2610.36617v2)|Orthonormal balanced write/read subspace, protected rank allocation;§5.2 explicitly leaves recovery folding/kernel fusion as extensions|Our inherited orthonormal basis is this mechanism, with2,048 rather than4,096 calibration tokens. Native recovery and full-row controls are an empirical comparison, not invention of balanced reduction. Current verified version usesSPAR/SPAR-R terminology; historicalHARP naming is not a separately reproduced baseline.|
+|[Quamba2, ICML2025](https://proceedings.mlr.press/v267/chiang25a.html)|Quantized recurrence inputs/couplings and hardware-aware deployment across bit widths|Active quantization is a strong separate precision/lifecycle reference. OurFP32 state points do not dominate every low-precisionFull setup.|
+|[Model Soups, ICML2022](https://proceedings.mlr.press/v162/wortsman22a.html)|Average compatible fine-tuned weights without inference ensembling|B/C/Conv parameter interpolation is a standard baseline. Need same physical coordinates and a separate selection/confirmation split.|
+|[WiSE-FT, v3,2022-06-21](https://arxiv.org/html/2109.01903v3)|Weight-space interpolation between compatible endpoints; appendix pseudocode and author`_merge` implementation checked|Two already adapted endpoints here are a mechanism adaptation, not the original zero-shot vision experiment or a new merge algorithm.|
+|[LESS, ICML2024/v3](https://arxiv.org/html/2402.04333v3)|Warmup LoRA, projected optimizer-aware gradient features, validation influence matching and selected-data training|Our task-deficit sampling is a cheaper ordinary baseline, not a fullLESS reproduction. Without a new predictive/mechanistic advantage no gradient datastore is developed.|
+|[Distill and Replay, COLING2020](https://aclanthology.org/2020.coling-main.318.pdf)|Distillation plus experience replay for continual language learning|SharedFull/compressed recovery gains may be training effects, not compression-specific learning.|
+|[PCGrad, NeurIPS2020](https://arxiv.org/html/2001.06782)|Project conflicting task gradients, with stated optimization conditions|A negative cosine alone does not prove destructive capacity conflict. Retain standardPCGrad as conditional/UNTESTED unless a stable new clue justifies its cost.|
+|[Recall with Reasoning, EMNLP2025](https://aclanthology.org/2025.emnlp-main.235.pdf)|Teacher-derived summarization/recall supervision for long-contextMamba|Memory-oriented fine-tuning is not new. We neither reproduce its larger instruction setup nor inject an uncharged summary at inference.|
+|[HELMET, v3,2025-03-06](https://arxiv.org/html/2410.02694)|Application-diverse and base-model-aware controlled evaluation; weak synthetic-to-natural proxy correlation|Keep rank, open generation, exact recall and continuation separate. No cross-genre headline from twoWikipedia sources.|
+|[CompreSSM, v4](https://arxiv.org/abs/2510.02823)|In-training state reduction rather than simply starting with a small state|Direct prior art for learning compressibility; not a claim that ordinaryGHOST+KD is novel.|
+|[Boa, v1](https://arxiv.org/abs/2610.33006)|DistilledSSM context encoder conditioning a frozen targetLLM|Adjacent context-compression precedent, different architecture/lifecycle from adapting a pretrained pureMamba's own recurrent state. Do not describe all state distillation as unexplored.|
+
+## Author-code reads and scope
+
+AuthorWiSE-FT code checks keys and interpolates weights; Model Soups' original formulation averages fine-tuned endpoints from a shared pretrained model. LESS' released workflow constructs gradient representations, matches validation influence and selects data before training. GHOST's current repository includes dedicated GHOST/GHOST2 compressors and grouped model adapters. Relevant file blobSHA values are preserved in`receipts/literature-code-reads.json`; code inspection does not imply that these complete pipelines ran locally.
+
+The frozen localBASS andGHOST2 implementations keep inherited provenance, licenses and calibration hashes. No historical implementation or old environment is changed. We checked current version pages rather than treating search-snippet terminology as a new formal release.
+
+## Novelty decisions
+
+Parameter interpolation, exact offline teacher-logit caching, length-aware batching and task-gap sampling are established efficiency/recovery techniques. A successful low-cost implementation is useful auxiliary evidence; it is not by itself a second compression algorithm. Cross-seed, cross-scale capacity-specific conflict and a method beyond interpolation/replay/standard optimization would be needed for an independent second paper. This threshold is not met merely by running more experiments. MainA's contribution is controlled matched-training evidence, honest endpoint boundaries and exact-checkpoint execution accounting.

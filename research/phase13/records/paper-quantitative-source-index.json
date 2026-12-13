@@ -1,0 +1,137 @@
+{
+  "sections": {
+    "abstract_and_quality_tables": [
+      {
+        "path": "research/phase12/records/article-quality-confirmation.json",
+        "sha256": "a2ba71c817452599e5d68e14486ffdad26a207fa4dd3e0f21bfe429067a7dc95"
+      },
+      {
+        "path": "research/phase13/records/frozen-quality-endpoint-points.json",
+        "sha256": "d086c006e6d34c5aed5009be0c72e18ec9ffd94d9f57f523ec27b92a87d7ea63"
+      },
+      {
+        "path": "research/phase13/records/frozen-endpoint-ledger.json",
+        "sha256": "035f9416af9d722401b10f2205c52b7e2afd6a95c35df0d6f04941e38d1eb055"
+      }
+    ],
+    "training_scope_and_budget": [
+      {
+        "path": "research/phase12/records/second-seed-training-costs.json",
+        "sha256": "ddbded9a30571f51b40d527f911b08dc5a9150060b6c93910e035264bb8adf6b"
+      },
+      {
+        "path": "research/phase12/receipts/rotated-baseline-mechanism.json",
+        "sha256": "d62c3f308b20948a2c22c5b43c2a7f0f11b124a9d36f7f047f53290bfd60d659"
+      }
+    ],
+    "source_isolation": [
+      {
+        "path": "research/phase12/receipts/source-validated-all-history-overlap.json",
+        "sha256": "65bde74384e5319429ea8f14f28d38f0ee00c6427bd84d5a012a95f01d1d4e07"
+      },
+      {
+        "path": "research/phase12/receipts/approved-complete-compiler-512.json",
+        "sha256": "3eed6272cae7839dfb65a1d39a1b3d7bef002b4d5e68c97692815f641a902033"
+      },
+      {
+        "path": "research/phase12/ARTICLE_LEVEL_BLIND_EVALUATION.md",
+        "sha256": "c1be7f81cb455e6309949462cb56b6c6fb0cc1d477203dcc30d50f73296f4ac5"
+      }
+    ],
+    "resident_execution_and_cold_cost": [
+      {
+        "path": "research/phase12/records/performance-confirmation.json",
+        "sha256": "9d302f89430607fd3edffd601302b06bfc419ed5fc049daa74195d84d9c265b2"
+      },
+      {
+        "path": "research/phase12/PERFORMANCE_CONFIRMATION.md",
+        "sha256": "038b6f64c5fc894af3cf66085631db3eeaab9a0097522acb35a3f09e089e6ca4"
+      }
+    ],
+    "memory_recovery_and_replay_cost": [
+      {
+        "path": "research/phase12/records/complete-answer-memory-confirmation.json",
+        "sha256": "a8b59fc2a883d6df4c0be700f672d7b6bf1b3368835821babff9c02832129d8a"
+      },
+      {
+        "path": "research/phase12/records/balanced-replay-training-costs.json",
+        "sha256": "7cd69b71cf4e62e1dc22616ebaba5e6c5cce1e07a3f0c852dac6950e43ec7e2d"
+      },
+      {
+        "path": "research/phase12/records/balanced-replay-secondary-quality.json",
+        "sha256": "54215014c50708a120aa517207be92467b19381fb468b5b7bc10ae4dc7387793"
+      }
+    ],
+    "language_and_gradient_diagnostics": [
+      {
+        "path": "research/phase12/records/historical-diagnostics.json",
+        "sha256": "07dbbccaac1a9847c58153b008bdedcabe2a029ff9da5412e00aeabee151410d"
+      },
+      {
+        "path": "research/phase12/records/development-curves.json",
+        "sha256": "dc5969574bee32d68eb7a6dc692753fc2d01c9b5533d087ae1ea5a12a4d5956a"
+      },
+      {
+        "path": "research/phase12/records/actual-objective-gradient-summary.json",
+        "sha256": "84fb11ea5e734d460f7bb1b5384e9064b472c95b2be064bb01b1b79c59a00894"
+      },
+      {
+        "path": "research/phase12/records/development-gradient-summary.json",
+        "sha256": "33c9c7ec2a2d977d2225298e10085d501c77c472c8b5f04c8c4d2aecedb3a46c"
+      }
+    ],
+    "shared_training_appendix": [
+      {
+        "path": "research/phase11/records/shared-training-summary.json",
+        "sha256": "07ca6452a1d13da525b27a39ad1d2437692b3235bb6714a4526b6ee8ce76ccb0"
+      }
+    ],
+    "query_lifecycle_appendix": [
+      {
+        "path": "research/phase13/records/historical-query-lifecycle.json",
+        "sha256": "42ff67b54e307f45c125c1a388bebb6e98f862202e0d3cea7e97a549e2c3f9aa"
+      }
+    ],
+    "process_accounting_and_reserve_miss": [
+      {
+        "path": "research/phase12/records/process-costs-final.json",
+        "sha256": "8af364ab193fdd1e9fc02d948e4e913d56a154ca477cc48f281668dbc55f9726"
+      },
+      {
+        "path": "research/phase12/receipts/admission-margin-deviation.json",
+        "sha256": "b9fecb174b24666e165dc0792d167b4594d864f619718bef59d54cce0ab321a2"
+      }
+    ],
+    "bounded_phase13_auxiliary_appendix": [
+      {
+        "path": "research/phase13/records/supplementary-confirmation.json",
+        "sha256": "99e38bc07596f33cb6c9fbd041bbbe690547081a1f0391d0f6604031a9ecf3bb"
+      },
+      {
+        "path": "research/phase13/records/replay-cost-accounting.json",
+        "sha256": "10a2dd0d987d8290dd637db4f57da669240bb441c961364475f7f155da9cb373"
+      },
+      {
+        "path": "research/phase13/receipts/interpolation-single-runtime.json",
+        "sha256": "de75c4a199d2e4372d0c4b6f98b7b7e943b54b2f486cf0db681fa05973bd732c"
+      },
+      {
+        "path": "research/phase13/receipts/cache-cost-trajectory.json",
+        "sha256": "37c6bd432ae2378c94c05fc15ca17d28d2472de6b6055ac37c024ae72a0b5470"
+      },
+      {
+        "path": "research/phase13/receipts/final-origin-integrity.json",
+        "sha256": "3c86f9626463a90fc0c12748a87b3c27cd1ec929d4f95c27f202e7ee7a130967"
+      },
+      {
+        "path": "research/phase13/receipts/interpolation-selection.json",
+        "sha256": "ae9a6817f2b0959bcdb3fe13f8e453a3dbc7383791b3360f1274d4bba094a1c1"
+      },
+      {
+        "path": "research/phase13/receipts/fresh-benchmark.json",
+        "sha256": "f610d21af1d28e5cd8475a125df7194376f819b65705df598dbcb16d7f7edb29"
+      }
+    ]
+  },
+  "scope": "Core manuscript quantitative claims map to these frozen numeric/report sources. Historical numbers are not recomputed or replaced by Phase13 auxiliary endpoints."
+}

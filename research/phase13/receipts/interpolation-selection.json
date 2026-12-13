@@ -1,0 +1,129 @@
+{
+  "selected_alpha": 0.75,
+  "eligible_interior_alphas": [
+    0.25,
+    0.5,
+    0.75
+  ],
+  "development": {
+    "0.0": {
+      "qa": {
+        "naturalquestions": 0.71875,
+        "triviaqa": 0.71875
+      },
+      "qa_macro": 0.71875,
+      "continuation_nll": 1.8025754129023426,
+      "memory": {
+        "color:far": 0.4375,
+        "color:near": 0.4375,
+        "number:far": 0.375,
+        "number:near": 0.3125,
+        "relation:far": 0.375,
+        "relation:near": 0.3125
+      },
+      "memory_macro": 0.375
+    },
+    "0.25": {
+      "qa": {
+        "naturalquestions": 0.71875,
+        "triviaqa": 0.71875
+      },
+      "qa_macro": 0.71875,
+      "continuation_nll": 1.8053642962748202,
+      "memory": {
+        "color:far": 0.5,
+        "color:near": 0.4375,
+        "number:far": 0.4375,
+        "number:near": 0.34375,
+        "relation:far": 0.40625,
+        "relation:near": 0.3125
+      },
+      "memory_macro": 0.40625,
+      "selection_checks": {
+        "macro_qa": true,
+        "each_source_qa": true,
+        "continuation": true,
+        "memory_increment": true
+      }
+    },
+    "0.5": {
+      "qa": {
+        "naturalquestions": 0.71875,
+        "triviaqa": 0.71875
+      },
+      "qa_macro": 0.71875,
+      "continuation_nll": 1.8142194406515046,
+      "memory": {
+        "color:far": 0.5625,
+        "color:near": 0.5,
+        "number:far": 0.40625,
+        "number:near": 0.4375,
+        "relation:far": 0.53125,
+        "relation:near": 0.34375
+      },
+      "memory_macro": 0.4635416666666667,
+      "selection_checks": {
+        "macro_qa": true,
+        "each_source_qa": true,
+        "continuation": true,
+        "memory_increment": true
+      }
+    },
+    "0.75": {
+      "qa": {
+        "naturalquestions": 0.71875,
+        "triviaqa": 0.71875
+      },
+      "qa_macro": 0.71875,
+      "continuation_nll": 1.8324039077895122,
+      "memory": {
+        "color:far": 0.53125,
+        "color:near": 0.53125,
+        "number:far": 0.53125,
+        "number:near": 0.53125,
+        "relation:far": 0.5625,
+        "relation:near": 0.4375
+      },
+      "memory_macro": 0.5208333333333334,
+      "selection_checks": {
+        "macro_qa": true,
+        "each_source_qa": true,
+        "continuation": true,
+        "memory_increment": true
+      }
+    },
+    "1.0": {
+      "qa": {
+        "naturalquestions": 0.71875,
+        "triviaqa": 0.71875
+      },
+      "qa_macro": 0.71875,
+      "continuation_nll": 1.8523006809967226,
+      "memory": {
+        "color:far": 0.625,
+        "color:near": 0.59375,
+        "number:far": 0.625,
+        "number:near": 0.625,
+        "relation:far": 0.59375,
+        "relation:near": 0.53125
+      },
+      "memory_macro": 0.5989583333333334
+    }
+  },
+  "global_best_memory_alpha": 1.0,
+  "selection_policy": "Predeclared interior eligibility and highest memory, tie smaller alpha. No confirmation results accessed. An endpoint may still dominate the selected interior.",
+  "input_sha256": {
+    "interpolation/interpolation-a000.json": "cba4d133807de5510ae6d0de7199e2f534d163148e1f963dd3cdd6b33d8631d9",
+    "interpolation/interpolation-a025.json": "047d6b0649af9f5836bf0eb59aee30b846ce9cf79bed94ebc47ca0cec91d7f61",
+    "interpolation/interpolation-a050.json": "31795295b376aaeb1045142a554f446702953e036522fca6f02f44220da73624",
+    "interpolation/interpolation-a075.json": "c2fdd309f4d2e4a5d1e155491e69ea33fc6f9753d845726267b5e4f6d41f7a41",
+    "interpolation/interpolation-a100.json": "57a516bcc739b0cf0b38a1fbb67223cdc486a29fabef23f1f16654f5cb5ca57d"
+  },
+  "checkpoint_sha256": {
+    "0.0": "0a4d1f2997e1647b74d51e73aafc362004607e38b395bc30e86478650175f37f",
+    "0.25": "bd727933507ed58c1635fed48472d4f64b7653891de031fdb6552fcf39b222b3",
+    "0.5": "b489bf0f801780a51675c196efcaf3089bf6820408cfda434a5a496754ae244a",
+    "0.75": "1a85b4b70bfd0a81e1ec06688cfabe2b8045b13a8b96a4b40fb3506f081503d6",
+    "1.0": "4751472cafab6db1af6a12365f9c4613896f03dfda3c29ca26098474cd8f785c"
+  }
+}

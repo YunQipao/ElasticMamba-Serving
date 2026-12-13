@@ -1,0 +1,19 @@
+{
+  "unit_tests_passed": 29,
+  "unit_test_failures": 0,
+  "test_environment": {
+    "python": "3.9",
+    "torch": "2.8.0",
+    "numpy": "1.26.4",
+    "device": "CPU"
+  },
+  "critical_frozen_source_checks": 42,
+  "all_pass": true,
+  "manuscript_markdown_sha256": "09912fff5c5feafff777ee63125390f1dd5558782569bf3bc064dfff099afe3f",
+  "review_pdf_sha256": "3bc13303d6ae04c2fe6c5e5889b8f79b712ba7e55931d679e9b239eae027bab1",
+  "review_pdf_pages": 18,
+  "all_final_pages_rendered_and_visually_inspected": true,
+  "figure_visual_inspection": "Four new generated figures and two inherited manuscript figures inspected; no clipping, overlapping text, broken tables or missing glyphs",
+  "main_figures_regenerated_byte_identical": 3,
+  "scope": "Meaningful implementation/accounting tests, static integrity and author-review layout checks. This does not add task samples, change thresholds or certify a venue template."
+}

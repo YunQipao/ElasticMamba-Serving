@@ -1,0 +1,895 @@
+{
+  "training": {
+    "DEFICIT-bass96": {
+      "policy": "DEFICIT",
+      "layout": "bass96",
+      "seed": 13107,
+      "step": 680,
+      "checkpoint_sha256": "67aa4f599c1c5463dcd0aa65efc48c85fe74bd30b76462cea2aeeaad1c7adb73",
+      "schedule_sha256": "9572d2dd0b2f488b40405e95f4bef1d2d549b738b6f596231357a196516fb8a4",
+      "allocation_sha256": "4b296c7bae05a0a0e955e85ecfebaac3e61f151a39a74a1d39c32f24c783ee67",
+      "order_sha256": "58fd90472959ff3febc7b6c9a10709bdd85b27c87d072ad69b1e9bcd5ec7b9a8",
+      "source_numeric_sha256": "a27a631eeeabc7cc956a155f353648df6dde1f36b5338207026094e0040344e3",
+      "counts": {
+        "supervised": 263243,
+        "actual_input_positions": 1419587,
+        "student_padded_positions": 1506670,
+        "student_forwards": 2720,
+        "uncached_teacher_padded_positions": 1506670,
+        "uncached_teacher_forwards": 2720,
+        "shared_language": 248370,
+        "natural_teacher_padded_positions": 403676,
+        "natural_teacher_forwards": 680,
+        "retention:number": 4490,
+        "retention:color": 4056,
+        "retention:relation": 4204,
+        "squad:reconstruction": 680,
+        "squad:qa": 763,
+        "squad:continuation": 680
+      },
+      "cache": {
+        "actual": {
+          "hits": 6634
+        },
+        "cold_equivalent": {
+          "teacher_positions": 58768,
+          "teacher_forwards": 370,
+          "cached_values": 566
+        },
+        "teacher_s": 0.0,
+        "read_s": 19.195110376924276,
+        "write_s": 0.0,
+        "unique_keys": 370,
+        "unique_cache_bytes_used": 114653822,
+        "namespace": "c9d260beca32e2fcbb3008fcdca4b67a8ac03456c170dfd16e233247abb3bba0",
+        "scope": "Exact FP32 full-vocabulary supervised-position cache. Cold-equivalent includes each unique memory input once per arm; actual shared-cache construction/read costs separately charged."
+      },
+      "cache_gate": {
+        "passed": true,
+        "teacher_logp": {
+          "max_abs": 0.000278472900390625,
+          "relative_l2": 1.1267148488490334e-06,
+          "allclose": true
+        },
+        "student_gradient": {
+          "max_abs": 3.0547380447387695e-07,
+          "relative_l2": 6.905245503294375e-07,
+          "allclose": true
+        },
+        "loss_fresh": 1.8432766199111938,
+        "loss_cached": 1.8432766199111938,
+        "target_positions": 8,
+        "valid_rows": 4,
+        "fresh_teacher_positions": 528,
+        "fresh_teacher_forwards": 1,
+        "fresh_teacher_s": 0.5331302527338266
+      },
+      "teacher_actual_positions_including_gate": 404204,
+      "teacher_cold_equivalent_positions_including_gate": 462972,
+      "teacher_cold_to_ordinary_B680_ratio": 1.013156512605042,
+      "teacher_actual_forwards_including_gate": 681,
+      "teacher_cold_forwards_including_gate": 1051,
+      "student_validation_extra_padded_positions": 1056,
+      "student_validation_extra_forward_backward_pairs": 2,
+      "student_s": 1072.3208521949127,
+      "natural_teacher_s": 70.08211557101458,
+      "fresh_memory_teacher_s": 0,
+      "training_loop_s": 1203.6840045331046,
+      "wall_s": 1209.4628185881302,
+      "trainable_parameters": 9483264,
+      "peak_training_bytes": 9926891520,
+      "pretraining_peak_bytes": 7354675200,
+      "minimum_observed_free_MiB": 24894.0,
+      "teacher_mode": "cache",
+      "scope": "Final report includes prior 84-step prefix; never add prefix counters again. Cold-equivalent per-arm construction and actual shared-cache costs are separate. Wall includes contention; student_s includes synchronized update sections, not exclusive GPU time."
+    },
+    "DEFICIT-full96": {
+      "policy": "DEFICIT",
+      "layout": "full96",
+      "seed": 13107,
+      "step": 680,
+      "checkpoint_sha256": "f336d92bf0fee9750a33ce4e1efcc2e9ef27549cdbfb699202218f5ab3999413",
+      "schedule_sha256": "9572d2dd0b2f488b40405e95f4bef1d2d549b738b6f596231357a196516fb8a4",
+      "allocation_sha256": "4b296c7bae05a0a0e955e85ecfebaac3e61f151a39a74a1d39c32f24c783ee67",
+      "order_sha256": "58fd90472959ff3febc7b6c9a10709bdd85b27c87d072ad69b1e9bcd5ec7b9a8",
+      "source_numeric_sha256": "b9076acf0fd6e7c40ce6a6d9c8c2b1c43da67b8f91d4d111857529f02b12802e",
+      "counts": {
+        "supervised": 263243,
+        "actual_input_positions": 1419587,
+        "student_padded_positions": 1506670,
+        "student_forwards": 2720,
+        "uncached_teacher_padded_positions": 1506670,
+        "uncached_teacher_forwards": 2720,
+        "shared_language": 248370,
+        "natural_teacher_padded_positions": 403676,
+        "natural_teacher_forwards": 680,
+        "retention:number": 4490,
+        "retention:color": 4056,
+        "retention:relation": 4204,
+        "squad:reconstruction": 680,
+        "squad:qa": 763,
+        "squad:continuation": 680
+      },
+      "cache": {
+        "actual": {
+          "hits": 6634
+        },
+        "cold_equivalent": {
+          "teacher_positions": 58768,
+          "teacher_forwards": 370,
+          "cached_values": 566
+        },
+        "teacher_s": 0.0,
+        "read_s": 17.406137770041823,
+        "write_s": 0.0,
+        "unique_keys": 370,
+        "unique_cache_bytes_used": 114653822,
+        "namespace": "c9d260beca32e2fcbb3008fcdca4b67a8ac03456c170dfd16e233247abb3bba0",
+        "scope": "Exact FP32 full-vocabulary supervised-position cache. Cold-equivalent includes each unique memory input once per arm; actual shared-cache construction/read costs separately charged."
+      },
+      "cache_gate": {
+        "passed": true,
+        "teacher_logp": {
+          "max_abs": 0.000278472900390625,
+          "relative_l2": 1.1267148488490334e-06,
+          "allclose": true
+        },
+        "student_gradient": {
+          "max_abs": 6.109476089477539e-07,
+          "relative_l2": 7.923520166096486e-07,
+          "allclose": true
+        },
+        "loss_fresh": 1.7024915218353271,
+        "loss_cached": 1.7024915218353271,
+        "target_positions": 8,
+        "valid_rows": 4,
+        "fresh_teacher_positions": 528,
+        "fresh_teacher_forwards": 1,
+        "fresh_teacher_s": 0.5025723809376359
+      },
+      "teacher_actual_positions_including_gate": 404204,
+      "teacher_cold_equivalent_positions_including_gate": 462972,
+      "teacher_cold_to_ordinary_B680_ratio": 1.013156512605042,
+      "teacher_actual_forwards_including_gate": 681,
+      "teacher_cold_forwards_including_gate": 1051,
+      "student_validation_extra_padded_positions": 1056,
+      "student_validation_extra_forward_backward_pairs": 2,
+      "student_s": 1051.9650680264458,
+      "natural_teacher_s": 69.60275490023196,
+      "fresh_memory_teacher_s": 0,
+      "training_loop_s": 1178.0694115646183,
+      "wall_s": 1183.9590792097151,
+      "trainable_parameters": 9483264,
+      "peak_training_bytes": 10244022272,
+      "pretraining_peak_bytes": 7445252096,
+      "minimum_observed_free_MiB": 24520.0,
+      "teacher_mode": "cache",
+      "scope": "Final report includes prior 84-step prefix; never add prefix counters again. Cold-equivalent per-arm construction and actual shared-cache costs are separate. Wall includes contention; student_s includes synchronized update sections, not exclusive GPU time."
+    },
+    "DEFICIT-native96": {
+      "policy": "DEFICIT",
+      "layout": "native96",
+      "seed": 13107,
+      "step": 680,
+      "checkpoint_sha256": "d1df7afac287d2a7d3118f7d19edab370d8f817a2e6d78ba1b8df1205b459636",
+      "schedule_sha256": "9572d2dd0b2f488b40405e95f4bef1d2d549b738b6f596231357a196516fb8a4",
+      "allocation_sha256": "4b296c7bae05a0a0e955e85ecfebaac3e61f151a39a74a1d39c32f24c783ee67",
+      "order_sha256": "58fd90472959ff3febc7b6c9a10709bdd85b27c87d072ad69b1e9bcd5ec7b9a8",
+      "source_numeric_sha256": "384bb7ab7777668d47719b77c90d4fbcb1fa08d758a7ed4bdb505a7d93d21b02",
+      "counts": {
+        "supervised": 263243,
+        "actual_input_positions": 1419587,
+        "student_padded_positions": 1506670,
+        "student_forwards": 2720,
+        "uncached_teacher_padded_positions": 1506670,
+        "uncached_teacher_forwards": 2720,
+        "shared_language": 248370,
+        "natural_teacher_padded_positions": 403676,
+        "natural_teacher_forwards": 680,
+        "retention:number": 4490,
+        "retention:color": 4056,
+        "retention:relation": 4204,
+        "squad:reconstruction": 680,
+        "squad:qa": 763,
+        "squad:continuation": 680
+      },
+      "cache": {
+        "actual": {
+          "hits": 6622,
+          "misses": 12,
+          "teacher_positions": 1903,
+          "teacher_forwards": 12,
+          "bytes_written": 2439828
+        },
+        "cold_equivalent": {
+          "teacher_positions": 58768,
+          "teacher_forwards": 370,
+          "cached_values": 566
+        },
+        "teacher_s": 0.9287708485499024,
+        "read_s": 15.59742230642587,
+        "write_s": 0.039568906649947166,
+        "unique_keys": 370,
+        "unique_cache_bytes_used": 114653822,
+        "namespace": "c9d260beca32e2fcbb3008fcdca4b67a8ac03456c170dfd16e233247abb3bba0",
+        "scope": "Exact FP32 full-vocabulary supervised-position cache. Cold-equivalent includes each unique memory input once per arm; actual shared-cache construction/read costs separately charged."
+      },
+      "cache_gate": {
+        "passed": true,
+        "teacher_logp": {
+          "max_abs": 0.000278472900390625,
+          "relative_l2": 1.1267148488490334e-06,
+          "allclose": true
+        },
+        "student_gradient": {
+          "max_abs": 7.748603820800781e-07,
+          "relative_l2": 6.542126408966031e-07,
+          "allclose": true
+        },
+        "loss_fresh": 1.9937387704849243,
+        "loss_cached": 1.9937387704849243,
+        "target_positions": 8,
+        "valid_rows": 4,
+        "fresh_teacher_positions": 528,
+        "fresh_teacher_forwards": 1,
+        "fresh_teacher_s": 0.5784409390762448
+      },
+      "teacher_actual_positions_including_gate": 406107,
+      "teacher_cold_equivalent_positions_including_gate": 462972,
+      "teacher_cold_to_ordinary_B680_ratio": 1.013156512605042,
+      "teacher_actual_forwards_including_gate": 693,
+      "teacher_cold_forwards_including_gate": 1051,
+      "student_validation_extra_padded_positions": 1056,
+      "student_validation_extra_forward_backward_pairs": 2,
+      "student_s": 1302.81072358042,
+      "natural_teacher_s": 91.25884093157947,
+      "fresh_memory_teacher_s": 0,
+      "training_loop_s": 1458.8820093385875,
+      "wall_s": 1465.6077539194375,
+      "trainable_parameters": 9483264,
+      "peak_training_bytes": 9800949760,
+      "pretraining_peak_bytes": 7215158272,
+      "minimum_observed_free_MiB": 24880.0,
+      "teacher_mode": "cache",
+      "scope": "Final report includes prior 84-step prefix; never add prefix counters again. Cold-equivalent per-arm construction and actual shared-cache costs are separate. Wall includes contention; student_s includes synchronized update sections, not exclusive GPU time."
+    },
+    "RANDOM-bass96": {
+      "policy": "RANDOM",
+      "layout": "bass96",
+      "seed": 13107,
+      "step": 680,
+      "checkpoint_sha256": "2bffcd1e7ca89a630be688fed92d7e02096bce56f7f2c79dd1e225c010cc3248",
+      "schedule_sha256": "b81c50a3e9ed81ba3e24f319aeb1f2bd30805a4b5c1da9e4803c596c666f307d",
+      "allocation_sha256": "4b296c7bae05a0a0e955e85ecfebaac3e61f151a39a74a1d39c32f24c783ee67",
+      "order_sha256": "58fd90472959ff3febc7b6c9a10709bdd85b27c87d072ad69b1e9bcd5ec7b9a8",
+      "source_numeric_sha256": "27f4fa96bac7fac1c8402de0cbbe50c1af302ec578db08e58a202e0acefe88e7",
+      "counts": {
+        "supervised": 263243,
+        "actual_input_positions": 1415296,
+        "student_padded_positions": 1499222,
+        "student_forwards": 2720,
+        "uncached_teacher_padded_positions": 1499222,
+        "uncached_teacher_forwards": 2720,
+        "shared_language": 248370,
+        "natural_teacher_padded_positions": 403676,
+        "natural_teacher_forwards": 680,
+        "retention:number": 4250,
+        "retention:relation": 4250,
+        "retention:color": 4250,
+        "squad:reconstruction": 680,
+        "squad:qa": 763,
+        "squad:continuation": 680
+      },
+      "cache": {
+        "actual": {
+          "hits": 6634
+        },
+        "cold_equivalent": {
+          "teacher_positions": 59153,
+          "teacher_forwards": 373,
+          "cached_values": 569
+        },
+        "teacher_s": 0.0,
+        "read_s": 16.856662488542497,
+        "write_s": 0.0,
+        "unique_keys": 373,
+        "unique_cache_bytes_used": 115263779,
+        "namespace": "c9d260beca32e2fcbb3008fcdca4b67a8ac03456c170dfd16e233247abb3bba0",
+        "scope": "Exact FP32 full-vocabulary supervised-position cache. Cold-equivalent includes each unique memory input once per arm; actual shared-cache construction/read costs separately charged."
+      },
+      "cache_gate": {
+        "passed": true,
+        "teacher_logp": {
+          "max_abs": 0.000278472900390625,
+          "relative_l2": 1.1267148488490334e-06,
+          "allclose": true
+        },
+        "student_gradient": {
+          "max_abs": 3.0547380447387695e-07,
+          "relative_l2": 6.905245503294375e-07,
+          "allclose": true
+        },
+        "loss_fresh": 1.8432766199111938,
+        "loss_cached": 1.8432766199111938,
+        "target_positions": 8,
+        "valid_rows": 4,
+        "fresh_teacher_positions": 528,
+        "fresh_teacher_forwards": 1,
+        "fresh_teacher_s": 0.5224937042221427
+      },
+      "teacher_actual_positions_including_gate": 404204,
+      "teacher_cold_equivalent_positions_including_gate": 463357,
+      "teacher_cold_to_ordinary_B680_ratio": 1.013999037114846,
+      "teacher_actual_forwards_including_gate": 681,
+      "teacher_cold_forwards_including_gate": 1054,
+      "student_validation_extra_padded_positions": 1056,
+      "student_validation_extra_forward_backward_pairs": 2,
+      "student_s": 1064.770998946391,
+      "natural_teacher_s": 69.96265060640872,
+      "fresh_memory_teacher_s": 0,
+      "training_loop_s": 1191.3026694850996,
+      "wall_s": 1196.824540165253,
+      "trainable_parameters": 9483264,
+      "peak_training_bytes": 9926891520,
+      "pretraining_peak_bytes": 7354675200,
+      "minimum_observed_free_MiB": 24890.0,
+      "teacher_mode": "cache",
+      "scope": "Final report includes prior 84-step prefix; never add prefix counters again. Cold-equivalent per-arm construction and actual shared-cache costs are separate. Wall includes contention; student_s includes synchronized update sections, not exclusive GPU time."
+    },
+    "RANDOM-full96": {
+      "policy": "RANDOM",
+      "layout": "full96",
+      "seed": 13107,
+      "step": 680,
+      "checkpoint_sha256": "fe329ebe590b741d74b3df85bf69c3a2772a21b7e7db5ad482a0d08324755f0c",
+      "schedule_sha256": "b81c50a3e9ed81ba3e24f319aeb1f2bd30805a4b5c1da9e4803c596c666f307d",
+      "allocation_sha256": "4b296c7bae05a0a0e955e85ecfebaac3e61f151a39a74a1d39c32f24c783ee67",
+      "order_sha256": "58fd90472959ff3febc7b6c9a10709bdd85b27c87d072ad69b1e9bcd5ec7b9a8",
+      "source_numeric_sha256": "eea7ef8b8b54f7bbd124796594c743bcf5eed2994f53cad0f1fe1cd2bab0a824",
+      "counts": {
+        "supervised": 263243,
+        "actual_input_positions": 1415296,
+        "student_padded_positions": 1499222,
+        "student_forwards": 2720,
+        "uncached_teacher_padded_positions": 1499222,
+        "uncached_teacher_forwards": 2720,
+        "shared_language": 248370,
+        "natural_teacher_padded_positions": 403676,
+        "natural_teacher_forwards": 680,
+        "retention:number": 4250,
+        "retention:relation": 4250,
+        "retention:color": 4250,
+        "squad:reconstruction": 680,
+        "squad:qa": 763,
+        "squad:continuation": 680
+      },
+      "cache": {
+        "actual": {
+          "hits": 6634
+        },
+        "cold_equivalent": {
+          "teacher_positions": 59153,
+          "teacher_forwards": 373,
+          "cached_values": 569
+        },
+        "teacher_s": 0.0,
+        "read_s": 19.035034546628594,
+        "write_s": 0.0,
+        "unique_keys": 373,
+        "unique_cache_bytes_used": 115263779,
+        "namespace": "c9d260beca32e2fcbb3008fcdca4b67a8ac03456c170dfd16e233247abb3bba0",
+        "scope": "Exact FP32 full-vocabulary supervised-position cache. Cold-equivalent includes each unique memory input once per arm; actual shared-cache construction/read costs separately charged."
+      },
+      "cache_gate": {
+        "passed": true,
+        "teacher_logp": {
+          "max_abs": 0.000278472900390625,
+          "relative_l2": 1.1267148488490334e-06,
+          "allclose": true
+        },
+        "student_gradient": {
+          "max_abs": 6.109476089477539e-07,
+          "relative_l2": 7.923520166096486e-07,
+          "allclose": true
+        },
+        "loss_fresh": 1.7024915218353271,
+        "loss_cached": 1.7024915218353271,
+        "target_positions": 8,
+        "valid_rows": 4,
+        "fresh_teacher_positions": 528,
+        "fresh_teacher_forwards": 1,
+        "fresh_teacher_s": 0.554462787695229
+      },
+      "teacher_actual_positions_including_gate": 404204,
+      "teacher_cold_equivalent_positions_including_gate": 463357,
+      "teacher_cold_to_ordinary_B680_ratio": 1.013999037114846,
+      "teacher_actual_forwards_including_gate": 681,
+      "teacher_cold_forwards_including_gate": 1054,
+      "student_validation_extra_padded_positions": 1056,
+      "student_validation_extra_forward_backward_pairs": 2,
+      "student_s": 1131.9694438530132,
+      "natural_teacher_s": 75.86202157847583,
+      "fresh_memory_teacher_s": 0,
+      "training_loop_s": 1269.257221124135,
+      "wall_s": 1276.152890897356,
+      "trainable_parameters": 9483264,
+      "peak_training_bytes": 10244022272,
+      "pretraining_peak_bytes": 7445252096,
+      "minimum_observed_free_MiB": 24440.0,
+      "teacher_mode": "cache",
+      "scope": "Final report includes prior 84-step prefix; never add prefix counters again. Cold-equivalent per-arm construction and actual shared-cache costs are separate. Wall includes contention; student_s includes synchronized update sections, not exclusive GPU time."
+    },
+    "RANDOM-native96": {
+      "policy": "RANDOM",
+      "layout": "native96",
+      "seed": 13107,
+      "step": 680,
+      "checkpoint_sha256": "977eb3447492741ff1bb8519ec8581e5854504df19640dfd42de0e1e39f36849",
+      "schedule_sha256": "b81c50a3e9ed81ba3e24f319aeb1f2bd30805a4b5c1da9e4803c596c666f307d",
+      "allocation_sha256": "4b296c7bae05a0a0e955e85ecfebaac3e61f151a39a74a1d39c32f24c783ee67",
+      "order_sha256": "58fd90472959ff3febc7b6c9a10709bdd85b27c87d072ad69b1e9bcd5ec7b9a8",
+      "source_numeric_sha256": "0e5a74afd3663519747b525bc9a097e129a5d78ee1c4c681567dbe806e8da38e",
+      "counts": {
+        "supervised": 263243,
+        "actual_input_positions": 1415296,
+        "student_padded_positions": 1499222,
+        "student_forwards": 2720,
+        "uncached_teacher_padded_positions": 1499222,
+        "uncached_teacher_forwards": 2720,
+        "shared_language": 248370,
+        "natural_teacher_padded_positions": 403676,
+        "natural_teacher_forwards": 680,
+        "retention:number": 4250,
+        "retention:relation": 4250,
+        "retention:color": 4250,
+        "squad:reconstruction": 680,
+        "squad:qa": 763,
+        "squad:continuation": 680
+      },
+      "cache": {
+        "actual": {
+          "misses": 373,
+          "teacher_positions": 59153,
+          "teacher_forwards": 373,
+          "bytes_written": 115263779,
+          "hits": 6261
+        },
+        "cold_equivalent": {
+          "teacher_positions": 59153,
+          "teacher_forwards": 373,
+          "cached_values": 569
+        },
+        "teacher_s": 28.54068848118186,
+        "read_s": 11.302239703945816,
+        "write_s": 1.1320958696305752,
+        "unique_keys": 373,
+        "unique_cache_bytes_used": 115263779,
+        "namespace": "c9d260beca32e2fcbb3008fcdca4b67a8ac03456c170dfd16e233247abb3bba0",
+        "scope": "Exact FP32 full-vocabulary supervised-position cache. Cold-equivalent includes each unique memory input once per arm; actual shared-cache construction/read costs separately charged."
+      },
+      "cache_gate": {
+        "passed": true,
+        "teacher_logp": {
+          "max_abs": 0.000278472900390625,
+          "relative_l2": 1.1267148488490334e-06,
+          "allclose": true
+        },
+        "student_gradient": {
+          "max_abs": 7.748603820800781e-07,
+          "relative_l2": 6.542126408966031e-07,
+          "allclose": true
+        },
+        "loss_fresh": 1.9937387704849243,
+        "loss_cached": 1.9937387704849243,
+        "target_positions": 8,
+        "valid_rows": 4,
+        "fresh_teacher_positions": 528,
+        "fresh_teacher_forwards": 1,
+        "fresh_teacher_s": 0.5722061898559332
+      },
+      "teacher_actual_positions_including_gate": 463357,
+      "teacher_cold_equivalent_positions_including_gate": 463357,
+      "teacher_cold_to_ordinary_B680_ratio": 1.013999037114846,
+      "teacher_actual_forwards_including_gate": 1054,
+      "teacher_cold_forwards_including_gate": 1054,
+      "student_validation_extra_padded_positions": 1056,
+      "student_validation_extra_forward_backward_pairs": 2,
+      "student_s": 1315.0506073888391,
+      "natural_teacher_s": 91.41807106044143,
+      "fresh_memory_teacher_s": 0,
+      "training_loop_s": 1500.1288185166195,
+      "wall_s": 1507.616056792438,
+      "trainable_parameters": 9483264,
+      "peak_training_bytes": 9793441792,
+      "pretraining_peak_bytes": 7215158272,
+      "minimum_observed_free_MiB": 24888.0,
+      "teacher_mode": "cache",
+      "scope": "Final report includes prior 84-step prefix; never add prefix counters again. Cold-equivalent per-arm construction and actual shared-cache costs are separate. Wall includes contention; student_s includes synchronized update sections, not exclusive GPU time."
+    }
+  },
+  "cost_probe": {
+    "fresh": {
+      "policy": "RANDOM",
+      "layout": "native96",
+      "seed": 13107,
+      "step": 84,
+      "checkpoint_sha256": "76264f60178e1b07f10e750953bd6836a431d39e935600a9027b5d058bc0429a",
+      "schedule_sha256": "9286268c1e03b6c91508a847f2647a284caedf30c3134dd6bff41a7196c4ce52",
+      "allocation_sha256": "4b296c7bae05a0a0e955e85ecfebaac3e61f151a39a74a1d39c32f24c783ee67",
+      "order_sha256": "58fd90472959ff3febc7b6c9a10709bdd85b27c87d072ad69b1e9bcd5ec7b9a8",
+      "source_numeric_sha256": "f24ab2503e8cb153ea313612c679b7f61cb108c75d5a7a459acb6cbffac2e735",
+      "counts": {
+        "supervised": 32517,
+        "actual_input_positions": 174185,
+        "student_padded_positions": 184615,
+        "student_forwards": 336,
+        "uncached_teacher_padded_positions": 184615,
+        "uncached_teacher_forwards": 336,
+        "shared_language": 30681,
+        "natural_teacher_padded_positions": 49100,
+        "natural_teacher_forwards": 84,
+        "retention:number": 525,
+        "retention:relation": 525,
+        "retention:color": 525,
+        "fresh_memory_teacher_padded_positions": 135515,
+        "fresh_memory_teacher_forwards": 252,
+        "squad:reconstruction": 84,
+        "squad:qa": 93,
+        "squad:continuation": 84
+      },
+      "cache": {
+        "actual": {
+          "misses": 4,
+          "teacher_positions": 526,
+          "teacher_forwards": 4,
+          "bytes_written": 1617884
+        },
+        "cold_equivalent": {
+          "teacher_positions": 526,
+          "teacher_forwards": 4,
+          "cached_values": 8
+        },
+        "teacher_s": 0.30903152003884315,
+        "read_s": 0.0,
+        "write_s": 0.011384758166968822,
+        "unique_keys": 4,
+        "unique_cache_bytes_used": 1617884,
+        "namespace": "c9d260beca32e2fcbb3008fcdca4b67a8ac03456c170dfd16e233247abb3bba0",
+        "scope": "Exact FP32 full-vocabulary supervised-position cache. Cold-equivalent includes each unique memory input once per arm; actual shared-cache construction/read costs separately charged."
+      },
+      "cache_gate": {
+        "passed": true,
+        "teacher_logp": {
+          "max_abs": 0.000278472900390625,
+          "relative_l2": 1.1267148488490334e-06,
+          "allclose": true
+        },
+        "student_gradient": {
+          "max_abs": 7.748603820800781e-07,
+          "relative_l2": 6.542126408966031e-07,
+          "allclose": true
+        },
+        "loss_fresh": 1.9937387704849243,
+        "loss_cached": 1.9937387704849243,
+        "target_positions": 8,
+        "valid_rows": 4,
+        "fresh_teacher_positions": 528,
+        "fresh_teacher_forwards": 1,
+        "fresh_teacher_s": 0.47378331050276756
+      },
+      "teacher_actual_positions_including_gate": 185669,
+      "teacher_cold_equivalent_positions_including_gate": 185669,
+      "teacher_cold_to_ordinary_B680_ratio": null,
+      "teacher_actual_forwards_including_gate": 341,
+      "teacher_cold_forwards_including_gate": 341,
+      "student_validation_extra_padded_positions": 1056,
+      "student_validation_extra_forward_backward_pairs": 2,
+      "student_s": 98.19403080269694,
+      "natural_teacher_s": 6.38939705863595,
+      "fresh_memory_teacher_s": 21.951049357652664,
+      "training_loop_s": 130.32054086215794,
+      "wall_s": 135.71021617297083,
+      "trainable_parameters": 9483264,
+      "peak_training_bytes": 9702240256,
+      "pretraining_peak_bytes": 7215158272,
+      "minimum_observed_free_MiB": 29937.0,
+      "teacher_mode": "fresh",
+      "scope": "Final report includes prior 84-step prefix; never add prefix counters again. Cold-equivalent per-arm construction and actual shared-cache costs are separate. Wall includes contention; student_s includes synchronized update sections, not exclusive GPU time."
+    },
+    "cold": {
+      "policy": "RANDOM",
+      "layout": "native96",
+      "seed": 13107,
+      "step": 84,
+      "checkpoint_sha256": "41e23328a1eebf5ad2b6a5483a14093ce13fbdf93f2b0911c2fdd35162866eee",
+      "schedule_sha256": "9286268c1e03b6c91508a847f2647a284caedf30c3134dd6bff41a7196c4ce52",
+      "allocation_sha256": "4b296c7bae05a0a0e955e85ecfebaac3e61f151a39a74a1d39c32f24c783ee67",
+      "order_sha256": "58fd90472959ff3febc7b6c9a10709bdd85b27c87d072ad69b1e9bcd5ec7b9a8",
+      "source_numeric_sha256": "6acb4a272bce8db87cadaac173480f58d30d1bd0f4bbd3b744a75c21ac17f7ed",
+      "counts": {
+        "supervised": 32517,
+        "actual_input_positions": 174185,
+        "student_padded_positions": 184615,
+        "student_forwards": 336,
+        "uncached_teacher_padded_positions": 184615,
+        "uncached_teacher_forwards": 336,
+        "shared_language": 30681,
+        "natural_teacher_padded_positions": 49100,
+        "natural_teacher_forwards": 84,
+        "retention:number": 525,
+        "retention:relation": 525,
+        "retention:color": 525,
+        "squad:reconstruction": 84,
+        "squad:qa": 93,
+        "squad:continuation": 84
+      },
+      "cache": {
+        "actual": {
+          "misses": 252,
+          "teacher_positions": 39923,
+          "teacher_forwards": 252,
+          "bytes_written": 90461028,
+          "hits": 571
+        },
+        "cold_equivalent": {
+          "teacher_positions": 39923,
+          "teacher_forwards": 252,
+          "cached_values": 447
+        },
+        "teacher_s": 19.96965418383479,
+        "read_s": 1.733060423284769,
+        "write_s": 0.7382862186059356,
+        "unique_keys": 252,
+        "unique_cache_bytes_used": 90461028,
+        "namespace": "c9d260beca32e2fcbb3008fcdca4b67a8ac03456c170dfd16e233247abb3bba0",
+        "scope": "Exact FP32 full-vocabulary supervised-position cache. Cold-equivalent includes each unique memory input once per arm; actual shared-cache construction/read costs separately charged."
+      },
+      "cache_gate": {
+        "passed": true,
+        "teacher_logp": {
+          "max_abs": 0.000278472900390625,
+          "relative_l2": 1.1267148488490334e-06,
+          "allclose": true
+        },
+        "student_gradient": {
+          "max_abs": 7.748603820800781e-07,
+          "relative_l2": 6.542126408966031e-07,
+          "allclose": true
+        },
+        "loss_fresh": 1.9937387704849243,
+        "loss_cached": 1.9937387704849243,
+        "target_positions": 8,
+        "valid_rows": 4,
+        "fresh_teacher_positions": 528,
+        "fresh_teacher_forwards": 1,
+        "fresh_teacher_s": 0.4819425670430064
+      },
+      "teacher_actual_positions_including_gate": 89551,
+      "teacher_cold_equivalent_positions_including_gate": 89551,
+      "teacher_cold_to_ordinary_B680_ratio": null,
+      "teacher_actual_forwards_including_gate": 337,
+      "teacher_cold_forwards_including_gate": 337,
+      "student_validation_extra_padded_positions": 1056,
+      "student_validation_extra_forward_backward_pairs": 2,
+      "student_s": 97.41352738346905,
+      "natural_teacher_s": 6.307214627042413,
+      "fresh_memory_teacher_s": 0.0,
+      "training_loop_s": 129.920601580292,
+      "wall_s": 135.41007931157947,
+      "trainable_parameters": 9483264,
+      "peak_training_bytes": 9702240256,
+      "pretraining_peak_bytes": 7215158272,
+      "minimum_observed_free_MiB": 29937.0,
+      "teacher_mode": "cache",
+      "scope": "Final report includes prior 84-step prefix; never add prefix counters again. Cold-equivalent per-arm construction and actual shared-cache costs are separate. Wall includes contention; student_s includes synchronized update sections, not exclusive GPU time."
+    },
+    "warm": {
+      "policy": "RANDOM",
+      "layout": "native96",
+      "seed": 13107,
+      "step": 84,
+      "checkpoint_sha256": "41e23328a1eebf5ad2b6a5483a14093ce13fbdf93f2b0911c2fdd35162866eee",
+      "schedule_sha256": "9286268c1e03b6c91508a847f2647a284caedf30c3134dd6bff41a7196c4ce52",
+      "allocation_sha256": "4b296c7bae05a0a0e955e85ecfebaac3e61f151a39a74a1d39c32f24c783ee67",
+      "order_sha256": "58fd90472959ff3febc7b6c9a10709bdd85b27c87d072ad69b1e9bcd5ec7b9a8",
+      "source_numeric_sha256": "d6cab0db46cf6556579062dffb8eb416aaabcc0ef386d69c88aa9f1f44102862",
+      "counts": {
+        "supervised": 32517,
+        "actual_input_positions": 174185,
+        "student_padded_positions": 184615,
+        "student_forwards": 336,
+        "uncached_teacher_padded_positions": 184615,
+        "uncached_teacher_forwards": 336,
+        "shared_language": 30681,
+        "natural_teacher_padded_positions": 49100,
+        "natural_teacher_forwards": 84,
+        "retention:number": 525,
+        "retention:relation": 525,
+        "retention:color": 525,
+        "squad:reconstruction": 84,
+        "squad:qa": 93,
+        "squad:continuation": 84
+      },
+      "cache": {
+        "actual": {
+          "hits": 823
+        },
+        "cold_equivalent": {
+          "teacher_positions": 39923,
+          "teacher_forwards": 252,
+          "cached_values": 447
+        },
+        "teacher_s": 0.0,
+        "read_s": 3.03495279699564,
+        "write_s": 0.0,
+        "unique_keys": 252,
+        "unique_cache_bytes_used": 90461028,
+        "namespace": "c9d260beca32e2fcbb3008fcdca4b67a8ac03456c170dfd16e233247abb3bba0",
+        "scope": "Exact FP32 full-vocabulary supervised-position cache. Cold-equivalent includes each unique memory input once per arm; actual shared-cache construction/read costs separately charged."
+      },
+      "cache_gate": {
+        "passed": true,
+        "teacher_logp": {
+          "max_abs": 0.000278472900390625,
+          "relative_l2": 1.1267148488490334e-06,
+          "allclose": true
+        },
+        "student_gradient": {
+          "max_abs": 7.748603820800781e-07,
+          "relative_l2": 6.542126408966031e-07,
+          "allclose": true
+        },
+        "loss_fresh": 1.9937387704849243,
+        "loss_cached": 1.9937387704849243,
+        "target_positions": 8,
+        "valid_rows": 4,
+        "fresh_teacher_positions": 528,
+        "fresh_teacher_forwards": 1,
+        "fresh_teacher_s": 0.45936262514442205
+      },
+      "teacher_actual_positions_including_gate": 49628,
+      "teacher_cold_equivalent_positions_including_gate": 89551,
+      "teacher_cold_to_ordinary_B680_ratio": null,
+      "teacher_actual_forwards_including_gate": 85,
+      "teacher_cold_forwards_including_gate": 337,
+      "student_validation_extra_padded_positions": 1056,
+      "student_validation_extra_forward_backward_pairs": 2,
+      "student_s": 98.93163134809583,
+      "natural_teacher_s": 6.441056813113391,
+      "fresh_memory_teacher_s": 0.0,
+      "training_loop_s": 111.9984297119081,
+      "wall_s": 117.26905351318419,
+      "trainable_parameters": 9483264,
+      "peak_training_bytes": 9702240256,
+      "pretraining_peak_bytes": 7215158272,
+      "minimum_observed_free_MiB": 29937.0,
+      "teacher_mode": "cache",
+      "scope": "Final report includes prior 84-step prefix; never add prefix counters again. Cold-equivalent per-arm construction and actual shared-cache costs are separate. Wall includes contention; student_s includes synchronized update sections, not exclusive GPU time."
+    }
+  },
+  "execution": {
+    "cache-audit": {
+      "designated_process_s": 12.0,
+      "completed_processes": 1,
+      "failed_processes": 0,
+      "active_processes": 0,
+      "finished": true
+    },
+    "development": {
+      "designated_process_s": 143.0,
+      "completed_processes": 2,
+      "failed_processes": 0,
+      "active_processes": 0,
+      "finished": true
+    },
+    "confirmation": {
+      "designated_process_s": 2626.0,
+      "completed_processes": 4,
+      "failed_processes": 0,
+      "active_processes": 0,
+      "finished": true
+    },
+    "replay-quality": {
+      "designated_process_s": 3749.0,
+      "completed_processes": 7,
+      "failed_processes": 0,
+      "active_processes": 0,
+      "finished": true
+    },
+    "cost-probe": {
+      "designated_process_s": 402.0,
+      "completed_processes": 3,
+      "failed_processes": 0,
+      "active_processes": 0,
+      "finished": true
+    },
+    "training": {
+      "designated_process_s": 7873.0,
+      "completed_processes": 6,
+      "failed_processes": 0,
+      "active_processes": 0,
+      "finished": true
+    }
+  },
+  "designated_process_hours": 4.1125,
+  "resource_observations": {
+    "cache-audit": {
+      "context_windows": {},
+      "samples": 0,
+      "minimum_free_MiB": null,
+      "below3GiB_samples": 0,
+      "scope": "Anonymous whole-device free-memory samples from the owned supervisor, not per-process GPU busy time or proof of external-user health."
+    },
+    "development": {
+      "context_windows": {},
+      "samples": 28,
+      "minimum_free_MiB": 36095.0,
+      "below3GiB_samples": 0,
+      "scope": "Anonymous whole-device free-memory samples from the owned supervisor, not per-process GPU busy time or proof of external-user health."
+    },
+    "confirmation": {
+      "context_windows": {},
+      "samples": 517,
+      "minimum_free_MiB": 24880.0,
+      "below3GiB_samples": 0,
+      "scope": "Anonymous whole-device free-memory samples from the owned supervisor, not per-process GPU busy time or proof of external-user health."
+    },
+    "replay-quality": {
+      "context_windows": {},
+      "samples": 738,
+      "minimum_free_MiB": 24440.0,
+      "below3GiB_samples": 0,
+      "scope": "Anonymous whole-device free-memory samples from the owned supervisor, not per-process GPU busy time or proof of external-user health."
+    },
+    "cost-probe": {
+      "context_windows": {
+        "fresh": {
+          "samples": 27,
+          "maximum_observed_contexts": 1,
+          "multiple_context_samples": 0
+        },
+        "cold": {
+          "samples": 27,
+          "maximum_observed_contexts": 1,
+          "multiple_context_samples": 0
+        },
+        "warm": {
+          "samples": 24,
+          "maximum_observed_contexts": 1,
+          "multiple_context_samples": 0
+        }
+      },
+      "samples": 78,
+      "minimum_free_MiB": 29937.0,
+      "below3GiB_samples": 0,
+      "scope": "Anonymous whole-device free-memory samples from the owned supervisor, not per-process GPU busy time or proof of external-user health."
+    },
+    "training": {
+      "context_windows": {},
+      "samples": 1550,
+      "minimum_free_MiB": 24440.0,
+      "below3GiB_samples": 0,
+      "scope": "Anonymous whole-device free-memory samples from the owned supervisor, not per-process GPU busy time or proof of external-user health."
+    }
+  },
+  "safe_export_manifest_sha256": "e6b840839b42d98062c1ccc62d2922ebfe3abe7a8aa71eb4e8e657a6b44d9d73",
+  "safe_export_files": 33,
+  "rejected_exports": 0,
+  "scope": "GPU-designated process wall counts simultaneous jobs separately and excludes CPU admission waits; it is not GPU-exclusive busy time. Anonymous free-memory samples are not proof of external-user health. Cache audit and three resource probes are paid separately. No inference speed is attached to these new quality checkpoints.",
+  "all_cache_audit": {
+    "passed": true,
+    "namespace": "c9d260beca32e2fcbb3008fcdca4b67a8ac03456c170dfd16e233247abb3bba0",
+    "entries": 385,
+    "all_payload_sha256_pass": true,
+    "cache_files_digest": "94a8175cadfd78b01173a2c8c774d15c7f875a9bb5b3b59bae5e51e848900352",
+    "cache_storage_bytes": 117703607,
+    "maximum_absolute_error": 0.00042724609375,
+    "maximum_relative_l2": 2.0645863892947676e-06,
+    "allclose_all_entries": true,
+    "negative_control_rejected": true,
+    "fresh_teacher_padded_positions": 61198,
+    "fresh_teacher_forwards": 49,
+    "wall_s": 6.994844373315573,
+    "scope": "Read-only verification of every cached FP32 full-vocabulary training target against freshly batched teacher output. No checkpoint update, no data/model selection, no cached tensors exported. Numerical audit cost is separate from training cost."
+  }
+}

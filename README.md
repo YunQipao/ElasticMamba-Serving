@@ -125,3 +125,11 @@ Phase11三轮90进程正式主矩阵通过原FP32、Graph、八文档概率与�
 [证据矩阵](research/phase12/PAPER_EVIDENCE_MATRIX.md)、[论文准备状态](research/phase12/PAPER_READINESS.md)及[英文初稿](paper/main.md)完整报告不确定区间、候选先验、冷启动和生命周期代价。普通均衡重放改善五项校正后记忆指标，但自然QA保持未确认、教师位置为普通B的3.516倍，不认定为新算法。累计17.98个指定进程小时不等于GPU独占时间；并行阶段最低剩余显存1.43GiB低于3GiB目标，保留偏差。旧90进程计时及旧栈4.912%未达5%等历史结论不变。
 
 [复现入口](research/phase12/RUNBOOK.md)包含冻结训练、来源排重、完整答案评价及同检查点数值/资源验证。训练和质量允许显存充足时同卡并行；正式计时要求无争用窗口。本阶段不授权push、merge、拆仓或自动启动下一阶段。
+
+## Phase13 — 论文最终审计与低成本功能恢复
+
+[Phase13](research/phase13/)从已核验的Phase12本地提交独立建立，完成54项冻结端点审计。主要排序6/10项通过、4项为统计不确定，没有区间证明损失超过5pp；开放EM属于同批文章上单独报告的次要统计族，不能代替排序结论。英文稿按限定任务、单环境FP32匹配训练实证研究修订，不宣称通用Full替代、新压缩算法或跨体裁/跨硬件优势。
+
+[模型插值](research/phase13/MODEL_INTERPOLATION_RESULTS.md)通过同坐标、单模型和完整FP32门禁，但冻结的0.75比例未解决QA与记忆取舍。[低成本重放](research/phase13/EFFICIENT_REPLAY_RESULTS.md)分别核算缓存构建、教师/学生位置和实际时间，普通采样与缓存不认定为新算法。六项合成完整答案分数是四候选排序，与自然QA自由生成EM/F1分开。
+
+[投稿准备判断](research/phase13/PAPER_SUBMISSION_READINESS.md)、[统计主张边界](research/phase13/STATISTICAL_CLAIM_BOUNDARIES.md)、[论文分流](research/phase13/PAPER_BRANCH_DECISION.md)和[复现入口](research/phase13/RUNBOOK.md)列出全部限制。主线A不依赖辅助方法成功，不继续延长确认周期。仅在research/phase13本地提交并同步获准公开树；未经批准不push、merge、投稿、拆仓或启动Phase14。

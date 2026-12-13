@@ -1,0 +1,13 @@
+{
+  "identity": {
+    "teacher_weights": "a8b7f4790e02abc88301118b8559014a2d47222582289c93eeeab034ee8ca15d",
+    "configuration": "8578c7e2641ad9917128bb1a2d8d894cce9ff25eff345a681e2989be3b81af1f",
+    "precision": "FP32-full-vocab-logp",
+    "source": "82450424a05fe9de2a435457007c72e487dfee7d01ae980a1ea6b3f7dad0487d",
+    "scan": "9553ca510b7df6b2797feb5b59fc5f91b23f2dd5add20c126fe8472307186db7",
+    "torch": "2.7.0a0+7c8ec84dab.nv25.03"
+  },
+  "namespace": "c9d260beca32e2fcbb3008fcdca4b67a8ac03456c170dfd16e233247abb3bba0",
+  "matches_executing_training": true,
+  "scope": "Namespace reconstruction binds the actual first completed arm to the inherited pretrained weights/configuration, fixed reference/scan source and exact Torch version. Whole immutable source/input/runner hashes are separately recorded."
+}

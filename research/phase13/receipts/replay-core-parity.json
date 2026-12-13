@@ -1,0 +1,11 @@
+{
+  "v1_training_source_sha256": "8c6be9f5f903d379de374f96154b98e30ae57f86969582aa2aacad9e20f621ca",
+  "v2_resource_probe_source_sha256": "e33e6c6d9428eb1d2bebfa6d9cb79d6ed3e967d022474db6626e090f1304ba91",
+  "common_AST_sha256": {
+    "TeacherCache": "c6df05e11429364cc86c85876ee618b753d76f1927afe5d3d26b09c7b1216b8d",
+    "task_key": "cecf38563b3f2bea9ce6bc7d8373806f657874e676c62ea4dcb84fec3c1d10de",
+    "build_tasks": "c4a0239d672ba3a3234e304811f002545bbffb00d1673e1a68717a4dfa23a501"
+  },
+  "whole_file_identity": false,
+  "scope": "Resource-probe v2 adds optional fresh-memory teacher mode and counters; v1 frozen training packages are unchanged. Cache identity/payload, task keys and task schedule ASTs are identical. This does not claim whole-file identity or full-budget numerical equality."
+}

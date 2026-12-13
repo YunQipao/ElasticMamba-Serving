@@ -1,0 +1,13 @@
+{
+  "public_files_scanned": 1999,
+  "python_sources_parsed": 190,
+  "phase13_json_validated": 19,
+  "relative_links_checked": 69,
+  "sensitive_content_findings": 0,
+  "forbidden_payload_findings": 0,
+  "historical_research_trees_unchanged": 12,
+  "historical_refs_preserved": true,
+  "readonly_reference_head_preserved": true,
+  "main_ledger_repeat_byte_identical": true,
+  "scope": "Text/schema/extension/link/AST audit of the public tree; original matrix-multiplication operator is not an SSH address. Final committed delivery separately checks every file SHA. No raw identifiers/texts/weights or machine logs admitted."
+}

@@ -1,0 +1,47 @@
+{
+  "endpoints": {
+    "R0": {
+      "checkpoint_sha256": "9f4744289c9a2066bb757b393b8f40b28e1cced1e0cf61728301f1fdf0a91a0c",
+      "training_metadata_sha256": "739b250814a89c53ae8bec0462477e63eea0d58822024187efccd64393c6945a",
+      "counts": {
+        "supervised": 263243,
+        "shared_language": 248370,
+        "padded_teacher_tokens": 1606658,
+        "teacher_forwards": 2720,
+        "actual_input_tokens": 1409654,
+        "matched_language:answer": 12750,
+        "squad:qa": 763,
+        "squad:continuation": 680,
+        "squad:reconstruction": 680
+      },
+      "trainable_parameters": 9483264
+    },
+    "BAL": {
+      "checkpoint_sha256": "a3af047af2681376f0738d07fe46ff6bdfd63f049af546bdf48766c69c3dfeff",
+      "training_metadata_sha256": "5ae2ffd764b485508de065567eb52b5d325ec86837140773cea903f86ad642bf",
+      "counts": {
+        "supervised": 263243,
+        "shared_language": 248370,
+        "padded_teacher_tokens": 1606658,
+        "teacher_forwards": 2720,
+        "actual_input_tokens": 1409654,
+        "retention:number": 4250,
+        "retention:relation": 4250,
+        "retention:color": 4250,
+        "squad:qa": 763,
+        "squad:continuation": 680,
+        "squad:reconstruction": 680
+      },
+      "trainable_parameters": 9483264
+    }
+  },
+  "assets": {
+    "order": "58fd90472959ff3febc7b6c9a10709bdd85b27c87d072ad69b1e9bcd5ec7b9a8",
+    "basis": "daa824dd854b8be251b66a2376544a02010b17db0013abace6f04c3853edad39",
+    "tokenizer": "c24618a1b3e6a38167beff1c72cffd126c3a66254347304b50547d12c5f25624",
+    "config": "8578c7e2641ad9917128bb1a2d8d894cce9ff25eff345a681e2989be3b81af1f"
+  },
+  "coordinate_compatibility": true,
+  "initializer": "same GHOST2 order, pretrained base and seed12107 frozen training package",
+  "no_weights_transferred": true
+}

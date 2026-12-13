@@ -1,0 +1,36 @@
+{
+  "checked_date": "2026-12-12",
+  "reads": [
+    {
+      "repository": "mlfoundations/wise-ft",
+      "path": "src/wise_ft.py",
+      "blob_sha": "667591cefd17553734d82416b5f915d46870568f",
+      "lines": [
+        15,
+        90
+      ],
+      "url": "https://github.com/mlfoundations/wise-ft/blob/master/src/wise_ft.py"
+    },
+    {
+      "repository": "princeton-nlp/LESS",
+      "path": "README.md",
+      "blob_sha": "e8300bd1458931a19d4595dafa22c4680929941d",
+      "lines": [
+        100,
+        190
+      ],
+      "url": "https://github.com/princeton-nlp/LESS/blob/main/README.md"
+    },
+    {
+      "repository": "Menezmic21/mamba2_ghost",
+      "path": "README.md",
+      "blob_sha": "ef5c9b2d1f8eb15bd37bdccf2169922ac5adf506",
+      "lines": [
+        1,
+        145
+      ],
+      "url": "https://github.com/Menezmic21/mamba2_ghost/blob/main/README.md"
+    }
+  ],
+  "scope": "Read-only author implementation/workflow inspection via connectedGitHub; no remote repository changes or claim of full reproduction."
+}

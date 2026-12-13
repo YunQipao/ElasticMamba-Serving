@@ -1,0 +1,9 @@
+{
+  "prior_phase13_members_verified": 103,
+  "prior_manifest_sha256": "abebe6adbd6de989d0fb8a0c44396d214b2430ed601e84f831fb9d3eb6a044b8",
+  "final_preserved_members": 57,
+  "final_manifest_sha256": "8286a68bcd4788fe47a71d86d10ead870376878c2244d6bcefb402ede46cc6a2",
+  "final_numeric_members": 33,
+  "all_local_sha256_verified": true,
+  "scope": "New local private evidence delta and existing Phase13 source/provenance parent rehashed. This preservation operation transfers no files to another machine. Only its deidentified aggregate receipt is public; final public delivery excludes restricted archives, weights, adapters, raw data/texts, teacher tensors, keys and machine logs."
+}

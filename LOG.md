@@ -160,3 +160,17 @@
 - Ordinary replay improves native complete-answer memory by7.812–21.875pp (five of six corrected intervals positive), with broaderQA retention still inconclusive. Teacher positions3.516x and calls4x ordinary680-stepB are explicitly charged; no1M/4M extension, new algorithm or second paper is claimed. Historical language diagnostics and new function suites cannot establish universal replacement.
 - Designated process wall17.9808h; observed nonformal stage span8.8117h, neither exclusiveGPU busy time. Closed anonymous monitoring records1,463MiB free at minimum, below nominal3GiB in five samples. No completed owned output reportsOOM, but external-user effects are not known. Retain this resource-policy deviation; all64 timing windows independently pass. Stop the owned observer, leave no own GPU module or continuing experiment queue.
 - Revise the complete English empirical draft, explicit baseline-mechanism scope, figures, failure ledger and source/quality hashes. Preserve initial access-blocked commit and invalidated cohorts as history. Final private delta evidence stays outsideGit, and approved public-tree synchronization is checksum-verified separately. Localcommit only onresearch/phase12; no push, merge, repository split, submission or Phase13.
+
+## 2026-12-12—13 Phase13：最终主张审计、参数插值与低成本重放
+
+基于已核验本地Phase12完整提交4edb30a8ea4d5c2ee72ee4c3e71b68daf54bfa02建立独立research/phase13；保留main与所有历史分支及原结果。主线A完成54项冻结端点和质量—资源绑定审计：主要排序6/10通过、4项INCONCLUSIVE，无区间证明损失超过5pp；开放EM为同批文章上另报的次要统计族。保留更强BASS、两种子、Wikipedia限定来源、候选先验、冷启动/生命周期、旧栈4.912%及历史显存余量偏差。未重复64进程矩阵，未新增主确认样本。英文主稿及18页作者审阅PDF、三张主要审计图和一张辅助成本图完成；投稿准备GO仅适用于限定范围的匹配训练实证论文，未经授权不实际投稿。
+
+新辅助库含每来源32篇开发和128篇盲测规范文章，记录预选择16-token排重；训练/开发/确认分别使用独立事实键及表面模板。新合成任务采用四候选完整答案平均词元概率排序，不能当作自由生成EM或普遍记忆功能。保留初始42篇重叠候选及第二来源候选，不用任何模型结果筛选数据。
+
+同坐标R0/BAL五比例开发后冻结alpha0.75。盲测相对R0的NQ排序差−3.125pp[−8.594,0]，五项记忆增量区间为正；相对纯BAL全部记忆点下降，远关系差−11.328pp[−18.359,−5.078]。完成单模型合并、父对象释放及全部Prefill/Decode/Conv/SSM数值门禁；停止该插值配方，不在确认集重选比例，也不借用旧检查点性能。
+
+六条Native96/BASS96/Full128匹配臂完成固定680更新、每臂263,243监督位置。缺口定向相对均衡随机的六任务均值变化为−0.456/−0.130/−0.716pp，均未达到预设+2pp信号。每臂冷等价教师位置为462,972—463,357（普通B的1.013—1.014倍，旧重放为3.516倍），但池大小及种子改变、远关系和QA保持仍有限制，不能宣称等质量修复。385条完整FP32教师缓存通过逐条新鲜输出及负对照验收；训练共享构建117,703,607字节并单独计费。84步fresh/cold/warm三进程报告墙钟135.710/135.410/117.269秒，冷缓存仅改善0.221%，暖缓存改善13.589%；不外推为完整262k训练或推理速度定理。三案参数轨迹通过FP32门禁，冷/暖文件一致，fresh仅容差等价。
+
+全部23个指定GPU进程正常退出，累计4.1125进程小时，执行跨度2小时30分34秒；与GPU独占时间区分。2,911份匿名采样最低空闲24,440MiB、无低于3GiB记录；不据此保证其他用户健康。33份脱敏原始数值导出、6冻结包和25项检查点引用在执行源端重验SHA，最终无自身冻结树进程。未启动1M/4M、B3/PCGrad、新64训练、在线查询或Serving。新损失/冲突第二论文NO-GO，条件诊断UNTESTED，历史BF16/Nsight/其他硬件限制保留。
+
+本地工具修正、瞬时连接问题、失败候选和未经执行条件均写入Phase13记录；没有重启或改写已完成实验。只同步获准公开源码、配置、稿件和脱敏聚合结果，不传私有权重、Adapter、缓存张量、原始数据、机器日志或受限旧归档。仅research/phase13本地提交；不push、merge、拆仓、投稿或启动Phase14，交付后等待审核。

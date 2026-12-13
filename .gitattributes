@@ -1,0 +1,4 @@
+
+# Author-review PDFs are binary; preserve standard CSV CRLF evidence bytes.
+*.pdf binary
+research/phase13/records/*.csv whitespace=cr-at-eol

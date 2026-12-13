@@ -1,0 +1,119 @@
+{
+  "base_commit": "4edb30a8ea4d5c2ee72ee4c3e71b68daf54bfa02",
+  "branch": "research/phase13",
+  "main_confirmation": "No new main-paper samples/timing; immutable Phase11/12 endpoint audit only",
+  "assets": {
+    "order": "58fd90472959ff3febc7b6c9a10709bdd85b27c87d072ad69b1e9bcd5ec7b9a8",
+    "basis": "daa824dd854b8be251b66a2376544a02010b17db0013abace6f04c3853edad39",
+    "tokenizer": "c24618a1b3e6a38167beff1c72cffd126c3a66254347304b50547d12c5f25624",
+    "config": "8578c7e2641ad9917128bb1a2d8d894cce9ff25eff345a681e2989be3b81af1f"
+  },
+  "teacher_identity": {
+    "identity": {
+      "teacher_weights": "a8b7f4790e02abc88301118b8559014a2d47222582289c93eeeab034ee8ca15d",
+      "configuration": "8578c7e2641ad9917128bb1a2d8d894cce9ff25eff345a681e2989be3b81af1f",
+      "precision": "FP32-full-vocab-logp",
+      "source": "82450424a05fe9de2a435457007c72e487dfee7d01ae980a1ea6b3f7dad0487d",
+      "scan": "9553ca510b7df6b2797feb5b59fc5f91b23f2dd5add20c126fe8472307186db7",
+      "torch": "2.7.0a0+7c8ec84dab.nv25.03"
+    },
+    "namespace": "c9d260beca32e2fcbb3008fcdca4b67a8ac03456c170dfd16e233247abb3bba0",
+    "matches_executing_training": true,
+    "scope": "Namespace reconstruction binds the actual first completed arm to the inherited pretrained weights/configuration, fixed reference/scan source and exact Torch version. Whole immutable source/input/runner hashes are separately recorded."
+  },
+  "interpolation": {
+    "ranks": [
+      96
+    ],
+    "layout": "native96",
+    "endpoint_training_seed": 12107,
+    "endpoint_updates": 680,
+    "parents": {
+      "R0": "9f4744289c9a2066bb757b393b8f40b28e1cced1e0cf61728301f1fdf0a91a0c",
+      "BAL": "a3af047af2681376f0738d07fe46ff6bdfd63f049af546bdf48766c69c3dfeff"
+    },
+    "development_alphas": [
+      0,
+      0.25,
+      0.5,
+      0.75,
+      1
+    ],
+    "selected_alpha": 0.75,
+    "selection_receipt": "receipts/interpolation-selection.json",
+    "new_development_articles_per_source": 32,
+    "new_blind_articles_per_source": 128,
+    "development_memory_families": 96,
+    "blind_memory_families": 768,
+    "development_memory_seed": 13017,
+    "blind_memory_seed": 13027
+  },
+  "replay": {
+    "layouts": [
+      "native96",
+      "full96",
+      "bass96"
+    ],
+    "physical_full_state_dimension": 128,
+    "selected_BC_rows": 96,
+    "policies": [
+      "RANDOM",
+      "DEFICIT"
+    ],
+    "deficit_allocation": [
+      0.315,
+      0.3425,
+      0.3425
+    ],
+    "seed": 13107,
+    "memory_seed": 13057,
+    "training_memory_families": 96,
+    "updates": 680,
+    "supervised_positions": 263243,
+    "optimizer": "AdamW",
+    "learning_rate": 0.0001,
+    "gradient_clip": 1,
+    "CE_weight": 0.75,
+    "KD_weight": 0.25,
+    "temperature": 1,
+    "microbatch": 4,
+    "intermediate_saved_step": 84,
+    "final_selection": "Fixed680; no confirmation-selected checkpoint",
+    "memory_target_budget": 12750,
+    "cache": "Exact FP32 full-vocabulary supervised memory targets, payload/source namespace hashes; natural teacher remains live",
+    "schedule_nominal_pad": 288,
+    "language_window_tokens": 129,
+    "language_prediction_positions_per_window": 128,
+    "actual_batch_padding": "Dynamic actual maximum sequence length within memory/nonmemory length groups",
+    "random_policy": "Even task cycle with random fact-family sampling within task"
+  },
+  "cache_resource_ablation": {
+    "updates": 84,
+    "layout": "native96",
+    "policy": "RANDOM",
+    "seed": 13107,
+    "teacher_modes": [
+      "fresh",
+      "cold-exact-cache",
+      "warm-exact-cache"
+    ],
+    "quality_model_selection": false,
+    "quiet_window_entry": true,
+    "scope": "One process per mode; no inference-performance claim"
+  },
+  "numerical_gate": {
+    "allclose_atol": 0.002,
+    "allclose_rtol": 0.0002,
+    "relative_L2_max": 2e-05,
+    "requires_all_tests": true
+  },
+  "resource_policy": {
+    "nominal_reserve_GiB": 3,
+    "budget_designated_process_hours": [
+      8,
+      12
+    ],
+    "never_signal_external_processes": true
+  },
+  "publication": "Local branch commit and approved public-tree execution-host sync only; no push, merge, submission, repository split or next phase"
+}

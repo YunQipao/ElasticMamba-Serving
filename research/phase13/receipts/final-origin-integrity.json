@@ -1,0 +1,11 @@
+{
+  "numeric_files": 33,
+  "all_original_numeric_sha256_verified": true,
+  "numeric_map_sha256": "249a030482d86b09fd8beedf7fe4de577d9758a94ec2cd6386980df55df1f316",
+  "frozen_packages": 6,
+  "all_submitted_archive_runner_sha256_verified": true,
+  "checkpoint_binding_references": 25,
+  "all_checkpoint_files_present_sha256_verified": true,
+  "remaining_owned_frozen_tree_processes": 0,
+  "scope": "Read-only origin verification and narrowly filtered owned-directory process count; no raw logs, argv, weights or teacher tensors exported."
+}

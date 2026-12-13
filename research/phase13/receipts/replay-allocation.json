@@ -1,0 +1,15 @@
+{
+  "domains": [
+    "color",
+    "number",
+    "relation"
+  ],
+  "weights": [
+    0.315,
+    0.3425,
+    0.3425
+  ],
+  "rule": "0.15 floor plus0.55 times normalized max(0.1,1-R0-development-accuracy); paired near/far averaged; same allocation across matched layouts. Ordinary gap-directed sampling, not LESS reproduction.",
+  "source_alpha": 0,
+  "development_selection_sha256": "9a50c78d811180f2520261274fb13ffbe37155ec3aa95578b64fb98277a1db6c"
+}
