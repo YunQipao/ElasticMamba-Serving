@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 558" role="img">
+<title>Why mean margin loss and wrong choices tell different stories</title>
+<desc>Native64 loses less mean margin but makes more new errors than Full on color and number. Relations reverse. Calibrated common support is too small.</desc>
+<rect width="1080" height="558" rx="12" fill="#f8fafc"/>
+<g font-family="DejaVu Sans, Arial, sans-serif" fill="#152e42">
+<text x="34" y="43" text-anchor="start" font-size="26" font-weight="700" fill="#152e42">Smaller mean margin losses can still lead to more errors</text>
+<text x="34" y="73" text-anchor="start" font-size="16" font-weight="400" fill="#152e42">Mamba-2 370M   /   P10 matched checkpoints   /   352 paired families per task   /   adverse history</text>
+<text x="143" y="121" text-anchor="start" font-size="18" font-weight="700" fill="#152e42">Answer margin</text>
+<text x="143" y="145" text-anchor="start" font-size="14" font-weight="400" fill="#152e42">Mean log probability gap per token</text>
+<text x="587" y="121" text-anchor="start" font-size="18" font-weight="700" fill="#152e42">Extra increase in error rate vs Full128</text>
+<text x="587" y="145" text-anchor="start" font-size="14" font-weight="400" fill="#152e42">Late minus early difference, percentage points</text>
+<path d="M158 179 L158 434" stroke="#cbd5de" stroke-width="1" fill="none"/>
+<text x="158" y="171" text-anchor="middle" font-size="13" font-weight="400" fill="#152e42">0</text>
+<path d="M253 179 L253 434" stroke="#cbd5de" stroke-width="1" fill="none"/>
+<text x="253" y="171" text-anchor="middle" font-size="13" font-weight="400" fill="#152e42">1</text>
+<path d="M348 179 L348 434" stroke="#cbd5de" stroke-width="1" fill="none"/>
+<text x="348" y="171" text-anchor="middle" font-size="13" font-weight="400" fill="#152e42">2</text>
+<path d="M443 179 L443 434" stroke="#cbd5de" stroke-width="1" fill="none"/>
+<text x="443" y="171" text-anchor="middle" font-size="13" font-weight="400" fill="#152e42">3</text>
+<path d="M597.0 179 L597.0 434" stroke="#dae1e7" stroke-width="1" fill="none"/>
+<text x="597.0" y="171" text-anchor="middle" font-size="13" font-weight="400" fill="#152e42">-15</text>
+<path d="M642.5 179 L642.5 434" stroke="#dae1e7" stroke-width="1" fill="none"/>
+<text x="642.5" y="171" text-anchor="middle" font-size="13" font-weight="400" fill="#152e42">-10</text>
+<path d="M688.0 179 L688.0 434" stroke="#dae1e7" stroke-width="1" fill="none"/>
+<text x="688.0" y="171" text-anchor="middle" font-size="13" font-weight="400" fill="#152e42">-5</text>
+<path d="M733.5 179 L733.5 434" stroke="#778c9b" stroke-width="2" fill="none"/>
+<text x="733.5" y="171" text-anchor="middle" font-size="13" font-weight="400" fill="#152e42">0</text>
+<path d="M779.0 179 L779.0 434" stroke="#dae1e7" stroke-width="1" fill="none"/>
+<text x="779.0" y="171" text-anchor="middle" font-size="13" font-weight="400" fill="#152e42">5</text>
+<path d="M824.5 179 L824.5 434" stroke="#dae1e7" stroke-width="1" fill="none"/>
+<text x="824.5" y="171" text-anchor="middle" font-size="13" font-weight="400" fill="#152e42">10</text>
+<path d="M870.0 179 L870.0 434" stroke="#dae1e7" stroke-width="1" fill="none"/>
+<text x="870.0" y="171" text-anchor="middle" font-size="13" font-weight="400" fill="#152e42">15</text>
+<path d="M915.5 179 L915.5 434" stroke="#dae1e7" stroke-width="1" fill="none"/>
+<text x="915.5" y="171" text-anchor="middle" font-size="13" font-weight="400" fill="#152e42">20</text>
+<path d="M961.0 179 L961.0 434" stroke="#dae1e7" stroke-width="1" fill="none"/>
+<text x="961.0" y="171" text-anchor="middle" font-size="13" font-weight="400" fill="#152e42">25</text>
+<text x="34" y="219" text-anchor="start" font-size="16" font-weight="700" fill="#152e42">Color</text>
+<path d="M402.17334892183794 193 L258.56011121190915 193" stroke="#536577" stroke-width="3" fill="none"/>
+<circle cx="402.17334892183794" cy="193" r="5" fill="#fff" stroke="#536577" stroke-width="2.5"/>
+<circle cx="258.56011121190915" cy="193" r="5" fill="#536577" stroke="#536577" stroke-width="2.5"/>
+<path d="M292.43334569392556 214 L207.53737682281908 214" stroke="#007b80" stroke-width="3" fill="none"/>
+<circle cx="292.43334569392556" cy="214" r="5" fill="#fff" stroke="#007b80" stroke-width="2.5"/>
+<circle cx="207.53737682281908" cy="214" r="5" fill="#007b80" stroke="#007b80" stroke-width="2.5"/>
+<path d="M761.9375 214 L855.0056818181818 214" stroke="#007b80" stroke-width="3" fill="none"/>
+<circle cx="808.4715909090909" cy="214" r="5" fill="#007b80" stroke="#007b80" stroke-width="2.5"/>
+<text x="1045" y="219" text-anchor="end" font-size="14" font-weight="700" fill="#007b80">+8.2</text>
+<path d="M340.6514406766827 235 L211.61946559405294 235" stroke="#b34821" stroke-width="3" fill="none"/>
+<circle cx="340.6514406766827" cy="235" r="5" fill="#fff" stroke="#b34821" stroke-width="2.5"/>
+<circle cx="211.61946559405294" cy="235" r="5" fill="#b34821" stroke="#b34821" stroke-width="2.5"/>
+<path d="M839.4943181818182 235 L924.8068181818182 235" stroke="#b34821" stroke-width="3" fill="none"/>
+<circle cx="880.8579545454545" cy="235" r="5" fill="#b34821" stroke="#b34821" stroke-width="2.5"/>
+<text x="1045" y="240" text-anchor="end" font-size="14" font-weight="700" fill="#b34821">+16.2</text>
+<text x="34" y="310" text-anchor="start" font-size="16" font-weight="700" fill="#152e42">Number</text>
+<path d="M445.7109419916302 284 L304.53408307970744 284" stroke="#536577" stroke-width="3" fill="none"/>
+<circle cx="445.7109419916302" cy="284" r="5" fill="#fff" stroke="#536577" stroke-width="2.5"/>
+<circle cx="304.53408307970744" cy="284" r="5" fill="#536577" stroke="#536577" stroke-width="2.5"/>
+<path d="M346.37113368101035 305 L219.45753746330394 305" stroke="#007b80" stroke-width="3" fill="none"/>
+<circle cx="346.37113368101035" cy="305" r="5" fill="#fff" stroke="#007b80" stroke-width="2.5"/>
+<circle cx="219.45753746330394" cy="305" r="5" fill="#007b80" stroke="#007b80" stroke-width="2.5"/>
+<path d="M829.1534090909091 305 L914.4659090909091 305" stroke="#007b80" stroke-width="3" fill="none"/>
+<circle cx="870.5170454545455" cy="305" r="5" fill="#007b80" stroke="#007b80" stroke-width="2.5"/>
+<text x="1045" y="310" text-anchor="end" font-size="14" font-weight="700" fill="#007b80">+15.1</text>
+<path d="M392.50874472149405 326 L213.91183681155104 326" stroke="#b34821" stroke-width="3" fill="none"/>
+<circle cx="392.50874472149405" cy="326" r="5" fill="#fff" stroke="#b34821" stroke-width="2.5"/>
+<circle cx="213.91183681155104" cy="326" r="5" fill="#b34821" stroke="#b34821" stroke-width="2.5"/>
+<path d="M873.1022727272727 326 L950.6590909090909 326" stroke="#b34821" stroke-width="3" fill="none"/>
+<circle cx="911.8806818181818" cy="326" r="5" fill="#b34821" stroke="#b34821" stroke-width="2.5"/>
+<text x="1045" y="331" text-anchor="end" font-size="14" font-weight="700" fill="#b34821">+19.6</text>
+<text x="34" y="401" text-anchor="start" font-size="16" font-weight="700" fill="#152e42">Relation</text>
+<path d="M298.58052612460335 375 L228.12945369263764 375" stroke="#536577" stroke-width="3" fill="none"/>
+<circle cx="298.58052612460335" cy="375" r="5" fill="#fff" stroke="#536577" stroke-width="2.5"/>
+<circle cx="228.12945369263764" cy="375" r="5" fill="#536577" stroke="#536577" stroke-width="2.5"/>
+<path d="M205.7426181168134 396 L198.4593540443503 396" stroke="#007b80" stroke-width="3" fill="none"/>
+<circle cx="205.7426181168134" cy="396" r="5" fill="#fff" stroke="#007b80" stroke-width="2.5"/>
+<circle cx="198.4593540443503" cy="396" r="5" fill="#007b80" stroke="#007b80" stroke-width="2.5"/>
+<path d="M617.1647727272727 396 L715.4034090909091 396" stroke="#007b80" stroke-width="3" fill="none"/>
+<circle cx="666.2840909090909" cy="396" r="5" fill="#007b80" stroke="#007b80" stroke-width="2.5"/>
+<text x="1045" y="401" text-anchor="end" font-size="14" font-weight="700" fill="#007b80">-7.4</text>
+<path d="M199.73902058521475 417 L187.61359680152202 417" stroke="#b34821" stroke-width="3" fill="none"/>
+<circle cx="199.73902058521475" cy="417" r="5" fill="#fff" stroke="#b34821" stroke-width="2.5"/>
+<circle cx="187.61359680152202" cy="417" r="5" fill="#b34821" stroke="#b34821" stroke-width="2.5"/>
+<path d="M601.6534090909091 417 L686.9659090909091 417" stroke="#b34821" stroke-width="3" fill="none"/>
+<circle cx="645.6022727272727" cy="417" r="5" fill="#b34821" stroke="#b34821" stroke-width="2.5"/>
+<text x="1045" y="422" text-anchor="end" font-size="14" font-weight="700" fill="#b34821">-9.7</text>
+<path d="M35 467 L55 467" stroke="#536577" stroke-width="4" fill="none"/>
+<text x="63" y="472" text-anchor="start" font-size="15" font-weight="600" fill="#152e42">Full128</text>
+<path d="M166 467 L186 467" stroke="#007b80" stroke-width="4" fill="none"/>
+<text x="194" y="472" text-anchor="start" font-size="15" font-weight="600" fill="#152e42">Native64</text>
+<path d="M297 467 L317 467" stroke="#b34821" stroke-width="4" fill="none"/>
+<text x="325" y="472" text-anchor="start" font-size="15" font-weight="600" fill="#152e42">BASS64</text>
+<circle cx="463" cy="467" r="5" fill="#fff" stroke="#536577" stroke-width="2.5"/>
+<text x="478" y="472" text-anchor="start" font-size="14" font-weight="400" fill="#152e42">Early rival</text>
+<circle cx="588" cy="467" r="5" fill="#536577" stroke="#536577" stroke-width="2.5"/>
+<text x="603" y="472" text-anchor="start" font-size="14" font-weight="400" fill="#152e42">Late rival</text>
+<text x="34" y="509" text-anchor="start" font-size="14" font-weight="400" fill="#152e42">Family bootstrap intervals use 98.33% for Native64 and descriptive 95% for BASS64.</text>
+<text x="34" y="533" text-anchor="start" font-size="14" font-weight="600" fill="#152e42">Unconditional effects only. The calibrated match retained 0, 0 and 23 families respectively.</text>
+</g></svg>

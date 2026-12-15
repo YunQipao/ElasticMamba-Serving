@@ -1,0 +1,623 @@
+{
+ "base_370": "a8b7f4790e02abc88301118b8559014a2d47222582289c93eeeab034ee8ca15d",
+ "frozen": {
+  "bank": {
+   "files": {
+    "elasticmamba/phase14_articles.py": "bad2bdbf62bf3de9296472177ffa94a61aaa97d642da6299855d127d75dc8fd9",
+    "elasticmamba/phase14_pairs.py": "9a5eb19cc053402b022811dbc631713ac3fb54ae5455696e457cd907e4cf9959",
+    "research/phase14/HYPOTHESES_AND_PREREGISTRATION.md": "91643cffc4fc2f4d9473a80d2035d975783b4e53a840b74a0c5028889c3fef78"
+   },
+   "fixtures": {},
+   "inputs.tar.gz": "d78d31e6b3e61a81e884bcb2ff167567ecc027d43f58a53b69377d49bea71e4a",
+   "runner": "0e3f7888f95bc574a38a4aedbdd1e032583a39aa9ad1a456869c5affa23b95fe",
+   "src.tar.gz": "c51f31b959388a172fceeae1a7b2d37cb75192677ce2e60e69fcf6aa5ca65714"
+  },
+  "checkb": {
+   "files": {
+    "elasticmamba/phase14_articles.py": "bad2bdbf62bf3de9296472177ffa94a61aaa97d642da6299855d127d75dc8fd9",
+    "elasticmamba/phase14_audit.py": "6efc829f37bf3a857465b25900e677c02b324325d9cd89eb156152cfd8e9e758",
+    "elasticmamba/phase14_chart.py": "2ba4dca5ed6c49654fc380d62c52a2727d1cc2b7a1a5b9cf51a1d6be793d80c2",
+    "elasticmamba/phase14_controls.py": "808c3eb185dfbc2c2136d0a57f98664dce0ce449ac447938f8de436fb6c88cb4",
+    "elasticmamba/phase14_diagnostics.py": "54bcb108f129edc8d3ed88043ad7d47e0423a4d2b6eae6fe9b80b1236367d093",
+    "elasticmamba/phase14_direct.py": "863ab182df7745540290ad9d7963c944d072611ed5ef87232d1c9bffc4afc5b9",
+    "elasticmamba/phase14_keys.py": "793c399e2ebe7cec00dbddee4af3436123ef534487cb379067eb5134947ee099",
+    "elasticmamba/phase14_natural.py": "5de1351ac0860a6244abd87dc98b6f8a807875200798401b7a2dc9607978873d",
+    "elasticmamba/phase14_pairs.py": "9a5eb19cc053402b022811dbc631713ac3fb54ae5455696e457cd907e4cf9959",
+    "elasticmamba/phase14_rescue.py": "4717fd0651630d2bd4878872f20b22eb98e21f3de6bf23dd14c48578d48734ac",
+    "elasticmamba/phase14_stats.py": "1f5fcae1f04b9290300f709c838eac55eac082df57b6706c2a4004b23805850a",
+    "elasticmamba/phase14_stride.py": "78c2e81bbaeef69c043611c9b6eb13d13b36eadfaf3c327c60161916fc513675",
+    "elasticmamba/phase14_suffix.py": "49a9abf992769f26cfb0d383434ad59591f9ab05851f01a12f19ebc11f178226",
+    "elasticmamba/phase14_transfer_check.py": "0acc9c5775d87d1874bcfa54857b41a39d6a1bb063b2a29cb622252f3f19adeb",
+    "research/phase14/HYPOTHESES_AND_PREREGISTRATION.md": "03273318968d737c87d244dfd619d682218f4d1d96d38ad7828eb10de0654705"
+   },
+   "fixtures": {
+    "fixture.json": "509e9fcca984a1c670750fc8ed6afbaa94c96cf835d8d6f782db53221473d7c2"
+   },
+   "inputs.tar.gz": "b0786e8822992b9407660ab25647c9d55aedfb0f5e68a894b0ea0a94c370300b",
+   "runner": "f4bbce3ca8b548b3271676b9565221e7c81946d7e68547cd2660f7bed5c2fe5c",
+   "src.tar.gz": "8a8611c1ae673f7ee1a4a26ec7b177c9c28b3c12bfb93200f7e8ff9b492eebea"
+  },
+  "checkp": {
+   "files": {
+    "elasticmamba/phase14_articles.py": "bad2bdbf62bf3de9296472177ffa94a61aaa97d642da6299855d127d75dc8fd9",
+    "elasticmamba/phase14_audit.py": "6efc829f37bf3a857465b25900e677c02b324325d9cd89eb156152cfd8e9e758",
+    "elasticmamba/phase14_chart.py": "2ba4dca5ed6c49654fc380d62c52a2727d1cc2b7a1a5b9cf51a1d6be793d80c2",
+    "elasticmamba/phase14_controls.py": "808c3eb185dfbc2c2136d0a57f98664dce0ce449ac447938f8de436fb6c88cb4",
+    "elasticmamba/phase14_diagnostics.py": "54bcb108f129edc8d3ed88043ad7d47e0423a4d2b6eae6fe9b80b1236367d093",
+    "elasticmamba/phase14_direct.py": "863ab182df7745540290ad9d7963c944d072611ed5ef87232d1c9bffc4afc5b9",
+    "elasticmamba/phase14_keys.py": "793c399e2ebe7cec00dbddee4af3436123ef534487cb379067eb5134947ee099",
+    "elasticmamba/phase14_natural.py": "5de1351ac0860a6244abd87dc98b6f8a807875200798401b7a2dc9607978873d",
+    "elasticmamba/phase14_pairs.py": "9a5eb19cc053402b022811dbc631713ac3fb54ae5455696e457cd907e4cf9959",
+    "elasticmamba/phase14_rescue.py": "4717fd0651630d2bd4878872f20b22eb98e21f3de6bf23dd14c48578d48734ac",
+    "elasticmamba/phase14_stats.py": "1f5fcae1f04b9290300f709c838eac55eac082df57b6706c2a4004b23805850a",
+    "elasticmamba/phase14_stride.py": "78c2e81bbaeef69c043611c9b6eb13d13b36eadfaf3c327c60161916fc513675",
+    "elasticmamba/phase14_suffix.py": "49a9abf992769f26cfb0d383434ad59591f9ab05851f01a12f19ebc11f178226",
+    "elasticmamba/phase14_transfer_check.py": "0acc9c5775d87d1874bcfa54857b41a39d6a1bb063b2a29cb622252f3f19adeb",
+    "research/phase14/HYPOTHESES_AND_PREREGISTRATION.md": "03273318968d737c87d244dfd619d682218f4d1d96d38ad7828eb10de0654705"
+   },
+   "fixtures": {
+    "fixture.json": "509e9fcca984a1c670750fc8ed6afbaa94c96cf835d8d6f782db53221473d7c2"
+   },
+   "inputs.tar.gz": "14650cc2c8694960715ada9475040f1adcf3c1abb9083861cd1b6ac957e1a74f",
+   "runner": "701668cba3a9bd7309abd87e749d59334b5e062d5af5623e62a0fe2d703cd8fb",
+   "src.tar.gz": "6962984fba92f9acd09064157c35c8b043c5d8b3dda6192c6a1bbd3415229cf3"
+  },
+  "checks": {
+   "files": {
+    "elasticmamba/phase14_articles.py": "bad2bdbf62bf3de9296472177ffa94a61aaa97d642da6299855d127d75dc8fd9",
+    "elasticmamba/phase14_audit.py": "6efc829f37bf3a857465b25900e677c02b324325d9cd89eb156152cfd8e9e758",
+    "elasticmamba/phase14_chart.py": "2ba4dca5ed6c49654fc380d62c52a2727d1cc2b7a1a5b9cf51a1d6be793d80c2",
+    "elasticmamba/phase14_controls.py": "808c3eb185dfbc2c2136d0a57f98664dce0ce449ac447938f8de436fb6c88cb4",
+    "elasticmamba/phase14_diagnostics.py": "54bcb108f129edc8d3ed88043ad7d47e0423a4d2b6eae6fe9b80b1236367d093",
+    "elasticmamba/phase14_direct.py": "863ab182df7745540290ad9d7963c944d072611ed5ef87232d1c9bffc4afc5b9",
+    "elasticmamba/phase14_keys.py": "793c399e2ebe7cec00dbddee4af3436123ef534487cb379067eb5134947ee099",
+    "elasticmamba/phase14_natural.py": "5de1351ac0860a6244abd87dc98b6f8a807875200798401b7a2dc9607978873d",
+    "elasticmamba/phase14_pairs.py": "9a5eb19cc053402b022811dbc631713ac3fb54ae5455696e457cd907e4cf9959",
+    "elasticmamba/phase14_rescue.py": "4717fd0651630d2bd4878872f20b22eb98e21f3de6bf23dd14c48578d48734ac",
+    "elasticmamba/phase14_stats.py": "1f5fcae1f04b9290300f709c838eac55eac082df57b6706c2a4004b23805850a",
+    "elasticmamba/phase14_stride.py": "78c2e81bbaeef69c043611c9b6eb13d13b36eadfaf3c327c60161916fc513675",
+    "elasticmamba/phase14_suffix.py": "49a9abf992769f26cfb0d383434ad59591f9ab05851f01a12f19ebc11f178226",
+    "elasticmamba/phase14_transfer_check.py": "0acc9c5775d87d1874bcfa54857b41a39d6a1bb063b2a29cb622252f3f19adeb",
+    "research/phase14/HYPOTHESES_AND_PREREGISTRATION.md": "03273318968d737c87d244dfd619d682218f4d1d96d38ad7828eb10de0654705"
+   },
+   "fixtures": {
+    "fixture.json": "509e9fcca984a1c670750fc8ed6afbaa94c96cf835d8d6f782db53221473d7c2"
+   },
+   "inputs.tar.gz": "57c619d51eb771c95cc155d049b1cd0957d60064072b4f65a71e136f25413b7a",
+   "runner": "10f4499b2cace79b454a7c7ab340aba489c2465a3a26d3c0baa3b9c78702b15a",
+   "src.tar.gz": "eca257c206c442bfd91f38a71bbe32f6d055b128f62351690676f3b1c4c8f32c"
+  },
+  "controls": {
+   "files": {
+    "elasticmamba/phase14_articles.py": "bad2bdbf62bf3de9296472177ffa94a61aaa97d642da6299855d127d75dc8fd9",
+    "elasticmamba/phase14_controls.py": "808c3eb185dfbc2c2136d0a57f98664dce0ce449ac447938f8de436fb6c88cb4",
+    "elasticmamba/phase14_natural.py": "5de1351ac0860a6244abd87dc98b6f8a807875200798401b7a2dc9607978873d",
+    "elasticmamba/phase14_pairs.py": "9a5eb19cc053402b022811dbc631713ac3fb54ae5455696e457cd907e4cf9959",
+    "elasticmamba/phase14_stats.py": "366b474a25330e07776568663bfc50722eaf7d492138dc70f6b4ddab98e281d4",
+    "research/phase14/HYPOTHESES_AND_PREREGISTRATION.md": "e4dbe375548973601c70dccd6f26fbb90c3d99ece94291c963314b9cd267178c"
+   },
+   "fixtures": {
+    "fixture.json": "509e9fcca984a1c670750fc8ed6afbaa94c96cf835d8d6f782db53221473d7c2"
+   },
+   "inputs.tar.gz": "aa21b203bc74b022062bdbc711bfe46fb33aaeca93e019284224b6fe635491ed",
+   "runner": "b08bc8832bc8803572ad5e10c4f8a9f638052d8b7be375fdd60817da07da95e8",
+   "src.tar.gz": "c8c97cea21b6c4865d31b83181a92753dab5f3ecd3c98c298cc368910587c445"
+  },
+  "dev0": {
+   "files": {
+    "elasticmamba/phase14_pairs.py": "9a5eb19cc053402b022811dbc631713ac3fb54ae5455696e457cd907e4cf9959",
+    "research/phase14/HYPOTHESES_AND_PREREGISTRATION.md": "70a9451aa844b547bcc5de0e25259ab9db7df1484135a1f3fc28cfaf6cad4c3d"
+   },
+   "fixtures": {
+    "fixture.json": "509e9fcca984a1c670750fc8ed6afbaa94c96cf835d8d6f782db53221473d7c2"
+   },
+   "inputs.tar.gz": "d7d200b76e21a8a0e379a194e699873f9bac159e1fd270c5051e40d946f2a7bb",
+   "runner": "75998c6ffdba129c06c380c15538f9bd24be5ab6697b5f2f00919ba66b8d318c",
+   "src.tar.gz": "680eb58d243aff457fb0a6fe463a34c2f050d8f1e7c95fa0a68a3d51df1bfed6"
+  },
+  "dev1": {
+   "files": {
+    "elasticmamba/phase14_pairs.py": "9a5eb19cc053402b022811dbc631713ac3fb54ae5455696e457cd907e4cf9959",
+    "research/phase14/HYPOTHESES_AND_PREREGISTRATION.md": "70a9451aa844b547bcc5de0e25259ab9db7df1484135a1f3fc28cfaf6cad4c3d"
+   },
+   "fixtures": {
+    "fixture.json": "509e9fcca984a1c670750fc8ed6afbaa94c96cf835d8d6f782db53221473d7c2"
+   },
+   "inputs.tar.gz": "5af5d01a0b2c05d1cb3b5f6a89bb60885389ca187b939dece937fc45a528d6b1",
+   "runner": "d33ffd488dd4e4407432734969ab750f82fe7c84a063d0e2434f9bf9d12144af",
+   "src.tar.gz": "cc0f25899065267a4588e921340de15268888a64dd7018fa4109fb76d261be7c"
+  },
+  "dev2": {
+   "files": {
+    "elasticmamba/phase14_pairs.py": "9a5eb19cc053402b022811dbc631713ac3fb54ae5455696e457cd907e4cf9959",
+    "research/phase14/HYPOTHESES_AND_PREREGISTRATION.md": "70a9451aa844b547bcc5de0e25259ab9db7df1484135a1f3fc28cfaf6cad4c3d"
+   },
+   "fixtures": {
+    "fixture.json": "509e9fcca984a1c670750fc8ed6afbaa94c96cf835d8d6f782db53221473d7c2"
+   },
+   "inputs.tar.gz": "7f6a6ad29794e91351ec2aec0dc030604b7229d3d0d823e3733298c926fa5ffd",
+   "runner": "4e971f29ac3a4fc2d23842edd26079caf427ce25fc416323ce06c0b36c1d2d89",
+   "src.tar.gz": "1b2ab965a3ea1e99a4f439e9c9b15bd44381e6980f7d382042290651716108bb"
+  },
+  "dev3": {
+   "files": {
+    "elasticmamba/phase14_pairs.py": "9a5eb19cc053402b022811dbc631713ac3fb54ae5455696e457cd907e4cf9959",
+    "research/phase14/HYPOTHESES_AND_PREREGISTRATION.md": "70a9451aa844b547bcc5de0e25259ab9db7df1484135a1f3fc28cfaf6cad4c3d"
+   },
+   "fixtures": {
+    "fixture.json": "509e9fcca984a1c670750fc8ed6afbaa94c96cf835d8d6f782db53221473d7c2"
+   },
+   "inputs.tar.gz": "868cf1904d3941793982b333c934c36a104d40af75d1d6eaf0fc093c71da27e1",
+   "runner": "37b9d255e32c223dcaa5265b9ecbcd78d08efc6e97766c0ad63982376b3dfd9b",
+   "src.tar.gz": "7ce0b9550afb42ebdb235ceb5d7c0419a205e1e08b4fe91f50047540242b4125"
+  },
+  "dev4": {
+   "files": {
+    "elasticmamba/phase14_pairs.py": "9a5eb19cc053402b022811dbc631713ac3fb54ae5455696e457cd907e4cf9959",
+    "research/phase14/HYPOTHESES_AND_PREREGISTRATION.md": "70a9451aa844b547bcc5de0e25259ab9db7df1484135a1f3fc28cfaf6cad4c3d"
+   },
+   "fixtures": {
+    "fixture.json": "509e9fcca984a1c670750fc8ed6afbaa94c96cf835d8d6f782db53221473d7c2"
+   },
+   "inputs.tar.gz": "9112fc56ea0d1e304359ad3e3697e4c8a110637875f4999d36ccd5e9c5718f63",
+   "runner": "1a41d82d3c8ca4e7ccd6136fc731e7dc67144c2aeb354b8cfe186b5aaa2d8447",
+   "src.tar.gz": "790949737a3e735e300bb42b79f8dc56606f396a952ca13599546d580805ac18"
+  },
+  "direct0": {
+   "files": {
+    "elasticmamba/phase14_articles.py": "bad2bdbf62bf3de9296472177ffa94a61aaa97d642da6299855d127d75dc8fd9",
+    "elasticmamba/phase14_controls.py": "808c3eb185dfbc2c2136d0a57f98664dce0ce449ac447938f8de436fb6c88cb4",
+    "elasticmamba/phase14_direct.py": "e2dfbea7f3cc285ce06e73a9acea7eda88fd82780bb590546b7526dc39097e29",
+    "elasticmamba/phase14_natural.py": "5de1351ac0860a6244abd87dc98b6f8a807875200798401b7a2dc9607978873d",
+    "elasticmamba/phase14_pairs.py": "9a5eb19cc053402b022811dbc631713ac3fb54ae5455696e457cd907e4cf9959",
+    "elasticmamba/phase14_rescue.py": "4717fd0651630d2bd4878872f20b22eb98e21f3de6bf23dd14c48578d48734ac",
+    "elasticmamba/phase14_stats.py": "c8e42253a6fb097a986ccc4926cc01d40032b29172859139b4c928d99c323c0f",
+    "research/phase14/HYPOTHESES_AND_PREREGISTRATION.md": "fa731980460a41dea135347db7ecd2a16d75c38a135dba5fd84645c168ae1568"
+   },
+   "fixtures": {
+    "fixture.json": "509e9fcca984a1c670750fc8ed6afbaa94c96cf835d8d6f782db53221473d7c2"
+   },
+   "inputs.tar.gz": "3556a3b6f1e74af83fe64ea583e5065c040d41a90c9985b4ea7ca2564e60e46a",
+   "runner": "cea4be91b501eb43fd7d0961b4e0200a46aeeb964299f3c4f43897121646e0af",
+   "src.tar.gz": "b76b2fd2da28a856b164a31b260c8bff1c6e69568b50da2f004fea1399f44c75"
+  },
+  "direct1": {
+   "files": {
+    "elasticmamba/phase14_articles.py": "bad2bdbf62bf3de9296472177ffa94a61aaa97d642da6299855d127d75dc8fd9",
+    "elasticmamba/phase14_controls.py": "808c3eb185dfbc2c2136d0a57f98664dce0ce449ac447938f8de436fb6c88cb4",
+    "elasticmamba/phase14_direct.py": "e2dfbea7f3cc285ce06e73a9acea7eda88fd82780bb590546b7526dc39097e29",
+    "elasticmamba/phase14_natural.py": "5de1351ac0860a6244abd87dc98b6f8a807875200798401b7a2dc9607978873d",
+    "elasticmamba/phase14_pairs.py": "9a5eb19cc053402b022811dbc631713ac3fb54ae5455696e457cd907e4cf9959",
+    "elasticmamba/phase14_rescue.py": "4717fd0651630d2bd4878872f20b22eb98e21f3de6bf23dd14c48578d48734ac",
+    "elasticmamba/phase14_stats.py": "c8e42253a6fb097a986ccc4926cc01d40032b29172859139b4c928d99c323c0f",
+    "research/phase14/HYPOTHESES_AND_PREREGISTRATION.md": "fa731980460a41dea135347db7ecd2a16d75c38a135dba5fd84645c168ae1568"
+   },
+   "fixtures": {
+    "fixture.json": "509e9fcca984a1c670750fc8ed6afbaa94c96cf835d8d6f782db53221473d7c2"
+   },
+   "inputs.tar.gz": "8078c8008dbbc6d6b6ddf4ac57f5bebab4c5b72053a876b75d33d10232943a6d",
+   "runner": "3eb1b5cc0ad15b77baf2fb62cb11c71ec95f95ffc48d801442289b1cecb120a9",
+   "src.tar.gz": "0f2008b571810a7c89d4ff12a88e37ca47865bc5b8970c714462e48b0e45ece7"
+  },
+  "direct2": {
+   "files": {
+    "elasticmamba/phase14_articles.py": "bad2bdbf62bf3de9296472177ffa94a61aaa97d642da6299855d127d75dc8fd9",
+    "elasticmamba/phase14_controls.py": "808c3eb185dfbc2c2136d0a57f98664dce0ce449ac447938f8de436fb6c88cb4",
+    "elasticmamba/phase14_direct.py": "e2dfbea7f3cc285ce06e73a9acea7eda88fd82780bb590546b7526dc39097e29",
+    "elasticmamba/phase14_natural.py": "5de1351ac0860a6244abd87dc98b6f8a807875200798401b7a2dc9607978873d",
+    "elasticmamba/phase14_pairs.py": "9a5eb19cc053402b022811dbc631713ac3fb54ae5455696e457cd907e4cf9959",
+    "elasticmamba/phase14_rescue.py": "4717fd0651630d2bd4878872f20b22eb98e21f3de6bf23dd14c48578d48734ac",
+    "elasticmamba/phase14_stats.py": "c8e42253a6fb097a986ccc4926cc01d40032b29172859139b4c928d99c323c0f",
+    "research/phase14/HYPOTHESES_AND_PREREGISTRATION.md": "fa731980460a41dea135347db7ecd2a16d75c38a135dba5fd84645c168ae1568"
+   },
+   "fixtures": {
+    "fixture.json": "509e9fcca984a1c670750fc8ed6afbaa94c96cf835d8d6f782db53221473d7c2"
+   },
+   "inputs.tar.gz": "7d3261ccdbdebc4cff38d253058f6756e2df75a43eab22a91a2e5cb87b6b1783",
+   "runner": "d209016b059d2b5fe8f61db3ef4d8d9d55e00f4a2960cb82192b114d2c63c8ec",
+   "src.tar.gz": "b029d05e294184f1bdb969267d5ea34958f1da6d36365df10592e78280cbeea1"
+  },
+  "keys": {
+   "files": {
+    "elasticmamba/phase14_articles.py": "bad2bdbf62bf3de9296472177ffa94a61aaa97d642da6299855d127d75dc8fd9",
+    "elasticmamba/phase14_controls.py": "808c3eb185dfbc2c2136d0a57f98664dce0ce449ac447938f8de436fb6c88cb4",
+    "elasticmamba/phase14_diagnostics.py": "321c99c44dfa9a245ecacb5486162a7699fadc0b71dad00089138d00559ef77d",
+    "elasticmamba/phase14_direct.py": "e2dfbea7f3cc285ce06e73a9acea7eda88fd82780bb590546b7526dc39097e29",
+    "elasticmamba/phase14_keys.py": "793c399e2ebe7cec00dbddee4af3436123ef534487cb379067eb5134947ee099",
+    "elasticmamba/phase14_natural.py": "5de1351ac0860a6244abd87dc98b6f8a807875200798401b7a2dc9607978873d",
+    "elasticmamba/phase14_pairs.py": "9a5eb19cc053402b022811dbc631713ac3fb54ae5455696e457cd907e4cf9959",
+    "elasticmamba/phase14_rescue.py": "4717fd0651630d2bd4878872f20b22eb98e21f3de6bf23dd14c48578d48734ac",
+    "elasticmamba/phase14_stats.py": "8ad45f17dfa93961d6a7e828f8963cc4acd6b8e87584e3e3a771864a18f6dd18",
+    "elasticmamba/phase14_suffix.py": "49a9abf992769f26cfb0d383434ad59591f9ab05851f01a12f19ebc11f178226",
+    "research/phase14/HYPOTHESES_AND_PREREGISTRATION.md": "14a77600c48e486f3ad076a78a68b39a9b7f2cf8851b49b9a8e78e73e562e520"
+   },
+   "fixtures": {
+    "fixture.json": "509e9fcca984a1c670750fc8ed6afbaa94c96cf835d8d6f782db53221473d7c2"
+   },
+   "inputs.tar.gz": "529f848ddeaa7f52ef48238e20e01cd6d8f4ff8178e21210c7d34ffcffef9933",
+   "runner": "86b80e7781d9481981c9178c75233d65e7631c1c43197e75017ea58ee5b244fc",
+   "src.tar.gz": "ace190452319e3008b5bd655d8bb9e602000758184ca62c60fe87f837dc40fcb"
+  },
+  "keys1": {
+   "files": {
+    "elasticmamba/phase14_articles.py": "bad2bdbf62bf3de9296472177ffa94a61aaa97d642da6299855d127d75dc8fd9",
+    "elasticmamba/phase14_controls.py": "808c3eb185dfbc2c2136d0a57f98664dce0ce449ac447938f8de436fb6c88cb4",
+    "elasticmamba/phase14_diagnostics.py": "46d1103c8a796fca9a18d9c32d77eb4ffb4ca904c99d97845b912a8e14359466",
+    "elasticmamba/phase14_direct.py": "e2dfbea7f3cc285ce06e73a9acea7eda88fd82780bb590546b7526dc39097e29",
+    "elasticmamba/phase14_keys.py": "793c399e2ebe7cec00dbddee4af3436123ef534487cb379067eb5134947ee099",
+    "elasticmamba/phase14_natural.py": "5de1351ac0860a6244abd87dc98b6f8a807875200798401b7a2dc9607978873d",
+    "elasticmamba/phase14_pairs.py": "9a5eb19cc053402b022811dbc631713ac3fb54ae5455696e457cd907e4cf9959",
+    "elasticmamba/phase14_rescue.py": "4717fd0651630d2bd4878872f20b22eb98e21f3de6bf23dd14c48578d48734ac",
+    "elasticmamba/phase14_stats.py": "97030146afa0723db6845fb83a930679aae7c2f39b14eef82f5fba4834a38248",
+    "elasticmamba/phase14_suffix.py": "49a9abf992769f26cfb0d383434ad59591f9ab05851f01a12f19ebc11f178226",
+    "research/phase14/HYPOTHESES_AND_PREREGISTRATION.md": "14a77600c48e486f3ad076a78a68b39a9b7f2cf8851b49b9a8e78e73e562e520"
+   },
+   "fixtures": {
+    "fixture.json": "509e9fcca984a1c670750fc8ed6afbaa94c96cf835d8d6f782db53221473d7c2"
+   },
+   "inputs.tar.gz": "a39f3cf89a924386fbb6a4666a0fe2dbc46cc48cf4be0c169c407ab762421afb",
+   "runner": "66235d28ed9e910ea1ee23da4a2059ba49b583706779d52d7c62880e9bdd9e42",
+   "src.tar.gz": "c500001fde706b7ceb1713f915d4df2a88df56aab62b6497f3ab484be909b17f"
+  },
+  "main0": {
+   "files": {
+    "elasticmamba/phase14_pairs.py": "9a5eb19cc053402b022811dbc631713ac3fb54ae5455696e457cd907e4cf9959",
+    "research/phase14/HYPOTHESES_AND_PREREGISTRATION.md": "91643cffc4fc2f4d9473a80d2035d975783b4e53a840b74a0c5028889c3fef78"
+   },
+   "fixtures": {
+    "fixture.json": "2827955e41fb8c8d287f414373569da612c6597282294bde76629f3930d3fd72"
+   },
+   "inputs.tar.gz": "54a0d8d55e24b52db7906365825f9468632d5765aa95d025292df6987a038b73",
+   "runner": "0f26c64ad9f22e15414241d7af0f2385b433c2bea83e1cb9f3dfd7bd4fe6eb93",
+   "src.tar.gz": "dad57dffde14444c76d4cb954f0111f27b8b37bd3d5a84580128b9df8fe83358"
+  },
+  "main1": {
+   "files": {
+    "elasticmamba/phase14_pairs.py": "9a5eb19cc053402b022811dbc631713ac3fb54ae5455696e457cd907e4cf9959",
+    "research/phase14/HYPOTHESES_AND_PREREGISTRATION.md": "91643cffc4fc2f4d9473a80d2035d975783b4e53a840b74a0c5028889c3fef78"
+   },
+   "fixtures": {
+    "fixture.json": "7eb9730b5b282f91578708aea499d14027a7bd93d438331374593de9aace7414"
+   },
+   "inputs.tar.gz": "c6412aeec8c659b8fa6c2e064109dc7b781abf9c6eb7b4f59385c05552dbc67d",
+   "runner": "d3291829629ff34f07309655f70a5e76afc732f44f6b5b250ff41790337dfe08",
+   "src.tar.gz": "3be74677a53a5a6567c8860514177ed0fc3909aa614c2cabfeadd9928b41910d"
+  },
+  "main2": {
+   "files": {
+    "elasticmamba/phase14_pairs.py": "9a5eb19cc053402b022811dbc631713ac3fb54ae5455696e457cd907e4cf9959",
+    "research/phase14/HYPOTHESES_AND_PREREGISTRATION.md": "91643cffc4fc2f4d9473a80d2035d975783b4e53a840b74a0c5028889c3fef78"
+   },
+   "fixtures": {
+    "fixture.json": "7eb9730b5b282f91578708aea499d14027a7bd93d438331374593de9aace7414"
+   },
+   "inputs.tar.gz": "dc6f8f9bbae8a4c9007c3bfc350d96480c89d3496419c0bfa769da68cdeff184",
+   "runner": "1a6e3bb0c66b8e2eb23e5ee777b4eabbdcb4217d5ffa30dbabd809d1a9163737",
+   "src.tar.gz": "b817c654fed735c2b531da485408da9ec5fa880b77191ba1c2354db46a268393"
+  },
+  "main3": {
+   "files": {
+    "elasticmamba/phase14_pairs.py": "9a5eb19cc053402b022811dbc631713ac3fb54ae5455696e457cd907e4cf9959",
+    "research/phase14/HYPOTHESES_AND_PREREGISTRATION.md": "91643cffc4fc2f4d9473a80d2035d975783b4e53a840b74a0c5028889c3fef78"
+   },
+   "fixtures": {
+    "fixture.json": "c447f3a3a4c99b2de78bb069fce6d3aa30b4a65a538469b82ec07b9cdba67759"
+   },
+   "inputs.tar.gz": "b17b4218ab9e58f233e338ad5b8d7adf783d16e6a126a2243585d0893bfc9934",
+   "runner": "c93cf48b30b48c46bd02201b485bba9e1ddcfcd5dba593f830c27903488779dc",
+   "src.tar.gz": "85612b483adce4ab7feb45a7fdbf200bc647ea82a17059e59948d92f05dea4ed"
+  },
+  "main4": {
+   "files": {
+    "elasticmamba/phase14_articles.py": "bad2bdbf62bf3de9296472177ffa94a61aaa97d642da6299855d127d75dc8fd9",
+    "elasticmamba/phase14_controls.py": "808c3eb185dfbc2c2136d0a57f98664dce0ce449ac447938f8de436fb6c88cb4",
+    "elasticmamba/phase14_natural.py": "5de1351ac0860a6244abd87dc98b6f8a807875200798401b7a2dc9607978873d",
+    "elasticmamba/phase14_pairs.py": "9a5eb19cc053402b022811dbc631713ac3fb54ae5455696e457cd907e4cf9959",
+    "research/phase14/HYPOTHESES_AND_PREREGISTRATION.md": "8aa5b51932201d9545c425aee2ab7c7a06ef8e34c1a799781bc050cb46a3bd25"
+   },
+   "fixtures": {
+    "fixture.json": "c447f3a3a4c99b2de78bb069fce6d3aa30b4a65a538469b82ec07b9cdba67759"
+   },
+   "inputs.tar.gz": "960cc9c40a1c8068246b26b05de7fddeca445884b6db79b5c66e8f81c812f055",
+   "runner": "b1013764f454ae92af12ed685b9572ee13d5dceffb8735cea325b6dedd723801",
+   "src.tar.gz": "be7254f340a1fcc030efba93c7ad7518f9f614678d62a9f75e139e9c7da2ce01"
+  },
+  "natural": {
+   "files": {
+    "elasticmamba/phase14_articles.py": "bad2bdbf62bf3de9296472177ffa94a61aaa97d642da6299855d127d75dc8fd9",
+    "elasticmamba/phase14_natural.py": "5de1351ac0860a6244abd87dc98b6f8a807875200798401b7a2dc9607978873d",
+    "elasticmamba/phase14_pairs.py": "9a5eb19cc053402b022811dbc631713ac3fb54ae5455696e457cd907e4cf9959",
+    "research/phase14/HYPOTHESES_AND_PREREGISTRATION.md": "8aa5b51932201d9545c425aee2ab7c7a06ef8e34c1a799781bc050cb46a3bd25"
+   },
+   "fixtures": {},
+   "inputs.tar.gz": "5c277ada1edf11a21cf3bbd0558bafe05b79f7f6575d714f732618dcd04764b3",
+   "runner": "39900354ae53a33580677efef923c0b8394b5c65ae6ed0f7216bb98faa6456a4",
+   "src.tar.gz": "2594638fc1033017b4b49b6652a7b39eb7e429cb7a5b30b9a01e27263e0f0c0c"
+  },
+  "rescue0": {
+   "files": {
+    "elasticmamba/phase14_articles.py": "bad2bdbf62bf3de9296472177ffa94a61aaa97d642da6299855d127d75dc8fd9",
+    "elasticmamba/phase14_controls.py": "808c3eb185dfbc2c2136d0a57f98664dce0ce449ac447938f8de436fb6c88cb4",
+    "elasticmamba/phase14_natural.py": "5de1351ac0860a6244abd87dc98b6f8a807875200798401b7a2dc9607978873d",
+    "elasticmamba/phase14_pairs.py": "9a5eb19cc053402b022811dbc631713ac3fb54ae5455696e457cd907e4cf9959",
+    "elasticmamba/phase14_rescue.py": "4717fd0651630d2bd4878872f20b22eb98e21f3de6bf23dd14c48578d48734ac",
+    "elasticmamba/phase14_stats.py": "c8e42253a6fb097a986ccc4926cc01d40032b29172859139b4c928d99c323c0f",
+    "research/phase14/HYPOTHESES_AND_PREREGISTRATION.md": "b7c6169391092be1b0bbae1eb30296c5eb3d8cccbcb6a9501a1e259f814513ea"
+   },
+   "fixtures": {
+    "fixture.json": "509e9fcca984a1c670750fc8ed6afbaa94c96cf835d8d6f782db53221473d7c2"
+   },
+   "inputs.tar.gz": "24797a250e8c34edc2326541994988df41a9004af3963452b7de5783a1dfcb0e",
+   "runner": "f2b96372b944ceb9d64d2c3800d475023a582092b0cdff2ea742f6a5f33d0d88",
+   "src.tar.gz": "e7af6ebca1192c8518d2b2581d89781e7daa10900868d6a22fcc6ab45d75def4"
+  },
+  "rescue1": {
+   "files": {
+    "elasticmamba/phase14_articles.py": "bad2bdbf62bf3de9296472177ffa94a61aaa97d642da6299855d127d75dc8fd9",
+    "elasticmamba/phase14_controls.py": "808c3eb185dfbc2c2136d0a57f98664dce0ce449ac447938f8de436fb6c88cb4",
+    "elasticmamba/phase14_natural.py": "5de1351ac0860a6244abd87dc98b6f8a807875200798401b7a2dc9607978873d",
+    "elasticmamba/phase14_pairs.py": "9a5eb19cc053402b022811dbc631713ac3fb54ae5455696e457cd907e4cf9959",
+    "elasticmamba/phase14_rescue.py": "4717fd0651630d2bd4878872f20b22eb98e21f3de6bf23dd14c48578d48734ac",
+    "elasticmamba/phase14_stats.py": "c8e42253a6fb097a986ccc4926cc01d40032b29172859139b4c928d99c323c0f",
+    "research/phase14/HYPOTHESES_AND_PREREGISTRATION.md": "b7c6169391092be1b0bbae1eb30296c5eb3d8cccbcb6a9501a1e259f814513ea"
+   },
+   "fixtures": {
+    "fixture.json": "509e9fcca984a1c670750fc8ed6afbaa94c96cf835d8d6f782db53221473d7c2"
+   },
+   "inputs.tar.gz": "2254884d9cb817644e6b6f167e7692306268c85afac10fc6416740d91fde221d",
+   "runner": "afeb2a23a935a6e6fe72779556e37649c7f516dc9ebe0dc12bd5aa704ec821d1",
+   "src.tar.gz": "958ce61b570e7501b4dcd05fa5c154ee77baaf995db0b2a05c8cf355c67b1850"
+  },
+  "rescue2": {
+   "files": {
+    "elasticmamba/phase14_articles.py": "bad2bdbf62bf3de9296472177ffa94a61aaa97d642da6299855d127d75dc8fd9",
+    "elasticmamba/phase14_controls.py": "808c3eb185dfbc2c2136d0a57f98664dce0ce449ac447938f8de436fb6c88cb4",
+    "elasticmamba/phase14_natural.py": "5de1351ac0860a6244abd87dc98b6f8a807875200798401b7a2dc9607978873d",
+    "elasticmamba/phase14_pairs.py": "9a5eb19cc053402b022811dbc631713ac3fb54ae5455696e457cd907e4cf9959",
+    "elasticmamba/phase14_rescue.py": "4717fd0651630d2bd4878872f20b22eb98e21f3de6bf23dd14c48578d48734ac",
+    "elasticmamba/phase14_stats.py": "c8e42253a6fb097a986ccc4926cc01d40032b29172859139b4c928d99c323c0f",
+    "research/phase14/HYPOTHESES_AND_PREREGISTRATION.md": "b7c6169391092be1b0bbae1eb30296c5eb3d8cccbcb6a9501a1e259f814513ea"
+   },
+   "fixtures": {
+    "fixture.json": "509e9fcca984a1c670750fc8ed6afbaa94c96cf835d8d6f782db53221473d7c2"
+   },
+   "inputs.tar.gz": "4b56b2d45c0db1893644eca4476a53c532dd89ce8a164b5008b2b7973cca7e5a",
+   "runner": "fc12748a725b6646fc31c43c9b1536529771a1b9b46a3678cb63cf092624c1b7",
+   "src.tar.gz": "cd80aef4c8f9b860af2382811a3ca7d7ef5a993c53cdd927e51bba4e6690ae33"
+  },
+  "sdev0": {
+   "files": {
+    "elasticmamba/phase14_articles.py": "bad2bdbf62bf3de9296472177ffa94a61aaa97d642da6299855d127d75dc8fd9",
+    "elasticmamba/phase14_controls.py": "808c3eb185dfbc2c2136d0a57f98664dce0ce449ac447938f8de436fb6c88cb4",
+    "elasticmamba/phase14_direct.py": "e2dfbea7f3cc285ce06e73a9acea7eda88fd82780bb590546b7526dc39097e29",
+    "elasticmamba/phase14_natural.py": "5de1351ac0860a6244abd87dc98b6f8a807875200798401b7a2dc9607978873d",
+    "elasticmamba/phase14_pairs.py": "9a5eb19cc053402b022811dbc631713ac3fb54ae5455696e457cd907e4cf9959",
+    "elasticmamba/phase14_rescue.py": "4717fd0651630d2bd4878872f20b22eb98e21f3de6bf23dd14c48578d48734ac",
+    "elasticmamba/phase14_stats.py": "c8e42253a6fb097a986ccc4926cc01d40032b29172859139b4c928d99c323c0f",
+    "elasticmamba/phase14_suffix.py": "49a9abf992769f26cfb0d383434ad59591f9ab05851f01a12f19ebc11f178226",
+    "research/phase14/HYPOTHESES_AND_PREREGISTRATION.md": "0203c9a9203ea67dfb59ce48af1f073125e5e69b9a126eb1e22a46ed12d04fd6"
+   },
+   "fixtures": {
+    "fixture.json": "8bbd94051bc17e3f1c12dd9c144b5f5c30b96cfac35423da1d751c8f92d624bd"
+   },
+   "inputs.tar.gz": "f481b5d3dd1e1ca1d465379b7801ff87ed8920afa943e600e0ca7c81c7f6337c",
+   "runner": "6c0daf1496e569d5f8d7afcc99aaae0624925949a454f190d1b47b3318d8ae02",
+   "src.tar.gz": "4ea42c4c388396aea9c1d4ed4be93c5f879079ec9ae358bae6d7ed719e6cd89e"
+  },
+  "sdev1": {
+   "files": {
+    "elasticmamba/phase14_articles.py": "bad2bdbf62bf3de9296472177ffa94a61aaa97d642da6299855d127d75dc8fd9",
+    "elasticmamba/phase14_controls.py": "808c3eb185dfbc2c2136d0a57f98664dce0ce449ac447938f8de436fb6c88cb4",
+    "elasticmamba/phase14_direct.py": "e2dfbea7f3cc285ce06e73a9acea7eda88fd82780bb590546b7526dc39097e29",
+    "elasticmamba/phase14_natural.py": "5de1351ac0860a6244abd87dc98b6f8a807875200798401b7a2dc9607978873d",
+    "elasticmamba/phase14_pairs.py": "9a5eb19cc053402b022811dbc631713ac3fb54ae5455696e457cd907e4cf9959",
+    "elasticmamba/phase14_rescue.py": "4717fd0651630d2bd4878872f20b22eb98e21f3de6bf23dd14c48578d48734ac",
+    "elasticmamba/phase14_stats.py": "c8e42253a6fb097a986ccc4926cc01d40032b29172859139b4c928d99c323c0f",
+    "elasticmamba/phase14_suffix.py": "49a9abf992769f26cfb0d383434ad59591f9ab05851f01a12f19ebc11f178226",
+    "research/phase14/HYPOTHESES_AND_PREREGISTRATION.md": "0203c9a9203ea67dfb59ce48af1f073125e5e69b9a126eb1e22a46ed12d04fd6"
+   },
+   "fixtures": {
+    "fixture.json": "8bbd94051bc17e3f1c12dd9c144b5f5c30b96cfac35423da1d751c8f92d624bd"
+   },
+   "inputs.tar.gz": "69e2c787e11319aa4907dc397154ca79c2980558df6623d74aad5b2e265e796e",
+   "runner": "2641407ffbe02b856a74e08c9e2f8fd4f02c29b7c0df34f79dbf8bd6eb57d9b7",
+   "src.tar.gz": "104b79d17607e6f54b378e865ed0bcb24cce43ee835dfbad6e2087ff107a478a"
+  },
+  "stest0": {
+   "files": {
+    "elasticmamba/phase14_articles.py": "bad2bdbf62bf3de9296472177ffa94a61aaa97d642da6299855d127d75dc8fd9",
+    "elasticmamba/phase14_controls.py": "808c3eb185dfbc2c2136d0a57f98664dce0ce449ac447938f8de436fb6c88cb4",
+    "elasticmamba/phase14_diagnostics.py": "321c99c44dfa9a245ecacb5486162a7699fadc0b71dad00089138d00559ef77d",
+    "elasticmamba/phase14_direct.py": "e2dfbea7f3cc285ce06e73a9acea7eda88fd82780bb590546b7526dc39097e29",
+    "elasticmamba/phase14_natural.py": "5de1351ac0860a6244abd87dc98b6f8a807875200798401b7a2dc9607978873d",
+    "elasticmamba/phase14_pairs.py": "9a5eb19cc053402b022811dbc631713ac3fb54ae5455696e457cd907e4cf9959",
+    "elasticmamba/phase14_rescue.py": "4717fd0651630d2bd4878872f20b22eb98e21f3de6bf23dd14c48578d48734ac",
+    "elasticmamba/phase14_stats.py": "b5e9ec5c586066642d6012fd83882a0d18c016b738bb6537dba7ca375a62f5c6",
+    "elasticmamba/phase14_suffix.py": "49a9abf992769f26cfb0d383434ad59591f9ab05851f01a12f19ebc11f178226",
+    "research/phase14/HYPOTHESES_AND_PREREGISTRATION.md": "852038a75f8df9b75cb7c0ac9f6962531aa79cb12eb896c6cf1a3e16a8b7f3d8"
+   },
+   "fixtures": {
+    "fixture.json": "17f36de19127a0b78cb1d16eb246aef9e3fd469cc994f17bb1cc0bbb80b5c6d8"
+   },
+   "inputs.tar.gz": "a4fba400665b4410fd53816f2ef4599e74f08cef276b5ca179fe810cef7b9d69",
+   "runner": "b2b1b09bd27db4ad1f92979cb2c6559e51f78a31352d460919cf0473acfacb8a",
+   "src.tar.gz": "857be3230ebce46e7d1a2e9f15df1fc615cb5afd746f418c8d74ac653062eefb"
+  },
+  "stest1": {
+   "files": {
+    "elasticmamba/phase14_articles.py": "bad2bdbf62bf3de9296472177ffa94a61aaa97d642da6299855d127d75dc8fd9",
+    "elasticmamba/phase14_controls.py": "808c3eb185dfbc2c2136d0a57f98664dce0ce449ac447938f8de436fb6c88cb4",
+    "elasticmamba/phase14_diagnostics.py": "321c99c44dfa9a245ecacb5486162a7699fadc0b71dad00089138d00559ef77d",
+    "elasticmamba/phase14_direct.py": "e2dfbea7f3cc285ce06e73a9acea7eda88fd82780bb590546b7526dc39097e29",
+    "elasticmamba/phase14_natural.py": "5de1351ac0860a6244abd87dc98b6f8a807875200798401b7a2dc9607978873d",
+    "elasticmamba/phase14_pairs.py": "9a5eb19cc053402b022811dbc631713ac3fb54ae5455696e457cd907e4cf9959",
+    "elasticmamba/phase14_rescue.py": "4717fd0651630d2bd4878872f20b22eb98e21f3de6bf23dd14c48578d48734ac",
+    "elasticmamba/phase14_stats.py": "b5e9ec5c586066642d6012fd83882a0d18c016b738bb6537dba7ca375a62f5c6",
+    "elasticmamba/phase14_suffix.py": "49a9abf992769f26cfb0d383434ad59591f9ab05851f01a12f19ebc11f178226",
+    "research/phase14/HYPOTHESES_AND_PREREGISTRATION.md": "852038a75f8df9b75cb7c0ac9f6962531aa79cb12eb896c6cf1a3e16a8b7f3d8"
+   },
+   "fixtures": {
+    "fixture.json": "17f36de19127a0b78cb1d16eb246aef9e3fd469cc994f17bb1cc0bbb80b5c6d8"
+   },
+   "inputs.tar.gz": "57fc82e6812be437f691e5dec5caeb1bd94d8c7c3c78c725c77324e485d94fa6",
+   "runner": "da8c2d4565bce1ce43290eae0883ac2ce01e847a2ec1571222978d5ee8f406fd",
+   "src.tar.gz": "d013c283465b2ae4870cf526f41e32e4a5a7bf56e0deb81e94e3727fb00b74f5"
+  },
+  "stride0": {
+   "files": {
+    "elasticmamba/phase14_articles.py": "bad2bdbf62bf3de9296472177ffa94a61aaa97d642da6299855d127d75dc8fd9",
+    "elasticmamba/phase14_chart.py": "2ba4dca5ed6c49654fc380d62c52a2727d1cc2b7a1a5b9cf51a1d6be793d80c2",
+    "elasticmamba/phase14_controls.py": "808c3eb185dfbc2c2136d0a57f98664dce0ce449ac447938f8de436fb6c88cb4",
+    "elasticmamba/phase14_diagnostics.py": "46d1103c8a796fca9a18d9c32d77eb4ffb4ca904c99d97845b912a8e14359466",
+    "elasticmamba/phase14_direct.py": "e2dfbea7f3cc285ce06e73a9acea7eda88fd82780bb590546b7526dc39097e29",
+    "elasticmamba/phase14_keys.py": "793c399e2ebe7cec00dbddee4af3436123ef534487cb379067eb5134947ee099",
+    "elasticmamba/phase14_natural.py": "5de1351ac0860a6244abd87dc98b6f8a807875200798401b7a2dc9607978873d",
+    "elasticmamba/phase14_pairs.py": "9a5eb19cc053402b022811dbc631713ac3fb54ae5455696e457cd907e4cf9959",
+    "elasticmamba/phase14_rescue.py": "4717fd0651630d2bd4878872f20b22eb98e21f3de6bf23dd14c48578d48734ac",
+    "elasticmamba/phase14_stats.py": "97030146afa0723db6845fb83a930679aae7c2f39b14eef82f5fba4834a38248",
+    "elasticmamba/phase14_stride.py": "bbd246d7a232dadfa31dbea30c688a3f4be6c77f8f20e63700e1f9fb93045c17",
+    "elasticmamba/phase14_suffix.py": "49a9abf992769f26cfb0d383434ad59591f9ab05851f01a12f19ebc11f178226",
+    "research/phase14/HYPOTHESES_AND_PREREGISTRATION.md": "31d06eb2aa6cccc9868544deec1c1b1e5ff5d67743386ae21c21c178a7c3b878"
+   },
+   "fixtures": {
+    "fixture.json": "509e9fcca984a1c670750fc8ed6afbaa94c96cf835d8d6f782db53221473d7c2"
+   },
+   "inputs.tar.gz": "a8a5e0c7cba015bb931c5ca1f39729c22df19774db636334a0dde977b069442a",
+   "runner": "979b039fe3f58aa419d63969dce43a2be1c5708f4bbd58b7c0c96420e56a94bc",
+   "src.tar.gz": "41e4d71fe05806a6130a83f7c47d8189f603a39af34ae635a23ec8b5debd38c7"
+  },
+  "stride1": {
+   "files": {
+    "elasticmamba/phase14_articles.py": "bad2bdbf62bf3de9296472177ffa94a61aaa97d642da6299855d127d75dc8fd9",
+    "elasticmamba/phase14_chart.py": "2ba4dca5ed6c49654fc380d62c52a2727d1cc2b7a1a5b9cf51a1d6be793d80c2",
+    "elasticmamba/phase14_controls.py": "808c3eb185dfbc2c2136d0a57f98664dce0ce449ac447938f8de436fb6c88cb4",
+    "elasticmamba/phase14_diagnostics.py": "46d1103c8a796fca9a18d9c32d77eb4ffb4ca904c99d97845b912a8e14359466",
+    "elasticmamba/phase14_direct.py": "e2dfbea7f3cc285ce06e73a9acea7eda88fd82780bb590546b7526dc39097e29",
+    "elasticmamba/phase14_keys.py": "793c399e2ebe7cec00dbddee4af3436123ef534487cb379067eb5134947ee099",
+    "elasticmamba/phase14_natural.py": "5de1351ac0860a6244abd87dc98b6f8a807875200798401b7a2dc9607978873d",
+    "elasticmamba/phase14_pairs.py": "9a5eb19cc053402b022811dbc631713ac3fb54ae5455696e457cd907e4cf9959",
+    "elasticmamba/phase14_rescue.py": "4717fd0651630d2bd4878872f20b22eb98e21f3de6bf23dd14c48578d48734ac",
+    "elasticmamba/phase14_stats.py": "97030146afa0723db6845fb83a930679aae7c2f39b14eef82f5fba4834a38248",
+    "elasticmamba/phase14_stride.py": "bbd246d7a232dadfa31dbea30c688a3f4be6c77f8f20e63700e1f9fb93045c17",
+    "elasticmamba/phase14_suffix.py": "49a9abf992769f26cfb0d383434ad59591f9ab05851f01a12f19ebc11f178226",
+    "research/phase14/HYPOTHESES_AND_PREREGISTRATION.md": "31d06eb2aa6cccc9868544deec1c1b1e5ff5d67743386ae21c21c178a7c3b878"
+   },
+   "fixtures": {
+    "fixture.json": "509e9fcca984a1c670750fc8ed6afbaa94c96cf835d8d6f782db53221473d7c2"
+   },
+   "inputs.tar.gz": "d709bc7a938fd765781914c5fdaf8770311b22edfd6e8409b023d0e4172e4b75",
+   "runner": "d8ce6e536d78e7b4a032f022958312ecf980d252af14a16add89c67057b62dbd",
+   "src.tar.gz": "9aa728a60a920139e1a77647f6ff83aa4b81ae2651e6e649a7e93c38635c4e2f"
+  },
+  "stridea": {
+   "files": {
+    "elasticmamba/phase14_articles.py": "bad2bdbf62bf3de9296472177ffa94a61aaa97d642da6299855d127d75dc8fd9",
+    "elasticmamba/phase14_chart.py": "2ba4dca5ed6c49654fc380d62c52a2727d1cc2b7a1a5b9cf51a1d6be793d80c2",
+    "elasticmamba/phase14_controls.py": "808c3eb185dfbc2c2136d0a57f98664dce0ce449ac447938f8de436fb6c88cb4",
+    "elasticmamba/phase14_diagnostics.py": "4f7242e74b844ef9f478b334332af14caab2eea8db36d3461819e7160b62c710",
+    "elasticmamba/phase14_direct.py": "e2dfbea7f3cc285ce06e73a9acea7eda88fd82780bb590546b7526dc39097e29",
+    "elasticmamba/phase14_keys.py": "793c399e2ebe7cec00dbddee4af3436123ef534487cb379067eb5134947ee099",
+    "elasticmamba/phase14_natural.py": "5de1351ac0860a6244abd87dc98b6f8a807875200798401b7a2dc9607978873d",
+    "elasticmamba/phase14_pairs.py": "9a5eb19cc053402b022811dbc631713ac3fb54ae5455696e457cd907e4cf9959",
+    "elasticmamba/phase14_rescue.py": "4717fd0651630d2bd4878872f20b22eb98e21f3de6bf23dd14c48578d48734ac",
+    "elasticmamba/phase14_stats.py": "44a3b77cc534c65bfac7eeebe3ef81aa5934180da6c7f61de04ff6aa41ecc6c1",
+    "elasticmamba/phase14_stride.py": "78c2e81bbaeef69c043611c9b6eb13d13b36eadfaf3c327c60161916fc513675",
+    "elasticmamba/phase14_suffix.py": "49a9abf992769f26cfb0d383434ad59591f9ab05851f01a12f19ebc11f178226",
+    "research/phase14/HYPOTHESES_AND_PREREGISTRATION.md": "31d06eb2aa6cccc9868544deec1c1b1e5ff5d67743386ae21c21c178a7c3b878"
+   },
+   "fixtures": {
+    "fixture.json": "509e9fcca984a1c670750fc8ed6afbaa94c96cf835d8d6f782db53221473d7c2"
+   },
+   "inputs.tar.gz": "294b022333ed246893e28724b00bd5c2f612fc02d95081bf185a0fe3ea166875",
+   "runner": "979b039fe3f58aa419d63969dce43a2be1c5708f4bbd58b7c0c96420e56a94bc",
+   "src.tar.gz": "19f0e1b9dc1e2b509e5d0b86cbe607129dc279f452d7752187e45b5f8c5e2291"
+  },
+  "strideb": {
+   "files": {
+    "elasticmamba/phase14_articles.py": "bad2bdbf62bf3de9296472177ffa94a61aaa97d642da6299855d127d75dc8fd9",
+    "elasticmamba/phase14_chart.py": "2ba4dca5ed6c49654fc380d62c52a2727d1cc2b7a1a5b9cf51a1d6be793d80c2",
+    "elasticmamba/phase14_controls.py": "808c3eb185dfbc2c2136d0a57f98664dce0ce449ac447938f8de436fb6c88cb4",
+    "elasticmamba/phase14_diagnostics.py": "4f7242e74b844ef9f478b334332af14caab2eea8db36d3461819e7160b62c710",
+    "elasticmamba/phase14_direct.py": "e2dfbea7f3cc285ce06e73a9acea7eda88fd82780bb590546b7526dc39097e29",
+    "elasticmamba/phase14_keys.py": "793c399e2ebe7cec00dbddee4af3436123ef534487cb379067eb5134947ee099",
+    "elasticmamba/phase14_natural.py": "5de1351ac0860a6244abd87dc98b6f8a807875200798401b7a2dc9607978873d",
+    "elasticmamba/phase14_pairs.py": "9a5eb19cc053402b022811dbc631713ac3fb54ae5455696e457cd907e4cf9959",
+    "elasticmamba/phase14_rescue.py": "4717fd0651630d2bd4878872f20b22eb98e21f3de6bf23dd14c48578d48734ac",
+    "elasticmamba/phase14_stats.py": "44a3b77cc534c65bfac7eeebe3ef81aa5934180da6c7f61de04ff6aa41ecc6c1",
+    "elasticmamba/phase14_stride.py": "78c2e81bbaeef69c043611c9b6eb13d13b36eadfaf3c327c60161916fc513675",
+    "elasticmamba/phase14_suffix.py": "49a9abf992769f26cfb0d383434ad59591f9ab05851f01a12f19ebc11f178226",
+    "research/phase14/HYPOTHESES_AND_PREREGISTRATION.md": "31d06eb2aa6cccc9868544deec1c1b1e5ff5d67743386ae21c21c178a7c3b878"
+   },
+   "fixtures": {
+    "fixture.json": "509e9fcca984a1c670750fc8ed6afbaa94c96cf835d8d6f782db53221473d7c2"
+   },
+   "inputs.tar.gz": "36b968e708f0fee9d12c10fd111e6dd364d3e3efaf720ab9d8c96c1a511d1a94",
+   "runner": "d8ce6e536d78e7b4a032f022958312ecf980d252af14a16add89c67057b62dbd",
+   "src.tar.gz": "a937d27cc444b65960c6b794b9b52149fc27df666830b1ea79d4fd1121d5295f"
+  },
+  "wide": {
+   "files": {
+    "elasticmamba/phase14_articles.py": "bad2bdbf62bf3de9296472177ffa94a61aaa97d642da6299855d127d75dc8fd9",
+    "elasticmamba/phase14_controls.py": "808c3eb185dfbc2c2136d0a57f98664dce0ce449ac447938f8de436fb6c88cb4",
+    "elasticmamba/phase14_direct.py": "e2dfbea7f3cc285ce06e73a9acea7eda88fd82780bb590546b7526dc39097e29",
+    "elasticmamba/phase14_natural.py": "5de1351ac0860a6244abd87dc98b6f8a807875200798401b7a2dc9607978873d",
+    "elasticmamba/phase14_pairs.py": "9a5eb19cc053402b022811dbc631713ac3fb54ae5455696e457cd907e4cf9959",
+    "elasticmamba/phase14_rescue.py": "4717fd0651630d2bd4878872f20b22eb98e21f3de6bf23dd14c48578d48734ac",
+    "elasticmamba/phase14_stats.py": "cf83b5330f8f06568c1dd8a7920a6b26df94741523a88c1ed3ed76498ac2de73",
+    "elasticmamba/phase14_suffix.py": "49a9abf992769f26cfb0d383434ad59591f9ab05851f01a12f19ebc11f178226",
+    "research/phase14/HYPOTHESES_AND_PREREGISTRATION.md": "852038a75f8df9b75cb7c0ac9f6962531aa79cb12eb896c6cf1a3e16a8b7f3d8"
+   },
+   "fixtures": {
+    "fixture.json": "509e9fcca984a1c670750fc8ed6afbaa94c96cf835d8d6f782db53221473d7c2",
+    "main.json": "7eb9730b5b282f91578708aea499d14027a7bd93d438331374593de9aace7414"
+   },
+   "inputs.tar.gz": "33b9db566ee600070e33dba42f990a81c13295390efb8d293360ad60fe2c1837",
+   "runner": "ff3dd5e789124379506e9f1e0d1c4de9570e1ea8b5040082c7035a487e2e135f",
+   "src.tar.gz": "b52a7491f22636931d040710f7d2ef158d38f299979c9c7f69c47718d6d83c43"
+  }
+ },
+ "phase12_artifacts_rehashed": 18,
+ "phase12_tree": "c8b230a09a069ac9524687649fc7c77336457f7a",
+ "phase13_aggregates_identical": 9,
+ "phase13_artifacts_rehashed": 9,
+ "phase13_private_rechecked": 242,
+ "phase13_public_rechecked": 39,
+ "previous_local": "4c463428f1142e6fa8f0e7f41130b2944764ed0e",
+ "public_parent": "d3d908fe1e68fcc3093aa35f5f5799bfdecdf77c",
+ "raw_json_count": 72,
+ "remote": {
+  "audit": {
+   "after": 74,
+   "banks": [
+    [
+     "ea0221cb0a4d63c3a75988ad50d55e65df4731b00e63b01f21603d328ffdf952",
+     14571
+    ],
+    [
+     "4fc1269105395dbf4838ca4faffd0abffc7d0bf3f5eb397facded821def04ae2",
+     4406
+    ],
+    [
+     "a950abfafdcc6d78712cad3681f965a3f83e72718e901be880dce974957a0874",
+     3502
+    ],
+    [
+     "463070b2be993de5b72958d409c0154f610f9f461aff8b5acabeccbdd08d7fe6",
+     3502
+    ],
+    [
+     "9313d0cbd32ba167004599482e58948210308dc74e90fb8a63915fbaf606a68b",
+     3505
+    ]
+   ],
+   "eligible": 82,
+   "excluded": 0,
+   "later": 33,
+   "manifest": "62c08c63580f43dc11c30e149d0d525216dd0f43170a55572ff32bba41612e1e",
+   "n": 64
+  },
+  "bank_sha256": "250d8e54df4a04c03fb19089c1f1276cbb2f32fa2e3874c32e7314838035ff8d",
+  "n": 172
+ },
+ "tree": "3ca219155a35afc3ad966e31ae59f5ec08cb3993"
+}
