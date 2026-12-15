@@ -1,0 +1,16 @@
+[
+  {
+    "dtype": "torch.float64",
+    "output_max": 1.7763568394002505e-15,
+    "gradient_max": 8.881784197001252e-16,
+    "scan_max": 1.7763568394002505e-15,
+    "wrong_decay_max": 4.863701130540878
+  },
+  {
+    "dtype": "torch.float32",
+    "output_max": 1.0728836059570312e-06,
+    "gradient_max": 2.384185791015625e-07,
+    "scan_max": 9.5367431640625e-07,
+    "wrong_decay_max": 3.5439136028289795
+  }
+]

@@ -32,3 +32,13 @@ The chosen interior blend retains five positive memory increments versusR0 but l
 The scientific package can proceed to human review: authorship/anonymity, venue/track/template, claim wording and authorized artifact access. This decision is not a prediction of venue acceptance. Any future wider study requires a distinct, reviewed question and a concrete minimum experiment, not another automatic research phase. Preservemain and all historical branches; localresearch/phase13 only, with no push/merge/submission/Phase14.
 
 Final closure: all six matched arms,385-entry cache audit and three cost cases finish. Deficit-minus-random memory means are−0.456/−0.130/−0.716pp(native/BASS/Full). Warm/cold short-run report-wall reductions are13.589%/0.221%; only this priced84-update setting is established, with no new inference timing. These standard-method results strengthen cost/limitation reporting, not a separate algorithm claim. No newB3 clue or automatic expansion is triggered.
+
+## 2026-12-15 · 记忆传递补充决策
+
+| 论文路线 | 机制 | 独立增量 | 决策 |
+|---|---|---|---|
+| A 原匹配训练论文 | 已有受限资源与质量验证 | 实证证据独立于本轮训练 | **GO**，保留当前作者审阅稿，不增加新算法主张 |
+| B 写入传递蒸馏 | 固定轨迹公式和梯度通过 | 相对矩阵两项逐例零净差，未达到升级条件 | **RECIPE NO-GO**，停止本配方，不单开算法论文 |
+| C 功能与干扰 | 相同词频交换在两个任务达到行为门槛 | 仍有分差、语义与压缩初始化混杂 | **CONDITIONAL GO**，仅保留一个机制问题，暂不拆分论文 |
+
+没有用旧文资源和新模型质量拼接结论。保留已冻结的稿件及附录。没有新增投稿、独立仓库或后续阶段。见[贡献边界](PAPER_NOVELTY_ASSESSMENT.md)。
