@@ -1,0 +1,130 @@
+{
+ "codec": {
+  "e4": true,
+  "i2": true,
+  "i4": true,
+  "i8": true
+ },
+ "rows": [
+  {
+   "duplicate": true,
+   "failed": 0,
+   "gate": {
+    "finite": true,
+    "logits": 0,
+    "n": 97,
+    "neq": 0,
+    "restart": 0
+   },
+   "independent": true,
+   "k": "f32",
+   "maximum": 0.0,
+   "n": 120
+  },
+  {
+   "duplicate": true,
+   "failed": 0,
+   "gate": {
+    "finite": true,
+    "logits": 0,
+    "n": 97,
+    "neq": 0,
+    "restart": 0
+   },
+   "independent": true,
+   "k": "f16",
+   "maximum": 0.0,
+   "n": 120
+  },
+  {
+   "duplicate": true,
+   "failed": 0,
+   "gate": {
+    "finite": true,
+    "logits": 0,
+    "n": 97,
+    "neq": 0,
+    "restart": 0
+   },
+   "independent": true,
+   "k": "bf",
+   "maximum": 0.0,
+   "n": 120
+  },
+  {
+   "duplicate": true,
+   "failed": 0,
+   "gate": {
+    "finite": true,
+    "logits": 0,
+    "n": 145,
+    "neq": 0,
+    "restart": 0
+   },
+   "independent": true,
+   "k": "i4",
+   "maximum": 0.0,
+   "n": 0
+  },
+  {
+   "duplicate": true,
+   "failed": 0,
+   "gate": {
+    "finite": true,
+    "logits": 0,
+    "n": 145,
+    "neq": 0,
+    "restart": 0
+   },
+   "independent": true,
+   "k": "i8",
+   "maximum": 0.0,
+   "n": 0
+  },
+  {
+   "duplicate": true,
+   "failed": 0,
+   "gate": {
+    "finite": true,
+    "logits": 0,
+    "n": 529,
+    "neq": 0,
+    "restart": 0
+   },
+   "independent": true,
+   "k": "sq48",
+   "maximum": 0.0,
+   "n": 0
+  },
+  {
+   "duplicate": true,
+   "failed": 0,
+   "gate": {
+    "finite": true,
+    "logits": 0,
+    "n": 529,
+    "neq": 0,
+    "restart": 0
+   },
+   "independent": true,
+   "k": "sq88g",
+   "maximum": 0.0,
+   "n": 0
+  },
+  {
+   "duplicate": true,
+   "failed": 0,
+   "gate": {
+    "finite": true,
+    "logits": 0,
+    "n": 337,
+    "neq": 0,
+    "restart": 0
+   },
+   "independent": true,
+   "k": "rp",
+   "maximum": 0.0,
+   "n": 0
+  }
+ ]
+}

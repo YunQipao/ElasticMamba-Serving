@@ -1,0 +1,624 @@
+{
+ "catch": {
+  "files": {
+   "elasticmamba/phase17_analysis.py": "714528b4242979bc6b74dc4b11fdf01bbc4315c98328986ea501eb5e0064548f",
+   "elasticmamba/phase17_bench.py": "3104018d3a65563928c6bfae5602926a60e82659b3bcec03670186e1544464cd",
+   "elasticmamba/phase17_checks.py": "a01c128494783049c8eb9132ae79d8d099c715846de01d68cfe9a52594ce1edc",
+   "elasticmamba/phase17_delay.py": "e31f6f89b48de8862e882457d28f120df194d7df29fb1d1ed3a3fb34e3f5c24a",
+   "elasticmamba/phase17_engine.py": "d95583ff05fe319512af5bd83d142c975cee7193f29a7fd74d75dbeef0f59e54",
+   "elasticmamba/phase17_error.py": "ea649e63e2605b9996e090a0420d735199c2e22f5a8c926db03f2ef0c5f29a07",
+   "elasticmamba/phase17_focus.py": "e35ddc71ec2fd3c290cb254a8a82e8d2e300928b8063420fa7800edec569a731",
+   "elasticmamba/phase17_menu.py": "5b397890f8a252d0939b7dd8fd8db54a23be60ef965fca75c0715bbf8bfa5ce2",
+   "elasticmamba/phase17_pause.py": "654c170071bd7fd0b3f610b3422bbb21ea87bdbb276bf50092e5e16f940854d3",
+   "elasticmamba/phase17_replay.py": "5a0c312d467f51b91006e6414fe51b8e1c61e61d9db3d39c1a182e2013ccabab",
+   "elasticmamba/phase17_report.py": "e8aacd8c937888bd6669a952258cef83937003c207a71792d41887272430b20d",
+   "elasticmamba/phase17_rptest.py": "94e470dbec96c6b38026e74d9d789d0a2da688fad16c155a246cf9ced4f93b3d",
+   "elasticmamba/phase17_run.py": "126f49d1d45058720ad6ec5e673fd075c60147d86e9aebd95054bd5f4bcf5c38",
+   "elasticmamba/phase17_sq.py": "ffb3c916c30dd1a7bf16a6818e7bc8dc017d2bea2345a5ee43c03da685f376a6",
+   "elasticmamba/phase17_systems.py": "6a81edb45de65952629b36de029aa0d0591ebf46ef3c4360ad949694017e9c07",
+   "elasticmamba/phase17_tables.py": "d317a57245fa9b0c6f7c11bfe3f605ad20aaee6d3f8af57e409a82740997f0a2",
+   "elasticmamba/phase17_tail.py": "660973c408a4078dc703ee3846cd926c01d5db8ab1c55a953873ae81f335fc3a",
+   "elasticmamba/phase17_tasks.py": "73ae6f30770b78dbfa8802a12a017158a579fa47afcbd6f5316289f63b9641c0",
+   "elasticmamba/phase17_text.py": "ab35b894be54e104e0b48b7c19d9a3c53ecf410dc55435c35515fb9b6dba56c7",
+   "elasticmamba/phase17_turns.py": "67a051f1b31555fdee76d78a412c3b2106ae46c6c33e889d4ffad565abbb314d",
+   "elasticmamba/phase17_verify.py": "fa742d6bed1ea47d4920975f7b27fb262715b2c6482cef934de9b3af69474f9e",
+   "research/phase17/PREREGISTRATION.md": "5c2ea31ac899fb1913399dd9cfb54cc022dd27d88e1416b78a0cd540d59472ab"
+  },
+  "fixtures": {
+   "rp.py": "f4247aa3aa1395cc9e38a1ffe2c41189ca279df9b23cd0ceefbfd87b5da871fc",
+   "sq.tar.gz": "b50e121343250c9ea8fab12718f7f12ef6ee6a3faefb88849f384925bd94c9c0"
+  },
+  "inputs.tar.gz": "5954757570553e18ba9fdeb223d2c89169500b84754a33134f9cd34e65c2a100",
+  "runner": "1e4bfc7b998907916ee124774d9ecb75fe0e1c97f81412650c44dd9d021ea5c5",
+  "src.tar.gz": "88aca7108ce1b60aa3c6c503e3e43a879f24eb1fcd9a519ea860a751d842ea07"
+ },
+ "cold": {
+  "files": {
+   "elasticmamba/phase17_analysis.py": "714528b4242979bc6b74dc4b11fdf01bbc4315c98328986ea501eb5e0064548f",
+   "elasticmamba/phase17_bench.py": "3104018d3a65563928c6bfae5602926a60e82659b3bcec03670186e1544464cd",
+   "elasticmamba/phase17_checks.py": "a01c128494783049c8eb9132ae79d8d099c715846de01d68cfe9a52594ce1edc",
+   "elasticmamba/phase17_delay.py": "e31f6f89b48de8862e882457d28f120df194d7df29fb1d1ed3a3fb34e3f5c24a",
+   "elasticmamba/phase17_engine.py": "d95583ff05fe319512af5bd83d142c975cee7193f29a7fd74d75dbeef0f59e54",
+   "elasticmamba/phase17_error.py": "ea649e63e2605b9996e090a0420d735199c2e22f5a8c926db03f2ef0c5f29a07",
+   "elasticmamba/phase17_focus.py": "e35ddc71ec2fd3c290cb254a8a82e8d2e300928b8063420fa7800edec569a731",
+   "elasticmamba/phase17_menu.py": "5b397890f8a252d0939b7dd8fd8db54a23be60ef965fca75c0715bbf8bfa5ce2",
+   "elasticmamba/phase17_pause.py": "654c170071bd7fd0b3f610b3422bbb21ea87bdbb276bf50092e5e16f940854d3",
+   "elasticmamba/phase17_replay.py": "5a0c312d467f51b91006e6414fe51b8e1c61e61d9db3d39c1a182e2013ccabab",
+   "elasticmamba/phase17_report.py": "2566a75cc0c56ce490bb48c172a7d0a86f564f44a1622a08fa90a3a917c0ea22",
+   "elasticmamba/phase17_rptest.py": "94e470dbec96c6b38026e74d9d789d0a2da688fad16c155a246cf9ced4f93b3d",
+   "elasticmamba/phase17_run.py": "126f49d1d45058720ad6ec5e673fd075c60147d86e9aebd95054bd5f4bcf5c38",
+   "elasticmamba/phase17_sq.py": "ffb3c916c30dd1a7bf16a6818e7bc8dc017d2bea2345a5ee43c03da685f376a6",
+   "elasticmamba/phase17_systems.py": "6a81edb45de65952629b36de029aa0d0591ebf46ef3c4360ad949694017e9c07",
+   "elasticmamba/phase17_tables.py": "d317a57245fa9b0c6f7c11bfe3f605ad20aaee6d3f8af57e409a82740997f0a2",
+   "elasticmamba/phase17_tail.py": "660973c408a4078dc703ee3846cd926c01d5db8ab1c55a953873ae81f335fc3a",
+   "elasticmamba/phase17_tasks.py": "73ae6f30770b78dbfa8802a12a017158a579fa47afcbd6f5316289f63b9641c0",
+   "elasticmamba/phase17_text.py": "ab35b894be54e104e0b48b7c19d9a3c53ecf410dc55435c35515fb9b6dba56c7",
+   "elasticmamba/phase17_turns.py": "67a051f1b31555fdee76d78a412c3b2106ae46c6c33e889d4ffad565abbb314d",
+   "elasticmamba/phase17_verify.py": "fa742d6bed1ea47d4920975f7b27fb262715b2c6482cef934de9b3af69474f9e",
+   "research/phase17/PREREGISTRATION.md": "b3064f973be6456d00d9d0556e99dcc3504a18adb41261742dde81896cbd4139"
+  },
+  "fixtures": {
+   "rp.py": "f4247aa3aa1395cc9e38a1ffe2c41189ca279df9b23cd0ceefbfd87b5da871fc",
+   "sq.tar.gz": "b50e121343250c9ea8fab12718f7f12ef6ee6a3faefb88849f384925bd94c9c0"
+  },
+  "inputs.tar.gz": "d00a03659812d0a94f64d81a1313339c2a6459898d2a7cf2e2cd1fe0b8f63686",
+  "runner": "56ebf6038a39124f248117966541a4ac3342e0ed4bff32933a7cd3e4fe3077bc",
+  "src.tar.gz": "bcdd417887f37786311cae3b2f316dd4e557a9352121f2cf71b4021a7fdd7c2e"
+ },
+ "delayn": {
+  "files": {
+   "elasticmamba/phase17_analysis.py": "714528b4242979bc6b74dc4b11fdf01bbc4315c98328986ea501eb5e0064548f",
+   "elasticmamba/phase17_bench.py": "3104018d3a65563928c6bfae5602926a60e82659b3bcec03670186e1544464cd",
+   "elasticmamba/phase17_checks.py": "a01c128494783049c8eb9132ae79d8d099c715846de01d68cfe9a52594ce1edc",
+   "elasticmamba/phase17_delay.py": "e31f6f89b48de8862e882457d28f120df194d7df29fb1d1ed3a3fb34e3f5c24a",
+   "elasticmamba/phase17_engine.py": "d95583ff05fe319512af5bd83d142c975cee7193f29a7fd74d75dbeef0f59e54",
+   "elasticmamba/phase17_error.py": "ea649e63e2605b9996e090a0420d735199c2e22f5a8c926db03f2ef0c5f29a07",
+   "elasticmamba/phase17_focus.py": "e35ddc71ec2fd3c290cb254a8a82e8d2e300928b8063420fa7800edec569a731",
+   "elasticmamba/phase17_menu.py": "5b397890f8a252d0939b7dd8fd8db54a23be60ef965fca75c0715bbf8bfa5ce2",
+   "elasticmamba/phase17_pause.py": "654c170071bd7fd0b3f610b3422bbb21ea87bdbb276bf50092e5e16f940854d3",
+   "elasticmamba/phase17_replay.py": "5a0c312d467f51b91006e6414fe51b8e1c61e61d9db3d39c1a182e2013ccabab",
+   "elasticmamba/phase17_report.py": "e8aacd8c937888bd6669a952258cef83937003c207a71792d41887272430b20d",
+   "elasticmamba/phase17_rptest.py": "94e470dbec96c6b38026e74d9d789d0a2da688fad16c155a246cf9ced4f93b3d",
+   "elasticmamba/phase17_run.py": "126f49d1d45058720ad6ec5e673fd075c60147d86e9aebd95054bd5f4bcf5c38",
+   "elasticmamba/phase17_sq.py": "ffb3c916c30dd1a7bf16a6818e7bc8dc017d2bea2345a5ee43c03da685f376a6",
+   "elasticmamba/phase17_systems.py": "6a81edb45de65952629b36de029aa0d0591ebf46ef3c4360ad949694017e9c07",
+   "elasticmamba/phase17_tables.py": "d317a57245fa9b0c6f7c11bfe3f605ad20aaee6d3f8af57e409a82740997f0a2",
+   "elasticmamba/phase17_tail.py": "660973c408a4078dc703ee3846cd926c01d5db8ab1c55a953873ae81f335fc3a",
+   "elasticmamba/phase17_tasks.py": "73ae6f30770b78dbfa8802a12a017158a579fa47afcbd6f5316289f63b9641c0",
+   "elasticmamba/phase17_text.py": "ab35b894be54e104e0b48b7c19d9a3c53ecf410dc55435c35515fb9b6dba56c7",
+   "elasticmamba/phase17_turns.py": "67a051f1b31555fdee76d78a412c3b2106ae46c6c33e889d4ffad565abbb314d",
+   "elasticmamba/phase17_verify.py": "fa742d6bed1ea47d4920975f7b27fb262715b2c6482cef934de9b3af69474f9e",
+   "research/phase17/PREREGISTRATION.md": "5c2ea31ac899fb1913399dd9cfb54cc022dd27d88e1416b78a0cd540d59472ab"
+  },
+  "fixtures": {
+   "rp.py": "f4247aa3aa1395cc9e38a1ffe2c41189ca279df9b23cd0ceefbfd87b5da871fc",
+   "sq.tar.gz": "b50e121343250c9ea8fab12718f7f12ef6ee6a3faefb88849f384925bd94c9c0"
+  },
+  "inputs.tar.gz": "1b4179448fcf27ec70914a122db16b1c7f645fbb82453520e0befb2aa700356d",
+  "runner": "3cb6d2ba2123b2a6e1a9f2138be3906c04e218ce22683062559f2a5f8f06a525",
+  "src.tar.gz": "88521fcac705967636a2fbcdfb5603538b30808e51c446c437662f39c4a414c5"
+ },
+ "delayp": {
+  "files": {
+   "elasticmamba/phase17_analysis.py": "714528b4242979bc6b74dc4b11fdf01bbc4315c98328986ea501eb5e0064548f",
+   "elasticmamba/phase17_bench.py": "3104018d3a65563928c6bfae5602926a60e82659b3bcec03670186e1544464cd",
+   "elasticmamba/phase17_checks.py": "a01c128494783049c8eb9132ae79d8d099c715846de01d68cfe9a52594ce1edc",
+   "elasticmamba/phase17_delay.py": "e31f6f89b48de8862e882457d28f120df194d7df29fb1d1ed3a3fb34e3f5c24a",
+   "elasticmamba/phase17_engine.py": "d95583ff05fe319512af5bd83d142c975cee7193f29a7fd74d75dbeef0f59e54",
+   "elasticmamba/phase17_error.py": "ea649e63e2605b9996e090a0420d735199c2e22f5a8c926db03f2ef0c5f29a07",
+   "elasticmamba/phase17_focus.py": "e35ddc71ec2fd3c290cb254a8a82e8d2e300928b8063420fa7800edec569a731",
+   "elasticmamba/phase17_menu.py": "5b397890f8a252d0939b7dd8fd8db54a23be60ef965fca75c0715bbf8bfa5ce2",
+   "elasticmamba/phase17_pause.py": "654c170071bd7fd0b3f610b3422bbb21ea87bdbb276bf50092e5e16f940854d3",
+   "elasticmamba/phase17_replay.py": "5a0c312d467f51b91006e6414fe51b8e1c61e61d9db3d39c1a182e2013ccabab",
+   "elasticmamba/phase17_report.py": "e8aacd8c937888bd6669a952258cef83937003c207a71792d41887272430b20d",
+   "elasticmamba/phase17_rptest.py": "94e470dbec96c6b38026e74d9d789d0a2da688fad16c155a246cf9ced4f93b3d",
+   "elasticmamba/phase17_run.py": "126f49d1d45058720ad6ec5e673fd075c60147d86e9aebd95054bd5f4bcf5c38",
+   "elasticmamba/phase17_sq.py": "ffb3c916c30dd1a7bf16a6818e7bc8dc017d2bea2345a5ee43c03da685f376a6",
+   "elasticmamba/phase17_systems.py": "6a81edb45de65952629b36de029aa0d0591ebf46ef3c4360ad949694017e9c07",
+   "elasticmamba/phase17_tables.py": "d317a57245fa9b0c6f7c11bfe3f605ad20aaee6d3f8af57e409a82740997f0a2",
+   "elasticmamba/phase17_tail.py": "660973c408a4078dc703ee3846cd926c01d5db8ab1c55a953873ae81f335fc3a",
+   "elasticmamba/phase17_tasks.py": "73ae6f30770b78dbfa8802a12a017158a579fa47afcbd6f5316289f63b9641c0",
+   "elasticmamba/phase17_text.py": "ab35b894be54e104e0b48b7c19d9a3c53ecf410dc55435c35515fb9b6dba56c7",
+   "elasticmamba/phase17_turns.py": "67a051f1b31555fdee76d78a412c3b2106ae46c6c33e889d4ffad565abbb314d",
+   "elasticmamba/phase17_verify.py": "fa742d6bed1ea47d4920975f7b27fb262715b2c6482cef934de9b3af69474f9e",
+   "research/phase17/PREREGISTRATION.md": "5c2ea31ac899fb1913399dd9cfb54cc022dd27d88e1416b78a0cd540d59472ab"
+  },
+  "fixtures": {
+   "rp.py": "f4247aa3aa1395cc9e38a1ffe2c41189ca279df9b23cd0ceefbfd87b5da871fc",
+   "sq.tar.gz": "b50e121343250c9ea8fab12718f7f12ef6ee6a3faefb88849f384925bd94c9c0"
+  },
+  "inputs.tar.gz": "d27ce03aeac38969dde48d7b2ea1599b4c188ff91662f80d20a185b9ea33beff",
+  "runner": "b1792684662a8650e67453f179368671257016b072221e6f014e77c868b9eb39",
+  "src.tar.gz": "ac12523a11218bc90e9b1d8ceabfbfe07bb4ee5712e25a7c79229d1bd9e3a800"
+ },
+ "dev": {
+  "files": {
+   "elasticmamba/phase17_engine.py": "1e363e6e704877afa0e4a207310b77bfbb05f15986660c6304ba49b2698ea823",
+   "elasticmamba/phase17_run.py": "fbc3e1a8a778ee342189ec28a83343791d78f9ac23507407e818ccfa580a435c",
+   "elasticmamba/phase17_sq.py": "ffb3c916c30dd1a7bf16a6818e7bc8dc017d2bea2345a5ee43c03da685f376a6",
+   "research/phase17/PREREGISTRATION.md": "59985cbcf907776dda35c3f2a3c8a9c0c32fa30a6646d91ef860e42494da8700"
+  },
+  "fixtures": {
+   "sq.tar.gz": "b50e121343250c9ea8fab12718f7f12ef6ee6a3faefb88849f384925bd94c9c0"
+  },
+  "inputs.tar.gz": "8d97ca41b795949a57981f1b41f6fc0dd8a33ed5f61a3c24dd47f51686c9cb96",
+  "runner": "a0d97afae9d78389f2ecb1964165d1d9adf7ef160db12fc7183869e64c0c520b",
+  "src.tar.gz": "ef3761c8c79ea026299d8974d110f0919d29745d9a9189a1d664214a9e8d91ea"
+ },
+ "diag": {
+  "files": {
+   "elasticmamba/phase17_engine.py": "1e363e6e704877afa0e4a207310b77bfbb05f15986660c6304ba49b2698ea823",
+   "elasticmamba/phase17_error.py": "ea649e63e2605b9996e090a0420d735199c2e22f5a8c926db03f2ef0c5f29a07",
+   "elasticmamba/phase17_replay.py": "5a0c312d467f51b91006e6414fe51b8e1c61e61d9db3d39c1a182e2013ccabab",
+   "elasticmamba/phase17_rptest.py": "94e470dbec96c6b38026e74d9d789d0a2da688fad16c155a246cf9ced4f93b3d",
+   "elasticmamba/phase17_run.py": "fbc3e1a8a778ee342189ec28a83343791d78f9ac23507407e818ccfa580a435c",
+   "elasticmamba/phase17_sq.py": "ffb3c916c30dd1a7bf16a6818e7bc8dc017d2bea2345a5ee43c03da685f376a6",
+   "elasticmamba/phase17_tasks.py": "eb896bec3a7685472a4b75c8bfca7f1a02bdf0289bbe8b478afb831474ce16a8",
+   "elasticmamba/phase17_text.py": "d5ac7acbe5bd2697d717b38a72c5239eee0e1363c60f0330ba8e24791283f30b",
+   "research/phase17/PREREGISTRATION.md": "138cc91326a6943a705d376ceaf91d1fc2ac2740898a2c3c06288670813a22e4"
+  },
+  "fixtures": {
+   "rp.py": "f4247aa3aa1395cc9e38a1ffe2c41189ca279df9b23cd0ceefbfd87b5da871fc",
+   "sq.tar.gz": "b50e121343250c9ea8fab12718f7f12ef6ee6a3faefb88849f384925bd94c9c0"
+  },
+  "inputs.tar.gz": "b27c2b75b308578701184e63ea23ce06c99bb85c93cd2c1f686c72691d185ef6",
+  "runner": "977bb5da77ba7552f960cd04d43032d868db81bbb7e819120feeb5caa39f985e",
+  "src.tar.gz": "7829ba5517085abe4cfc5e39ad9e9d58d6a3109765c413525206332cfe154ebd"
+ },
+ "distance": {
+  "files": {
+   "elasticmamba/phase17_analysis.py": "714528b4242979bc6b74dc4b11fdf01bbc4315c98328986ea501eb5e0064548f",
+   "elasticmamba/phase17_engine.py": "3ec41b8e8c58af543bc1d4fe3ad9e1052d48180b4ee2a2e95828283eb281f5e3",
+   "elasticmamba/phase17_error.py": "ea649e63e2605b9996e090a0420d735199c2e22f5a8c926db03f2ef0c5f29a07",
+   "elasticmamba/phase17_menu.py": "5b397890f8a252d0939b7dd8fd8db54a23be60ef965fca75c0715bbf8bfa5ce2",
+   "elasticmamba/phase17_replay.py": "5a0c312d467f51b91006e6414fe51b8e1c61e61d9db3d39c1a182e2013ccabab",
+   "elasticmamba/phase17_rptest.py": "94e470dbec96c6b38026e74d9d789d0a2da688fad16c155a246cf9ced4f93b3d",
+   "elasticmamba/phase17_run.py": "b0b3f59a865ba579104cca8b3f414078a5123b4f05d77eef0cdd57147990b6ae",
+   "elasticmamba/phase17_sq.py": "ffb3c916c30dd1a7bf16a6818e7bc8dc017d2bea2345a5ee43c03da685f376a6",
+   "elasticmamba/phase17_tail.py": "660973c408a4078dc703ee3846cd926c01d5db8ab1c55a953873ae81f335fc3a",
+   "elasticmamba/phase17_tasks.py": "73ae6f30770b78dbfa8802a12a017158a579fa47afcbd6f5316289f63b9641c0",
+   "elasticmamba/phase17_text.py": "a67ea6f080fbb96d06ec0836d2f86e74b0644f478dcc4bcf94f1f0e5b21bcb0a",
+   "research/phase17/PREREGISTRATION.md": "bc40fe307b1d3e878a4d78ebd1010a8d10d7c5d2a39194a9990a2c01a4913312"
+  },
+  "fixtures": {
+   "rp.py": "f4247aa3aa1395cc9e38a1ffe2c41189ca279df9b23cd0ceefbfd87b5da871fc",
+   "sq.tar.gz": "b50e121343250c9ea8fab12718f7f12ef6ee6a3faefb88849f384925bd94c9c0"
+  },
+  "inputs.tar.gz": "da34e9f07d266e355fdd598329f03302b3c0d11d15db2d2cbd89ab87e69231b1",
+  "runner": "42c646542753cb698832f7c2e5c361fd35d0b13928421741c6ffdb1a1da5e35a",
+  "src.tar.gz": "165f66d8ebdf5fe5199f81f691a2a6c83ac26ceb9ef3d4c559978ac20178e8a8"
+ },
+ "external": {
+  "files": {
+   "elasticmamba/phase17_engine.py": "1e363e6e704877afa0e4a207310b77bfbb05f15986660c6304ba49b2698ea823",
+   "elasticmamba/phase17_replay.py": "5a0c312d467f51b91006e6414fe51b8e1c61e61d9db3d39c1a182e2013ccabab",
+   "elasticmamba/phase17_rptest.py": "94e470dbec96c6b38026e74d9d789d0a2da688fad16c155a246cf9ced4f93b3d",
+   "elasticmamba/phase17_run.py": "fbc3e1a8a778ee342189ec28a83343791d78f9ac23507407e818ccfa580a435c",
+   "elasticmamba/phase17_sq.py": "ffb3c916c30dd1a7bf16a6818e7bc8dc017d2bea2345a5ee43c03da685f376a6",
+   "elasticmamba/phase17_tasks.py": "eb896bec3a7685472a4b75c8bfca7f1a02bdf0289bbe8b478afb831474ce16a8",
+   "elasticmamba/phase17_text.py": "d5ac7acbe5bd2697d717b38a72c5239eee0e1363c60f0330ba8e24791283f30b",
+   "research/phase17/PREREGISTRATION.md": "c317457c334f897f262ef81c8e2950fe2436c0742f135fc8a0a8c7acc9ff52bc"
+  },
+  "fixtures": {
+   "rp.py": "f4247aa3aa1395cc9e38a1ffe2c41189ca279df9b23cd0ceefbfd87b5da871fc",
+   "sq.tar.gz": "b50e121343250c9ea8fab12718f7f12ef6ee6a3faefb88849f384925bd94c9c0"
+  },
+  "inputs.tar.gz": "35f569ce74d729d780c721365a6996f21831025975dd40e0f45ffe1fe2d74e30",
+  "runner": "52e30aa7c121ad1310cba9794209d79e6aa2edbf3afff7cdf116616a5fe4e3eb",
+  "src.tar.gz": "1bf0d59e283f149234d61ace615143cb67ac34e58c638d951c17634a5633779a"
+ },
+ "floor": {
+  "files": {
+   "elasticmamba/phase17_analysis.py": "714528b4242979bc6b74dc4b11fdf01bbc4315c98328986ea501eb5e0064548f",
+   "elasticmamba/phase17_bench.py": "2a552193d20e223ad5acd986778e32d56b671edadd7a2352ad978bdfa9fb90f9",
+   "elasticmamba/phase17_checks.py": "a01c128494783049c8eb9132ae79d8d099c715846de01d68cfe9a52594ce1edc",
+   "elasticmamba/phase17_engine.py": "d95583ff05fe319512af5bd83d142c975cee7193f29a7fd74d75dbeef0f59e54",
+   "elasticmamba/phase17_error.py": "ea649e63e2605b9996e090a0420d735199c2e22f5a8c926db03f2ef0c5f29a07",
+   "elasticmamba/phase17_focus.py": "e35ddc71ec2fd3c290cb254a8a82e8d2e300928b8063420fa7800edec569a731",
+   "elasticmamba/phase17_menu.py": "5b397890f8a252d0939b7dd8fd8db54a23be60ef965fca75c0715bbf8bfa5ce2",
+   "elasticmamba/phase17_replay.py": "5a0c312d467f51b91006e6414fe51b8e1c61e61d9db3d39c1a182e2013ccabab",
+   "elasticmamba/phase17_report.py": "a44a8a1461ff3051da49fc39be29da1486944540f5f6f1d36f18b8d1b6fdaec7",
+   "elasticmamba/phase17_rptest.py": "94e470dbec96c6b38026e74d9d789d0a2da688fad16c155a246cf9ced4f93b3d",
+   "elasticmamba/phase17_run.py": "126f49d1d45058720ad6ec5e673fd075c60147d86e9aebd95054bd5f4bcf5c38",
+   "elasticmamba/phase17_sq.py": "ffb3c916c30dd1a7bf16a6818e7bc8dc017d2bea2345a5ee43c03da685f376a6",
+   "elasticmamba/phase17_tables.py": "d317a57245fa9b0c6f7c11bfe3f605ad20aaee6d3f8af57e409a82740997f0a2",
+   "elasticmamba/phase17_tail.py": "660973c408a4078dc703ee3846cd926c01d5db8ab1c55a953873ae81f335fc3a",
+   "elasticmamba/phase17_tasks.py": "73ae6f30770b78dbfa8802a12a017158a579fa47afcbd6f5316289f63b9641c0",
+   "elasticmamba/phase17_text.py": "41d3a816580cc8961552482811297681888d1319870455620058170cd27d2ada",
+   "research/phase17/PREREGISTRATION.md": "0429af44a6aa1dde97092d0036fc1966658fe101a007b8f093a3199b8e6fb7b9"
+  },
+  "fixtures": {
+   "rp.py": "f4247aa3aa1395cc9e38a1ffe2c41189ca279df9b23cd0ceefbfd87b5da871fc",
+   "sq.tar.gz": "b50e121343250c9ea8fab12718f7f12ef6ee6a3faefb88849f384925bd94c9c0"
+  },
+  "inputs.tar.gz": "84892e392aea9ad45fdfed0b6abfa8a9229e531072729f65b78f290444463ad5",
+  "runner": "5f03334b13f276e33e277e1f0d97758c315f0ea79680ec6d48dd1fb08a907873",
+  "src.tar.gz": "fba59bef04a9e19a4c7b0f6d9bb206d40b30d9f6c7b85f2d43b1cc7d186693bb"
+ },
+ "focus": {
+  "files": {
+   "elasticmamba/phase17_analysis.py": "714528b4242979bc6b74dc4b11fdf01bbc4315c98328986ea501eb5e0064548f",
+   "elasticmamba/phase17_bench.py": "adc4e50651ed9f13afdeb2531476a0428face406f7283a95900b3dd9a9cb7128",
+   "elasticmamba/phase17_engine.py": "626eab018e5222ddb0d5ad93242d40a5f02a324d091a2ba48fd2ff006a353241",
+   "elasticmamba/phase17_error.py": "ea649e63e2605b9996e090a0420d735199c2e22f5a8c926db03f2ef0c5f29a07",
+   "elasticmamba/phase17_focus.py": "e35ddc71ec2fd3c290cb254a8a82e8d2e300928b8063420fa7800edec569a731",
+   "elasticmamba/phase17_menu.py": "5b397890f8a252d0939b7dd8fd8db54a23be60ef965fca75c0715bbf8bfa5ce2",
+   "elasticmamba/phase17_replay.py": "5a0c312d467f51b91006e6414fe51b8e1c61e61d9db3d39c1a182e2013ccabab",
+   "elasticmamba/phase17_rptest.py": "94e470dbec96c6b38026e74d9d789d0a2da688fad16c155a246cf9ced4f93b3d",
+   "elasticmamba/phase17_run.py": "b0b3f59a865ba579104cca8b3f414078a5123b4f05d77eef0cdd57147990b6ae",
+   "elasticmamba/phase17_sq.py": "ffb3c916c30dd1a7bf16a6818e7bc8dc017d2bea2345a5ee43c03da685f376a6",
+   "elasticmamba/phase17_tables.py": "d317a57245fa9b0c6f7c11bfe3f605ad20aaee6d3f8af57e409a82740997f0a2",
+   "elasticmamba/phase17_tail.py": "660973c408a4078dc703ee3846cd926c01d5db8ab1c55a953873ae81f335fc3a",
+   "elasticmamba/phase17_tasks.py": "73ae6f30770b78dbfa8802a12a017158a579fa47afcbd6f5316289f63b9641c0",
+   "elasticmamba/phase17_text.py": "a67ea6f080fbb96d06ec0836d2f86e74b0644f478dcc4bcf94f1f0e5b21bcb0a",
+   "research/phase17/PREREGISTRATION.md": "675980fde3068015bab94476842e08957907d9619b1ed37cd0125121051b78e1"
+  },
+  "fixtures": {
+   "rp.py": "f4247aa3aa1395cc9e38a1ffe2c41189ca279df9b23cd0ceefbfd87b5da871fc",
+   "sq.tar.gz": "b50e121343250c9ea8fab12718f7f12ef6ee6a3faefb88849f384925bd94c9c0"
+  },
+  "inputs.tar.gz": "39a2202f3442df558dc613cf55c6fb8b54441f07672a2a15d971d107a4f61763",
+  "runner": "1898ab59be957cf0b95b99bd8df5519f7524c1dcbb17f1b8fea2988071393d4c",
+  "src.tar.gz": "b556d5e80f8c1c2b8d4b319bb0e50f2e80d6defb83d161d368de68178d6237b8"
+ },
+ "follow": {
+  "files": {
+   "elasticmamba/phase17_analysis.py": "714528b4242979bc6b74dc4b11fdf01bbc4315c98328986ea501eb5e0064548f",
+   "elasticmamba/phase17_bench.py": "3104018d3a65563928c6bfae5602926a60e82659b3bcec03670186e1544464cd",
+   "elasticmamba/phase17_checks.py": "a01c128494783049c8eb9132ae79d8d099c715846de01d68cfe9a52594ce1edc",
+   "elasticmamba/phase17_delay.py": "e31f6f89b48de8862e882457d28f120df194d7df29fb1d1ed3a3fb34e3f5c24a",
+   "elasticmamba/phase17_engine.py": "d95583ff05fe319512af5bd83d142c975cee7193f29a7fd74d75dbeef0f59e54",
+   "elasticmamba/phase17_error.py": "ea649e63e2605b9996e090a0420d735199c2e22f5a8c926db03f2ef0c5f29a07",
+   "elasticmamba/phase17_focus.py": "e35ddc71ec2fd3c290cb254a8a82e8d2e300928b8063420fa7800edec569a731",
+   "elasticmamba/phase17_menu.py": "5b397890f8a252d0939b7dd8fd8db54a23be60ef965fca75c0715bbf8bfa5ce2",
+   "elasticmamba/phase17_pause.py": "654c170071bd7fd0b3f610b3422bbb21ea87bdbb276bf50092e5e16f940854d3",
+   "elasticmamba/phase17_replay.py": "5a0c312d467f51b91006e6414fe51b8e1c61e61d9db3d39c1a182e2013ccabab",
+   "elasticmamba/phase17_report.py": "e8aacd8c937888bd6669a952258cef83937003c207a71792d41887272430b20d",
+   "elasticmamba/phase17_rptest.py": "94e470dbec96c6b38026e74d9d789d0a2da688fad16c155a246cf9ced4f93b3d",
+   "elasticmamba/phase17_run.py": "126f49d1d45058720ad6ec5e673fd075c60147d86e9aebd95054bd5f4bcf5c38",
+   "elasticmamba/phase17_sq.py": "ffb3c916c30dd1a7bf16a6818e7bc8dc017d2bea2345a5ee43c03da685f376a6",
+   "elasticmamba/phase17_systems.py": "6a81edb45de65952629b36de029aa0d0591ebf46ef3c4360ad949694017e9c07",
+   "elasticmamba/phase17_tables.py": "d317a57245fa9b0c6f7c11bfe3f605ad20aaee6d3f8af57e409a82740997f0a2",
+   "elasticmamba/phase17_tail.py": "660973c408a4078dc703ee3846cd926c01d5db8ab1c55a953873ae81f335fc3a",
+   "elasticmamba/phase17_tasks.py": "73ae6f30770b78dbfa8802a12a017158a579fa47afcbd6f5316289f63b9641c0",
+   "elasticmamba/phase17_text.py": "ab35b894be54e104e0b48b7c19d9a3c53ecf410dc55435c35515fb9b6dba56c7",
+   "elasticmamba/phase17_turns.py": "67a051f1b31555fdee76d78a412c3b2106ae46c6c33e889d4ffad565abbb314d",
+   "elasticmamba/phase17_verify.py": "fa742d6bed1ea47d4920975f7b27fb262715b2c6482cef934de9b3af69474f9e",
+   "research/phase17/PREREGISTRATION.md": "5c2ea31ac899fb1913399dd9cfb54cc022dd27d88e1416b78a0cd540d59472ab"
+  },
+  "fixtures": {
+   "rp.py": "f4247aa3aa1395cc9e38a1ffe2c41189ca279df9b23cd0ceefbfd87b5da871fc",
+   "sq.tar.gz": "b50e121343250c9ea8fab12718f7f12ef6ee6a3faefb88849f384925bd94c9c0"
+  },
+  "inputs.tar.gz": "2b581ad4d765a5503e6b28e2e02836df5c26c32b026dcb1f7b23800abd332639",
+  "runner": "83b1a67cf48ac33446410e87b11cb9dc14abaec0e74f4d8c566e9967929064ca",
+  "src.tar.gz": "e75396d4a023cde2569d2703ef52f568cce022b044f24c97c66cef81ab3a44c9"
+ },
+ "followup": {
+  "files": {
+   "elasticmamba/phase17_analysis.py": "714528b4242979bc6b74dc4b11fdf01bbc4315c98328986ea501eb5e0064548f",
+   "elasticmamba/phase17_bench.py": "3104018d3a65563928c6bfae5602926a60e82659b3bcec03670186e1544464cd",
+   "elasticmamba/phase17_checks.py": "a01c128494783049c8eb9132ae79d8d099c715846de01d68cfe9a52594ce1edc",
+   "elasticmamba/phase17_delay.py": "e31f6f89b48de8862e882457d28f120df194d7df29fb1d1ed3a3fb34e3f5c24a",
+   "elasticmamba/phase17_engine.py": "d95583ff05fe319512af5bd83d142c975cee7193f29a7fd74d75dbeef0f59e54",
+   "elasticmamba/phase17_error.py": "ea649e63e2605b9996e090a0420d735199c2e22f5a8c926db03f2ef0c5f29a07",
+   "elasticmamba/phase17_focus.py": "e35ddc71ec2fd3c290cb254a8a82e8d2e300928b8063420fa7800edec569a731",
+   "elasticmamba/phase17_menu.py": "5b397890f8a252d0939b7dd8fd8db54a23be60ef965fca75c0715bbf8bfa5ce2",
+   "elasticmamba/phase17_pause.py": "654c170071bd7fd0b3f610b3422bbb21ea87bdbb276bf50092e5e16f940854d3",
+   "elasticmamba/phase17_replay.py": "5a0c312d467f51b91006e6414fe51b8e1c61e61d9db3d39c1a182e2013ccabab",
+   "elasticmamba/phase17_report.py": "e8aacd8c937888bd6669a952258cef83937003c207a71792d41887272430b20d",
+   "elasticmamba/phase17_rptest.py": "94e470dbec96c6b38026e74d9d789d0a2da688fad16c155a246cf9ced4f93b3d",
+   "elasticmamba/phase17_run.py": "126f49d1d45058720ad6ec5e673fd075c60147d86e9aebd95054bd5f4bcf5c38",
+   "elasticmamba/phase17_sq.py": "ffb3c916c30dd1a7bf16a6818e7bc8dc017d2bea2345a5ee43c03da685f376a6",
+   "elasticmamba/phase17_systems.py": "6a81edb45de65952629b36de029aa0d0591ebf46ef3c4360ad949694017e9c07",
+   "elasticmamba/phase17_tables.py": "d317a57245fa9b0c6f7c11bfe3f605ad20aaee6d3f8af57e409a82740997f0a2",
+   "elasticmamba/phase17_tail.py": "660973c408a4078dc703ee3846cd926c01d5db8ab1c55a953873ae81f335fc3a",
+   "elasticmamba/phase17_tasks.py": "73ae6f30770b78dbfa8802a12a017158a579fa47afcbd6f5316289f63b9641c0",
+   "elasticmamba/phase17_text.py": "ab35b894be54e104e0b48b7c19d9a3c53ecf410dc55435c35515fb9b6dba56c7",
+   "elasticmamba/phase17_turns.py": "67a051f1b31555fdee76d78a412c3b2106ae46c6c33e889d4ffad565abbb314d",
+   "elasticmamba/phase17_verify.py": "fa742d6bed1ea47d4920975f7b27fb262715b2c6482cef934de9b3af69474f9e",
+   "research/phase17/PREREGISTRATION.md": "5c2ea31ac899fb1913399dd9cfb54cc022dd27d88e1416b78a0cd540d59472ab"
+  },
+  "fixtures": {
+   "rp.py": "f4247aa3aa1395cc9e38a1ffe2c41189ca279df9b23cd0ceefbfd87b5da871fc",
+   "sq.tar.gz": "b50e121343250c9ea8fab12718f7f12ef6ee6a3faefb88849f384925bd94c9c0"
+  },
+  "inputs.tar.gz": "f93cd1ebb42f5b565b86584ed42c83aa55c355adfb782c8f39ba46f904e5c835",
+  "runner": "54f361ac5ee8578d2226ed3cb56fbd1c70f5a938dbb7eeb4d73e70ef65855ec9",
+  "src.tar.gz": "1bd421e730a7c7eafee502eea894204f621eb5264feaca536961daffb364308d"
+ },
+ "group": {
+  "files": {
+   "elasticmamba/phase17_analysis.py": "714528b4242979bc6b74dc4b11fdf01bbc4315c98328986ea501eb5e0064548f",
+   "elasticmamba/phase17_engine.py": "1e363e6e704877afa0e4a207310b77bfbb05f15986660c6304ba49b2698ea823",
+   "elasticmamba/phase17_error.py": "ea649e63e2605b9996e090a0420d735199c2e22f5a8c926db03f2ef0c5f29a07",
+   "elasticmamba/phase17_replay.py": "5a0c312d467f51b91006e6414fe51b8e1c61e61d9db3d39c1a182e2013ccabab",
+   "elasticmamba/phase17_rptest.py": "94e470dbec96c6b38026e74d9d789d0a2da688fad16c155a246cf9ced4f93b3d",
+   "elasticmamba/phase17_run.py": "fbc3e1a8a778ee342189ec28a83343791d78f9ac23507407e818ccfa580a435c",
+   "elasticmamba/phase17_sq.py": "ffb3c916c30dd1a7bf16a6818e7bc8dc017d2bea2345a5ee43c03da685f376a6",
+   "elasticmamba/phase17_tasks.py": "eb896bec3a7685472a4b75c8bfca7f1a02bdf0289bbe8b478afb831474ce16a8",
+   "elasticmamba/phase17_text.py": "a67ea6f080fbb96d06ec0836d2f86e74b0644f478dcc4bcf94f1f0e5b21bcb0a",
+   "research/phase17/PREREGISTRATION.md": "138cc91326a6943a705d376ceaf91d1fc2ac2740898a2c3c06288670813a22e4"
+  },
+  "fixtures": {
+   "rp.py": "f4247aa3aa1395cc9e38a1ffe2c41189ca279df9b23cd0ceefbfd87b5da871fc",
+   "sq.tar.gz": "b50e121343250c9ea8fab12718f7f12ef6ee6a3faefb88849f384925bd94c9c0"
+  },
+  "inputs.tar.gz": "5ea4fc31bd61a67bbb050fbdd52363bbcf8f265652a32e49130ee01b9b56b010",
+  "runner": "8ef5daf0b7d34439fa03550a43f39fc90006e0d5eac9917e1abbc90c799386eb",
+  "src.tar.gz": "2b66acc0044f0f32d43bbee3ebcbd8580b5347a7bfc6c91b5aba35619915e81a"
+ },
+ "guards": {
+  "files": {
+   "elasticmamba/phase17_analysis.py": "714528b4242979bc6b74dc4b11fdf01bbc4315c98328986ea501eb5e0064548f",
+   "elasticmamba/phase17_bench.py": "adc4e50651ed9f13afdeb2531476a0428face406f7283a95900b3dd9a9cb7128",
+   "elasticmamba/phase17_checks.py": "a01c128494783049c8eb9132ae79d8d099c715846de01d68cfe9a52594ce1edc",
+   "elasticmamba/phase17_engine.py": "626eab018e5222ddb0d5ad93242d40a5f02a324d091a2ba48fd2ff006a353241",
+   "elasticmamba/phase17_error.py": "ea649e63e2605b9996e090a0420d735199c2e22f5a8c926db03f2ef0c5f29a07",
+   "elasticmamba/phase17_focus.py": "e35ddc71ec2fd3c290cb254a8a82e8d2e300928b8063420fa7800edec569a731",
+   "elasticmamba/phase17_menu.py": "5b397890f8a252d0939b7dd8fd8db54a23be60ef965fca75c0715bbf8bfa5ce2",
+   "elasticmamba/phase17_replay.py": "5a0c312d467f51b91006e6414fe51b8e1c61e61d9db3d39c1a182e2013ccabab",
+   "elasticmamba/phase17_rptest.py": "94e470dbec96c6b38026e74d9d789d0a2da688fad16c155a246cf9ced4f93b3d",
+   "elasticmamba/phase17_run.py": "b0b3f59a865ba579104cca8b3f414078a5123b4f05d77eef0cdd57147990b6ae",
+   "elasticmamba/phase17_sq.py": "ffb3c916c30dd1a7bf16a6818e7bc8dc017d2bea2345a5ee43c03da685f376a6",
+   "elasticmamba/phase17_tables.py": "d317a57245fa9b0c6f7c11bfe3f605ad20aaee6d3f8af57e409a82740997f0a2",
+   "elasticmamba/phase17_tail.py": "660973c408a4078dc703ee3846cd926c01d5db8ab1c55a953873ae81f335fc3a",
+   "elasticmamba/phase17_tasks.py": "73ae6f30770b78dbfa8802a12a017158a579fa47afcbd6f5316289f63b9641c0",
+   "elasticmamba/phase17_text.py": "a67ea6f080fbb96d06ec0836d2f86e74b0644f478dcc4bcf94f1f0e5b21bcb0a",
+   "research/phase17/PREREGISTRATION.md": "675980fde3068015bab94476842e08957907d9619b1ed37cd0125121051b78e1"
+  },
+  "fixtures": {
+   "rp.py": "f4247aa3aa1395cc9e38a1ffe2c41189ca279df9b23cd0ceefbfd87b5da871fc",
+   "sq.tar.gz": "b50e121343250c9ea8fab12718f7f12ef6ee6a3faefb88849f384925bd94c9c0"
+  },
+  "inputs.tar.gz": "a358ee61880901592a3e6feccf3546a0305155749ab74697d7228a6ed52ea38d",
+  "runner": "de80c8c8120e1c5136cb52eac26bcd8a30e14ef9302d715e2cca716513b4af8c",
+  "src.tar.gz": "eb6ed6d0a928caafb70396566f48f677bc48e99754799e5af2020172acf4ee0f"
+ },
+ "long": {
+  "files": {
+   "elasticmamba/phase17_engine.py": "1e363e6e704877afa0e4a207310b77bfbb05f15986660c6304ba49b2698ea823",
+   "elasticmamba/phase17_run.py": "fbc3e1a8a778ee342189ec28a83343791d78f9ac23507407e818ccfa580a435c",
+   "elasticmamba/phase17_sq.py": "ffb3c916c30dd1a7bf16a6818e7bc8dc017d2bea2345a5ee43c03da685f376a6",
+   "elasticmamba/phase17_text.py": "d5ac7acbe5bd2697d717b38a72c5239eee0e1363c60f0330ba8e24791283f30b",
+   "research/phase17/PREREGISTRATION.md": "c317457c334f897f262ef81c8e2950fe2436c0742f135fc8a0a8c7acc9ff52bc"
+  },
+  "fixtures": {
+   "sq.tar.gz": "b50e121343250c9ea8fab12718f7f12ef6ee6a3faefb88849f384925bd94c9c0"
+  },
+  "inputs.tar.gz": "bd6e4db0c42124a32531b5dd8b60a5cffd9d84c73cdd00cd85832a46c431e199",
+  "runner": "ae8088b3b422d8bdc68a1f82fc28b479a1af56f48b1e77b6252e07ddc28fbf03",
+  "src.tar.gz": "7e56d4b5300bf07496210cb7d6fcea638b4a1613affdec209af670e2c9128808"
+ },
+ "main": {
+  "files": {
+   "elasticmamba/phase17_engine.py": "1e363e6e704877afa0e4a207310b77bfbb05f15986660c6304ba49b2698ea823",
+   "elasticmamba/phase17_run.py": "fbc3e1a8a778ee342189ec28a83343791d78f9ac23507407e818ccfa580a435c",
+   "elasticmamba/phase17_sq.py": "ffb3c916c30dd1a7bf16a6818e7bc8dc017d2bea2345a5ee43c03da685f376a6",
+   "research/phase17/PREREGISTRATION.md": "59985cbcf907776dda35c3f2a3c8a9c0c32fa30a6646d91ef860e42494da8700"
+  },
+  "fixtures": {
+   "sq.tar.gz": "b50e121343250c9ea8fab12718f7f12ef6ee6a3faefb88849f384925bd94c9c0"
+  },
+  "inputs.tar.gz": "e933eb40cb50fd1ea5a01a22620abf9bd7864c475dd8f0b1de01a7192566bf5e",
+  "runner": "5d10c91e8b46e366c8ba826abc14934149a6ead87ed7f4ab2eca87dd7484eed4",
+  "src.tar.gz": "40ad4264214977a721661b628c9ea150950842ed94fed5be39bf0fb6c60582da"
+ },
+ "mix": {
+  "files": {
+   "elasticmamba/phase17_analysis.py": "714528b4242979bc6b74dc4b11fdf01bbc4315c98328986ea501eb5e0064548f",
+   "elasticmamba/phase17_engine.py": "3ec41b8e8c58af543bc1d4fe3ad9e1052d48180b4ee2a2e95828283eb281f5e3",
+   "elasticmamba/phase17_error.py": "ea649e63e2605b9996e090a0420d735199c2e22f5a8c926db03f2ef0c5f29a07",
+   "elasticmamba/phase17_menu.py": "5b397890f8a252d0939b7dd8fd8db54a23be60ef965fca75c0715bbf8bfa5ce2",
+   "elasticmamba/phase17_replay.py": "5a0c312d467f51b91006e6414fe51b8e1c61e61d9db3d39c1a182e2013ccabab",
+   "elasticmamba/phase17_rptest.py": "94e470dbec96c6b38026e74d9d789d0a2da688fad16c155a246cf9ced4f93b3d",
+   "elasticmamba/phase17_run.py": "b0b3f59a865ba579104cca8b3f414078a5123b4f05d77eef0cdd57147990b6ae",
+   "elasticmamba/phase17_sq.py": "ffb3c916c30dd1a7bf16a6818e7bc8dc017d2bea2345a5ee43c03da685f376a6",
+   "elasticmamba/phase17_tail.py": "660973c408a4078dc703ee3846cd926c01d5db8ab1c55a953873ae81f335fc3a",
+   "elasticmamba/phase17_tasks.py": "eb896bec3a7685472a4b75c8bfca7f1a02bdf0289bbe8b478afb831474ce16a8",
+   "elasticmamba/phase17_text.py": "a67ea6f080fbb96d06ec0836d2f86e74b0644f478dcc4bcf94f1f0e5b21bcb0a",
+   "research/phase17/PREREGISTRATION.md": "bc40fe307b1d3e878a4d78ebd1010a8d10d7c5d2a39194a9990a2c01a4913312"
+  },
+  "fixtures": {
+   "choices.json": "9340e406229111b4d7cb9bec7eaa173b36a8712fc1376da0309214faa7d9854e",
+   "rp.py": "f4247aa3aa1395cc9e38a1ffe2c41189ca279df9b23cd0ceefbfd87b5da871fc",
+   "sq.tar.gz": "b50e121343250c9ea8fab12718f7f12ef6ee6a3faefb88849f384925bd94c9c0"
+  },
+  "inputs.tar.gz": "8cd52533a4851069230c910502f2477f012b71398c737b3af9be1d530c1e6f2c",
+  "runner": "e2dd70a5dd1b7bec7f23ebd5d6729ab291642c501b6b72514de8194ba7002648",
+  "src.tar.gz": "27af7379d621e71906ed2be7cc979aaf8c118e06fc7d414361906b7793f936c7"
+ },
+ "rp": {
+  "files": {
+   "elasticmamba/phase17_engine.py": "1e363e6e704877afa0e4a207310b77bfbb05f15986660c6304ba49b2698ea823",
+   "elasticmamba/phase17_replay.py": "5a0c312d467f51b91006e6414fe51b8e1c61e61d9db3d39c1a182e2013ccabab",
+   "elasticmamba/phase17_rptest.py": "94e470dbec96c6b38026e74d9d789d0a2da688fad16c155a246cf9ced4f93b3d",
+   "elasticmamba/phase17_run.py": "fbc3e1a8a778ee342189ec28a83343791d78f9ac23507407e818ccfa580a435c",
+   "elasticmamba/phase17_sq.py": "ffb3c916c30dd1a7bf16a6818e7bc8dc017d2bea2345a5ee43c03da685f376a6",
+   "elasticmamba/phase17_text.py": "d5ac7acbe5bd2697d717b38a72c5239eee0e1363c60f0330ba8e24791283f30b",
+   "research/phase17/PREREGISTRATION.md": "c317457c334f897f262ef81c8e2950fe2436c0742f135fc8a0a8c7acc9ff52bc"
+  },
+  "fixtures": {
+   "rp.py": "f4247aa3aa1395cc9e38a1ffe2c41189ca279df9b23cd0ceefbfd87b5da871fc",
+   "sq.tar.gz": "b50e121343250c9ea8fab12718f7f12ef6ee6a3faefb88849f384925bd94c9c0"
+  },
+  "inputs.tar.gz": "f97ce7592e5bd24920fe53740b28add70fcbe73685e26ae2037f01f755e69207",
+  "runner": "de0a95bc45dd0722a143794704ca0360980eb41cb909098a34a9742bf4043330",
+  "src.tar.gz": "a1295c8a293e2cf1bf8c2933c54bcfa09381bdb26e4001799f3efa38a7af3b6a"
+ },
+ "rpcheck": {
+  "files": {
+   "elasticmamba/phase17_analysis.py": "714528b4242979bc6b74dc4b11fdf01bbc4315c98328986ea501eb5e0064548f",
+   "elasticmamba/phase17_bench.py": "3104018d3a65563928c6bfae5602926a60e82659b3bcec03670186e1544464cd",
+   "elasticmamba/phase17_checks.py": "a01c128494783049c8eb9132ae79d8d099c715846de01d68cfe9a52594ce1edc",
+   "elasticmamba/phase17_delay.py": "e31f6f89b48de8862e882457d28f120df194d7df29fb1d1ed3a3fb34e3f5c24a",
+   "elasticmamba/phase17_engine.py": "d95583ff05fe319512af5bd83d142c975cee7193f29a7fd74d75dbeef0f59e54",
+   "elasticmamba/phase17_error.py": "ea649e63e2605b9996e090a0420d735199c2e22f5a8c926db03f2ef0c5f29a07",
+   "elasticmamba/phase17_focus.py": "e35ddc71ec2fd3c290cb254a8a82e8d2e300928b8063420fa7800edec569a731",
+   "elasticmamba/phase17_menu.py": "5b397890f8a252d0939b7dd8fd8db54a23be60ef965fca75c0715bbf8bfa5ce2",
+   "elasticmamba/phase17_pause.py": "654c170071bd7fd0b3f610b3422bbb21ea87bdbb276bf50092e5e16f940854d3",
+   "elasticmamba/phase17_replay.py": "5a0c312d467f51b91006e6414fe51b8e1c61e61d9db3d39c1a182e2013ccabab",
+   "elasticmamba/phase17_report.py": "e8aacd8c937888bd6669a952258cef83937003c207a71792d41887272430b20d",
+   "elasticmamba/phase17_rptest.py": "94e470dbec96c6b38026e74d9d789d0a2da688fad16c155a246cf9ced4f93b3d",
+   "elasticmamba/phase17_run.py": "126f49d1d45058720ad6ec5e673fd075c60147d86e9aebd95054bd5f4bcf5c38",
+   "elasticmamba/phase17_sq.py": "ffb3c916c30dd1a7bf16a6818e7bc8dc017d2bea2345a5ee43c03da685f376a6",
+   "elasticmamba/phase17_systems.py": "6a81edb45de65952629b36de029aa0d0591ebf46ef3c4360ad949694017e9c07",
+   "elasticmamba/phase17_tables.py": "d317a57245fa9b0c6f7c11bfe3f605ad20aaee6d3f8af57e409a82740997f0a2",
+   "elasticmamba/phase17_tail.py": "660973c408a4078dc703ee3846cd926c01d5db8ab1c55a953873ae81f335fc3a",
+   "elasticmamba/phase17_tasks.py": "73ae6f30770b78dbfa8802a12a017158a579fa47afcbd6f5316289f63b9641c0",
+   "elasticmamba/phase17_text.py": "ab35b894be54e104e0b48b7c19d9a3c53ecf410dc55435c35515fb9b6dba56c7",
+   "elasticmamba/phase17_turns.py": "67a051f1b31555fdee76d78a412c3b2106ae46c6c33e889d4ffad565abbb314d",
+   "elasticmamba/phase17_verify.py": "fa742d6bed1ea47d4920975f7b27fb262715b2c6482cef934de9b3af69474f9e",
+   "research/phase17/PREREGISTRATION.md": "5c2ea31ac899fb1913399dd9cfb54cc022dd27d88e1416b78a0cd540d59472ab"
+  },
+  "fixtures": {
+   "rp.py": "f4247aa3aa1395cc9e38a1ffe2c41189ca279df9b23cd0ceefbfd87b5da871fc",
+   "sq.tar.gz": "b50e121343250c9ea8fab12718f7f12ef6ee6a3faefb88849f384925bd94c9c0"
+  },
+  "inputs.tar.gz": "1c31d70a6e37fb4c53e32fda8e008e407b2adebeaa219f9d11454e7b40ab4e0e",
+  "runner": "de81bdce755de62b50ca799a2025b58f23a08d4ec4f9781d19f23bb30ce55044",
+  "src.tar.gz": "b3c8ff5eb0d690c25f851e730a315432f2e523ba791f86dad09a7e8b599b06b6"
+ },
+ "secondary": {
+  "files": {
+   "elasticmamba/phase17_engine.py": "1e363e6e704877afa0e4a207310b77bfbb05f15986660c6304ba49b2698ea823",
+   "elasticmamba/phase17_run.py": "fbc3e1a8a778ee342189ec28a83343791d78f9ac23507407e818ccfa580a435c",
+   "elasticmamba/phase17_sq.py": "ffb3c916c30dd1a7bf16a6818e7bc8dc017d2bea2345a5ee43c03da685f376a6",
+   "research/phase17/PREREGISTRATION.md": "59985cbcf907776dda35c3f2a3c8a9c0c32fa30a6646d91ef860e42494da8700"
+  },
+  "fixtures": {
+   "sq.tar.gz": "b50e121343250c9ea8fab12718f7f12ef6ee6a3faefb88849f384925bd94c9c0"
+  },
+  "inputs.tar.gz": "5db26beec599d05eb1a6790db0a10c8334b5d06c430896fdd8c3b73f2362057b",
+  "runner": "de45117c7d8d7a0e8f2b5124558f5b04b2ddbb1f4811852bb7781f2e6dccc936",
+  "src.tar.gz": "7754859516c57c6b4772cfd20ab342c3529bf082d73280252a4654b61c429fb7"
+ },
+ "speed": {
+  "files": {
+   "elasticmamba/phase17_analysis.py": "714528b4242979bc6b74dc4b11fdf01bbc4315c98328986ea501eb5e0064548f",
+   "elasticmamba/phase17_bench.py": "3104018d3a65563928c6bfae5602926a60e82659b3bcec03670186e1544464cd",
+   "elasticmamba/phase17_checks.py": "a01c128494783049c8eb9132ae79d8d099c715846de01d68cfe9a52594ce1edc",
+   "elasticmamba/phase17_engine.py": "d95583ff05fe319512af5bd83d142c975cee7193f29a7fd74d75dbeef0f59e54",
+   "elasticmamba/phase17_error.py": "ea649e63e2605b9996e090a0420d735199c2e22f5a8c926db03f2ef0c5f29a07",
+   "elasticmamba/phase17_focus.py": "e35ddc71ec2fd3c290cb254a8a82e8d2e300928b8063420fa7800edec569a731",
+   "elasticmamba/phase17_menu.py": "5b397890f8a252d0939b7dd8fd8db54a23be60ef965fca75c0715bbf8bfa5ce2",
+   "elasticmamba/phase17_replay.py": "5a0c312d467f51b91006e6414fe51b8e1c61e61d9db3d39c1a182e2013ccabab",
+   "elasticmamba/phase17_report.py": "13d3a70f056c81033697bbd0f4ccb6910b7d4b4ba21ec9df330440e783bff878",
+   "elasticmamba/phase17_rptest.py": "94e470dbec96c6b38026e74d9d789d0a2da688fad16c155a246cf9ced4f93b3d",
+   "elasticmamba/phase17_run.py": "126f49d1d45058720ad6ec5e673fd075c60147d86e9aebd95054bd5f4bcf5c38",
+   "elasticmamba/phase17_sq.py": "ffb3c916c30dd1a7bf16a6818e7bc8dc017d2bea2345a5ee43c03da685f376a6",
+   "elasticmamba/phase17_tables.py": "d317a57245fa9b0c6f7c11bfe3f605ad20aaee6d3f8af57e409a82740997f0a2",
+   "elasticmamba/phase17_tail.py": "660973c408a4078dc703ee3846cd926c01d5db8ab1c55a953873ae81f335fc3a",
+   "elasticmamba/phase17_tasks.py": "73ae6f30770b78dbfa8802a12a017158a579fa47afcbd6f5316289f63b9641c0",
+   "elasticmamba/phase17_text.py": "41d3a816580cc8961552482811297681888d1319870455620058170cd27d2ada",
+   "elasticmamba/phase17_verify.py": "7787000ceb0a7f5b313728c836402f8fbc7a139f01edb252f924a50e0028dde4",
+   "research/phase17/PREREGISTRATION.md": "0429af44a6aa1dde97092d0036fc1966658fe101a007b8f093a3199b8e6fb7b9"
+  },
+  "fixtures": {
+   "rp.py": "f4247aa3aa1395cc9e38a1ffe2c41189ca279df9b23cd0ceefbfd87b5da871fc",
+   "sq.tar.gz": "b50e121343250c9ea8fab12718f7f12ef6ee6a3faefb88849f384925bd94c9c0"
+  },
+  "inputs.tar.gz": "ba1bfbc23381638072ac88c73853964b623a5184aed1c2a5d39e41687e8e3a98",
+  "runner": "cd1f2bab99aea92e00403d140b5cf7d6f6de9a1909e7e922969189080e05bfff",
+  "src.tar.gz": "df4961fa728b1a2acead048453e21278b1bd7994c348ef091c644eaa61fbd2c3"
+ },
+ "suite": {
+  "files": {
+   "elasticmamba/phase17_sq.py": "ffb3c916c30dd1a7bf16a6818e7bc8dc017d2bea2345a5ee43c03da685f376a6",
+   "research/phase17/PREREGISTRATION.md": "59985cbcf907776dda35c3f2a3c8a9c0c32fa30a6646d91ef860e42494da8700"
+  },
+  "fixtures": {
+   "sq.tar.gz": "b50e121343250c9ea8fab12718f7f12ef6ee6a3faefb88849f384925bd94c9c0"
+  },
+  "inputs.tar.gz": "72131a05febae1b7348dac8d3f2c71d9858f681ff574ec79a0adbda2bda17708",
+  "runner": "10325a0a72623a4de788e46ce3e9df1275087000872f7a5bd923b06bceabdcde",
+  "src.tar.gz": "553bf2ea7bb992fbd22823653a4dad86037ae06e25ff65b9037b6d49f904a794"
+ },
+ "tail": {
+  "files": {
+   "elasticmamba/phase17_analysis.py": "714528b4242979bc6b74dc4b11fdf01bbc4315c98328986ea501eb5e0064548f",
+   "elasticmamba/phase17_engine.py": "1e363e6e704877afa0e4a207310b77bfbb05f15986660c6304ba49b2698ea823",
+   "elasticmamba/phase17_error.py": "ea649e63e2605b9996e090a0420d735199c2e22f5a8c926db03f2ef0c5f29a07",
+   "elasticmamba/phase17_replay.py": "5a0c312d467f51b91006e6414fe51b8e1c61e61d9db3d39c1a182e2013ccabab",
+   "elasticmamba/phase17_rptest.py": "94e470dbec96c6b38026e74d9d789d0a2da688fad16c155a246cf9ced4f93b3d",
+   "elasticmamba/phase17_run.py": "fbc3e1a8a778ee342189ec28a83343791d78f9ac23507407e818ccfa580a435c",
+   "elasticmamba/phase17_sq.py": "ffb3c916c30dd1a7bf16a6818e7bc8dc017d2bea2345a5ee43c03da685f376a6",
+   "elasticmamba/phase17_tail.py": "660973c408a4078dc703ee3846cd926c01d5db8ab1c55a953873ae81f335fc3a",
+   "elasticmamba/phase17_tasks.py": "eb896bec3a7685472a4b75c8bfca7f1a02bdf0289bbe8b478afb831474ce16a8",
+   "elasticmamba/phase17_text.py": "a67ea6f080fbb96d06ec0836d2f86e74b0644f478dcc4bcf94f1f0e5b21bcb0a",
+   "research/phase17/PREREGISTRATION.md": "bc40fe307b1d3e878a4d78ebd1010a8d10d7c5d2a39194a9990a2c01a4913312"
+  },
+  "fixtures": {
+   "rp.py": "f4247aa3aa1395cc9e38a1ffe2c41189ca279df9b23cd0ceefbfd87b5da871fc",
+   "sq.tar.gz": "b50e121343250c9ea8fab12718f7f12ef6ee6a3faefb88849f384925bd94c9c0"
+  },
+  "inputs.tar.gz": "e161ebaabee476d6caf460a482ac69b3e84b0ca036509491f7a43e1c0ec27140",
+  "runner": "ecde3bea89496c553d014c55419d819d050089e41b959201b69701158044bc5b",
+  "src.tar.gz": "f87704ae341a26d8e954af15fd057a5d7138c241a1b3f2d6c7b4b5090c762131"
+ },
+ "tight": {
+  "files": {
+   "elasticmamba/phase17_analysis.py": "714528b4242979bc6b74dc4b11fdf01bbc4315c98328986ea501eb5e0064548f",
+   "elasticmamba/phase17_bench.py": "47792febf99028270954e9efc06c9ca7c08a3cac80d51fd9ec576b4522e18796",
+   "elasticmamba/phase17_checks.py": "a01c128494783049c8eb9132ae79d8d099c715846de01d68cfe9a52594ce1edc",
+   "elasticmamba/phase17_engine.py": "659f364b696f06e5a3c769d5e658ac5c99581c37bb78adb7dc2f19d4f52a2af3",
+   "elasticmamba/phase17_error.py": "ea649e63e2605b9996e090a0420d735199c2e22f5a8c926db03f2ef0c5f29a07",
+   "elasticmamba/phase17_focus.py": "e35ddc71ec2fd3c290cb254a8a82e8d2e300928b8063420fa7800edec569a731",
+   "elasticmamba/phase17_menu.py": "5b397890f8a252d0939b7dd8fd8db54a23be60ef965fca75c0715bbf8bfa5ce2",
+   "elasticmamba/phase17_replay.py": "5a0c312d467f51b91006e6414fe51b8e1c61e61d9db3d39c1a182e2013ccabab",
+   "elasticmamba/phase17_report.py": "a44a8a1461ff3051da49fc39be29da1486944540f5f6f1d36f18b8d1b6fdaec7",
+   "elasticmamba/phase17_rptest.py": "94e470dbec96c6b38026e74d9d789d0a2da688fad16c155a246cf9ced4f93b3d",
+   "elasticmamba/phase17_run.py": "12e7e98d8fd509cdf767157d31d9fa300abff4b57bf743391044a726935011d3",
+   "elasticmamba/phase17_sq.py": "ffb3c916c30dd1a7bf16a6818e7bc8dc017d2bea2345a5ee43c03da685f376a6",
+   "elasticmamba/phase17_tables.py": "d317a57245fa9b0c6f7c11bfe3f605ad20aaee6d3f8af57e409a82740997f0a2",
+   "elasticmamba/phase17_tail.py": "660973c408a4078dc703ee3846cd926c01d5db8ab1c55a953873ae81f335fc3a",
+   "elasticmamba/phase17_tasks.py": "73ae6f30770b78dbfa8802a12a017158a579fa47afcbd6f5316289f63b9641c0",
+   "elasticmamba/phase17_text.py": "41d3a816580cc8961552482811297681888d1319870455620058170cd27d2ada",
+   "research/phase17/PREREGISTRATION.md": "febca4ec6f885f148527c2f36debf625b70ee40ea5c4eb9a52860c2581cf9e21"
+  },
+  "fixtures": {
+   "rp.py": "f4247aa3aa1395cc9e38a1ffe2c41189ca279df9b23cd0ceefbfd87b5da871fc",
+   "sq.tar.gz": "b50e121343250c9ea8fab12718f7f12ef6ee6a3faefb88849f384925bd94c9c0"
+  },
+  "inputs.tar.gz": "7df6b44f0b6f2a4b1545874e062ea038387ed8636e9b3f5d07838c7a6a510cdf",
+  "runner": "c34fadfbf76bf2c0dea3afe96759cf64070c05cdb77a239de83372f6adcf365b",
+  "src.tar.gz": "c2f7537acce7af437ff38f887145b0d36361d597baf37b229169b55f2dcef185"
+ },
+ "wiki": {
+  "files": {
+   "elasticmamba/phase17_engine.py": "1e363e6e704877afa0e4a207310b77bfbb05f15986660c6304ba49b2698ea823",
+   "elasticmamba/phase17_run.py": "fbc3e1a8a778ee342189ec28a83343791d78f9ac23507407e818ccfa580a435c",
+   "elasticmamba/phase17_sq.py": "ffb3c916c30dd1a7bf16a6818e7bc8dc017d2bea2345a5ee43c03da685f376a6",
+   "elasticmamba/phase17_text.py": "d5ac7acbe5bd2697d717b38a72c5239eee0e1363c60f0330ba8e24791283f30b",
+   "research/phase17/PREREGISTRATION.md": "c317457c334f897f262ef81c8e2950fe2436c0742f135fc8a0a8c7acc9ff52bc"
+  },
+  "fixtures": {
+   "sq.tar.gz": "b50e121343250c9ea8fab12718f7f12ef6ee6a3faefb88849f384925bd94c9c0"
+  },
+  "inputs.tar.gz": "c652c354390e6310fd44204662c45fb501e50001ee57bff57a971c6484ec1ffb",
+  "runner": "eb2c566e77d0273aca1015593f45512ee42d6f4cb25913054c8070efe4f5f82a",
+  "src.tar.gz": "91a7f8f4ed06ea6c298b81fbcebaab233fefb7ddadd057368e44531975abd746"
+ },
+ "window": {
+  "files": {
+   "elasticmamba/phase17_analysis.py": "714528b4242979bc6b74dc4b11fdf01bbc4315c98328986ea501eb5e0064548f",
+   "elasticmamba/phase17_engine.py": "16b23e24687c4a41c04b1f0ac56a1a16b5dda082dedf2233628dc3f4546098ab",
+   "elasticmamba/phase17_error.py": "ea649e63e2605b9996e090a0420d735199c2e22f5a8c926db03f2ef0c5f29a07",
+   "elasticmamba/phase17_replay.py": "5a0c312d467f51b91006e6414fe51b8e1c61e61d9db3d39c1a182e2013ccabab",
+   "elasticmamba/phase17_rptest.py": "94e470dbec96c6b38026e74d9d789d0a2da688fad16c155a246cf9ced4f93b3d",
+   "elasticmamba/phase17_run.py": "b0b3f59a865ba579104cca8b3f414078a5123b4f05d77eef0cdd57147990b6ae",
+   "elasticmamba/phase17_sq.py": "ffb3c916c30dd1a7bf16a6818e7bc8dc017d2bea2345a5ee43c03da685f376a6",
+   "elasticmamba/phase17_tail.py": "660973c408a4078dc703ee3846cd926c01d5db8ab1c55a953873ae81f335fc3a",
+   "elasticmamba/phase17_tasks.py": "eb896bec3a7685472a4b75c8bfca7f1a02bdf0289bbe8b478afb831474ce16a8",
+   "elasticmamba/phase17_text.py": "a67ea6f080fbb96d06ec0836d2f86e74b0644f478dcc4bcf94f1f0e5b21bcb0a",
+   "research/phase17/PREREGISTRATION.md": "bc40fe307b1d3e878a4d78ebd1010a8d10d7c5d2a39194a9990a2c01a4913312"
+  },
+  "fixtures": {
+   "rp.py": "f4247aa3aa1395cc9e38a1ffe2c41189ca279df9b23cd0ceefbfd87b5da871fc",
+   "sq.tar.gz": "b50e121343250c9ea8fab12718f7f12ef6ee6a3faefb88849f384925bd94c9c0"
+  },
+  "inputs.tar.gz": "8cb0bc8f13d2ea52a9d523593ccdcf9e7bbb939cfd37f5f4c603ba52632c70a6",
+  "runner": "d5798561c9961cf80595e69e8974d1d5875d6eafbb9b5e6c1c4a47bbff2a1c5e",
+  "src.tar.gz": "dc64b8ff0dc43ee0a59f8b18ddb220325eccb9e3b3a5a8807e4d75ad9ab9fe53"
+ }
+}

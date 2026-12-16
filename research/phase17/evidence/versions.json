@@ -1,0 +1,22 @@
+{
+  "analysis_numpy": "2.3.5",
+  "base": "40eee5a4817b00899297e7e7d45c019bd755c13a",
+  "execution": {
+    "accelerator": "A100 SM80",
+    "conv": "FP32 x 4",
+    "cuda": "12.8",
+    "cuda_fraction": 0.43,
+    "model": "mamba2-370m",
+    "seed": 135301,
+    "tf32": false,
+    "torch": "2.7.0a0",
+    "triton": "3.3.1",
+    "weights": "FP32"
+  },
+  "upstream": {
+    "Quamba": "c474646a922d176f0c6bca0d54cf0fcda8cf9c65",
+    "ReplaySSM": "73a9592e9d8a2268620e8883a82f5cec7442ed36",
+    "STEPQuant": "b9637967fe95ab1f8b85d756d229e850d4c4e78e",
+    "StateQuant": "71d6db63fa5d330dc21c296764c133f47ca20929"
+  }
+}

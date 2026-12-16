@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="480" viewBox="0 0 1000 480">
+<rect width="100%" height="100%" fill="#fcfaf5"/>
+<g font-family="Arial,sans-serif" fill="#102c40">
+<text x="26" y="33" font-weight="700" font-size="22">Short answers and long-text stability can disagree</text>
+<text x="26" y="60" font-weight="700" font-size="15">Short accuracy    |    96 families per domain</text>
+<text x="526" y="60" font-weight="700" font-size="15">Continuous WikiText NLL    |    8 long articles</text>
+<text x="27" y="374" font-weight="400" font-size="11">60%</text>
+<path d="M65 370h390" stroke="#d3d8d6"/>
+<text x="516" y="374" font-weight="400" font-size="11">2.0</text>
+<path d="M554 370h390" stroke="#d3d8d6"/>
+<text x="27" y="309" font-weight="400" font-size="11">70%</text>
+<path d="M65 305h390" stroke="#d3d8d6"/>
+<text x="516" y="309" font-weight="400" font-size="11">3.25</text>
+<path d="M554 305h390" stroke="#d3d8d6"/>
+<text x="27" y="244" font-weight="400" font-size="11">80%</text>
+<path d="M65 240h390" stroke="#d3d8d6"/>
+<text x="516" y="244" font-weight="400" font-size="11">4.5</text>
+<path d="M554 240h390" stroke="#d3d8d6"/>
+<text x="27" y="179" font-weight="400" font-size="11">90%</text>
+<path d="M65 175h390" stroke="#d3d8d6"/>
+<text x="516" y="179" font-weight="400" font-size="11">5.75</text>
+<path d="M554 175h390" stroke="#d3d8d6"/>
+<text x="27" y="114" font-weight="400" font-size="11">100%</text>
+<path d="M65 110h390" stroke="#d3d8d6"/>
+<text x="516" y="114" font-weight="400" font-size="11">7.0</text>
+<path d="M554 110h390" stroke="#d3d8d6"/>
+<text x="547" y="393" font-weight="400" font-size="11">32</text>
+<text x="623" y="393" font-weight="400" font-size="11">128</text>
+<text x="699" y="393" font-weight="400" font-size="11">512</text>
+<text x="775" y="393" font-weight="400" font-size="11">2048</text>
+<text x="851" y="393" font-weight="400" font-size="11">4096</text>
+<text x="927" y="393" font-weight="400" font-size="11">8192</text>
+<text x="64" y="393" font-weight="400" font-size="11">0</text>
+<text x="160" y="393" font-weight="400" font-size="11">8</text>
+<text x="256" y="393" font-weight="400" font-size="11">16</text>
+<text x="352" y="393" font-weight="400" font-size="11">24</text>
+<text x="448" y="393" font-weight="400" font-size="11">32</text>
+<path d="M385.223552 220.02604166666669V177.7083333333333" stroke="#06796e"/>
+<circle cx="385.223552" cy="198.0208333333333" r="4" fill="#06796e" stroke="#06796e" stroke-width="2"/>
+<path d="M391.223552 152.3177083333333V126.92708333333329" stroke="#06796e"/>
+<circle cx="391.223552" cy="138.77604166666669" r="4" fill="white" stroke="#06796e" stroke-width="2"/>
+<polyline points="554,348.6941987276077 630,333.4688276052475 706,341.08463275432587 782,343.723876953125 858,340.9452772140503 934,324.00504553318024" fill="none" stroke="#06796e" stroke-width="2.5"/>
+<rect x="22" y="450" width="14" height="10" fill="#06796e"/>
+<text x="41" y="460" font-weight="400" font-size="13">Full FP16</text>
+<path d="M238.9472 223.4114583333333V177.7083333333333" stroke="#be561c"/>
+<circle cx="238.9472" cy="199.71354166666669" r="4" fill="#be561c" stroke="#be561c" stroke-width="2"/>
+<path d="M244.9472 148.93229166666669V125.23437499999997" stroke="#be561c"/>
+<circle cx="244.9472" cy="137.0833333333333" r="4" fill="white" stroke="#be561c" stroke-width="2"/>
+<polyline points="554,348.8555897474289 630,332.7310024499893 706,330.771595954895 782,324.6719787120819 858,300.5760632753372 934,284.5221107006073" fill="none" stroke="#be561c" stroke-width="2.5"/>
+<rect x="185" y="450" width="14" height="10" fill="#be561c"/>
+<text x="204" y="460" font-weight="400" font-size="13">Full INT8</text>
+<path d="M163.449728 230.18229166666669V182.7864583333333" stroke="#992848"/>
+<circle cx="163.449728" cy="206.48437499999997" r="4" fill="#992848" stroke="#992848" stroke-width="2"/>
+<path d="M169.449728 157.3958333333333V132.0052083333333" stroke="#992848"/>
+<circle cx="169.449728" cy="143.85416666666669" r="4" fill="white" stroke="#992848" stroke-width="2"/>
+<polyline points="554,346.5456829071045 630,329.6219836473465 706,328.8189136981964 782,281.53862857818604 858,200.82364177703857 934,154.07427549362183" fill="none" stroke="#992848" stroke-width="2.5"/>
+<rect x="348" y="450" width="14" height="10" fill="#992848"/>
+<text x="367" y="460" font-weight="400" font-size="13">Full INT4</text>
+<path d="M233.04896 313.125V262.34375" stroke="#486baf"/>
+<circle cx="233.04896" cy="287.734375" r="4" fill="#486baf" stroke="#486baf" stroke-width="2"/>
+<path d="M239.04896 267.421875V223.4114583333333" stroke="#486baf"/>
+<circle cx="239.04896" cy="245.41666666666669" r="4" fill="white" stroke="#486baf" stroke-width="2"/>
+<polyline points="554,345.2824814915657 630,331.039183139801 706,338.0146235227585 782,338.30982208251953 858,333.975243806839 934,324.43338680267334" fill="none" stroke="#486baf" stroke-width="2.5"/>
+<rect x="511" y="450" width="14" height="10" fill="#486baf"/>
+<text x="530" y="460" font-weight="400" font-size="13">Native64 FP16</text>
+<path d="M162.27008 309.7395833333333V258.9583333333333" stroke="#6a459c"/>
+<circle cx="162.27008" cy="284.3489583333333" r="4" fill="#6a459c" stroke="#6a459c" stroke-width="2"/>
+<path d="M168.27008 260.6510416666667V220.02604166666669" stroke="#6a459c"/>
+<circle cx="168.27008" cy="240.33854166666669" r="4" fill="white" stroke="#6a459c" stroke-width="2"/>
+<polyline points="554,345.41083788871765 630,330.62320709228516 706,336.81463289260864 782,333.1980061531067 858,321.2297947406769 934,311.47584760189056" fill="none" stroke="#6a459c" stroke-width="2.5"/>
+<rect x="674" y="450" width="14" height="10" fill="#6a459c"/>
+<text x="693" y="460" font-weight="400" font-size="13">Native64 INT8</text>
+<path d="M183.955328 226.79687499999997V181.09374999999997" stroke="#a77b02"/>
+<circle cx="183.955328" cy="203.0989583333333" r="4" fill="#a77b02" stroke="#a77b02" stroke-width="2"/>
+<path d="M189.955328 154.01041666666669V128.61979166666669" stroke="#a77b02"/>
+<circle cx="189.955328" cy="140.46874999999997" r="4" fill="white" stroke="#a77b02" stroke-width="2"/>
+<polyline points="554,347.99284160137177 630,332.3455210328102 706,338.3039083480835 782,333.5594149827957 858,312.978728055954 934,288.8505970239639" fill="none" stroke="#a77b02" stroke-width="2.5"/>
+<rect x="837" y="450" width="14" height="10" fill="#a77b02"/>
+<text x="856" y="460" font-weight="400" font-size="13">Full SQ48</text>
+<text x="58" y="421" font-weight="400" font-size="12">MB per request    •    filled color / hollow number    •    95% CI</text>
+<text x="540" y="421" font-weight="400" font-size="12">End of each non-overlapping interval (steps, categorical)</text>
+</g></svg>
