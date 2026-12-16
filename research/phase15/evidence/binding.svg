@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 884 440" width="884" height="440">
+<rect width="884" height="440" fill="#f8fafc"/>
+<g font-family="Arial,sans-serif" fill="#182b42">
+<text x="32" y="40" font-weight="bold" font-size="22">Access and association  /  370M · P10 · 2,732 steps</text>
+<circle cx="34" cy="69" r="5" fill="#213955"/><text x="46" y="74" font-size="15">Full128</text>
+<circle cx="182" cy="69" r="5" fill="#027968"/><text x="194" y="74" font-size="15">Native64</text>
+<circle cx="330" cy="69" r="5" fill="#b64328"/><text x="342" y="74" font-size="15">BASS64</text>
+<text x="35" y="110" font-weight="bold">Color</text>
+<text x="35" y="156" font-size="14">Value</text>
+<path d="M295.8,135 H312.0" stroke="#213955" stroke-width="3"/><circle cx="304.1" cy="135" r="4" fill="#213955"/><text x="360" y="140" font-size="14" fill="#213955">80.9%</text>
+<path d="M267.4,152 H285.8" stroke="#027968" stroke-width="3"/><circle cx="276.6" cy="152" r="4" fill="#027968"/><text x="360" y="157" font-size="14" fill="#027968">68.6%</text>
+<path d="M264.3,169 H282.2" stroke="#b64328" stroke-width="3"/><circle cx="273.5" cy="169" r="4" fill="#b64328"/><text x="360" y="174" font-size="14" fill="#b64328">67.2%</text>
+<text x="35" y="224" font-size="14">Key</text>
+<path d="M345.7,203 H347.0" stroke="#213955" stroke-width="3"/><circle cx="346.6" cy="203" r="4" fill="#213955"/><text x="360" y="208" font-size="14" fill="#213955">99.8%</text>
+<path d="M347.0,220 H347.0" stroke="#027968" stroke-width="3"/><circle cx="347.0" cy="220" r="4" fill="#027968"/><text x="360" y="225" font-size="14" fill="#027968">100.0%</text>
+<path d="M347.0,237 H347.0" stroke="#b64328" stroke-width="3"/><circle cx="347.0" cy="237" r="4" fill="#b64328"/><text x="360" y="242" font-size="14" fill="#b64328">100.0%</text>
+<text x="35" y="292" font-size="14">One query</text>
+<path d="M298.9,271 H308.7" stroke="#213955" stroke-width="3"/><circle cx="303.9" cy="271" r="4" fill="#213955"/><text x="360" y="276" font-size="14" fill="#213955">80.8%</text>
+<path d="M261.9,288 H271.3" stroke="#027968" stroke-width="3"/><circle cx="266.5" cy="288" r="4" fill="#027968"/><text x="360" y="293" font-size="14" fill="#027968">64.1%</text>
+<path d="M256.0,305 H263.9" stroke="#b64328" stroke-width="3"/><circle cx="259.9" cy="305" r="4" fill="#b64328"/><text x="360" y="310" font-size="14" fill="#b64328">61.1%</text>
+<text x="35" y="360" font-size="14">All four</text>
+<path d="M198.2,339 H224.5" stroke="#213955" stroke-width="3"/><circle cx="211.4" cy="339" r="4" fill="#213955"/><text x="360" y="344" font-size="14" fill="#213955">39.5%</text>
+<path d="M140.5,356 H157.1" stroke="#027968" stroke-width="3"/><circle cx="148.4" cy="356" r="4" fill="#027968"/><text x="360" y="361" font-size="14" fill="#027968">11.3%</text>
+<path d="M128.2,373 H139.6" stroke="#b64328" stroke-width="3"/><circle cx="133.5" cy="373" r="4" fill="#b64328"/><text x="360" y="378" font-size="14" fill="#b64328">4.7%</text>
+<path d="M123,124 V383" stroke="#445d74" opacity=".17"/><text x="123" y="400" text-anchor="middle" font-size="12">0%</text>
+<path d="M235.0,124 V383" stroke="#445d74" opacity=".17"/><text x="235.0" y="400" text-anchor="middle" font-size="12">50%</text>
+<path d="M347,124 V383" stroke="#445d74" opacity=".17"/><text x="347" y="400" text-anchor="middle" font-size="12">100%</text>
+<text x="465" y="110" font-weight="bold">Number</text>
+<text x="465" y="156" font-size="14">Value</text>
+<path d="M777.0,135 H777.0" stroke="#213955" stroke-width="3"/><circle cx="777.0" cy="135" r="4" fill="#213955"/><text x="790" y="140" font-size="14" fill="#213955">100.0%</text>
+<path d="M777.0,152 H777.0" stroke="#027968" stroke-width="3"/><circle cx="777.0" cy="152" r="4" fill="#027968"/><text x="790" y="157" font-size="14" fill="#027968">100.0%</text>
+<path d="M777.0,169 H777.0" stroke="#b64328" stroke-width="3"/><circle cx="777.0" cy="169" r="4" fill="#b64328"/><text x="790" y="174" font-size="14" fill="#b64328">100.0%</text>
+<text x="465" y="224" font-size="14">Key</text>
+<path d="M777.0,203 H777.0" stroke="#213955" stroke-width="3"/><circle cx="777.0" cy="203" r="4" fill="#213955"/><text x="790" y="208" font-size="14" fill="#213955">100.0%</text>
+<path d="M777.0,220 H777.0" stroke="#027968" stroke-width="3"/><circle cx="777.0" cy="220" r="4" fill="#027968"/><text x="790" y="225" font-size="14" fill="#027968">100.0%</text>
+<path d="M777.0,237 H777.0" stroke="#b64328" stroke-width="3"/><circle cx="777.0" cy="237" r="4" fill="#b64328"/><text x="790" y="242" font-size="14" fill="#b64328">100.0%</text>
+<text x="465" y="292" font-size="14">One query</text>
+<path d="M760.8,271 H767.2" stroke="#213955" stroke-width="3"/><circle cx="764.1" cy="271" r="4" fill="#213955"/><text x="790" y="276" font-size="14" fill="#213955">94.2%</text>
+<path d="M731.7,288 H741.8" stroke="#027968" stroke-width="3"/><circle cx="736.8" cy="288" r="4" fill="#027968"/><text x="790" y="293" font-size="14" fill="#027968">82.0%</text>
+<path d="M734.6,305 H744.4" stroke="#b64328" stroke-width="3"/><circle cx="739.6" cy="305" r="4" fill="#b64328"/><text x="790" y="310" font-size="14" fill="#b64328">83.3%</text>
+<text x="465" y="360" font-size="14">All four</text>
+<path d="M719.2,339 H741.1" stroke="#213955" stroke-width="3"/><circle cx="730.6" cy="339" r="4" fill="#213955"/><text x="790" y="344" font-size="14" fill="#213955">79.3%</text>
+<path d="M639.6,356 H667.6" stroke="#027968" stroke-width="3"/><circle cx="653.6" cy="356" r="4" fill="#027968"/><text x="790" y="361" font-size="14" fill="#027968">44.9%</text>
+<path d="M645.8,373 H673.8" stroke="#b64328" stroke-width="3"/><circle cx="659.8" cy="373" r="4" fill="#b64328"/><text x="790" y="378" font-size="14" fill="#b64328">47.7%</text>
+<path d="M553,124 V383" stroke="#445d74" opacity=".17"/><text x="553" y="400" text-anchor="middle" font-size="12">0%</text>
+<path d="M665.0,124 V383" stroke="#445d74" opacity=".17"/><text x="665.0" y="400" text-anchor="middle" font-size="12">50%</text>
+<path d="M777,124 V383" stroke="#445d74" opacity=".17"/><text x="777" y="400" text-anchor="middle" font-size="12">100%</text>
+<text x="32" y="427" font-size="13">256 paired families per domain · 95% descriptive family bootstrap intervals · All four requires every answer correct</text></g></svg>

@@ -1,0 +1,1 @@
+{"seed": 152101, "cells": [["color", "cal", 4, 6, 1, 64], ["number", "cal", 4, 6, 1, 64], ["color", "base", 4, 6, 1, 256], ["number", "base", 4, 6, 1, 256], ["color", "same", 4, 6, 1, 256], ["number", "same", 4, 6, 1, 256]], "four": true, "open": 32}

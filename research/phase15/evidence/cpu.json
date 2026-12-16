@@ -1,0 +1,1 @@
+{"families": 320, "paths": {"max_abs": 9.5367431640625e-07, "relative_l2": 2.0136147272984196e-07, "allclose": true}, "recurrence": {"max_abs": 5.7220458984375e-06, "relative_l2": 2.6320199195948176e-07, "allclose": true}, "bias_control": [3.0, 2, -3.0], "delta": {"max_abs": 2.384185791015625e-07, "relative_l2": 1.5245170527257534e-07, "allclose": true}}
