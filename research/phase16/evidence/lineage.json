@@ -1,0 +1,466 @@
+{
+ "ac": {
+  "files": {
+   "elasticmamba/phase16_behavior.py": "81b8f995cdeffd0f62ecd33c4d467cd22de5a2bbef151042f99738907ecdd2f9",
+   "elasticmamba/phase16_core.py": "49592aed21e1f5ecaa11adf1b59fa60c02c3e0b363d100d9809a2599b549197b",
+   "elasticmamba/phase16_run.py": "cbf611f257b679b455a248c225a852fe5e52eefb33a106909ede11d2e3823943",
+   "elasticmamba/phase16_stats.py": "b3978c518df465e3f3ef9a41403dcdd207b654b78295fe83c56e7f8a606d6b3d",
+   "elasticmamba/phase16_trace.py": "7fc97542b1d48fb32de449a0215bb332eda749ba96f21431dc0d288567840689",
+   "research/phase16/PREREGISTRATION.md": "f161a5da00c0fa718e4f54ca79994dfb806e38234beb1466361a665a0f1adeaf"
+  },
+  "fixtures": {},
+  "inputs.tar.gz": "1ad1af3575c89f961bb5fc6cdd55bb7c5b759f9e9071222ed622fe8e11c3409a",
+  "runner": "6074f9e17f6f63d8f4fa4c7463a06bc1cf83c8dc736b93d941433ea01a69a2bc",
+  "src.tar.gz": "6f79c78760b46c7793275244dcd0025817f0d35e3929ff70cc655b3d476244da"
+ },
+ "ad": {
+  "files": {
+   "elasticmamba/phase16_behavior.py": "81b8f995cdeffd0f62ecd33c4d467cd22de5a2bbef151042f99738907ecdd2f9",
+   "elasticmamba/phase16_core.py": "49592aed21e1f5ecaa11adf1b59fa60c02c3e0b363d100d9809a2599b549197b",
+   "elasticmamba/phase16_run.py": "cbf611f257b679b455a248c225a852fe5e52eefb33a106909ede11d2e3823943",
+   "elasticmamba/phase16_stats.py": "b3978c518df465e3f3ef9a41403dcdd207b654b78295fe83c56e7f8a606d6b3d",
+   "elasticmamba/phase16_trace.py": "7fc97542b1d48fb32de449a0215bb332eda749ba96f21431dc0d288567840689",
+   "research/phase16/PREREGISTRATION.md": "f161a5da00c0fa718e4f54ca79994dfb806e38234beb1466361a665a0f1adeaf"
+  },
+  "fixtures": {},
+  "inputs.tar.gz": "9d9ea0205dabe4e54feee9ff4b8cdd931aa2c352a42d3b22368dd98bf39ddefc",
+  "runner": "8210249b53f9f5958eee5c698a2e338e654e3963dcbc02ac6c9d9534dc305eb4",
+  "src.tar.gz": "2bfdf63e25e4674f97efa8d094daab7539df485f8d7ff19fc5022973a767de9d"
+ },
+ "adev": {
+  "files": {
+   "elasticmamba/phase16_behavior.py": "a7eb7410884e2b80cb4c218acac9e67b422e4bf5d226651261202e96fcfa8e3e",
+   "research/phase16/PREREGISTRATION.md": "fad6ad62948fc6ba15625e956c02fbb41f3ae64292986e8575d3e4c671c7ffe9"
+  },
+  "fixtures": {},
+  "inputs.tar.gz": "224df554249a2317420bd9a312191036536484a4d5501fceeefb1db10284423c",
+  "runner": "048edf1015c509c5ec932292941d595b5e1ba9cbd259f075f5f30efd24f54658",
+  "src.tar.gz": "0e2d27266354909674aa20d88acf5bfdc261b9f240e5bd8decb93e6e1cbb73e6"
+ },
+ "af": {
+  "files": {
+   "elasticmamba/phase16_behavior.py": "81b8f995cdeffd0f62ecd33c4d467cd22de5a2bbef151042f99738907ecdd2f9",
+   "elasticmamba/phase16_checks.py": "a966ca8ae1a885f6f4a901fbf18ddd8b7b32f8e56a5d96a437fc5c6cc83d4484",
+   "elasticmamba/phase16_control.py": "4e578a86996178c74f34b2f06bf4212db5fe0495a689ca429f44171f9afba423",
+   "elasticmamba/phase16_core.py": "49592aed21e1f5ecaa11adf1b59fa60c02c3e0b363d100d9809a2599b549197b",
+   "elasticmamba/phase16_run.py": "84f0154345f4c5f73a5c4ced6618f49dad2711afedbcc4534791559ea57ce7a5",
+   "elasticmamba/phase16_scan.py": "b90c9ca3f76fa81f6b0e6f3e1183171de85b72e92c4d2b2329a1cb80f7c28682",
+   "elasticmamba/phase16_stats.py": "2c4e4a3f064389394d11a23f6a32966e0dbe6c2745667d3fd723fdd5f83acf2f",
+   "elasticmamba/phase16_text.py": "6ffbd837a9a1c6e87fafb365198f3e263a392bf4350c8ed369d5acc044c718d9",
+   "elasticmamba/phase16_trace.py": "7fc97542b1d48fb32de449a0215bb332eda749ba96f21431dc0d288567840689",
+   "research/phase16/PREREGISTRATION.md": "fe6023c4d24ba2200330eb52ee661dde22b1c26fdd93ca01c9834aa90051fcec"
+  },
+  "fixtures": {},
+  "inputs.tar.gz": "77ad3c3c2afc63d98376f93874cf6bca869649519f9077bc6ae88db9a201de3e",
+  "runner": "f7dcf3435fda962da9ae5883c21bb0137363578ba30e662b376240ba9d27d428",
+  "src.tar.gz": "e4d13015e65783949e008b7c3ca860b828b030032627e650ff4d5955a5a70f29"
+ },
+ "an": {
+  "files": {
+   "elasticmamba/phase16_behavior.py": "a7eb7410884e2b80cb4c218acac9e67b422e4bf5d226651261202e96fcfa8e3e",
+   "research/phase16/PREREGISTRATION.md": "fad6ad62948fc6ba15625e956c02fbb41f3ae64292986e8575d3e4c671c7ffe9"
+  },
+  "fixtures": {},
+  "inputs.tar.gz": "224df554249a2317420bd9a312191036536484a4d5501fceeefb1db10284423c",
+  "runner": "21b47d58851b6a7610889ff48ddf640487337141a0742caa09810306aed108af",
+  "src.tar.gz": "0e2d27266354909674aa20d88acf5bfdc261b9f240e5bd8decb93e6e1cbb73e6"
+ },
+ "ar": {
+  "files": {
+   "elasticmamba/phase16_behavior.py": "81b8f995cdeffd0f62ecd33c4d467cd22de5a2bbef151042f99738907ecdd2f9",
+   "elasticmamba/phase16_checks.py": "a966ca8ae1a885f6f4a901fbf18ddd8b7b32f8e56a5d96a437fc5c6cc83d4484",
+   "elasticmamba/phase16_control.py": "4e578a86996178c74f34b2f06bf4212db5fe0495a689ca429f44171f9afba423",
+   "elasticmamba/phase16_core.py": "49592aed21e1f5ecaa11adf1b59fa60c02c3e0b363d100d9809a2599b549197b",
+   "elasticmamba/phase16_run.py": "84f0154345f4c5f73a5c4ced6618f49dad2711afedbcc4534791559ea57ce7a5",
+   "elasticmamba/phase16_scan.py": "b90c9ca3f76fa81f6b0e6f3e1183171de85b72e92c4d2b2329a1cb80f7c28682",
+   "elasticmamba/phase16_stats.py": "2c4e4a3f064389394d11a23f6a32966e0dbe6c2745667d3fd723fdd5f83acf2f",
+   "elasticmamba/phase16_text.py": "6ffbd837a9a1c6e87fafb365198f3e263a392bf4350c8ed369d5acc044c718d9",
+   "elasticmamba/phase16_trace.py": "7fc97542b1d48fb32de449a0215bb332eda749ba96f21431dc0d288567840689",
+   "research/phase16/PREREGISTRATION.md": "fe6023c4d24ba2200330eb52ee661dde22b1c26fdd93ca01c9834aa90051fcec"
+  },
+  "fixtures": {},
+  "inputs.tar.gz": "a64f3d733a3a32916b08d11e0eca1af4909ae2316c57fd6af8d4992ef0a668ed",
+  "runner": "254ffbf5642a32a994afa890bacbee3c66aa2eaae0ed870d68f01701d5b4aaa5",
+  "src.tar.gz": "5f55e45a4bce72feb26487f32d088ee6f7f83e72403637bf5af2d12ddfc123e8"
+ },
+ "audit": {
+  "files": {
+   "elasticmamba/phase16_behavior.py": "81b8f995cdeffd0f62ecd33c4d467cd22de5a2bbef151042f99738907ecdd2f9",
+   "elasticmamba/phase16_core.py": "49592aed21e1f5ecaa11adf1b59fa60c02c3e0b363d100d9809a2599b549197b",
+   "elasticmamba/phase16_run.py": "cbf611f257b679b455a248c225a852fe5e52eefb33a106909ede11d2e3823943",
+   "elasticmamba/phase16_scan.py": "b90c9ca3f76fa81f6b0e6f3e1183171de85b72e92c4d2b2329a1cb80f7c28682",
+   "elasticmamba/phase16_stats.py": "b3978c518df465e3f3ef9a41403dcdd207b654b78295fe83c56e7f8a606d6b3d",
+   "elasticmamba/phase16_trace.py": "7fc97542b1d48fb32de449a0215bb332eda749ba96f21431dc0d288567840689",
+   "research/phase16/PREREGISTRATION.md": "f161a5da00c0fa718e4f54ca79994dfb806e38234beb1466361a665a0f1adeaf"
+  },
+  "fixtures": {},
+  "inputs.tar.gz": "5764a8f6cd477ce85f643e1007ad726336c5b7a50cf192df2bfbaed47ff633e1",
+  "runner": "5d52878f3c31deef8aed318f1b0afee46193dac04b4315e66d160298280451b2",
+  "src.tar.gz": "0dd24813472f5310e24e7f6eb37254b1fc24f0a40638cb4f64c9f7adde71c767"
+ },
+ "axis": {
+  "files": {
+   "elasticmamba/phase16_behavior.py": "81b8f995cdeffd0f62ecd33c4d467cd22de5a2bbef151042f99738907ecdd2f9",
+   "elasticmamba/phase16_core.py": "49592aed21e1f5ecaa11adf1b59fa60c02c3e0b363d100d9809a2599b549197b",
+   "elasticmamba/phase16_run.py": "84f0154345f4c5f73a5c4ced6618f49dad2711afedbcc4534791559ea57ce7a5",
+   "elasticmamba/phase16_scan.py": "b90c9ca3f76fa81f6b0e6f3e1183171de85b72e92c4d2b2329a1cb80f7c28682",
+   "elasticmamba/phase16_stats.py": "a3d57f6ca3ecf949b1166724431ed36ae8fb7c1a42f0e632c3ab4f513af4a31d",
+   "elasticmamba/phase16_trace.py": "7fc97542b1d48fb32de449a0215bb332eda749ba96f21431dc0d288567840689",
+   "research/phase16/PREREGISTRATION.md": "f161a5da00c0fa718e4f54ca79994dfb806e38234beb1466361a665a0f1adeaf"
+  },
+  "fixtures": {},
+  "inputs.tar.gz": "f3adfbadb01aeab663675ae32e3ff43d5f78dd733c347797f5b9d0e61a714010",
+  "runner": "06563ea6206fb7a33fb272fc7ea2b77cc76d9b8b598c08636418efba6d053fde",
+  "src.tar.gz": "4deb6ddf6ff1da94f095fcfba7528f17307004437aa0cf5c2c1cb9e0c25180b8"
+ },
+ "bench": {
+  "files": {
+   "elasticmamba/phase16_behavior.py": "81b8f995cdeffd0f62ecd33c4d467cd22de5a2bbef151042f99738907ecdd2f9",
+   "elasticmamba/phase16_checks.py": "a966ca8ae1a885f6f4a901fbf18ddd8b7b32f8e56a5d96a437fc5c6cc83d4484",
+   "elasticmamba/phase16_control.py": "4e578a86996178c74f34b2f06bf4212db5fe0495a689ca429f44171f9afba423",
+   "elasticmamba/phase16_core.py": "63840453f5fabd43429bbafc46ccb5b62c01bc3d6be4303c1331df8c2e6c0b4a",
+   "elasticmamba/phase16_cost_tables.py": "c1ec3e8b5f5ae98ef2b49eaca9d2365fa9345e988d97ecdfc7f9a6fec95567cc",
+   "elasticmamba/phase16_figures.py": "bc2f19064d4ecc953eac81a1949b959ea32ed7d5273f02e706a911ae70150b41",
+   "elasticmamba/phase16_official.py": "9a61befcc839fa1e11287464537b7e4a5ef537629890c6ff45373a4cd0913c46",
+   "elasticmamba/phase16_packed.py": "af56faf6da4c56773a39533da381a370a258637d531171c7c2cb5aee82b990a9",
+   "elasticmamba/phase16_packed_stats.py": "448d1114001e34fc64f78d020714b4fe907ea3494bcfaf2e53916b9e85c5ddac",
+   "elasticmamba/phase16_profile.py": "5fb847959dec5cd5ecab59b098a1cde403a443ea429b6df478209f2e885bb7ba",
+   "elasticmamba/phase16_run.py": "84f0154345f4c5f73a5c4ced6618f49dad2711afedbcc4534791559ea57ce7a5",
+   "elasticmamba/phase16_scan.py": "b90c9ca3f76fa81f6b0e6f3e1183171de85b72e92c4d2b2329a1cb80f7c28682",
+   "elasticmamba/phase16_secondary.py": "6661a1ca38c77401895b40399ba2624930eab171f6d41413501695842483685e",
+   "elasticmamba/phase16_stats.py": "4a42b0fb926d00f9dbfa74040a0d0460cbfa9749a7e84f7d6eb6ed0cd1000c64",
+   "elasticmamba/phase16_terminal.py": "26cf6567347f19ede0689669ac8aa4ebd897d658e7ec80df7601353f5c97f70b",
+   "elasticmamba/phase16_text.py": "6ffbd837a9a1c6e87fafb365198f3e263a392bf4350c8ed369d5acc044c718d9",
+   "elasticmamba/phase16_trace.py": "7fc97542b1d48fb32de449a0215bb332eda749ba96f21431dc0d288567840689",
+   "elasticmamba/phase16_verify.py": "7c85b9f6130effa5d7ecfd09156aecdbc8320392c605e06cdc4841cee64e59fe",
+   "research/phase16/PREREGISTRATION.md": "b49cb2ef2bd62f0a2b02bb9337a967e8ad9acbcfdb8ed8ecbca552a898d18b59"
+  },
+  "fixtures": {},
+  "inputs.tar.gz": "bf72b073807a59fb973aad0dfc25038cfe639cb9ba3328c4da9aef4b31799296",
+  "runner": "6a27e1e4bb4a0b07062a90d976edc8925026c8caae2cdeb864f1fd3308499247",
+  "src.tar.gz": "32e1eb612467d362f0f1aa61d973681bcfd3dbf13839b2106f914baea4ebe4c2"
+ },
+ "check": {
+  "files": {
+   "elasticmamba/phase16_behavior.py": "a7eb7410884e2b80cb4c218acac9e67b422e4bf5d226651261202e96fcfa8e3e",
+   "elasticmamba/phase16_core.py": "49592aed21e1f5ecaa11adf1b59fa60c02c3e0b363d100d9809a2599b549197b",
+   "elasticmamba/phase16_run.py": "ac388582047901ed0323990ab8e6ee38152ef9e02d18591d809f3f7f5d3c1e8c",
+   "research/phase16/PREREGISTRATION.md": "fad6ad62948fc6ba15625e956c02fbb41f3ae64292986e8575d3e4c671c7ffe9"
+  },
+  "fixtures": {},
+  "inputs.tar.gz": "5f8ddb82b76b4db710981c79b6a4dfee1241feb440ed001e7cf29a81f7e9f9b7",
+  "runner": "0dd4d0c397f6d7dcab1ad86d770c20c3ef79e6c0069ae3fad55b8272245b8eaf",
+  "src.tar.gz": "9b31229d3242a3d67851bcc62e40598b87b45a800b67a24b40c9f4ce27f98e45"
+ },
+ "control": {
+  "files": {
+   "elasticmamba/phase16_behavior.py": "81b8f995cdeffd0f62ecd33c4d467cd22de5a2bbef151042f99738907ecdd2f9",
+   "elasticmamba/phase16_checks.py": "a966ca8ae1a885f6f4a901fbf18ddd8b7b32f8e56a5d96a437fc5c6cc83d4484",
+   "elasticmamba/phase16_control.py": "4e578a86996178c74f34b2f06bf4212db5fe0495a689ca429f44171f9afba423",
+   "elasticmamba/phase16_core.py": "498f45fd5ae718859d69c00b93a9b56ba730dce6024355b78fd127b41e176ff9",
+   "elasticmamba/phase16_official.py": "9a61befcc839fa1e11287464537b7e4a5ef537629890c6ff45373a4cd0913c46",
+   "elasticmamba/phase16_profile.py": "249a60eb533834aac6bb93569f4218607074603eb5c721522b64c74af6f4740c",
+   "elasticmamba/phase16_run.py": "84f0154345f4c5f73a5c4ced6618f49dad2711afedbcc4534791559ea57ce7a5",
+   "elasticmamba/phase16_scan.py": "b90c9ca3f76fa81f6b0e6f3e1183171de85b72e92c4d2b2329a1cb80f7c28682",
+   "elasticmamba/phase16_stats.py": "2c4e4a3f064389394d11a23f6a32966e0dbe6c2745667d3fd723fdd5f83acf2f",
+   "elasticmamba/phase16_text.py": "6ffbd837a9a1c6e87fafb365198f3e263a392bf4350c8ed369d5acc044c718d9",
+   "elasticmamba/phase16_trace.py": "7fc97542b1d48fb32de449a0215bb332eda749ba96f21431dc0d288567840689",
+   "research/phase16/PREREGISTRATION.md": "25544c1653dcdf2186ff69e334ffd008a5be06c2c580db3a575fa556de49fcbe"
+  },
+  "fixtures": {},
+  "inputs.tar.gz": "3ba4102e6296652f03dd55d195424757fd9620c6c587a43a512f6dde5576efed",
+  "runner": "0481ad2d9a6fdeb6b74cf4928a42e7c52f6561f910d2a19359a96df849d1fe33",
+  "src.tar.gz": "6f176bdd40a89f5091a2f32365bf22dc605b5ba6724bc1b33a58d5a1d7947b43"
+ },
+ "d4": {
+  "files": {
+   "elasticmamba/phase16_behavior.py": "a7eb7410884e2b80cb4c218acac9e67b422e4bf5d226651261202e96fcfa8e3e",
+   "elasticmamba/phase16_core.py": "49592aed21e1f5ecaa11adf1b59fa60c02c3e0b363d100d9809a2599b549197b",
+   "elasticmamba/phase16_run.py": "cbf611f257b679b455a248c225a852fe5e52eefb33a106909ede11d2e3823943",
+   "elasticmamba/phase16_stats.py": "f61aee5742b46432bc643c759479cb5b9db8bbbe3d3507e60c215a5a2edf2b6d",
+   "research/phase16/PREREGISTRATION.md": "fad6ad62948fc6ba15625e956c02fbb41f3ae64292986e8575d3e4c671c7ffe9"
+  },
+  "fixtures": {},
+  "inputs.tar.gz": "f3565ab418f770e06d3c4cbaf06afcd85524e71d090d40b6598bf3243d71c0db",
+  "runner": "3f8126d01181ada0ec02723b0091fd4f139012fed98a05fa9219922b35797770",
+  "src.tar.gz": "24752d63eb4bdd330409a342bae36e4f08964e49a87c45f320164878a9ae44b6"
+ },
+ "fix0": {
+  "files": {
+   "elasticmamba/phase16_behavior.py": "81b8f995cdeffd0f62ecd33c4d467cd22de5a2bbef151042f99738907ecdd2f9",
+   "elasticmamba/phase16_core.py": "49592aed21e1f5ecaa11adf1b59fa60c02c3e0b363d100d9809a2599b549197b",
+   "elasticmamba/phase16_run.py": "cbf611f257b679b455a248c225a852fe5e52eefb33a106909ede11d2e3823943",
+   "elasticmamba/phase16_stats.py": "f61aee5742b46432bc643c759479cb5b9db8bbbe3d3507e60c215a5a2edf2b6d",
+   "research/phase16/PREREGISTRATION.md": "e776cba1552afd8fb2cfdcc7b30e2292920141fbb4c88cb91715033e1344d916"
+  },
+  "fixtures": {},
+  "inputs.tar.gz": "308f9935a760b97e816d3f9d57a1543151a8d360e2a36c3fc8e5310b20774dbd",
+  "runner": "267a7d975f3e27cfaf13e1751f5fb6270f41d300a688d8215c6380c2662cdc7f",
+  "src.tar.gz": "285117d3e07b9e252d9bf6005de246ffa58503fc2a7aefd36f10aff75b6b80e2"
+ },
+ "frozen": {
+  "files": {
+   "elasticmamba/phase16_behavior.py": "81b8f995cdeffd0f62ecd33c4d467cd22de5a2bbef151042f99738907ecdd2f9",
+   "elasticmamba/phase16_checks.py": "a966ca8ae1a885f6f4a901fbf18ddd8b7b32f8e56a5d96a437fc5c6cc83d4484",
+   "elasticmamba/phase16_control.py": "4e578a86996178c74f34b2f06bf4212db5fe0495a689ca429f44171f9afba423",
+   "elasticmamba/phase16_core.py": "49592aed21e1f5ecaa11adf1b59fa60c02c3e0b363d100d9809a2599b549197b",
+   "elasticmamba/phase16_profile.py": "249a60eb533834aac6bb93569f4218607074603eb5c721522b64c74af6f4740c",
+   "elasticmamba/phase16_run.py": "84f0154345f4c5f73a5c4ced6618f49dad2711afedbcc4534791559ea57ce7a5",
+   "elasticmamba/phase16_scan.py": "b90c9ca3f76fa81f6b0e6f3e1183171de85b72e92c4d2b2329a1cb80f7c28682",
+   "elasticmamba/phase16_stats.py": "2c4e4a3f064389394d11a23f6a32966e0dbe6c2745667d3fd723fdd5f83acf2f",
+   "elasticmamba/phase16_text.py": "6ffbd837a9a1c6e87fafb365198f3e263a392bf4350c8ed369d5acc044c718d9",
+   "elasticmamba/phase16_trace.py": "7fc97542b1d48fb32de449a0215bb332eda749ba96f21431dc0d288567840689",
+   "research/phase16/PREREGISTRATION.md": "25544c1653dcdf2186ff69e334ffd008a5be06c2c580db3a575fa556de49fcbe"
+  },
+  "fixtures": {},
+  "inputs.tar.gz": "abb5617341a7ca2533959053be6236ef33975f7f3ae1163a2a7ce734e14ae4b4",
+  "runner": "9ce19aa9b7bb5974efcea29e1b8ce88595627ebcdb36251a7960cf6a1db12b54",
+  "src.tar.gz": "68c03aa6febcba9fc3119613b0e290c001aa0019bd6c8987686527fc2c2df79c"
+ },
+ "full": {
+  "files": {
+   "elasticmamba/phase16_behavior.py": "a7eb7410884e2b80cb4c218acac9e67b422e4bf5d226651261202e96fcfa8e3e",
+   "elasticmamba/phase16_core.py": "49592aed21e1f5ecaa11adf1b59fa60c02c3e0b363d100d9809a2599b549197b",
+   "elasticmamba/phase16_run.py": "cbf611f257b679b455a248c225a852fe5e52eefb33a106909ede11d2e3823943",
+   "research/phase16/PREREGISTRATION.md": "fad6ad62948fc6ba15625e956c02fbb41f3ae64292986e8575d3e4c671c7ffe9"
+  },
+  "fixtures": {},
+  "inputs.tar.gz": "647197f7433ea70f312e5a0df8acb72900b9c43b33c7d26ae6e7732a10cfc87a",
+  "runner": "0e78256b4c5bbbe42de712160afd13ecafc644a23c8a46ac990a785a213feb9a",
+  "src.tar.gz": "f3df06dde657d41cf9343c68a87ab9ac1671ae1a0cc63f543ce97a369b9d0fd2"
+ },
+ "long": {
+  "files": {
+   "elasticmamba/phase16_behavior.py": "81b8f995cdeffd0f62ecd33c4d467cd22de5a2bbef151042f99738907ecdd2f9",
+   "elasticmamba/phase16_core.py": "49592aed21e1f5ecaa11adf1b59fa60c02c3e0b363d100d9809a2599b549197b",
+   "elasticmamba/phase16_run.py": "84f0154345f4c5f73a5c4ced6618f49dad2711afedbcc4534791559ea57ce7a5",
+   "elasticmamba/phase16_scan.py": "b90c9ca3f76fa81f6b0e6f3e1183171de85b72e92c4d2b2329a1cb80f7c28682",
+   "elasticmamba/phase16_stats.py": "a3d57f6ca3ecf949b1166724431ed36ae8fb7c1a42f0e632c3ab4f513af4a31d",
+   "elasticmamba/phase16_text.py": "6ffbd837a9a1c6e87fafb365198f3e263a392bf4350c8ed369d5acc044c718d9",
+   "elasticmamba/phase16_trace.py": "7fc97542b1d48fb32de449a0215bb332eda749ba96f21431dc0d288567840689",
+   "research/phase16/PREREGISTRATION.md": "f161a5da00c0fa718e4f54ca79994dfb806e38234beb1466361a665a0f1adeaf"
+  },
+  "fixtures": {},
+  "inputs.tar.gz": "45cc7ceb5d4f4449c2954bcd6dc77d0649f508017f3752caa1fde80c097b7760",
+  "runner": "b4232615488812f1f4393eca536adbba35f14fdf8eca734eb57da30fb98aab6b",
+  "src.tar.gz": "325a33a375bf21b5f6f173de57307dc5d51120a074d959b57455fb1818c0082a"
+ },
+ "official": {
+  "files": {
+   "elasticmamba/phase16_behavior.py": "81b8f995cdeffd0f62ecd33c4d467cd22de5a2bbef151042f99738907ecdd2f9",
+   "elasticmamba/phase16_checks.py": "a966ca8ae1a885f6f4a901fbf18ddd8b7b32f8e56a5d96a437fc5c6cc83d4484",
+   "elasticmamba/phase16_control.py": "4e578a86996178c74f34b2f06bf4212db5fe0495a689ca429f44171f9afba423",
+   "elasticmamba/phase16_core.py": "498f45fd5ae718859d69c00b93a9b56ba730dce6024355b78fd127b41e176ff9",
+   "elasticmamba/phase16_official.py": "9a61befcc839fa1e11287464537b7e4a5ef537629890c6ff45373a4cd0913c46",
+   "elasticmamba/phase16_profile.py": "249a60eb533834aac6bb93569f4218607074603eb5c721522b64c74af6f4740c",
+   "elasticmamba/phase16_run.py": "84f0154345f4c5f73a5c4ced6618f49dad2711afedbcc4534791559ea57ce7a5",
+   "elasticmamba/phase16_scan.py": "b90c9ca3f76fa81f6b0e6f3e1183171de85b72e92c4d2b2329a1cb80f7c28682",
+   "elasticmamba/phase16_stats.py": "2c4e4a3f064389394d11a23f6a32966e0dbe6c2745667d3fd723fdd5f83acf2f",
+   "elasticmamba/phase16_text.py": "6ffbd837a9a1c6e87fafb365198f3e263a392bf4350c8ed369d5acc044c718d9",
+   "elasticmamba/phase16_trace.py": "7fc97542b1d48fb32de449a0215bb332eda749ba96f21431dc0d288567840689",
+   "research/phase16/PREREGISTRATION.md": "25544c1653dcdf2186ff69e334ffd008a5be06c2c580db3a575fa556de49fcbe"
+  },
+  "fixtures": {},
+  "inputs.tar.gz": "15f74e822825e054c1bd55a559fdafdac29b162c55bc7703cea2fbb6d8e59132",
+  "runner": "901e0700ce8c4ddc299cb403e7ad7587c276bfa71b0d1ef671022bfcdf7e5857",
+  "src.tar.gz": "d5352abbfff0a6494572520056f50479130956d9be3ad26b7bab88ff40f1f6bc"
+ },
+ "op2": {
+  "files": {
+   "elasticmamba/phase16_behavior.py": "81b8f995cdeffd0f62ecd33c4d467cd22de5a2bbef151042f99738907ecdd2f9",
+   "elasticmamba/phase16_checks.py": "a966ca8ae1a885f6f4a901fbf18ddd8b7b32f8e56a5d96a437fc5c6cc83d4484",
+   "elasticmamba/phase16_control.py": "4e578a86996178c74f34b2f06bf4212db5fe0495a689ca429f44171f9afba423",
+   "elasticmamba/phase16_core.py": "63840453f5fabd43429bbafc46ccb5b62c01bc3d6be4303c1331df8c2e6c0b4a",
+   "elasticmamba/phase16_figures.py": "bc2f19064d4ecc953eac81a1949b959ea32ed7d5273f02e706a911ae70150b41",
+   "elasticmamba/phase16_official.py": "9a61befcc839fa1e11287464537b7e4a5ef537629890c6ff45373a4cd0913c46",
+   "elasticmamba/phase16_packed.py": "faec1c510dc1e1b42e512bd33503031171b4da21aab6b321336f8091af3cca70",
+   "elasticmamba/phase16_profile.py": "249a60eb533834aac6bb93569f4218607074603eb5c721522b64c74af6f4740c",
+   "elasticmamba/phase16_run.py": "84f0154345f4c5f73a5c4ced6618f49dad2711afedbcc4534791559ea57ce7a5",
+   "elasticmamba/phase16_scan.py": "b90c9ca3f76fa81f6b0e6f3e1183171de85b72e92c4d2b2329a1cb80f7c28682",
+   "elasticmamba/phase16_secondary.py": "6661a1ca38c77401895b40399ba2624930eab171f6d41413501695842483685e",
+   "elasticmamba/phase16_stats.py": "2c4e4a3f064389394d11a23f6a32966e0dbe6c2745667d3fd723fdd5f83acf2f",
+   "elasticmamba/phase16_terminal.py": "26cf6567347f19ede0689669ac8aa4ebd897d658e7ec80df7601353f5c97f70b",
+   "elasticmamba/phase16_text.py": "6ffbd837a9a1c6e87fafb365198f3e263a392bf4350c8ed369d5acc044c718d9",
+   "elasticmamba/phase16_trace.py": "7fc97542b1d48fb32de449a0215bb332eda749ba96f21431dc0d288567840689",
+   "research/phase16/PREREGISTRATION.md": "50fe1de9d849e774df2e3a58c2d3a374ddd50f194b2b599bd599db61dbf1bee6"
+  },
+  "fixtures": {},
+  "inputs.tar.gz": "91268c58cc8c205536888357fa84a544f70db68e1d495c86cbfa781ee7f76d00",
+  "runner": "901e0700ce8c4ddc299cb403e7ad7587c276bfa71b0d1ef671022bfcdf7e5857",
+  "src.tar.gz": "bcf21fb0eb7c387d6f0e018df28b3b70bee51e7f717a1299193301554dab94bd"
+ },
+ "pack2": {
+  "files": {
+   "elasticmamba/phase16_behavior.py": "81b8f995cdeffd0f62ecd33c4d467cd22de5a2bbef151042f99738907ecdd2f9",
+   "elasticmamba/phase16_checks.py": "a966ca8ae1a885f6f4a901fbf18ddd8b7b32f8e56a5d96a437fc5c6cc83d4484",
+   "elasticmamba/phase16_control.py": "4e578a86996178c74f34b2f06bf4212db5fe0495a689ca429f44171f9afba423",
+   "elasticmamba/phase16_core.py": "63840453f5fabd43429bbafc46ccb5b62c01bc3d6be4303c1331df8c2e6c0b4a",
+   "elasticmamba/phase16_figures.py": "bc2f19064d4ecc953eac81a1949b959ea32ed7d5273f02e706a911ae70150b41",
+   "elasticmamba/phase16_official.py": "9a61befcc839fa1e11287464537b7e4a5ef537629890c6ff45373a4cd0913c46",
+   "elasticmamba/phase16_packed.py": "510fc619b5466494d2118fe86d1a188bc9515b326e887355b51a0641a5572a73",
+   "elasticmamba/phase16_packed_stats.py": "70335e4782a635a0bcdf53c61f397afab166076644253201b890a3244d9d4cfe",
+   "elasticmamba/phase16_profile.py": "5fb847959dec5cd5ecab59b098a1cde403a443ea429b6df478209f2e885bb7ba",
+   "elasticmamba/phase16_run.py": "84f0154345f4c5f73a5c4ced6618f49dad2711afedbcc4534791559ea57ce7a5",
+   "elasticmamba/phase16_scan.py": "b90c9ca3f76fa81f6b0e6f3e1183171de85b72e92c4d2b2329a1cb80f7c28682",
+   "elasticmamba/phase16_secondary.py": "6661a1ca38c77401895b40399ba2624930eab171f6d41413501695842483685e",
+   "elasticmamba/phase16_stats.py": "4a42b0fb926d00f9dbfa74040a0d0460cbfa9749a7e84f7d6eb6ed0cd1000c64",
+   "elasticmamba/phase16_terminal.py": "26cf6567347f19ede0689669ac8aa4ebd897d658e7ec80df7601353f5c97f70b",
+   "elasticmamba/phase16_text.py": "6ffbd837a9a1c6e87fafb365198f3e263a392bf4350c8ed369d5acc044c718d9",
+   "elasticmamba/phase16_trace.py": "7fc97542b1d48fb32de449a0215bb332eda749ba96f21431dc0d288567840689",
+   "elasticmamba/phase16_verify.py": "7c85b9f6130effa5d7ecfd09156aecdbc8320392c605e06cdc4841cee64e59fe",
+   "research/phase16/PREREGISTRATION.md": "50fe1de9d849e774df2e3a58c2d3a374ddd50f194b2b599bd599db61dbf1bee6"
+  },
+  "fixtures": {},
+  "inputs.tar.gz": "fd6691759a413593567792fcb9996c9f4c0336b0ba79117a757203ca90abf123",
+  "runner": "7ca3647a311d1a37e8d3a2a4bf1fe6e81a23c908731263f6941dd43183e1bde9",
+  "src.tar.gz": "3b4ff9051d8c43f1b70bc088f1e93392d71322e0013530d36faf1eff9fbdb4cc"
+ },
+ "pack3": {
+  "files": {
+   "elasticmamba/phase16_behavior.py": "81b8f995cdeffd0f62ecd33c4d467cd22de5a2bbef151042f99738907ecdd2f9",
+   "elasticmamba/phase16_checks.py": "a966ca8ae1a885f6f4a901fbf18ddd8b7b32f8e56a5d96a437fc5c6cc83d4484",
+   "elasticmamba/phase16_control.py": "4e578a86996178c74f34b2f06bf4212db5fe0495a689ca429f44171f9afba423",
+   "elasticmamba/phase16_core.py": "63840453f5fabd43429bbafc46ccb5b62c01bc3d6be4303c1331df8c2e6c0b4a",
+   "elasticmamba/phase16_cost_tables.py": "c1ec3e8b5f5ae98ef2b49eaca9d2365fa9345e988d97ecdfc7f9a6fec95567cc",
+   "elasticmamba/phase16_figures.py": "bc2f19064d4ecc953eac81a1949b959ea32ed7d5273f02e706a911ae70150b41",
+   "elasticmamba/phase16_official.py": "9a61befcc839fa1e11287464537b7e4a5ef537629890c6ff45373a4cd0913c46",
+   "elasticmamba/phase16_packed.py": "af56faf6da4c56773a39533da381a370a258637d531171c7c2cb5aee82b990a9",
+   "elasticmamba/phase16_packed_stats.py": "448d1114001e34fc64f78d020714b4fe907ea3494bcfaf2e53916b9e85c5ddac",
+   "elasticmamba/phase16_profile.py": "5fb847959dec5cd5ecab59b098a1cde403a443ea429b6df478209f2e885bb7ba",
+   "elasticmamba/phase16_run.py": "84f0154345f4c5f73a5c4ced6618f49dad2711afedbcc4534791559ea57ce7a5",
+   "elasticmamba/phase16_scan.py": "b90c9ca3f76fa81f6b0e6f3e1183171de85b72e92c4d2b2329a1cb80f7c28682",
+   "elasticmamba/phase16_secondary.py": "6661a1ca38c77401895b40399ba2624930eab171f6d41413501695842483685e",
+   "elasticmamba/phase16_stats.py": "4a42b0fb926d00f9dbfa74040a0d0460cbfa9749a7e84f7d6eb6ed0cd1000c64",
+   "elasticmamba/phase16_terminal.py": "26cf6567347f19ede0689669ac8aa4ebd897d658e7ec80df7601353f5c97f70b",
+   "elasticmamba/phase16_text.py": "6ffbd837a9a1c6e87fafb365198f3e263a392bf4350c8ed369d5acc044c718d9",
+   "elasticmamba/phase16_trace.py": "7fc97542b1d48fb32de449a0215bb332eda749ba96f21431dc0d288567840689",
+   "elasticmamba/phase16_verify.py": "7c85b9f6130effa5d7ecfd09156aecdbc8320392c605e06cdc4841cee64e59fe",
+   "research/phase16/PREREGISTRATION.md": "b49cb2ef2bd62f0a2b02bb9337a967e8ad9acbcfdb8ed8ecbca552a898d18b59"
+  },
+  "fixtures": {},
+  "inputs.tar.gz": "c07f16c13d80f4f9b1a5601dbc1b013e2b7a3ed156e5c7523c953417b69872dc",
+  "runner": "fff65be87b147d55bd2cdce9568b29485bdf836b8b549334938dd143c22b2953",
+  "src.tar.gz": "7eba4bc376e7e63d57ad61dcde3a34ee3511b68d75457906c2721d3811d90db3"
+ },
+ "packed": {
+  "files": {
+   "elasticmamba/phase16_behavior.py": "81b8f995cdeffd0f62ecd33c4d467cd22de5a2bbef151042f99738907ecdd2f9",
+   "elasticmamba/phase16_checks.py": "a966ca8ae1a885f6f4a901fbf18ddd8b7b32f8e56a5d96a437fc5c6cc83d4484",
+   "elasticmamba/phase16_control.py": "4e578a86996178c74f34b2f06bf4212db5fe0495a689ca429f44171f9afba423",
+   "elasticmamba/phase16_core.py": "63840453f5fabd43429bbafc46ccb5b62c01bc3d6be4303c1331df8c2e6c0b4a",
+   "elasticmamba/phase16_figures.py": "bc2f19064d4ecc953eac81a1949b959ea32ed7d5273f02e706a911ae70150b41",
+   "elasticmamba/phase16_official.py": "9a61befcc839fa1e11287464537b7e4a5ef537629890c6ff45373a4cd0913c46",
+   "elasticmamba/phase16_packed.py": "faec1c510dc1e1b42e512bd33503031171b4da21aab6b321336f8091af3cca70",
+   "elasticmamba/phase16_profile.py": "249a60eb533834aac6bb93569f4218607074603eb5c721522b64c74af6f4740c",
+   "elasticmamba/phase16_run.py": "84f0154345f4c5f73a5c4ced6618f49dad2711afedbcc4534791559ea57ce7a5",
+   "elasticmamba/phase16_scan.py": "b90c9ca3f76fa81f6b0e6f3e1183171de85b72e92c4d2b2329a1cb80f7c28682",
+   "elasticmamba/phase16_secondary.py": "6661a1ca38c77401895b40399ba2624930eab171f6d41413501695842483685e",
+   "elasticmamba/phase16_stats.py": "4a42b0fb926d00f9dbfa74040a0d0460cbfa9749a7e84f7d6eb6ed0cd1000c64",
+   "elasticmamba/phase16_terminal.py": "26cf6567347f19ede0689669ac8aa4ebd897d658e7ec80df7601353f5c97f70b",
+   "elasticmamba/phase16_text.py": "6ffbd837a9a1c6e87fafb365198f3e263a392bf4350c8ed369d5acc044c718d9",
+   "elasticmamba/phase16_trace.py": "7fc97542b1d48fb32de449a0215bb332eda749ba96f21431dc0d288567840689",
+   "elasticmamba/phase16_verify.py": "7c85b9f6130effa5d7ecfd09156aecdbc8320392c605e06cdc4841cee64e59fe",
+   "research/phase16/PREREGISTRATION.md": "50fe1de9d849e774df2e3a58c2d3a374ddd50f194b2b599bd599db61dbf1bee6"
+  },
+  "fixtures": {},
+  "inputs.tar.gz": "6c0b0541391d952a2eb4f1e3576421576ae230e78e7f346c7411e46cfbfaf4f8",
+  "runner": "80812c96dd38e8fff587451806b2c1802d70f7c93551fd3d93cfa1eb34a317ca",
+  "src.tar.gz": "8d28253c5ae899faf04295c76c67b073612e17021eb9596c29b967660baace99"
+ },
+ "pilot": {
+  "files": {
+   "elasticmamba/phase16_behavior.py": "a7eb7410884e2b80cb4c218acac9e67b422e4bf5d226651261202e96fcfa8e3e",
+   "elasticmamba/phase16_core.py": "49592aed21e1f5ecaa11adf1b59fa60c02c3e0b363d100d9809a2599b549197b",
+   "elasticmamba/phase16_run.py": "ac388582047901ed0323990ab8e6ee38152ef9e02d18591d809f3f7f5d3c1e8c",
+   "research/phase16/PREREGISTRATION.md": "fad6ad62948fc6ba15625e956c02fbb41f3ae64292986e8575d3e4c671c7ffe9"
+  },
+  "fixtures": {},
+  "inputs.tar.gz": "38ac3d75087cedc102dfc2ba10f3c42fc1fb97c836be9844085ff55531ea9163",
+  "runner": "57e2efadba2242bea0283022ac406f3fdb784b8f62a5ee18ea04340dfd2c12be",
+  "src.tar.gz": "22ff3e4b7e45bb44d44675c7ef768195fd2ccb8d3f0095a87d61a7bbfb988a67"
+ },
+ "ranks": {
+  "files": {
+   "elasticmamba/phase16_behavior.py": "a7eb7410884e2b80cb4c218acac9e67b422e4bf5d226651261202e96fcfa8e3e",
+   "elasticmamba/phase16_core.py": "49592aed21e1f5ecaa11adf1b59fa60c02c3e0b363d100d9809a2599b549197b",
+   "elasticmamba/phase16_run.py": "cbf611f257b679b455a248c225a852fe5e52eefb33a106909ede11d2e3823943",
+   "elasticmamba/phase16_stats.py": "f61aee5742b46432bc643c759479cb5b9db8bbbe3d3507e60c215a5a2edf2b6d",
+   "research/phase16/PREREGISTRATION.md": "fad6ad62948fc6ba15625e956c02fbb41f3ae64292986e8575d3e4c671c7ffe9"
+  },
+  "fixtures": {},
+  "inputs.tar.gz": "7ef7aa0372b1cc6ac7a44ed97ac81feca796ed47a98b8a23203a4b7b97971e60",
+  "runner": "1ab6bea6581de005b432875f73e1453e531492b8fc49c66bd0a91c79c478d858",
+  "src.tar.gz": "f689db5238cd0fcebce03e6336e6cdb05bd678f3ce41a89888f7a7d1afef6656"
+ },
+ "retry": {
+  "files": {
+   "elasticmamba/phase16_behavior.py": "81b8f995cdeffd0f62ecd33c4d467cd22de5a2bbef151042f99738907ecdd2f9",
+   "elasticmamba/phase16_checks.py": "a966ca8ae1a885f6f4a901fbf18ddd8b7b32f8e56a5d96a437fc5c6cc83d4484",
+   "elasticmamba/phase16_control.py": "4e578a86996178c74f34b2f06bf4212db5fe0495a689ca429f44171f9afba423",
+   "elasticmamba/phase16_core.py": "49592aed21e1f5ecaa11adf1b59fa60c02c3e0b363d100d9809a2599b549197b",
+   "elasticmamba/phase16_run.py": "84f0154345f4c5f73a5c4ced6618f49dad2711afedbcc4534791559ea57ce7a5",
+   "elasticmamba/phase16_scan.py": "b90c9ca3f76fa81f6b0e6f3e1183171de85b72e92c4d2b2329a1cb80f7c28682",
+   "elasticmamba/phase16_stats.py": "2c4e4a3f064389394d11a23f6a32966e0dbe6c2745667d3fd723fdd5f83acf2f",
+   "elasticmamba/phase16_text.py": "6ffbd837a9a1c6e87fafb365198f3e263a392bf4350c8ed369d5acc044c718d9",
+   "elasticmamba/phase16_trace.py": "7fc97542b1d48fb32de449a0215bb332eda749ba96f21431dc0d288567840689",
+   "research/phase16/PREREGISTRATION.md": "f161a5da00c0fa718e4f54ca79994dfb806e38234beb1466361a665a0f1adeaf"
+  },
+  "fixtures": {},
+  "inputs.tar.gz": "4620a1806165a78b564ef372a39d4a6d93dbbb2346b2c049bff6e6908c9c423b",
+  "runner": "2e14c46e9eb0f66a0d0ca23192f5c0b1fbc3c2d0dbac36b004c9a9c20887003f",
+  "src.tar.gz": "59722bc110d216ee54f74405a0fcac48c67f9648baed6181998b6874f5ecbb51"
+ },
+ "terminal": {
+  "files": {
+   "elasticmamba/phase16_behavior.py": "81b8f995cdeffd0f62ecd33c4d467cd22de5a2bbef151042f99738907ecdd2f9",
+   "elasticmamba/phase16_checks.py": "a966ca8ae1a885f6f4a901fbf18ddd8b7b32f8e56a5d96a437fc5c6cc83d4484",
+   "elasticmamba/phase16_control.py": "4e578a86996178c74f34b2f06bf4212db5fe0495a689ca429f44171f9afba423",
+   "elasticmamba/phase16_core.py": "498f45fd5ae718859d69c00b93a9b56ba730dce6024355b78fd127b41e176ff9",
+   "elasticmamba/phase16_official.py": "9a61befcc839fa1e11287464537b7e4a5ef537629890c6ff45373a4cd0913c46",
+   "elasticmamba/phase16_profile.py": "249a60eb533834aac6bb93569f4218607074603eb5c721522b64c74af6f4740c",
+   "elasticmamba/phase16_run.py": "84f0154345f4c5f73a5c4ced6618f49dad2711afedbcc4534791559ea57ce7a5",
+   "elasticmamba/phase16_scan.py": "b90c9ca3f76fa81f6b0e6f3e1183171de85b72e92c4d2b2329a1cb80f7c28682",
+   "elasticmamba/phase16_stats.py": "2c4e4a3f064389394d11a23f6a32966e0dbe6c2745667d3fd723fdd5f83acf2f",
+   "elasticmamba/phase16_terminal.py": "26cf6567347f19ede0689669ac8aa4ebd897d658e7ec80df7601353f5c97f70b",
+   "elasticmamba/phase16_text.py": "6ffbd837a9a1c6e87fafb365198f3e263a392bf4350c8ed369d5acc044c718d9",
+   "elasticmamba/phase16_trace.py": "7fc97542b1d48fb32de449a0215bb332eda749ba96f21431dc0d288567840689",
+   "research/phase16/PREREGISTRATION.md": "50fe1de9d849e774df2e3a58c2d3a374ddd50f194b2b599bd599db61dbf1bee6"
+  },
+  "fixtures": {},
+  "inputs.tar.gz": "a299f33ba4604b50105f3e700469ac9ba432fbc9f06e2da3e22d1b731bc837b7",
+  "runner": "245ce8dd438f32b840ccf872404b18f9105014d92f03be5d0605150470a8670b",
+  "src.tar.gz": "1eff936f19ad68eceba5d88c8cde2f9d25762ffdf62c776a0f5037db9a6165a4"
+ },
+ "text": {
+  "files": {
+   "elasticmamba/phase16_behavior.py": "81b8f995cdeffd0f62ecd33c4d467cd22de5a2bbef151042f99738907ecdd2f9",
+   "elasticmamba/phase16_checks.py": "a966ca8ae1a885f6f4a901fbf18ddd8b7b32f8e56a5d96a437fc5c6cc83d4484",
+   "elasticmamba/phase16_control.py": "4e578a86996178c74f34b2f06bf4212db5fe0495a689ca429f44171f9afba423",
+   "elasticmamba/phase16_core.py": "49592aed21e1f5ecaa11adf1b59fa60c02c3e0b363d100d9809a2599b549197b",
+   "elasticmamba/phase16_run.py": "84f0154345f4c5f73a5c4ced6618f49dad2711afedbcc4534791559ea57ce7a5",
+   "elasticmamba/phase16_scan.py": "b90c9ca3f76fa81f6b0e6f3e1183171de85b72e92c4d2b2329a1cb80f7c28682",
+   "elasticmamba/phase16_stats.py": "2c4e4a3f064389394d11a23f6a32966e0dbe6c2745667d3fd723fdd5f83acf2f",
+   "elasticmamba/phase16_text.py": "6ffbd837a9a1c6e87fafb365198f3e263a392bf4350c8ed369d5acc044c718d9",
+   "elasticmamba/phase16_trace.py": "7fc97542b1d48fb32de449a0215bb332eda749ba96f21431dc0d288567840689",
+   "research/phase16/PREREGISTRATION.md": "fe6023c4d24ba2200330eb52ee661dde22b1c26fdd93ca01c9834aa90051fcec"
+  },
+  "fixtures": {},
+  "inputs.tar.gz": "e9bf7b738a608aa0d94581883d8c492198e1c93fb4ce37e9ed6acdec1e479324",
+  "runner": "2c9d5f43d723715c39f7b830a160272d0511df6d5485b7dad43439f1cab8415c",
+  "src.tar.gz": "7f68150d16b231a55285ab26ba57d288ee153cae37e5a434d24b5a88defef4af"
+ },
+ "trace": {
+  "files": {
+   "elasticmamba/phase16_behavior.py": "81b8f995cdeffd0f62ecd33c4d467cd22de5a2bbef151042f99738907ecdd2f9",
+   "elasticmamba/phase16_core.py": "49592aed21e1f5ecaa11adf1b59fa60c02c3e0b363d100d9809a2599b549197b",
+   "elasticmamba/phase16_run.py": "cbf611f257b679b455a248c225a852fe5e52eefb33a106909ede11d2e3823943",
+   "elasticmamba/phase16_stats.py": "f61aee5742b46432bc643c759479cb5b9db8bbbe3d3507e60c215a5a2edf2b6d",
+   "elasticmamba/phase16_trace.py": "7fc97542b1d48fb32de449a0215bb332eda749ba96f21431dc0d288567840689",
+   "research/phase16/PREREGISTRATION.md": "c3b689395d37f36eb788f0f241453027c9c0d83c4e28e8245414f019c04f5d6f"
+  },
+  "fixtures": {},
+  "inputs.tar.gz": "fb63282cda3efea14b290b0eaae474691ba4f4acab3ee4174747e98ed00451b7",
+  "runner": "158e0ff6253896ae406a9e337fc597352a28c8b10732bfa38b45bdce5ef10eaa",
+  "src.tar.gz": "061ff990ef2c4a92cd03ccd93c324f2ab1688761997e7eb4edeba87e1076a1c0"
+ }
+}

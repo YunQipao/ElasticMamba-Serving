@@ -1,0 +1,102 @@
+{
+  "Pfull_f32_color": {
+    "delta": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "gained": 0,
+    "lost": 0,
+    "mean_abs": 0.001323722750385059
+  },
+  "Pfull_once_color": {
+    "delta": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "gained": 0,
+    "lost": 0,
+    "mean_abs": 0.0013059819775662618
+  },
+  "Pfull_period_color": {
+    "delta": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "gained": 0,
+    "lost": 0,
+    "mean_abs": 0.001318644071716335
+  },
+  "Pnative_f32_color": {
+    "delta": [
+      0.125,
+      0.08984375,
+      0.16015625
+    ],
+    "gained": 83,
+    "lost": 19,
+    "mean_abs": 1.0923549805827406
+  },
+  "Pbass_f32_color": {
+    "delta": [
+      0.1953125,
+      0.158203125,
+      0.232421875
+    ],
+    "gained": 120,
+    "lost": 20,
+    "mean_abs": 1.3855194684017533
+  },
+  "Pfull_f32_number": {
+    "delta": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "gained": 0,
+    "lost": 0,
+    "mean_abs": 0.0007793690487005733
+  },
+  "Pfull_once_number": {
+    "delta": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "gained": 0,
+    "lost": 0,
+    "mean_abs": 0.0007854836430851719
+  },
+  "Pfull_period_number": {
+    "delta": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "gained": 0,
+    "lost": 0,
+    "mean_abs": 0.0007988854374616494
+  },
+  "Pnative_f32_number": {
+    "delta": [
+      0.173828125,
+      0.1328125,
+      0.212890625
+    ],
+    "gained": 98,
+    "lost": 9,
+    "mean_abs": 0.8616048038535382
+  },
+  "Pbass_f32_number": {
+    "delta": [
+      0.12890625,
+      0.099609375,
+      0.158203125
+    ],
+    "gained": 71,
+    "lost": 5,
+    "mean_abs": 0.7666102124800318
+  }
+}

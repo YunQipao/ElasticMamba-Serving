@@ -1,0 +1,20 @@
+{
+  "language_eval_sha256": "ea0221cb0a4d63c3a75988ad50d55e65df4731b00e63b01f21603d328ffdf952",
+  "paired_external_sha256": "e6c8e96b6774f3407cd661b0d5610ac8945998fff9d10ee4c3a5c4d5978aac09",
+  "synthetic_seeds": [
+    161101,
+    161103,
+    161104,
+    161201,
+    162101,
+    162201,
+    162301,
+    162401,
+    162801
+  ],
+  "repeat": 152201,
+  "parent": "37a8ac881b0a5dc14b153e82ef65b64d08312c85",
+  "gpu": "A100-SXM4-40GB",
+  "torch": "2.7.0a0+7c8ec84dab.nv25.03",
+  "cuda": "12.8"
+}

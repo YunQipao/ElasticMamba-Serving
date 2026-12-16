@@ -1,0 +1,41 @@
+# Phase 16 prospective locks
+
+Parent 37a8ac881b0a5dc14b153e82ef65b64d08312c85. No training or historical relabeling. Up to 12 cumulative GPU process hours (2 binding, 8 lifecycle and mechanism, 2 systems, transferable). Reassess before exceeding, no automatic escalation. Admission by observed free VRAM and prior peaks, seek 3072 MiB reserve with runtime monitor. Exclude interference for formal latency. No historical timing transfer. TF32 off. Keep checkpoint_gate.passes for FP32 equivalence including caches. Deliberate lossy storage evaluated separately. No BF16 compute or profiler waiver.
+
+## A, independent behavioral screen
+
+Matched 370M P10 step 2732 seed 11101 Full, Native64, BASS64. New family seeds 161101 development, 161201 held out, color and number. Both alternatives already present. T1 value recency, T2 name or ID recency, T3 keyed dual swap A1 B1 A2 B2, T0 immediate copying. Counterbalance label order. Cross 2 vs 6 records with short vs long total length using identical neutral filler. Report individual and family conjunction, raw contrast, error coupling and descriptive p^4. General degradation is fixed rowwise rounding of Full output projections, choose 3 or 4 bits by closest pooled development control accuracy to Native64. Use 32 dev families per cell to plan sample size. No dropping cells. Use all cells equally, family units never queries. Primary residual is (mean T1,T2 accuracy minus T3) Native minus Full. Require both fields ≥5 pp with positive simultaneous lower bound, Full ≥65% and within 10 pp of T3 on both controls, same direction vs degraded Full and BASS corroboration vs Full. Otherwise stop independent capacity expansion here. Two-sided family bootstrap 20000 draws seed 16001, Bonferroni across two fields, other intervals descriptive 95%. Aim 95% half-width 5 pp using dev SD, seek 50 strict matches, cap 256 families per field. Auxiliary A1 caliper as Phase 15, dev-only 401 temperatures geomspace .25 to 4 pooled, dev central 95% intersection per field, abs difference ≤.75, report raw too. Need n≥50 and interval contained in ±5 pp for equivalence. Conditioning on a mediator is descriptive.
+
+## B and C, primary priority
+
+P10 same three arms. Independently verify boundary against Phase 15 seed 152201. Pilot 162101. Primary 162201 first 128 independent families per field, four questions each, variant 1, four records, 32 neutral suffix tokens then cue then teacher forced candidate continuation. Compare L2 Full FP16 minus L2 Native64 FP32 single-question accuracy averaged within family, positive lower simultaneous bound in both fields for superiority (same bootstrap as A), require equal actual persistent bytes. SD .25 gives ~6.8 pp detectable at 80% power. Report Full FP32 and L1 gap separately. Compare storage once at boundary, every update and periodic roundtrip every 16 updates. Same arm dtype swaps isolate storage. Distinct adapters confound pure rank effects. Secondary rank, dtype, horizons and greedy outputs are screens. No general quality claims without historical joint gates. Test graph or eager fidelity separately.
+
+C measures approximate minus exact state and pre-gate readout, under frozen FP32 features, then end-to-end divergence. Hold calibration and evaluation trajectories separate. For an independent predictive signal require ≥.05 Spearman gain over strongest simple norm/spectral reference on held-out read error at two horizons and corroboration in model quality. D requires that plus repeatable rank/bit complementarity, credible byte-matched upside over best axis and novelty beyond published baselines. F independently needs A plus localized persistent selective errors and a viable donor-free signal. No performance promotion from software simulation. E competitive systems testing only for numerically qualified, quality-qualified candidates. No promotion by post hoc endpoints.
+
+## A development amendment, before A test
+
+The original bare Last cue fails Full capability (retain all development outputs). Allow one alternative before locking. Use a target section with matching cue and a preceding foil section, both seen, ask for the value or identity after intervening records. This probes section retrieval, still associative, not pure bag membership. T0 immediate echo. Retain the same 2×2 design, ability and matching criteria. One feasibility run, 32 new Full families per field at seed 161103. Use revised controls if both content and identity improve on average in Full, no second repair. Recompute dev temperature, choice of degraded Full and sample size on 161101 with the selected format. Otherwise stop interpretation, still report the frozen behavioral screen.
+
+Implementation clarification before the control feasibility result: fresh control calibration seed 161104 replaces reuse of 161101 for the revised design to avoid recycling the failed pilot. The held-out seed is unchanged.
+
+## C auxiliary probes
+
+Separate SQuAD-derived language discovery and evaluation passages from the earlier fixture. First 16 per split, first 96 tokens, 32 prefill and 32/64 subsequent steps. No selection on held-out trajectories. Layers 0, 23, 47, all heads, first four channels each. Predict per-head RMS read error from calibration summaries, compare state RMS, leading singular value and discarded balanced input/output energy proxy with accumulated actual innovations times future retention and read sensitivity. Also report calibrated empirical read error. Correlation across 96 layer-head locations is diagnostic, not 96 documents. Longer functional runs use same-name at 128, revised records at 512, plain at 2048, illustrative not an unconfounded horizon regression.
+
+Feasibility lock: seed 161103 improved both pooled controls so use revised section cue, no further repair. Full color T1/T2 0.641/0.500, numeric 0.984/0.641. Identity still concerning. Select bits and n on 161104.
+
+## A final lock before held-out scoring
+
+Development SD 0.270/0.232. Predicted support 19.53% / 7.03%, corresponding counts 256 and 712 needed to expect 50 matches. Use the cap of 256 per field, 64 in each load-length cell. General control picked 3 bits on output matrix rows (T1, T2 and T0 pooled 63.67% vs 68.99% Native64, 75.98% for 4 bits). Descriptive FP16 control uses first 32 of each field, boundary 16 tokens before history ends. No primary change.
+
+## Reference timing eligibility before main Full completion
+
+If the primary Full16 arm has both paired lower 95% accuracy bounds versus its own Full32 above −5 pp and the sampled main FP32 gates pass, measure reference overhead with identical prefill and decode equations. Native/BASS are historical controls. This timing is not formal optimized throughput or general deployment. Isolated 128 input + 32 fixed next inputs, b1/16, one warm-up + three timed trials. No testing on a faster path that failed numerical equivalence. Do not upgrade to optimized claims without lifecycle, numerical, language, memory and optimized-engine checks.
+
+## Additional C diagnostic after local read analysis
+
+Before vocabulary sensitivity runs. Compare already computed calibration predictors on a controlled, terminal intervention. Evaluation uses the same first 16 language evaluation passages (previous local effects already seen), horizons 32 and 64 after 32 historical positions. Intervene once at the saved read of one layer-head, first four channels, with projected or continuously rounded minus exact contribution. Recompute downstream logits at that position retaining unmodified pre-token history. Compare mean absolute true next-token NLL change across 96 sites with all calibration predictors. No claim of a new blind confirmation, no method selection. Include a zero perturbation and full unedited equivalence. Does not estimate lifetime joint model effects.
+
+## Exploratory systems contrast after seeing the first Packed Full timings
+
+One bounded variant to separate the cost of splitting the Conv ring. Keep the full four-slot Conv ring FP32 and store only SSM in FP16, same Packed step, support and gate. Extra bytes must be counted. Same first eight families per field and 128+32 b1/16 cost screen. A post hoc implementation check, no upgrading to a primary superiority claim.

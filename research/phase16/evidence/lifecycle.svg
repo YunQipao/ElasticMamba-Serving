@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="650" viewBox="0 0 940 650">
+<rect width="940" height="650" fill="white"/>
+<g font-family="Arial, sans-serif" fill="#142e40">
+<text x="32" y="40" font-size="25" font-weight="700" fill="#142e40">Active storage at the same history budget</text>
+<text x="32" y="67" font-size="15" font-weight="400" fill="#142e40">370M P10  •  128 families per field  •  fixed 32-token delay plus question  •  single-query accuracy</text>
+<text x="264" y="106" font-size="18" font-weight="700" fill="#142e40">Color</text>
+<text x="32" y="139" font-size="15" font-weight="600" fill="#142e40">Full 128 · FP32</text>
+<text x="178" y="139" font-size="13" font-weight="400" fill="#142e40">49.27 MiB</text>
+<rect x="264" y="125" width="217.546875" height="18" fill="#617087" rx="2"/>
+<path d="M473.671875 134H489.421875M473.671875 128v12M489.421875 128v12" stroke="#101923" stroke-width="2"/>
+<text x="527" y="139" font-size="15" font-weight="600" fill="#617087">86.3%</text>
+<text x="32" y="184" font-size="15" font-weight="600" fill="#142e40">Full 128 · FP16</text>
+<text x="178" y="184" font-size="13" font-weight="400" fill="#142e40">25.20 MiB</text>
+<rect x="264" y="170" width="217.546875" height="18" fill="#006e72" rx="2"/>
+<path d="M473.671875 179H489.421875M473.671875 173v12M489.421875 173v12" stroke="#101923" stroke-width="2"/>
+<text x="527" y="184" font-size="15" font-weight="600" fill="#006e72">86.3%</text>
+<text x="32" y="229" font-size="15" font-weight="600" fill="#142e40">Native 64 · FP32</text>
+<text x="178" y="229" font-size="13" font-weight="400" fill="#142e40">25.20 MiB</text>
+<rect x="264" y="215" width="186.046875" height="18" fill="#a44b24" rx="2"/>
+<path d="M442.171875 224H457.921875M442.171875 218v12M457.921875 218v12" stroke="#101923" stroke-width="2"/>
+<text x="527" y="229" font-size="15" font-weight="600" fill="#a44b24">73.8%</text>
+<text x="32" y="274" font-size="15" font-weight="600" fill="#142e40">BASS 64 · FP32</text>
+<text x="178" y="274" font-size="13" font-weight="400" fill="#142e40">25.27 MiB</text>
+<rect x="264" y="260" width="168.328125" height="18" fill="#8563a4" rx="2"/>
+<path d="M424.453125 269H440.203125M424.453125 263v12M440.203125 263v12" stroke="#101923" stroke-width="2"/>
+<text x="527" y="274" font-size="15" font-weight="600" fill="#8563a4">66.8%</text>
+<text x="605" y="106" font-size="18" font-weight="700" fill="#142e40">Number</text>
+<rect x="605" y="125" width="234.28125" height="18" fill="#617087" rx="2"/>
+<path d="M833.375 134H844.6953125M833.375 128v12M844.6953125 128v12" stroke="#101923" stroke-width="2"/>
+<text x="868" y="139" font-size="15" font-weight="600" fill="#617087">93.0%</text>
+<rect x="605" y="170" width="234.28125" height="18" fill="#006e72" rx="2"/>
+<path d="M833.375 179H844.6953125M833.375 173v12M844.6953125 173v12" stroke="#101923" stroke-width="2"/>
+<text x="868" y="184" font-size="15" font-weight="600" fill="#006e72">93.0%</text>
+<rect x="605" y="215" width="190.4765625" height="18" fill="#a44b24" rx="2"/>
+<path d="M787.109375 224H804.3359375M787.109375 218v12M804.3359375 218v12" stroke="#101923" stroke-width="2"/>
+<text x="868" y="229" font-size="15" font-weight="600" fill="#a44b24">75.6%</text>
+<rect x="605" y="260" width="201.796875" height="18" fill="#8563a4" rx="2"/>
+<path d="M798.921875 269H814.671875M798.921875 263v12M814.671875 263v12" stroke="#101923" stroke-width="2"/>
+<text x="868" y="274" font-size="15" font-weight="600" fill="#8563a4">80.1%</text>
+<text x="32" y="315" font-size="14" font-weight="400" fill="#142e40">Whiskers show descriptive family-bootstrap 95% intervals. Paired superiority uses adjusted intervals.</text>
+<path d="M32 342H908" stroke="#bcc9cf"/>
+<text x="32" y="387" font-size="23" font-weight="700" fill="#142e40">Boundary error decays while repeated writes add noise</text>
+<text x="32" y="416" font-size="15" font-weight="400" fill="#142e40">Stored-state read error  •  sampled layers and channels  •  fixed features  •  linear scale × 1,000,000</text>
+<text x="32" y="463" font-size="15" font-weight="600" fill="#142e40">Boundary FP16</text>
+<text x="186" y="455" font-size="13" font-weight="400" fill="#142e40">32 steps</text>
+<rect x="260" y="444" width="21.126384609387525" height="13" fill="#829db1"/>
+<text x="291.1263846093875" y="455" font-size="13" font-weight="400" fill="#142e40">10.56</text>
+<text x="186" y="474" font-size="13" font-weight="400" fill="#142e40">64 steps</text>
+<rect x="260" y="463" width="12.488670751547978" height="13" fill="#12556a"/>
+<text x="282.488670751548" y="474" font-size="13" font-weight="400" fill="#142e40">6.24</text>
+<text x="32" y="522" font-size="15" font-weight="600" fill="#142e40">Every step FP16</text>
+<text x="186" y="514" font-size="13" font-weight="400" fill="#142e40">32 steps</text>
+<rect x="260" y="503" width="303.4548154216369" height="13" fill="#829db1"/>
+<text x="573.4548154216369" y="514" font-size="13" font-weight="400" fill="#142e40">151.73</text>
+<text x="186" y="533" font-size="13" font-weight="400" fill="#142e40">64 steps</text>
+<rect x="260" y="522" width="441.1827996146182" height="13" fill="#12556a"/>
+<text x="711.1827996146183" y="533" font-size="13" font-weight="400" fill="#142e40">220.59</text>
+<text x="32" y="581" font-size="15" font-weight="600" fill="#142e40">Every step SR</text>
+<text x="186" y="573" font-size="13" font-weight="400" fill="#142e40">32 steps</text>
+<rect x="260" y="562" width="459.39947439155304" height="13" fill="#829db1"/>
+<text x="729.399474391553" y="573" font-size="13" font-weight="400" fill="#142e40">229.70</text>
+<text x="186" y="592" font-size="13" font-weight="400" fill="#142e40">64 steps</text>
+<rect x="260" y="581" width="579.0774535574528" height="13" fill="#12556a"/>
+<text x="849.0774535574528" y="592" font-size="13" font-weight="400" fill="#142e40">289.54</text>
+<text x="32" y="630" font-size="14" font-weight="400" fill="#142e40">SR = software stochastic rounding. These read errors are not quality scores or latency measurements.</text>
+</g></svg>
